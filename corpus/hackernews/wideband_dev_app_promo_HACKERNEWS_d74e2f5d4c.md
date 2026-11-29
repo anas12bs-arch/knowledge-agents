@@ -1,0 +1,19 @@
+---
+title: "Show HN: Flat fee inference limited by speed, not tokens"
+url: "https://wideband.dev/app?promo=HACKERNEWS"
+source: "hackernews"
+category: "news"
+tags: ["hackernews", "tech-news"]
+date: "2026-11-29T21:00:31Z"
+metadata:
+  score: "20"
+---
+
+# Show HN: Flat fee inference limited by speed, not tokens
+
+> Source: hackernews | Category: news | 2026-11-29T21:00:31Z
+
+Score: 20 | Comments: 18
+
+I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an &#x27;intelligence from a tap&#x27;-solution.<p>But for that to happen you can&#x27;t be reselling Claude tokens as you&#x27;ll just be crushed by heavy users. Thus you have to own the full-stack which in itself places some limitations. Pretty sure there has been countless threads about open models so let&#x27;s not get too deep into that, but they&#x27;re here and they are replacing some work from frontier models.<p>I&#x27;m still in 0 to 1 which leads to some trade-offs:<p>1. The aim is not to replace frontier subscriptions
+While there is an ambitious &#x27;stars align&#x27; way to match the api math on cheaper plans, the packaging is just way too good to beat them in any serious capacity, thus I&#x27;m giving the one thing they don&#x27;t: API access.<p>2. The model runs on Azure now, similarly susceptible to the heavy user problems. Due to the aforementioned heavy user issue I&#x27;m not pretending this is the final state but rather an acceptable compromise.<p>3. One model for now Deepseek V4.1 Flash 1017, in my view from 0 to 1 it&#x27;s incredibly important I don&#x27;t stray to many directions and break up the usage to a handful of models making the first in-house inference cashflow negative.<p>Let me know what you think, is the trade-off worth it: Sign up for a free day and try it: <a href="https:&#x2F;&#x2F;wideband.dev&#x2F;app?promo=HACKERNEWS" rel="nofollow">https:&#x2F;&#x2F;wideband.dev&#x2F;app?promo=HACKERNEWS</a>, no card required.<p>And as is table stakes nowadays: No training on prompts or completions, and no keeping them after the response is sent. The model is also not quantized and never will be.
