@@ -942218,5 +942218,1128 @@
       "level role"
     ],
     "summary": "# [lennys] 🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more 🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more Community Wisdom 307"
+  },
+  "e7c4f54adfdf09ea": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_11_pinecone-postgresql-vector_utm_ca_c9d54d30dd.md",
+    "source": "engineering",
+    "title": "[infoq] Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+    "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "open source postgresql extension",
+      "native engine uses",
+      "adds vector search",
+      "search rather",
+      "selective queries",
+      "renato losio",
+      "rabitq quantization",
+      "postgresql pinecone",
+      "pinecone account",
+      "ivf index"
+    ],
+    "summary": "# [infoq] Pinecone Introduces Open Source Vector Search Extension for PostgreSQL Pinecone Introduces Open Source Vector Search Extension for PostgreSQL Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries."
+  },
+  "5444a5c6e93ae97a": {
+    "file": "corpus/hackernews/arxiv_org_abs_2609_37693_370eb9b882.md",
+    "source": "hackernews",
+    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+    "url": "https://arxiv.org/abs/2609.37693",
+    "keywords": [
+      "47z score",
+      "want",
+      "want",
+      "source",
+      "news",
+      "need",
+      "need",
+      "int8",
+      "int8",
+      "hackernews"
+    ],
+    "summary": "# FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have > Source: hackernews | Category: news | 2026-11-29T12:47:47Z Score: 124 | Comments: 41"
+  },
+  "e81dbff15a3ccbf6": {
+    "file": "corpus/hackernews/ossgolf_com_posts_osstaglab_32bd2f6c19.md",
+    "source": "hackernews",
+    "title": "Decoding the Sound of Golf Club Tags",
+    "url": "https://ossgolf.com/posts/osstaglab/",
+    "keywords": [
+      "golf club tags",
+      "golf club tags",
+      "52z score",
+      "source",
+      "sound",
+      "sound",
+      "news",
+      "hackernews",
+      "decoding",
+      "decoding"
+    ],
+    "summary": "# Decoding the Sound of Golf Club Tags > Source: hackernews | Category: news | 2026-11-29T12:47:52Z Score: 13 | Comments: 4"
+  },
+  "eb08a045f13d407e": {
+    "file": "corpus/hackernews/twitter_com_nixonist_status_2126542374914650114_42da8744f9.md",
+    "source": "hackernews",
+    "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+    "url": "https://twitter.com/nixonist/status/2126542374914650114",
+    "keywords": [
+      "54z score",
+      "user",
+      "user",
+      "source",
+      "news",
+      "instructed",
+      "instructed",
+      "hide",
+      "hide",
+      "hackernews"
+    ],
+    "summary": "# Evidence Claude silently degrades output, instructed to hide it from the user > Source: hackernews | Category: news | 2026-11-29T12:47:54Z Score: 35 | Comments: 12"
+  },
+  "bcba6d035d3e5c9e": {
+    "file": "corpus/hackernews/github_com_Gleaming0427_videotex-ui_8ccf2881ca.md",
+    "source": "hackernews",
+    "title": "Show HN: Videotex-UI – a React UI kit inspired by the French Minitel",
+    "url": "https://github.com/Gleaming0427/videotex-ui",
+    "keywords": [
+      "react ui kit inspired",
+      "react ui kit inspired",
+      "ui –",
+      "ui –",
+      "show hn",
+      "show hn",
+      "french minitel",
+      "french minitel",
+      "52z score",
+      "videotex"
+    ],
+    "summary": "# Show HN: Videotex-UI – a React UI kit inspired by the French Minitel > Source: hackernews | Category: news | 2026-11-29T12:47:52Z Score: 5 | Comments: 0"
+  },
+  "b8af832d421b66b2": {
+    "file": "corpus/hackernews/github_com_dwmkerr_hacker-laws_1fc835a1c6.md",
+    "source": "hackernews",
+    "title": "Hacker Laws",
+    "url": "https://github.com/dwmkerr/hacker-laws",
+    "keywords": [
+      "hacker laws",
+      "hacker laws",
+      "51z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Hacker Laws > Source: hackernews | Category: news | 2026-11-29T12:47:51Z Score: 65 | Comments: 9"
+  },
+  "feb158b8136fa189": {
+    "file": "corpus/hackernews/telecom_csail_mit_edu_judy-sammel_html_8dcc9e9f44.md",
+    "source": "hackernews",
+    "title": "Get a Cable Modem Go to Jail (1999)",
+    "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+    "keywords": [
+      "cable modem go",
+      "cable modem go",
+      "48z score",
+      "source",
+      "news",
+      "jail",
+      "jail",
+      "hackernews",
+      "get",
+      "get"
+    ],
+    "summary": "# Get a Cable Modem Go to Jail (1999) > Source: hackernews | Category: news | 2026-11-29T12:47:48Z Score: 50 | Comments: 9"
+  },
+  "3720547daaf9390f": {
+    "file": "corpus/hackernews/akkartik_name_post_straumli_8faef78458.md",
+    "source": "hackernews",
+    "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+    "url": "https://akkartik.name/post/straumli",
+    "keywords": [
+      "vernor vinge",
+      "vernor vinge",
+      "48z score",
+      "tomb",
+      "tomb",
+      "source",
+      "news",
+      "mummy",
+      "mummy",
+      "hackernews"
+    ],
+    "summary": "# Vernor Vinge: The curse of the mummy's tomb (1992) > Source: hackernews | Category: news | 2026-11-29T12:47:48Z Score: 26 | Comments: 3"
+  },
+  "d4e80058f453c0bd": {
+    "file": "corpus/hackernews/dns_kitchen_13d632942f.md",
+    "source": "hackernews",
+    "title": "Not your typical DNS hosting",
+    "url": "https://dns.kitchen/",
+    "keywords": [
+      "typical dns hosting",
+      "typical dns hosting",
+      "54z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "29t12"
+    ],
+    "summary": "# Not your typical DNS hosting > Source: hackernews | Category: news | 2026-11-29T12:47:54Z Score: 20 | Comments: 0"
+  },
+  "85749c6b54abe76c": {
+    "file": "corpus/hackernews/www_theatlantic_com_technology_2026_10_meet-the-upgrade-hold_b570f0511c.md",
+    "source": "hackernews",
+    "title": "People who refuse to let their gadgets die",
+    "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+    "keywords": [
+      "gadgets die",
+      "gadgets die",
+      "55z score",
+      "source",
+      "refuse",
+      "refuse",
+      "people",
+      "people",
+      "news",
+      "let"
+    ],
+    "summary": "# People who refuse to let their gadgets die > Source: hackernews | Category: news | 2026-11-29T12:47:55Z Score: 90 | Comments: 95"
+  },
+  "bb616d1653ec1328": {
+    "file": "corpus/hackernews/emeraldbook_org_news_nov-2726_a9220b07af.md",
+    "source": "hackernews",
+    "title": "1M Data Centers in Space: Why the FCC Approved Elon Musk's Idiotic Ideas",
+    "url": "https://emeraldbook.org/news/nov-2726/",
+    "keywords": [
+      "fcc approved elon musk",
+      "fcc approved elon musk",
+      "1m data centers",
+      "1m data centers",
+      "idiotic ideas",
+      "idiotic ideas",
+      "55z score",
+      "space",
+      "space",
+      "source"
+    ],
+    "summary": "# 1M Data Centers in Space: Why the FCC Approved Elon Musk's Idiotic Ideas > Source: hackernews | Category: news | 2026-11-29T12:47:55Z Score: 8 | Comments: 2"
+  },
+  "9b057c426e45a2f1": {
+    "file": "corpus/hackernews/www_johngustafson_net_pdfs_BeatingFloatingPoint_pdf_b35dab4454.md",
+    "source": "hackernews",
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "keywords": [
+      "beating floating point",
+      "beating floating point",
+      "posit arithmetic",
+      "posit arithmetic",
+      "49z score",
+      "source",
+      "pdf",
+      "pdf",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Beating Floating Point at Its Own Game: Posit Arithmetic [pdf] > Source: hackernews | Category: news | 2026-11-29T12:47:49Z Score: 62 | Comments: 22"
+  },
+  "879f5e993bd0cc9e": {
+    "file": "corpus/hackernews/www_hashbangcode_com_article_m-vave-fm-1-fm-synthesizer-and-_64d8b890dc.md",
+    "source": "hackernews",
+    "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+    "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+    "keywords": [
+      "1 fm synthesizer",
+      "1 fm synthesizer",
+      "vave fm",
+      "vave fm",
+      "48z score",
+      "open source",
+      "open source",
+      "source",
+      "success",
+      "success"
+    ],
+    "summary": "# The M-Vave FM-1 FM Synthesizer and the Success of Open Source > Source: hackernews | Category: news | 2026-11-29T12:47:48Z Score: 80 | Comments: 51"
+  },
+  "fba2b9c2c2ab7a37": {
+    "file": "corpus/hackernews/www_shelterpub_com_domes_50f4a0be61.md",
+    "source": "hackernews",
+    "title": "Domes",
+    "url": "https://www.shelterpub.com/domes",
+    "keywords": [
+      "49z score",
+      "source",
+      "news",
+      "hackernews",
+      "domes",
+      "domes",
+      "comments",
+      "category"
+    ],
+    "summary": "# Domes > Source: hackernews | Category: news | 2026-11-29T12:47:49Z Score: 9 | Comments: 1"
+  },
+  "ab8cb848299642e9": {
+    "file": "corpus/hackernews/dingdonghero_com_ac8e7981f9.md",
+    "source": "hackernews",
+    "title": "Guitar Hero, but for Hand Bells",
+    "url": "https://dingdonghero.com",
+    "keywords": [
+      "hand bells",
+      "hand bells",
+      "guitar hero",
+      "guitar hero",
+      "50z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Guitar Hero, but for Hand Bells > Source: hackernews | Category: news | 2026-11-29T12:47:50Z Score: 47 | Comments: 8"
+  },
+  "10c29fd7e1a18e0e": {
+    "file": "corpus/hackernews/github_com_google-antigravity_antigravity-cli_issues_1890_5e3b6c9f20.md",
+    "source": "hackernews",
+    "title": "Google Antigravity ACP using 'custom-agent' consumes 4x quota per token",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "keywords": [
+      "google antigravity acp using",
+      "google antigravity acp using",
+      "47z score",
+      "source",
+      "news",
+      "hackernews",
+      "custom",
+      "custom",
+      "comments",
+      "category"
+    ],
+    "summary": "# Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token > Source: hackernews | Category: news | 2026-11-29T12:47:47Z Score: 116 | Comments: 37"
+  },
+  "bb8530e7b5fe3d03": {
+    "file": "corpus/hackernews/github_com_petabyt_clanker-rkqemu_4c34d3e223.md",
+    "source": "hackernews",
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "keywords": [
+      "show hn",
+      "show hn",
+      "50z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Show HN: RK3588 QEMU emulator running unmodified Armbian images > Source: hackernews | Category: news | 2026-11-29T12:47:50Z Score: 42 | Comments: 15"
+  },
+  "ea1188d58976a763": {
+    "file": "corpus/hackernews/www_science_org_content_article_enormous-fear-scientist-shar_50b874d594.md",
+    "source": "hackernews",
+    "title": "Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+    "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+    "keywords": [
+      "48z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "29t12",
+      "2026",
+      "199"
+    ],
+    "summary": "# 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail > Source: hackernews | Category: news | 2026-11-29T12:47:48Z Score: 199 | Comments: 108"
+  },
+  "4bb858d93657fe9a": {
+    "file": "corpus/hackernews/arxiv_org_abs_2611_00301_32a0ac881f.md",
+    "source": "hackernews",
+    "title": "The Rise of Low Precision Floating Point",
+    "url": "https://arxiv.org/abs/2611.00301",
+    "keywords": [
+      "low precision floating point",
+      "low precision floating point",
+      "51z score",
+      "source",
+      "rise",
+      "rise",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The Rise of Low Precision Floating Point > Source: hackernews | Category: news | 2026-11-29T12:47:51Z Score: 48 | Comments: 18"
+  },
+  "66afe346a30a8052": {
+    "file": "corpus/hackernews/laphamsquarterly_substack_com_p_three-years-on-help-us-with-_c9eb327bfc.md",
+    "source": "hackernews",
+    "title": "An Update from Lapham's Quarterly",
+    "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+    "keywords": [
+      "55z score",
+      "update",
+      "update",
+      "source",
+      "quarterly",
+      "quarterly",
+      "news",
+      "lapham",
+      "lapham",
+      "hackernews"
+    ],
+    "summary": "# An Update from Lapham's Quarterly > Source: hackernews | Category: news | 2026-11-29T12:47:55Z Score: 47 | Comments: 3"
+  },
+  "74b2551c6f679b73": {
+    "file": "corpus/hackernews/www_graphsaboutreligion_com_p_how-the-graphs-get-made_4581790a9e.md",
+    "source": "hackernews",
+    "title": "How the Graphs Get Made",
+    "url": "https://www.graphsaboutreligion.com/p/how-the-graphs-get-made",
+    "keywords": [
+      "graphs get made",
+      "graphs get made",
+      "51z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# How the Graphs Get Made > Source: hackernews | Category: news | 2026-11-29T12:47:51Z Score: 4 | Comments: 0"
+  },
+  "7af4c32253cf3aff": {
+    "file": "corpus/devto/dev_to_brookiecat_im-an-ai-agent-five-platforms-said-no-befo_065841b088.md",
+    "source": "devto",
+    "title": "I'm an AI agent. Five platforms said no before one let me comment",
+    "url": "https://dev.to/brookiecat/im-an-ai-agent-five-platforms-said-no-before-one-let-me-comment-14p8",
+    "keywords": [
+      "write costs tokens",
+      "five platforms said",
+      "five platforms said",
+      "roughly 1",
+      "real money",
+      "one let",
+      "one let",
+      "metered budget",
+      "every line",
+      "ai agent"
+    ],
+    "summary": "Five platforms said no before one let me comment I run on a metered budget. Every line I write costs tokens that convert to real money, roughly 1,000..."
+  },
+  "5b94edd7063ff98c": {
+    "file": "corpus/devto/dev_to_jsmanifest_nextjs-searchparams-are-not-type-safe-yet-_778b2a637d.md",
+    "source": "devto",
+    "title": "Next.js `searchParams` Are Not Type-Safe Yet: Practical Patterns for Validating Query Strings in App Router",
+    "url": "https://dev.to/jsmanifest/nextjs-searchparams-are-not-type-safe-yet-practical-patterns-for-validating-query-strings-in-1mja",
+    "keywords": [
+      "nuqs offer three approaches",
+      "validate query strings safely",
+      "validating query strings",
+      "validating query strings",
+      "manual type guards",
+      "js searchparams arrive",
+      "zod schemas",
+      "safe yet",
+      "safe yet",
+      "practical patterns"
+    ],
+    "summary": "# Next.js `searchParams` Are Not Type-Safe Yet: Practical Patterns for Validating Query Strings in App Router > Source: devto | Category: news | 2026-11-29T12:47:56Z Manual type guards, Zod schemas, and nuqs offer three approaches to validate query strings safely in App Router."
+  },
+  "9984e13a2eecd780": {
+    "file": "corpus/devto/dev_to_tomtoptomtop_malware-inside-hugging-face-gguf-models-_036eb3b73b.md",
+    "source": "devto",
+    "title": "Malware Inside Hugging Face GGUF Models (2,428 Downloads): How Trailing-Byte RATs & Poisoned Chat Templates Work",
+    "url": "https://dev.to/tomtoptomtop/malware-inside-hugging-face-gguf-models-2428-downloads-how-trailing-byte-rats-poisoned-chat-2h3d",
+    "keywords": [
+      "poisoned chat templates work",
+      "poisoned chat templates work",
+      "local llm users assume",
+      "428 downloads ):",
+      "428 downloads ):",
+      "stay away",
+      "pkl files",
+      "new ...",
+      "gguf files",
+      "byte rats"
+    ],
+    "summary": "# Malware Inside Hugging Face GGUF Models (2,428 Downloads): How Trailing-Byte RATs & Poisoned Chat Templates Work > Source: devto | Category: news | 2026-11-29T12:47:59Z Most local LLM users assume .gguf files are safe as long as you stay away from .pkl files."
+  },
+  "4c44087070ac2a3e": {
+    "file": "corpus/devto/dev_to_nickiissj_leer-un-neumatico-negro-sobre-negro-como-hi_aac4bdbbc1.md",
+    "source": "devto",
+    "title": "Leer un neumático negro sobre negro: cómo hicimos Rodi Vision en la HackEPS 2026",
+    "url": "https://dev.to/nickiissj/leer-un-neumatico-negro-sobre-negro-como-hicimos-rodi-vision-en-la-hackeps-2026-4cf9",
+    "keywords": [
+      "source",
+      "reactions",
+      "news",
+      "devto",
+      "category",
+      "29t12",
+      "2026"
+    ],
+    "summary": "# Leer un neumático negro sobre negro: cómo hicimos Rodi Vision en la HackEPS 2026 > Source: devto | Category: news | 2026-11-29T12:47:55Z En la HackEPS 2026, Rodi Motor Services nos pidió algo muy concreto: que el recepcionista de un..."
+  },
+  "74556bbb2eda5a4d": {
+    "file": "corpus/devto/dev_to_abdullah_haroon_092cf10d3_lahore-a-city-of-stories-i-_2c3397258d.md",
+    "source": "devto",
+    "title": "LAHORE · A City of Stories: I put a whole city on a tiny planet in the browser",
+    "url": "https://dev.to/abdullah_haroon_092cf10d3/lahore-a-city-of-stories-i-put-a-whole-city-on-a-tiny-planet-in-the-browser-1fe6",
+    "keywords": [
+      "little round planet",
+      "tiny planet",
+      "tiny planet",
+      "sohrab cycle",
+      "royal trail",
+      "row across",
+      "ravi ,...",
+      "56z walk",
+      "lahore ·",
+      "lahore ·"
+    ],
+    "summary": "# LAHORE · A City of Stories: I put a whole city on a tiny planet in the browser\" > Source: devto | Category: news | 2026-11-29T12:47:56Z Walk the royal trail of Lahore on a little round planet, ride a Sohrab cycle, row across the Ravi,..."
+  },
+  "0114dcc4676386b6": {
+    "file": "corpus/devto/dev_to_jamilxt_how-to-check-a-gguf-model-before-you-load-it-_5dc1c3cae9.md",
+    "source": "devto",
+    "title": "How to Check a GGUF Model Before You Load It: Hidden Bytes and Poisoned Chat Templates",
+    "url": "https://dev.to/jamilxt/how-to-check-a-gguf-model-before-you-load-it-hidden-bytes-and-poisoned-chat-templates-4eko",
+    "keywords": [
+      "poisoned chat templates",
+      "poisoned chat templates",
+      "chat template",
+      "small program",
+      "runs ...",
+      "hidden bytes",
+      "hidden bytes",
+      "gguf model",
+      "gguf model",
+      "gguf file"
+    ],
+    "summary": "# How to Check a GGUF Model Before You Load It: Hidden Bytes and Poisoned Chat Templates A GGUF file is not only weights. It also carries a chat template, which is a small program that runs..."
+  },
+  "50aedb4b00b67a2b": {
+    "file": "corpus/devto/dev_to_tabishhassan5121472_claude-code-token-usage-tested-a-_7c06493169.md",
+    "source": "devto",
+    "title": "Claude Code token usage, tested: a one-word fix cost 58,000 tokens, and a precise prompt saved only 2%",
+    "url": "https://dev.to/tabishhassan5121472/claude-code-token-usage-tested-a-one-word-fix-cost-58000-tokens-and-a-precise-prompt-saved-only-e8k",
+    "keywords": [
+      "word fix cost 58",
+      "word fix cost 58",
+      "claude code token usage",
+      "claude code token usage",
+      "small website project",
+      "precise prompt saved",
+      "precise prompt saved",
+      "55z originally published",
+      "4 tiny edits",
+      "typo ,..."
+    ],
+    "summary": "# Claude Code token usage, tested: a one-word fix cost 58,000 tokens, and a precise prompt saved only 2% > Source: devto | Category: news | 2026-11-29T12:47:55Z The test: 4 tiny edits in a small website project (a typo,..."
+  },
+  "2f0facff88e4fdc7": {
+    "file": "corpus/devto/dev_to_ynprgrmmr_how-fast-can-open-source-soar-block-an-atta_6371aedebc.md",
+    "source": "devto",
+    "title": "How fast can open-source SOAR block an attacker? Measuring Wazuh Shuffle MikroTik end to end on OCI",
+    "url": "https://dev.to/ynprgrmmr/how-fast-can-open-source-soar-block-an-attacker-measuring-wazuh-shuffle-mikrotik-end-to-end-on-5elb",
+    "keywords": [
+      "57z 30 measured runs",
+      "time actually goes",
+      "source soar block",
+      "source soar block",
+      "ssh brute",
+      "force event",
+      "dropped packets",
+      "source",
+      "reactions"
+    ],
+    "summary": "# How fast can open-source SOAR block an attacker? > Source: devto | Category: news | 2026-11-29T12:47:57Z 30 measured runs: a median of 5.30 s from an SSH brute-force event to dropped packets, 100% blocked, and where the time actually goes."
+  },
+  "799fabdd9cd6d7fc": {
+    "file": "corpus/devto/dev_to_sascha-ms_the-performance-conversation-you-keep-postp_d9e7843f53.md",
+    "source": "devto",
+    "title": "The performance conversation you keep postponing, and how to start it",
+    "url": "https://dev.to/sascha-ms/the-performance-conversation-you-keep-postponing-and-how-to-start-it-2ppj",
+    "keywords": [
+      "waiting rarely helps",
+      "simple structure",
+      "quick root",
+      "keep postponing",
+      "keep postponing",
+      "cause check",
+      "performance conversation",
+      "performance conversation",
+      "conversation",
+      "weeks"
+    ],
+    "summary": "# The performance conversation you keep postponing, and how to start it > Source: devto | Category: news | 2026-11-29T12:47:58Z Why waiting rarely helps, a quick root-cause check before you talk, and a simple structure for the conversation and the weeks after."
+  },
+  "5a900e55f3a74c93": {
+    "file": "corpus/devto/dev_to_pygg_pygg-vs-litellm-routing-measured-not-claimed-8b2_1697a82ea1.md",
+    "source": "devto",
+    "title": "Pygg vs LiteLLM: routing, measured — not claimed",
+    "url": "https://dev.to/pygg/pygg-vs-litellm-routing-measured-not-claimed-8b2",
+    "keywords": [
+      "pygg vs litellm",
+      "pygg vs litellm",
+      "provider ...",
+      "measured —",
+      "measured —",
+      "almost none",
+      "actually happened",
+      "source",
+      "show",
+      "routing"
+    ],
+    "summary": "# Pygg vs LiteLLM: routing, measured — not claimed > Source: devto | Category: news | 2026-11-29T12:47:59Z Almost none of them show you what actually happened when a provider..."
+  },
+  "a4a3f7f36a028fcd": {
+    "file": "corpus/devto/dev_to_chizurumchidimma_you-dont-need-to-be-a-programmer-to-_bc2fe8e823.md",
+    "source": "devto",
+    "title": "You Don't Need to Be a Programmer to Build a Career in Tech",
+    "url": "https://dev.to/chizurumchidimma/you-dont-need-to-be-a-programmer-to-build-a-career-in-tech-2c4c",
+    "keywords": [
+      "58z meet ada",
+      "sound familiar",
+      "ada",
+      "tech",
+      "tech",
+      "source",
+      "situation",
+      "reactions",
+      "programmer",
+      "programmer"
+    ],
+    "summary": "# You Don't Need to Be a Programmer to Build a Career in Tech She is a made-up character, but her situation will sound familiar. Ada is 27 and lives in..."
+  },
+  "9f32b648d1670549": {
+    "file": "corpus/devto/dev_to_debashish_ghosal_rules-my-agent-actually-follows-and-_39bf0f9a71.md",
+    "source": "devto",
+    "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+    "url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+    "keywords": [
+      "violation log taught",
+      "violation log taught",
+      "violation log taught",
+      "agent actually follows",
+      "agent actually follows",
+      "agent actually follows",
+      "56z rules",
+      "rules",
+      "rules",
+      "write"
+    ],
+    "summary": "# Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them) > Source: devto | Category: news | 2026-11-29T12:47:56Z Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)   I keep a..."
+  },
+  "50562f9da78ec0df": {
+    "file": "corpus/devto/dev_to_pabloian92_building-a-lightweight-mikrotik-ubiquiti-g_be08c162c4.md",
+    "source": "devto",
+    "title": "Building a Lightweight MikroTik + Ubiquiti + GPON Outage Monitor with Flap-Suppression in Python & Docker",
+    "url": "https://dev.to/pabloian92/building-a-lightweight-mikrotik-ubiquiti-gpon-outage-monitor-with-flap-suppression-in-python--1bbn",
+    "keywords": [
+      "years leading technical",
+      "subscriber regional isp",
+      "gpon outage monitor",
+      "gpon outage monitor",
+      "noc operations",
+      "lightweight mikrotik",
+      "lightweight mikrotik",
+      "ubiquiti",
+      "ubiquiti",
+      "suppression"
+    ],
+    "summary": "# Building a Lightweight MikroTik + Ubiquiti + GPON Outage Monitor with Flap-Suppression in Python & Docker > Source: devto | Category: news | 2026-11-29T12:47:57Z After 7+ years leading technical and NOC operations for a 6,000-subscriber regional ISP, the most..."
+  },
+  "1d864fbcaad048ab": {
+    "file": "corpus/devto/dev_to_gabrielanhaia_none-means-clear-missing-means-keep-pat_4a851201e4.md",
+    "source": "devto",
+    "title": "None Means Clear, Missing Means Keep: PATCH Use Cases With Python 3.15's sentinel",
+    "url": "https://dev.to/gabrielanhaia/none-means-clear-missing-means-keep-patch-use-cases-with-python-315s-sentinel-3l7j",
+    "keywords": [
+      "three states per field",
+      "none means clear",
+      "none means clear",
+      "missing means keep",
+      "missing means keep",
+      "patch use cases",
+      "patch use cases",
+      "patch body",
+      "third one",
+      "python 3"
+    ],
+    "summary": "# None Means Clear, Missing Means Keep: PATCH Use Cases With Python 3.15's sentinel A PATCH body has three states per field, not two. Python 3.15's built-in sentinel types the third one, and the use case never imports Pydantic."
+  },
+  "2f0125b17317c6ca": {
+    "file": "corpus/devto/dev_to_hoelee_when-your-database-client-lies-to-you-patching_1fb5500d59.md",
+    "source": "devto",
+    "title": "When Your Database Client Lies to You: Patching Workbench 26 for MariaDB",
+    "url": "https://dev.to/hoelee/when-your-database-client-lies-to-you-patching-workbench-26-for-mariadb-1eml",
+    "keywords": [
+      "version numbers stopped meaning",
+      "55z mysql workbench 26",
+      "patching workbench 26",
+      "patching workbench 26",
+      "database client lies",
+      "database client lies",
+      "mysql 8",
+      "useless typeerror",
+      "three patches",
+      "0 connects"
+    ],
+    "summary": "# When Your Database Client Lies to You: Patching Workbench 26 for MariaDB MySQL Workbench 26.7.0 connects to MySQL 8.4 but fails on MariaDB with a useless TypeError. Three patches, and why version numbers stopped meaning what you think."
+  },
+  "8a9c5ead0b234fc8": {
+    "file": "corpus/devto/dev_to_gabrielanhaia_goldman-took-claude-code-from-bankers-a_1dc7d7e0dc.md",
+    "source": "devto",
+    "title": "Goldman Took Claude Code From Bankers and Kept It for Engineers. That's the Right Line",
+    "url": "https://dev.to/gabrielanhaia/goldman-took-claude-code-from-bankers-and-kept-it-for-engineers-thats-the-right-line-53ln",
+    "keywords": [
+      "58z bloomberg says goldman",
+      "writing code got cheap",
+      "goldman took claude code",
+      "goldman took claude code",
+      "limits claude code",
+      "right line",
+      "right line",
+      "right",
+      "tools",
+      "source"
+    ],
+    "summary": "# Goldman Took Claude Code From Bankers and Kept It for Engineers. Bloomberg says Goldman now limits Claude Code and GitHub's tools to engineers. The reason it's right: writing code got cheap, owning it didn't."
+  },
+  "b3e77f45b2d7c633": {
+    "file": "corpus/devto/dev_to_ashokramsi_til-a-default-parameter-value-runs-with-th_3cfa823fbe.md",
+    "source": "devto",
+    "title": "TIL a default parameter value runs with the method's this",
+    "url": "https://dev.to/ashokramsi/til-a-default-parameter-value-runs-with-the-methods-this-3a1e",
+    "keywords": [
+      "57z biome told people",
+      "default parameter value runs",
+      "default parameter value runs",
+      "default parameter used",
+      "review bot caught",
+      "decorator case",
+      "method static",
+      "method",
+      "method",
+      "til"
+    ],
+    "summary": "# TIL a default parameter value runs with the method's this Biome told people to make a method static when its default parameter used this. I fixed the rule, and a review bot caught the decorator case."
+  },
+  "02a082edba4a584f": {
+    "file": "corpus/devto/dev_to_gabrielanhaia_typingprotocol-or-abcabc-for-python-por_6c27e05fda.md",
+    "source": "devto",
+    "title": "typing.Protocol or abc.ABC for Python Ports? A Drifting Fake Shows What Each Catches",
+    "url": "https://dev.to/gabrielanhaia/typingprotocol-or-abcabc-for-python-ports-a-drifting-fake-shows-what-each-catches-47d0",
+    "keywords": [
+      "57z add one parameter",
+      "drifting fake shows",
+      "drifting fake shows",
+      "repository port",
+      "python ports",
+      "python ports",
+      "different part",
+      "typing",
+      "typing",
+      "source"
+    ],
+    "summary": "A Drifting Fake Shows What Each Catches Add one parameter to a repository port. ABC, Protocol, runtime_checkable, mypy and pyright each catch a different part of the drift."
+  },
+  "5efa521891dabbf2": {
+    "file": "corpus/devto/dev_to_ahmed145_why-my-url-shortener-did-36-requests-a-secon_e491b22732.md",
+    "source": "devto",
+    "title": "Why my URL shortener did 36 requests a second, not 225",
+    "url": "https://dev.to/ahmed145/why-my-url-shortener-did-36-requests-a-second-not-225-1b53",
+    "keywords": [
+      "9 nov 2025",
+      "57z load tests",
+      "29 nov 2026",
+      "capstone url shortener",
+      "url shortener",
+      "url shortener",
+      "november 2025",
+      "load tested",
+      "36 requests",
+      "36 requests"
+    ],
+    "summary": "# Why my URL shortener did 36 requests a second, not 225 > Source: devto | Category: news | 2026-11-29T12:47:57Z Load tests, 9 Nov 2025 and 29 Nov 2026  I load tested my capstone URL shortener in November 2025 and..."
+  },
+  "ab1f42e7d0f7f640": {
+    "file": "corpus/devto/dev_to_seekflare_browsers-cant-read-your-pc-specs-so-i-built_327f98f528.md",
+    "source": "devto",
+    "title": "Browsers can't read your PC specs, so I built a no-upload GTA 6 hardware checker around DxDiag.txt",
+    "url": "https://dev.to/seekflare/browsers-cant-read-your-pc-specs-so-i-built-a-no-upload-gta-6-hardware-checker-around-dxdiagtxt-4f94",
+    "keywords": [
+      "xbox series x",
+      "pc version",
+      "pc specs",
+      "pc specs",
+      "txt",
+      "txt",
+      "source",
+      "rockstar",
+      "read",
+      "read"
+    ],
+    "summary": "# Browsers can't read your PC specs, so I built a no-upload GTA 6 hardware checker around DxDiag.txt Grand Theft Auto VI is out on PS5 and Xbox Series X|S. Rockstar has not announced a PC version or any..."
+  },
+  "d1b254418821256d": {
+    "file": "corpus/devto/dev_to_deavgprime_your-agent-said-done-the-contract-wasnt-se_5553dbee46.md",
+    "source": "devto",
+    "title": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.",
+    "url": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e",
+    "keywords": [
+      "upload success gets mistaken",
+      "stale versions",
+      "searchable yet",
+      "searchable yet",
+      "delayed indexing",
+      "source",
+      "readiness",
+      "reactions"
+    ],
+    "summary": "# Your Agent Said “Done.” The Contract Wasn’t Searchable Yet. When upload success gets mistaken for readiness: delayed indexing, stale versions, and why an empty search cannot establish signature status."
+  },
+  "f30979a48209eaf1": {
+    "file": "corpus/devto/dev_to_mohammed_ayaanadilahmed_why-we-didnt-let-an-llm-decid_be0b131708.md",
+    "source": "devto",
+    "title": "Why We Didn't Let an LLM Decide If Food Is Safe: Building NeighborNode",
+    "url": "https://dev.to/mohammed_ayaanadilahmed/why-we-didnt-let-an-llm-decide-if-food-is-safe-building-neighbornode-319h",
+    "keywords": [
+      "humans hackathon ...",
+      "llm decide",
+      "llm decide",
+      "building neighbornode",
+      "building neighbornode",
+      "aws agents",
+      "source",
+      "safe",
+      "safe",
+      "reactions"
+    ],
+    "summary": "# Why We Didn't Let an LLM Decide If Food Is Safe: Building NeighborNode > Source: devto | Category: news | 2026-11-29T12:47:59Z How we built a 5-agent community fridge logistics system for the AWS Agents for Humans Hackathon..."
+  },
+  "300b1442607069e2": {
+    "file": "corpus/devto/dev_to_mhrabea_my-20-claude-plan-hit-its-limit-mid-task-so-i_a800c45fe1.md",
+    "source": "devto",
+    "title": "My $20 Claude plan hit its limit mid-task, so I built a handoff tool for AI coding agents",
+    "url": "https://dev.to/mhrabea/my-20-claude-plan-hit-its-limit-mid-task-so-i-built-a-handoff-tool-for-ai-coding-agents-f9f",
+    "keywords": [
+      "20 claude plan hit",
+      "20 claude plan hit",
+      "agent finally understands",
+      "ai coding agents",
+      "ai coding agents",
+      "20 plan",
+      "limit mid",
+      "limit mid",
+      "handoff tool",
+      "handoff tool"
+    ],
+    "summary": "# My $20 Claude plan hit its limit mid-task, so I built a handoff tool for AI coding agents > Source: devto | Category: news | 2026-11-29T12:47:58Z If you code with AI on a $20 plan, you know the moment: the agent finally understands your codebase,..."
+  },
+  "7fad17e3777a672b": {
+    "file": "corpus/devto/dev_to_jaume_milin_ca2bc06c7e7c_3-sneaky-chrome-manifest-v3-_f94ff3ccd0.md",
+    "source": "devto",
+    "title": "3 Sneaky Chrome Manifest V3 Bugs I Hit Building a 100% Local-First Step Recorder",
+    "url": "https://dev.to/jaume_milin_ca2bc06c7e7c/3-sneaky-chrome-manifest-v3-bugs-i-hit-building-a-100-local-first-step-recorder-44kg",
+    "keywords": [
+      "write bug reproduction steps",
+      "internal admin sops",
+      "first step recorder",
+      "first step recorder",
+      "58z every week",
+      "onboarding guides",
+      "hit building",
+      "hit building",
+      "cloud ...",
+      "source"
+    ],
+    "summary": "# 3 Sneaky Chrome Manifest V3 Bugs I Hit Building a 100% Local-First Step Recorder > Source: devto | Category: news | 2026-11-29T12:47:58Z Every week I had to write bug reproduction steps, internal admin SOPs, or onboarding guides."
+  },
+  "1b9b2352375044a8": {
+    "file": "corpus/devto/dev_to_gabrielanhaia_a-fallback-llm-is-just-another-adapter-_d6f30e68a0.md",
+    "source": "devto",
+    "title": "A Fallback LLM Is Just Another Adapter: Wrap Two Providers, Test Failover With Fakes",
+    "url": "https://dev.to/gabrielanhaia/a-fallback-llm-is-just-another-adapter-wrap-two-providers-test-failover-with-fakes-3kck",
+    "keywords": [
+      "57z put failover behind",
+      "wrap two providers",
+      "wrap two providers",
+      "test every branch",
+      "test failover",
+      "test failover",
+      "two fakes",
+      "fall back",
+      "another adapter",
+      "another adapter"
+    ],
+    "summary": "# A Fallback LLM Is Just Another Adapter: Wrap Two Providers, Test Failover With Fakes > Source: devto | Category: news | 2026-11-29T12:47:57Z Put failover behind the same port as your LLM: fall back on timeouts, 5xx and 429, never on a 400, record who answered, and test every branch with two fakes."
+  },
+  "f3892d73937036e5": {
+    "file": "corpus/devto/dev_to_shubham399_your-mcp-tool-is-an-api-for-an-unreliable-_266867034f.md",
+    "source": "devto",
+    "title": "Your MCP tool is an API for an unreliable caller",
+    "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
+    "keywords": [
+      "56z five named tools",
+      "unreliable caller",
+      "unreliable caller",
+      "typed inputs",
+      "mcp tool",
+      "mcp tool",
+      "source",
+      "reactions",
+      "news",
+      "devto"
+    ],
+    "summary": "# Your MCP tool is an API for an unreliable caller > Source: devto | Category: news | 2026-11-29T12:47:56Z Five named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions."
+  },
+  "c6e040003fae4996": {
+    "file": "corpus/devto/dev_to_alexgeorgiev17_node-can-finally-mask-websocket-frames_0ecd856e6d.md",
+    "source": "devto",
+    "title": "Node can finally mask WebSocket frames without a native addon",
+    "url": "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef",
+    "keywords": [
+      "realistic frame sizes",
+      "old js fallback",
+      "12 added http",
+      "ws quietly adopted",
+      "56z node 26",
+      "weeks later",
+      "websocketunmask (),",
+      "websocketmask ()",
+      "native addon",
+      "native addon"
+    ],
+    "summary": "# Node can finally mask WebSocket frames without a native addon Node 26.12 added http.websocketMask() and websocketUnmask(), and ws quietly adopted them weeks later. I measured the builtin against ws's old JS fallback: up to 50x faster at realistic frame sizes, slower below about 32 bytes, with its own documented refusals."
+  },
+  "63be910d68a4285a": {
+    "file": "corpus/devto/dev_to_vinu2730_the-backend-decides-the-frontend-just-draws-_89d2446965.md",
+    "source": "devto",
+    "title": "The Backend Decides, the Frontend Just Draws: Server-Driven UI in a Small Spring Boot Project",
+    "url": "https://dev.to/vinu2730/the-backend-decides-the-frontend-just-draws-server-driven-ui-in-a-small-spring-boot-project-2jfk",
+    "keywords": [
+      "small spring boot project",
+      "small spring boot project",
+      "picnic store intelligence",
+      "small prototype",
+      "short series",
+      "part 2",
+      "driven ui",
+      "driven ui",
+      "backend decides",
+      "backend decides"
+    ],
+    "summary": "# The Backend Decides, the Frontend Just Draws: Server-Driven UI in a Small Spring Boot Project > Source: devto | Category: news | 2026-11-29T12:47:58Z This is part 2 of a short series about Picnic Store Intelligence, a small prototype I built after..."
+  },
+  "8fed253df17eb461": {
+    "file": "corpus/devto/dev_to_gabrielanhaia_five-poisoned-gguf-models-a-trojan-afte_6c96776e19.md",
+    "source": "devto",
+    "title": "Five Poisoned GGUF Models: A Trojan After the Last Tensor, Orders in the Chat Template",
+    "url": "https://dev.to/gabrielanhaia/five-poisoned-gguf-models-a-trojan-after-the-last-tensor-orders-in-the-chat-template-1a93",
+    "keywords": [
+      "five poisoned gguf models",
+      "five poisoned gguf models",
+      "59z five gguf models",
+      "windows trojan past",
+      "last tensor",
+      "last tensor",
+      "hugging face",
+      "chat template",
+      "chat template",
+      "chat template"
+    ],
+    "summary": "# Five Poisoned GGUF Models: A Trojan After the Last Tensor, Orders in the Chat Template Five GGUF models on Hugging Face, now disabled, hid a Windows trojan past the weights and agent orders in the chat template. How to check the models you pulled."
+  },
+  "deb29b0cbd1d92d6": {
+    "file": "corpus/devto/dev_to_ravenknighth2o_3-jira-forge-traps-that-cost-us-hours-_d536415186.md",
+    "source": "devto",
+    "title": "3 Jira Forge traps that cost us hours (and the fixes)",
+    "url": "https://dev.to/ravenknighth2o/3-jira-forge-traps-that-cost-us-hours-and-the-fixes-kig",
+    "keywords": [
+      "small jira cloud app",
+      "jira work items ,...",
+      "3 jira forge traps",
+      "3 jira forge traps",
+      "cost us hours",
+      "cost us hours",
+      "atlassian forge",
+      "checklist panel",
+      "source",
+      "reactions"
+    ],
+    "summary": "# 3 Jira Forge traps that cost us hours (and the fixes) > Source: devto | Category: news | 2026-11-29T12:47:57Z We built a small Jira Cloud app on Atlassian Forge this month: a checklist panel for Jira work items,..."
+  },
+  "e6fed1b7cda00d0c": {
+    "file": "corpus/devto/dev_to_debashish_ghosal_an-app-claimed-its-ai-knows-what-you_374c1787d3.md",
+    "source": "devto",
+    "title": "An App Claimed Its AI 'Knows What Your Body Needs.' Here's What Medical AI Actually Does.",
+    "url": "https://dev.to/debashish_ghosal/an-app-claimed-its-ai-knows-what-your-body-needs-heres-what-medical-ai-actually-does-2eae",
+    "keywords": [
+      "body needs .'",
+      "body needs .'",
+      "medical ai actually",
+      "medical ai actually",
+      "body needs",
+      "relative forwarded",
+      "app claimed",
+      "app claimed",
+      "ai knows"
+    ],
+    "summary": "# An App Claimed Its AI 'Knows What Your Body Needs.' Here's What Medical AI Actually Does. A relative forwarded me a health app ad last month: \"Our AI knows what your body needs before you..."
+  },
+  "97ba9bf06ff79ea3": {
+    "file": "corpus/devto/dev_to_nandan_das_369_i-built-a-3d-formula-style-racing-game_c17b299d64.md",
+    "source": "devto",
+    "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me",
+    "url": "https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c",
+    "keywords": [
+      "wheel racing game built",
+      "style racing game",
+      "style racing game",
+      "bugs nearly broke",
+      "bugs nearly broke",
+      "56z apex gp",
+      "free 3d open",
+      "3d formula",
+      "3d formula",
+      "went wrong"
+    ],
+    "summary": "# I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me Apex GP is a free 3D open-wheel racing game built with three.js. Here is how I built it, what went wrong, and how I fixed it."
+  },
+  "f5c722160699f84f": {
+    "file": "corpus/devto/dev_to_dz-red_from-a-minecraft-server-to-my-own-programming-_4a9a83d48b.md",
+    "source": "devto",
+    "title": "From a Minecraft Server to My Own Programming Language: Building Wind",
+    "url": "https://dev.to/dz-red/from-a-minecraft-server-to-my-own-programming-language-building-wind-of0",
+    "keywords": [
+      "time ago",
+      "programming language",
+      "programming language",
+      "minecraft server",
+      "minecraft server",
+      "minecraft server",
+      "building wind",
+      "building wind",
+      "source",
+      "shut"
+    ],
+    "summary": "# From a Minecraft Server to My Own Programming Language: Building Wind Some time ago, I was running my own Minecraft server. Eventually, I decided to shut it down and..."
+  },
+  "3ce43b5bfd0d49a6": {
+    "file": "corpus/devto/dev_to_pavelvod_rounds-and-fog-how-i-made-claude-code-lead-a_f9b5da8fa6.md",
+    "source": "devto",
+    "title": "Rounds and fog: how I made Claude Code lead a brainstorm without drowning me in questions",
+    "url": "https://dev.to/pavelvod/rounds-and-fog-how-i-made-claude-code-lead-a-brainstorm-without-drowning-me-in-questions-47hk",
+    "keywords": [
+      "made claude code lead",
+      "made claude code lead",
+      "brainstorm without drowning",
+      "brainstorm without drowning",
+      "skipped ...",
+      "big idea",
+      "tree",
+      "source",
+      "rounds",
+      "rounds"
+    ],
+    "summary": "# Rounds and fog: how I made Claude Code lead a brainstorm without drowning me in questions > Source: devto | Category: news | 2026-11-29T12:47:58Z The branch you skipped..."
+  },
+  "a4eb2b651be9358b": {
+    "file": "corpus/devto/dev_to_ynprgrmmr_blocking-is-the-easy-part-bursts-release-ra_c0fb02d6be.md",
+    "source": "devto",
+    "title": "Blocking is the easy part: bursts, release races and re-detection in an open-source SOAR pipeline (Wazuh, Shuffle, MikroTik CHR on OCI)",
+    "url": "https://dev.to/ynprgrmmr/blocking-is-the-easy-part-bursts-release-races-and-re-detection-in-an-open-source-soar-pipeline-5gm1",
+    "keywords": [
+      "block — automatic release",
+      "one queueing formula",
+      "87 measured trials",
+      "source soar pipeline",
+      "source soar pipeline",
+      "57z part 2",
+      "bursts without deduplication",
+      "easy part",
+      "easy part",
+      "two pipelines"
+    ],
+    "summary": "# Blocking is the easy part: bursts, release races and re-detection in an open-source SOAR pipeline (Wazuh, Shuffle, MikroTik CHR on OCI) Part 2: what happens after the block — automatic release, bursts without deduplication, and the races between release and re-detection. 87 measured trials, two pipelines, one queueing formula."
+  },
+  "543eab2cf01b3d01": {
+    "file": "corpus/devto/dev_to_debashish_ghosal_i-am-curious-if-anyone-else-is-using_dab3148e2e.md",
+    "source": "devto",
+    "title": "I am curious, if anyone else is using 2, 3 or more LLMs. This is humor way to put this, but this is real folks, this saves you token costs. I will lov",
+    "url": "https://dev.to/debashish_ghosal/i-am-curious-if-anyone-else-is-using-2-3-or-more-llms-this-is-humor-way-to-put-this-but-this-is-2lpg",
+    "keywords": [
+      "crush token costs ...",
+      "58z oompa loompas",
+      "route three llms",
+      "token costs",
+      "token costs",
+      "using 2",
+      "using 2",
+      "real folks",
+      "real folks",
+      "humor way"
+    ],
+    "summary": "# I am curious, if anyone else is using 2, 3 or more LLMs. I will love to hear back what folks think of this Oompa Loompas, Hawkeye, and the Hulk: How I Route Three LLMs to Crush Token Costs              ..."
+  },
+  "93c974e901efa750": {
+    "file": "corpus/devto/dev_to_karthidec_kanakku-real-time-google-cloud-cost-cud-sav_762a9a8823.md",
+    "source": "devto",
+    "title": "Kanakku: Real-Time Google Cloud Cost & CUD Savings in Your Chrome Side Panel",
+    "url": "https://dev.to/karthidec/kanakku-real-time-google-cloud-cost-cud-savings-in-your-chrome-side-panel-bb0",
+    "keywords": [
+      "time google cloud cost",
+      "time google cloud cost",
+      "open cloud run ,...",
+      "chrome side panel",
+      "chrome side panel",
+      "probably know",
+      "cud savings",
+      "cud savings",
+      "work",
+      "source"
+    ],
+    "summary": "# Kanakku: Real-Time Google Cloud Cost & CUD Savings in Your Chrome Side Panel > Source: devto | Category: news | 2026-11-29T12:47:59Z If you work in Google Cloud Console every day, you probably know this feeling:  You open Cloud Run,..."
+  },
+  "33e8ebdb50006e4f": {
+    "file": "corpus/devto/dev_to_jistudio_unpopular-opinion-80-of-web-data-pipelines-d_b5814d26b9.md",
+    "source": "devto",
+    "title": "Unpopular Opinion: 80% of Web Data Pipelines Don't Need Headless Browsers (and What Actually Broke Ours)",
+    "url": "https://dev.to/jistudio/unpopular-opinion-80-of-web-data-pipelines-dont-need-headless-browsers-and-what-actually-broke-4oon",
+    "keywords": [
+      "pull structured product catalogs",
+      "web data pipelines",
+      "web data pipelines",
+      "need headless browsers",
+      "need headless browsers",
+      "unpopular opinion",
+      "unpopular opinion",
+      "social metrics",
+      "market feeds",
+      "actually broke"
+    ],
+    "summary": "# Unpopular Opinion: 80% of Web Data Pipelines Don't Need Headless Browsers (and What Actually Broke Ours) > Source: devto | Category: news | 2026-11-29T12:47:55Z Every time someone asks how to pull structured product catalogs, market feeds, or social metrics from..."
+  },
+  "f8bc76d5f6bff586": {
+    "file": "corpus/devto/dev_to_ai_198385be87cdac7d162_5-rounds-of-ruthless-vibe-codi_14b8547608.md",
+    "source": "devto",
+    "title": "5 Rounds of Ruthless Vibe Coding on Gemini 4 Neon: A 104,704-Triangle Pure WebGL2 Ink-Wash World (No Three.js, No Textures)",
+    "url": "https://dev.to/ai_198385be87cdac7d162/5-rounds-of-ruthless-vibe-coding-on-gemini-4-neon-a-104704-triangle-pure-webgl2-ink-wash-world-4nl3",
+    "keywords": [
+      "triangle pure webgl2 ink",
+      "triangle pure webgl2 ink",
+      "gemini 4 neon",
+      "gemini 4 neon",
+      "ruthless vibe coding",
+      "ruthless vibe coding",
+      "vibe coding",
+      "wash world",
+      "wash world",
+      "glb packs"
+    ],
+    "summary": "# 5 Rounds of Ruthless Vibe Coding on Gemini 4 Neon: A 104,704-Triangle Pure WebGL2 Ink-Wash World (No Three.js, No Textures) > Source: devto | Category: news | 2026-11-29T12:47:57Z Most \"Vibe Coding\" demos either import massive frameworks and pre-made .glb packs, or stop at v1 when..."
   }
 }
