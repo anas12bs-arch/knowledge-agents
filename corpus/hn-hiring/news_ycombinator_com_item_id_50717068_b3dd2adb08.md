@@ -1,0 +1,16 @@
+---
+title: "HN Hiring (Ask HN: Who is hiring? (December 2026))"
+url: "https://news.ycombinator.com/item?id=50717068"
+source: "hn-hiring"
+category: "job-skills"
+tags: ["hiring", "tech-stack", "skills", "market-demand"]
+date: "2026-12-02T14:02:47Z"
+metadata:
+  {}
+---
+
+# HN Hiring (Ask HN: Who is hiring? (December 2026))
+
+> Source: hn-hiring | Category: job-skills | 2026-12-02T14:02:47Z
+
+ClearWatt | Product Engineer | London, UK | ONSITE (in person, not remote) | Full-time | £40k–£60k<p>ClearWatt helps people understand electric vehicles and make confident decisions about them. We build battery health testing, diagnostics and digital products for EV owners, car dealers and enterprise partners.<p>We&#x27;re looking for a Product Engineer who understands customers and cares how products feel to use. Our users range from EV buyers to car dealers testing vehicles on the forecourt. You&#x27;ll find where their journeys confuse or slow people down, then design and ship the fixes. AI does much of the coding now, so we care most about judgment: knowing what to build, how it should work for the person using it, and whether it&#x27;s right once it ships.<p>Small team, direct access to customers and decision-makers. TypeScript, React, Next.js, Python, PostgreSQL helpful but not required.<p>This role is in person at our London office. You need to be based in or able to commute to London, with the right to work in the UK. We can&#x27;t consider remote-only applicants.<p>Apply (we&#x27;d love to see work you&#x27;ve designed or built): <a href="https:&#x2F;&#x2F;clearwatt.co.uk&#x2F;careers&#x2F;3?utm_source=hackernews&amp;utm_medium=jobboard" rel="nofollow">https:&#x2F;&#x2F;clearwatt.co.uk&#x2F;careers&#x2F;3?utm_source=hackernews&amp;utm_...</a>
