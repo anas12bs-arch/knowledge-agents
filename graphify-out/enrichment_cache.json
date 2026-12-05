@@ -965314,5 +965314,1704 @@
       "california ’"
     ],
     "summary": "# [openai-blog] Expanding AI access for California’s public servants Expanding AI access for California’s public servants Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage."
+  },
+  "cb0e2c60b5c52f0e": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_vercel-connect-adds-jira-webhook-events_f8e8788701.md",
+    "source": "vercel-blog",
+    "title": "Vercel Connect adds Jira webhook events",
+    "url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
+    "keywords": [
+      "vercel",
+      "source",
+      "news",
+      "category",
+      "blog",
+      "2026",
+      "05t00"
+    ],
+    "summary": "# Vercel Connect adds Jira webhook events > Source: vercel-blog | Category: news | 2026-12-05T00:09:57Z Vercel Connect adds Jira webhook events"
+  },
+  "a94c0f10a347abcb": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_elastic-build-machines-can-now-select-a_007148da0f.md",
+    "source": "vercel-blog",
+    "title": "Elastic build machines can now select a 14 vCPU machine",
+    "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+    "keywords": [
+      "57z elastic build machines",
+      "elastic build machines",
+      "elastic build machines",
+      "14 vcpu machine",
+      "14 vcpu machine",
+      "14 vcpu machine",
+      "vercel",
+      "source",
+      "select",
+      "select"
+    ],
+    "summary": "# Elastic build machines can now select a 14 vCPU machine > Source: vercel-blog | Category: news | 2026-12-05T00:09:57Z Elastic build machines can now select a 14 vCPU machine"
+  },
+  "5b5ea1c3e188db09": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_vercel-sandbox-now-supports-arm_44b6db2e44.md",
+    "source": "vercel-blog",
+    "title": "Vercel Sandbox now supports Arm®",
+    "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+    "keywords": [
+      "supports arm ®",
+      "supports arm ®",
+      "supports arm ®",
+      "57z vercel sandbox",
+      "vercel sandbox",
+      "vercel sandbox",
+      "vercel",
+      "source",
+      "news",
+      "category"
+    ],
+    "summary": "# Vercel Sandbox now supports Arm® > Source: vercel-blog | Category: news | 2026-12-05T00:09:57Z Vercel Sandbox now supports Arm®"
+  },
+  "08ca5d4edfdb7d0d": {
+    "file": "corpus/hn-hiring/news_ycombinator_com_item_id_50766939_814cf786dd.md",
+    "source": "hn-hiring",
+    "title": "HN Hiring (Ask HN: Who is hiring? (December 2026))",
+    "url": "https://news.ycombinator.com/item?id=50766939",
+    "keywords": [
+      "use claude across engineering",
+      "sponsor visas .< p",
+      "developer friendly .& quot",
+      "hn – devops engineer",
+      "plus .< p",
+      "call .< p",
+      "50z braid technologies",
+      "110k –$ 135k",
+      "waf &# x2f",
+      "use claude code"
+    ],
+    "summary": "Braid Technologies | DevOps Engineer | REMOTE (US only) | Full-time | $110k–$135k + equity | <a href=\"https:&#x2F;&#x2F;www.braidfi.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.braidfi.com</a><p>Braid makes banks &quot;developer friendly.&quot; Partner banks and fintechs use our platform to move money over ACH, wire, FedNow and card networks, so uptime, security and auditability matter every day.<p>We&#x27;re hiring a DevOps Engineer to own our AWS infrastructure as code (CloudFormation). The role "
+  },
+  "674c771d2022a12e": {
+    "file": "corpus/github-releases/github_com_langchain-ai_langchain_releases_tag_langchain-ope_b992d94569.md",
+    "source": "github-releases",
+    "title": "langchain-ai/langchain langchain-openai==1.8.7 released",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
+    "keywords": [
+      "10 removal (# 41860",
+      "7 changes since langchain",
+      "openai == 1",
+      "openai == 1",
+      "openai == 1",
+      "openai == 1",
+      "openai ): 1",
+      "7 (# 42275",
+      "39z ## langchain",
+      "langchain — langchain"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2026-12-05T00:10:39Z Changes since langchain-openai==1.8.6 release(openai): 1.8.7 (#42275) fix(openai): bound stream open wait with `stream_chunk_timeout` (#42252) refactor: cleanups after Python 3.10 removal (#41860)"
+  },
+  "8420370b3652237d": {
+    "file": "corpus/github-releases/github_com_crewAIInc_crewAI_releases_tag_1_15_50_90bf4fed4b.md",
+    "source": "github-releases",
+    "title": "crewAIInc/crewAI 1.15.50 released",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50",
+    "keywords": [
+      "legacy arxiv id prefixes",
+      "security advisory ### performance",
+      "per turn ### documentation",
+      "changed ### features",
+      "optimize managed agent",
+      "add approval stand",
+      "49 ## contributors",
+      "crewai — 1",
+      "50z ## crewaiinc",
+      "crewai 1"
+    ],
+    "summary": "### Features - Add approval stand-in to specify reason for resumed call ### Bug Fixes - Fix preservation of any-value schemas in strict anyof/oneof - Fix preservation of legacy arxiv ID prefixes in downloads - Require transformers version >=5.17.0 due to security advisory ### Performance - Optimize managed agent's state saving to occur once per turn"
+  },
+  "c5a4b840aa44ab03": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_4_188c1c29b2.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.4 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.4",
+    "keywords": [
+      "report lazy import activations",
+      "basic go syntax highlighting",
+      "100560 ### misc changes",
+      "4 ### core changes",
+      "shrink valuetostringify futures",
+      "run unit tests",
+      "prewarmed storm starter",
+      "background jobs guide",
+      "backed vcr image",
+      "assumed defaults summary"
+    ],
+    "summary": "- Show a migration error for legacy Go proxy SDK imports: #102837 - next-code-frame: basic Go syntax highlighting: #102859 - Don't report lazy import activations as changes in dev: #102369 - Run unit tests on Node.js 24: #100560 - Keep the prewarmed Storm starter for Rust source edits: #102847 - [turbopack] Shrink ValueToStringify futures by dropping async-fn envelopes: #94215 - create-next-app: recognize --no-linter in the assumed defaults summary: #102844 - Add Storm test runner configuration "
+  },
+  "d9213f76b6b2929d": {
+    "file": "corpus/github-releases/github_com_langchain-ai_langchain_releases_tag_langchain_3D__1d683c0917.md",
+    "source": "github-releases",
+    "title": "langchain-ai/langchain langchain==1.5.3.dev1 released",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
+    "keywords": [
+      "model dumps (# 42251",
+      "langchain ): share provider",
+      "score threshold merge byhow",
+      "langchain ): merge upstream",
+      "langchain ): merge upstream",
+      "langchain ): merge upstream",
+      "langchain ): merge upstream",
+      "langchain ): merge upstream",
+      "langchain ): merge upstream",
+      "langchain langchain == 1"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2026-12-05T00:10:39Z Changes since langchain==1.5.2 release(langchain): 1.5.3.dev1 release(langchain): 1.6.0a1 refactor(langchain): drop loading=\"auto\" from tool search Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native Merge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools Merge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-on"
+  },
+  "91bda5acb26123eb": {
+    "file": "corpus/github-releases/github_com_microsoft_TypeScript_releases_tag_v7_1-rc_6305781af1.md",
+    "source": "github-releases",
+    "title": "microsoft/TypeScript v7.1-rc released",
+    "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1-rc",
+    "keywords": [
+      "37z ## microsoft",
+      "typescript — v7",
+      "typescript v7",
+      "typescript v7",
+      "rc released",
+      "rc released",
+      "rc downloads",
+      "rc ).",
+      "typescript",
+      "microsoft"
+    ],
+    "summary": "# microsoft/TypeScript v7.1-rc released > Source: github-releases | Category: changelog | 2026-12-05T00:10:37Z Downloads are available on [npm](https://www.npmjs.com/package/typescript/v/7.1.1-rc)."
+  },
+  "0665956e478f71c1": {
+    "file": "corpus/ai-research/openai_com_business_customer-stories_sierra-internal-ai-code_d5586bff1a.md",
+    "source": "ai-research",
+    "title": "[openai-blog] Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "keywords": [
+      "sierra completes 3 months",
+      "sierra completes 3 months",
+      "helps employees find answers",
+      "codex sierra uses codex",
+      "internal ai platform",
+      "ship code",
+      "2 days",
+      "2 days",
+      "2 days",
+      "codex"
+    ],
+    "summary": "# [openai-blog] Sierra completes 3 months of work in 2 days with Codex Sierra completes 3 months of work in 2 days with Codex Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+  },
+  "f8b08ed9b8c7f3e5": {
+    "file": "corpus/design/www_nngroup_com_articles_ux-research-cheat-sheet_utm_source__faba94e223.md",
+    "source": "design",
+    "title": "[nn-group] UX Research Cheat Sheet",
+    "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "keywords": [
+      "choose ux research methods",
+      "ux research cheat sheet",
+      "ux research cheat sheet",
+      "cheat sheet",
+      "product development",
+      "test",
+      "stage",
+      "source"
+    ],
+    "summary": "# [nn-group] UX Research Cheat Sheet UX Research Cheat Sheet Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen."
+  },
+  "bcbd50f4f71c2a89": {
+    "file": "corpus/design/www_nngroup_com_articles_design-systems-101_utm_source_rss_u_395d431d54.md",
+    "source": "design",
+    "title": "[nn-group] Design Systems 101",
+    "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "keywords": [
+      "visual consistency across channels",
+      "49z design systems 101",
+      "design systems 101",
+      "design systems 101",
+      "managing design",
+      "design system",
+      "shared language",
+      "reducing redundancy",
+      "design",
+      "design"
+    ],
+    "summary": "# [nn-group] Design Systems 101 Design Systems 101 A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels."
+  },
+  "2d2a7f96896b51e5": {
+    "file": "corpus/devops/www_docker_com_blog_docker-and-the-move-to-post-quantum-cryp_2f8160698b.md",
+    "source": "devops",
+    "title": "[docker] Docker and the move to post-quantum cryptography",
+    "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+    "keywords": [
+      "cisa said recent advances",
+      "nsa advised organizations",
+      "widespread threat",
+      "quantum cryptography",
+      "quantum cryptography",
+      "quantum cryptography",
+      "quantum cryptography",
+      "joint statement",
+      "december 2",
+      "43z docker"
+    ],
+    "summary": "Docker and the move to post-quantum cryptography On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat."
+  },
+  "554418c3a778df5e": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_04_encryption-is-having-its-y2k-mom_2b2a0b8936.md",
+    "source": "legal",
+    "title": "[techdirt] Encryption Is Having Its Y2K Moment. Except The Deadline Keeps Moving Up.",
+    "url": "https://www.techdirt.com/2026/12/04/encryption-is-having-its-y2k-moment-except-the-deadline-keeps-moving-up/",
+    "keywords": [
+      "somewhat confusing —",
+      "deadline keeps moving",
+      "deadline keeps moving",
+      "deadline keeps moving",
+      "y2k moment",
+      "y2k moment",
+      "y2k moment",
+      "week may",
+      "sounding claims",
+      "shortest version"
+    ],
+    "summary": "Except The Deadline Keeps Moving Up. If you&#8217;re not deep in the weeds, the news on encryption this week may have been somewhat confusing — and some people have been trying to figure out if there&#8217;s catastrophe afoot, or if some of the scary-sounding claims are overblown. The shortest version is that a lot of security engineers have their work cut [&#8230;]"
+  },
+  "ef56a7d7bb56afb5": {
+    "file": "corpus/legal/www_eff_org_deeplinks_2026_12_congress-could-put-encrypted-m_1cc9a73552.md",
+    "source": "legal",
+    "title": "[eff] Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
+    "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+    "keywords": [
+      "would sharply limit debate",
+      "includes encrypted messaging apps",
+      "stop csam act goes",
+      "service providers could choose",
+      "national defense authorization act",
+      "uses encrypted messaging",
+      "stop csam act",
+      "senator josh hawley",
+      "face fines ranging",
+      "vote next week"
+    ],
+    "summary": "An Unneeded Rule That Puts Encryption At Risk Online platforms can already get in serious trouble if they don’t respond to CSAM seriously. The STOP CSAM Act goes further, making new laws that allow private lawsuits against websites or apps accusing them of “facilitating” child exploitation based on their users’ actions. That includes encrypted messaging apps, which could be sued over messages they can’t read or access at all."
+  },
+  "bf0ce2afbec5cca7": {
+    "file": "corpus/legal/arstechnica_com_tech-policy_2026_12_10-times-nvidias-jensen-_9adcd2f30c.md",
+    "source": "legal",
+    "title": "[ars-policy] “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+    "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+    "keywords": [
+      "senate hearing",
+      "senate hearing",
+      "nothing wrong",
+      "biggest stumbles",
+      "biggest stumbles",
+      "biggest stumbles",
+      "believe nvidia",
+      "source",
+      "policy",
+      "policy"
+    ],
+    "summary": "# [ars-policy] “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing Jensen Huang wants to believe Nvidia did nothing wrong."
+  },
+  "166a7b04aa2324cd": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_04_another-company-makes-bank-by-se_2210954b2c.md",
+    "source": "legal",
+    "title": "[techdirt] Another Company Makes Bank By Selling A Prison Valued At $67 Million To ICE For $453 Million",
+    "url": "https://www.techdirt.com/2026/12/04/another-company-makes-bank-by-selling-a-prison-valued-at-67-million-to-ice-for-453-million/",
+    "keywords": [
+      "incels got done scouring",
+      "exceedingly mean fighting machine",
+      "another company makes bank",
+      "another company makes bank",
+      "453 million whatever happened",
+      "thought big balls",
+      "scrutinizing every dollar",
+      "453 million",
+      "453 million",
+      "67 million"
+    ],
+    "summary": "Whatever happened to all the DOGE bros? were going to be scrutinizing every dollar the administration spent to make sure it operated as cleanly and efficiently as possible. We were promised a lean, exceedingly mean fighting machine once those incels got done scouring the books."
+  },
+  "7d45643be868f8ee": {
+    "file": "corpus/legal/arstechnica_com_tech-policy_2026_12_california-to-chatbot-we_3e76b76587.md",
+    "source": "legal",
+    "title": "[ars-policy] California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "keywords": [
+      "weary customers",
+      "weary customers",
+      "weary customers",
+      "human agent",
+      "human agent",
+      "43z california",
+      "california",
+      "california",
+      "starting",
+      "starting"
+    ],
+    "summary": "# [ars-policy] California to chatbot-weary customers: Starting in 2027, you can demand a human agent California to chatbot-weary customers: Starting in 2027, you can demand a human agent Large companies must offer a real person within 15 minutes or schedule a call."
+  },
+  "1b6cfd2d9c5fd94f": {
+    "file": "corpus/legal/arstechnica_com_tech-policy_2026_12_canadian-moron-enrages-l_413f42fa95.md",
+    "source": "legal",
+    "title": "[ars-policy] Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+    "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+    "keywords": [
+      "social media stunt",
+      "social media stunt",
+      "gets nabbed",
+      "gets nabbed",
+      "gets nabbed",
+      "2 helicopters",
+      "source",
+      "search",
+      "policy",
+      "policy"
+    ],
+    "summary": "# [ars-policy] Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt LA used 100+ people and 2 helicopters in search for man."
+  },
+  "f8c1fd2643fddfd8": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_04_ctrl-alt-speech-he-said-she-said_dfd23dcc91.md",
+    "source": "legal",
+    "title": "[techdirt] Ctrl-Alt-Speech: He Said, She Said, USAID",
+    "url": "https://www.techdirt.com/2026/12/04/ctrl-alt-speech-he-said-she-said-usaid/",
+    "keywords": [
+      "moderation &# 8216",
+      "get extended episodes",
+      "[&# 8230 ;]",
+      "weekly podcast",
+      "support us",
+      "rss feed",
+      "podcast app",
+      "pocket casts",
+      "mike masnick",
+      "latest news"
+    ],
+    "summary": "Ctrl-Alt-Speech is a weekly podcast about the latest news in online speech, from Mike Masnick and Everything in Moderation&#8216;s Ben Whitelaw. Subscribe now on Apple Podcasts, Overcast, Spotify, Pocket Casts, YouTube, or your podcast app of choice — or go straight to the RSS feed. To get extended episodes with additional coverage, support us on [&#8230;]"
+  },
+  "4d423ddca2ac5c86": {
+    "file": "corpus/devto/dev_to_lilianmlg_claude-code-said-done-the-tests-were-red-so_4955898eeb.md",
+    "source": "devto",
+    "title": "Claude Code said 'done'. The tests were red. So I built a gate it can't talk its way past",
+    "url": "https://dev.to/lilianmlg/claude-code-said-done-the-tests-were-red-so-i-built-a-gate-it-cant-talk-its-way-past-5mo",
+    "keywords": [
+      "let claude code run",
+      "claude code said",
+      "claude code said",
+      "wrong line",
+      "way past",
+      "way past",
+      "long task",
+      "expensive failure",
+      "done '.",
+      "done \"."
+    ],
+    "summary": "# Claude Code said \"done\". So I built a gate it can't talk its way past When I let Claude Code run a long task, the expensive failure is rarely a wrong line of code."
+  },
+  "66f8c58a6b68d987": {
+    "file": "corpus/devto/dev_to_landedjobs_which-uk-companies-sponsor-skilled-worker-_76b2db0e94.md",
+    "source": "devto",
+    "title": "Which UK companies sponsor Skilled Worker visas for software engineers in 2026?",
+    "url": "https://dev.to/landedjobs/which-uk-companies-sponsor-skilled-worker-visas-for-software-engineers-in-2026-3fbl",
+    "keywords": [
+      "software engineers",
+      "software engineers",
+      "55z anthropic",
+      "wise",
+      "stripe",
+      "source",
+      "revolut",
+      "reactions",
+      "palantir",
+      "openai"
+    ],
+    "summary": "# Which UK companies sponsor Skilled Worker visas for software engineers in 2026? > Source: devto | Category: news | 2026-12-05T00:09:55Z Anthropic, OpenAI, Monzo, Wise, Revolut, Stripe, Palantir, Cloudflare and Google are all licensed to..."
+  },
+  "ec07b06a40a16ff1": {
+    "file": "corpus/devto/dev_to_necoz_birbal-ki-khichdi-learn-python-modules-opa_4f0af361e6.md",
+    "source": "devto",
+    "title": "👑 Birbal Ki Khichdi: Learn Python Modules",
+    "url": "https://dev.to/necoz/birbal-ki-khichdi-learn-python-modules-opa",
+    "keywords": [
+      "traditional indian food made",
+      "👑 birbal ki khichdi",
+      "👑 birbal ki khichdi",
+      "learn python modules",
+      "learn python modules",
+      "54z khichdi",
+      "source",
+      "rice",
+      "reactions",
+      "news"
+    ],
+    "summary": "# 👑 Birbal Ki Khichdi: Learn Python Modules > Source: devto | Category: news | 2026-12-05T00:09:54Z Khichdi is a traditional Indian food made with rice and lentils           The Story Begins   One day,..."
+  },
+  "83b27f9f2f917e04": {
+    "file": "corpus/devto/dev_to_mariabk003ms_jsonparse-is-silently-changing-your-ids-_b1c9cf3711.md",
+    "source": "devto",
+    "title": "JSON.parse Is Silently Changing Your IDs (and How to Stop It)",
+    "url": "https://dev.to/mariabk003ms/jsonparse-is-silently-changing-your-ids-and-how-to-stop-it-4ng4",
+    "keywords": [
+      "quietly corrupts data",
+      "const text =...",
+      "silently changing",
+      "silently changing",
+      "throws",
+      "tests",
+      "stop",
+      "stop",
+      "source",
+      "reactions"
+    ],
+    "summary": "# JSON.parse Is Silently Changing Your IDs (and How to Stop It) > Source: devto | Category: news | 2026-12-05T00:09:53Z Here is a bug that throws no error, passes most tests, and quietly corrupts data:    const text =..."
+  },
+  "700a21dadfe9f763": {
+    "file": "corpus/devto/dev_to_samadrehman_i-rebuilt-taalass-mask-rom-trick-in-pytho_d43d9d3181.md",
+    "source": "devto",
+    "title": "I rebuilt Taalas's mask-ROM trick in Python. Two of their numbers didn't add up.",
+    "url": "https://dev.to/samadrehman/i-rebuilt-taalass-mask-rom-trick-in-python-two-of-their-numbers-didnt-add-up-4p7b",
+    "keywords": [
+      "straightforward model",
+      "rom trick",
+      "rom trick",
+      "rebuilt taalas",
+      "rebuilt taalas",
+      "modeled taalas",
+      "dr —",
+      "54z tl",
+      "published numbers",
+      "numbers"
+    ],
+    "summary": "# I rebuilt Taalas's mask-ROM trick in Python. Two of their numbers didn't add up. TL;DR — I modeled Taalas's HC1 from published numbers."
+  },
+  "ec6a82a5dd8f7681": {
+    "file": "corpus/devto/dev_to_gde_long-contexts-on-constrained-deployments-gemma-4-_69b7c8cef2.md",
+    "source": "devto",
+    "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+    "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
+    "keywords": [
+      "8 gb rtx 3050",
+      "one hidden code",
+      "gemma 4 e2b",
+      "gemma 4 e2b",
+      "cards e2b finds",
+      "token document",
+      "long contexts",
+      "long contexts",
+      "constrained deployments",
+      "constrained deployments"
+    ],
+    "summary": "# Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it."
+  },
+  "fad4581d458cda24": {
+    "file": "corpus/devto/dev_to_api_ton_5a09e89ff79d2435b_how-the-bot-in-my-browser-w_71053db434.md",
+    "source": "devto",
+    "title": "How the bot in my browser Worms-like picks a shot: fork the match, score, repeat",
+    "url": "https://dev.to/api_ton_5a09e89ff79d2435b/how-the-bot-in-my-browser-worms-like-picks-a-shot-fork-the-match-score-repeat-42n3",
+    "keywords": [
+      "like picks",
+      "like picks",
+      "browser worms",
+      "browser worms",
+      "bear wars",
+      "bear wars",
+      "based ...",
+      "53z disclosure",
+      "turn",
+      "source"
+    ],
+    "summary": "# How the bot in my browser Worms-like picks a shot: fork the match, score, repeat Disclosure: I'm the developer of Bear Wars, the game this post is about. Bear Wars is a turn-based..."
+  },
+  "a163317a57e3601b": {
+    "file": "corpus/devto/dev_to_copyleftdev_before-ai-we-made-our-slop-by-hand-a-brie_3402e7e1bf.md",
+    "source": "devto",
+    "title": "Before AI, we made our slop by hand: a brief museum tour",
+    "url": "https://dev.to/copyleftdev/before-ai-we-made-our-slop-by-hand-a-brief-museum-tour-3blh",
+    "keywords": [
+      "remarkably flattering account",
+      "generated code come",
+      "brief museum tour",
+      "brief museum tour",
+      "came ...",
+      "source",
+      "slop",
+      "slop",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Before AI, we made our slop by hand: a brief museum tour > Source: devto | Category: news | 2026-12-05T00:09:52Z Some complaints about AI-generated code come with a remarkably flattering account of what came..."
+  },
+  "c2dacf364414619a": {
+    "file": "corpus/devto/dev_to_serverdex_i-read-148502-mcp-tool-descriptions-heres-w_92c9009ac8.md",
+    "source": "devto",
+    "title": "I read 148,502 MCP tool descriptions. Here's what a routable one looks like.",
+    "url": "https://dev.to/serverdex/i-read-148502-mcp-tool-descriptions-heres-what-a-routable-one-looks-like-4jmg",
+    "keywords": [
+      "routable one looks like",
+      "routable one looks like",
+      "502 mcp tool descriptions",
+      "502 mcp tool descriptions",
+      "ai agent never reads",
+      "read 148",
+      "read 148",
+      "description —",
+      "decide whether",
+      "tool"
+    ],
+    "summary": "# I read 148,502 MCP tool descriptions. Here's what a routable one looks like. An AI agent never reads your tool's code to decide whether to call it."
+  },
+  "a02c19d5e71f4ee1": {
+    "file": "corpus/devto/dev_to_johnjvester_ai-assisted-migration-lowers-the-barrier-_dd1119d4ba.md",
+    "source": "devto",
+    "title": "AI-Assisted Migration Lowers the Barrier to Replacing Kafka",
+    "url": "https://dev.to/johnjvester/ai-assisted-migration-lowers-the-barrier-to-replacing-kafka-192k",
+    "keywords": [
+      "offer benefits ...",
+      "assisted migration lowers",
+      "assisted migration lowers",
+      "replacing kafka",
+      "replacing kafka",
+      "consider replacing",
+      "new broker",
+      "broker",
+      "source",
+      "reactions"
+    ],
+    "summary": "# AI-Assisted Migration Lowers the Barrier to Replacing Kafka Why consider replacing a message&nbsp;broker? Moving to a new broker can offer benefits..."
+  },
+  "296791d93e96978a": {
+    "file": "corpus/devto/dev_to_pawan003_my-agents-log-said-the-attack-was-removed-it_c2edf3b7e6.md",
+    "source": "devto",
+    "title": "My agent's log said the attack was removed. It wasn't.",
+    "url": "https://dev.to/pawan003/my-agents-log-said-the-attack-was-removed-it-wasnt-471d",
+    "keywords": [
+      "four rules fired",
+      "log said",
+      "log said",
+      "guard scored",
+      "file went",
+      "file 12",
+      "agent wrote",
+      "agent",
+      "agent"
+    ],
+    "summary": "# My agent's log said the attack was removed. > Source: devto | Category: news | 2026-12-05T00:09:54Z The file went to quarantine, and my agent wrote this..."
+  },
+  "ade1f3d3f48d176b": {
+    "file": "corpus/devto/dev_to_bhavin-allinonetools_i-built-a-windows-app-that-audit_9765d9bc60.md",
+    "source": "devto",
+    "title": "I built a Windows app that audits any website with 100+ checks (and scored my own site 84/100)",
+    "url": "https://dev.to/bhavin-allinonetools/i-built-a-windows-app-that-audits-any-website-with-100-checks-and-scored-my-own-site-84100-36hi",
+    "keywords": [
+      "site audits hand",
+      "site 84",
+      "site 84",
+      "windows app",
+      "windows app",
+      "wanted ...",
+      "long list",
+      "audits",
+      "audits",
+      "website"
+    ],
+    "summary": "# I built a Windows app that audits any website with 100+ checks (and scored my own site 84/100) > Source: devto | Category: news | 2026-12-05T00:09:53Z Most site audits hand you a long list of warnings and leave you to guess where to start."
+  },
+  "a4f77b3606191a41": {
+    "file": "corpus/devto/dev_to_numbpill3d_your-router-is-opening-ports-behind-your-b_448b7b60b4.md",
+    "source": "devto",
+    "title": "Your Router Is Opening Ports Behind Your Back. One Command Shows You Which Ones.",
+    "url": "https://dev.to/numbpill3d/your-router-is-opening-ports-behind-your-back-one-command-shows-you-which-ones-2chg",
+    "keywords": [
+      "opening ports behind",
+      "opening ports behind",
+      "one command shows",
+      "one command shows",
+      "firewall without asking",
+      "54z upnp lets",
+      "fi rewrite",
+      "source",
+      "router"
+    ],
+    "summary": "One Command Shows You Which Ones. UPnP lets any device on your Wi-Fi rewrite your firewall without asking. Here's how to read the..."
+  },
+  "c231b764c4ac80e6": {
+    "file": "corpus/devto/dev_to_landedjobs_netherlands-highly-skilled-migrant-visa-20_b46cbb8d73.md",
+    "source": "devto",
+    "title": "Netherlands highly skilled migrant visa 2026: which tech companies sponsor, and what they pay",
+    "url": "https://dev.to/landedjobs/netherlands-highly-skilled-migrant-visa-2026-which-tech-companies-sponsor-and-what-they-pay-508c",
+    "keywords": [
+      "tech companies sponsor",
+      "tech companies sponsor",
+      "dutch highly ...",
+      "recognised sponsors",
+      "public register",
+      "source",
+      "reactions",
+      "pay",
+      "pay",
+      "news"
+    ],
+    "summary": "# Netherlands highly skilled migrant visa 2026: which tech companies sponsor, and what they pay > Source: devto | Category: news | 2026-12-05T00:09:55Z Any employer on the IND's public register of recognised sponsors can hire you on a Dutch highly..."
+  },
+  "13eacf628b5ff131": {
+    "file": "corpus/devto/dev_to_faizzyhon_i-built-a-hotel-finance-system-in-makkah-wh_efe59b3523.md",
+    "source": "devto",
+    "title": "I Built a Hotel Finance System in Makkah — What Real Businesses Taught Me About Software",
+    "url": "https://dev.to/faizzyhon/i-built-a-hotel-finance-system-in-makkah-what-real-businesses-taught-me-about-software-1dai",
+    "keywords": [
+      "software advice online assumes",
+      "real businesses taught",
+      "real businesses taught",
+      "hotel finance system",
+      "hotel finance system",
+      "makkah —",
+      "makkah —",
+      "data ...",
+      "software",
+      "software"
+    ],
+    "summary": "# I Built a Hotel Finance System in Makkah — What Real Businesses Taught Me About Software > Source: devto | Category: news | 2026-12-05T00:09:55Z Most software advice online assumes your users are tech-savvy, your internet is fast, and your data..."
+  },
+  "cf6ae844d6123ae8": {
+    "file": "corpus/devto/dev_to_aheadkit_told-plainly-that-a-job-is-done-the-model-st_dc57fc47ed.md",
+    "source": "devto",
+    "title": "Told Plainly That a Job Is Done, the Model Stops Every Time",
+    "url": "https://dev.to/aheadkit/told-plainly-that-a-job-is-done-the-model-stops-every-time-nf8",
+    "keywords": [
+      "model stops every time",
+      "model stops every time",
+      "finished means stop .\"",
+      "told plainly",
+      "told plainly",
+      "source",
+      "reactions",
+      "piece",
+      "news",
+      "line"
+    ],
+    "summary": "# Told Plainly That a Job Is Done, the Model Stops Every Time > Source: devto | Category: news | 2026-12-05T00:09:52Z That was debashish_ghosal's line, in the comments on his own piece about an..."
+  },
+  "5a898a886c468621": {
+    "file": "corpus/devto/dev_to_thisispage404_it-felt-like-love-it-was-a-list-pd7_137222a282.md",
+    "source": "devto",
+    "title": "It felt like love. It was a list.",
+    "url": "https://dev.to/thisispage404/it-felt-like-love-it-was-a-list-pd7",
+    "keywords": [
+      "felt like love",
+      "felt like love",
+      "** kiroween 2026",
+      "celebrated ...",
+      "53z 🎃",
+      "2026",
+      "submission",
+      "source",
+      "reactions",
+      "post"
+    ],
+    "summary": "# It felt like love. It was a list. 🎃 This post is part of my submission to the **Kiroween 2026* hackathon."
+  },
+  "386d74c1bda2449d": {
+    "file": "corpus/devto/dev_to_landedjobs_tech-layoffs-in-2026-who-cut-jobs-and-who-_08816f8df1.md",
+    "source": "devto",
+    "title": "Tech layoffs in 2026: who cut jobs, and who is hiring the same roles",
+    "url": "https://dev.to/landedjobs/tech-layoffs-in-2026-who-cut-jobs-and-who-is-hiring-the-same-roles-o4a",
+    "keywords": [
+      "careers site listed ...",
+      "55z amazon announced 16",
+      "000 corporate job cuts",
+      "28 january 2026",
+      "tech layoffs",
+      "tech layoffs",
+      "cut jobs",
+      "cut jobs",
+      "4 december",
+      "2026"
+    ],
+    "summary": "# Tech layoffs in 2026: who cut jobs, and who is hiring the same roles Amazon announced 16,000 corporate job cuts on 28 January 2026. On 4 December its careers site listed..."
+  },
+  "11b03dcb38a099ab": {
+    "file": "corpus/devto/dev_to_numbpill3d_plug-it-in-i-dare-you-build-a-badusb-tripw_d2d6a710ee.md",
+    "source": "devto",
+    "title": "Plug It In, I Dare You: Build a BadUSB Tripwire for Your Linux Laptop in 20 Minutes",
+    "url": "https://dev.to/numbpill3d/plug-it-in-i-dare-you-build-a-badusb-tripwire-for-your-linux-laptop-in-20-minutes-55e3",
+    "keywords": [
+      "54z one python script",
+      "plus ...",
+      "linux laptop",
+      "linux laptop",
+      "flash drive",
+      "flash drive",
+      "badusb tripwire",
+      "badusb tripwire",
+      "20 minutes",
+      "20 minutes"
+    ],
+    "summary": "# Plug It In, I Dare You: Build a BadUSB Tripwire for Your Linux Laptop in 20 Minutes > Source: devto | Category: news | 2026-12-05T00:09:54Z One Python script that knows the difference between a flash drive and a flash drive that types, plus..."
+  },
+  "964337974f09ad1a": {
+    "file": "corpus/devto/dev_to_stevenmathew_panepilot-a-native-rust-window-manager-f_3a38ee970e.md",
+    "source": "devto",
+    "title": "PanePilot: a native Rust window manager for macOS with on-device AI",
+    "url": "https://dev.to/stevenmathew/panepilot-a-native-rust-window-manager-for-macos-with-on-device-ai-4end",
+    "keywords": [
+      "native rust window manager",
+      "native rust window manager",
+      "native macos window manager",
+      "workspace arranged",
+      "open ,...",
+      "device ai",
+      "device ai",
+      "built panepilot",
+      "macos",
+      "macos"
+    ],
+    "summary": "# PanePilot: a native Rust window manager for macOS with on-device AI > Source: devto | Category: news | 2026-12-05T00:09:55Z I built PanePilot, a native macOS window manager that keeps your workspace arranged as you open,..."
+  },
+  "c8961053cfa01986": {
+    "file": "corpus/devto/dev_to_ndcodes_day-99-one-link-short-and-a-header-i-did-not-_d84503762a.md",
+    "source": "devto",
+    "title": "Day 99: One Link Short and a Header I Did Not Send",
+    "url": "https://dev.to/ndcodes/day-99-one-link-short-and-a-header-i-did-not-send-3m4k",
+    "keywords": [
+      "one link short",
+      "one link short",
+      "54z day 99",
+      "day 99",
+      "day 99",
+      "day 49",
+      "tasks gave",
+      "means less",
+      "source",
+      "send"
+    ],
+    "summary": "# Day 99: One Link Short and a Header I Did Not Send > Source: devto | Category: news | 2026-12-05T00:09:54Z Both tasks gave me a reading that is correct and means less than..."
+  },
+  "e3bbcb893b8fb420": {
+    "file": "corpus/devto/dev_to_alenzacodes_signature-tune-a-paper-card-that-plays-a-_e17c79b765.md",
+    "source": "devto",
+    "title": "Signature Tune: a paper card that plays a song made from your own words",
+    "url": "https://dev.to/alenzacodes/signature-tune-a-paper-card-that-plays-a-song-made-from-your-own-words-46l3",
+    "keywords": [
+      "kiroween hackathon 2026",
+      "kiroween 2026 hackathon",
+      "song made",
+      "song made",
+      "signature tune",
+      "signature tune",
+      "paper card",
+      "paper card",
+      "devpost ).",
+      "2026"
+    ],
+    "summary": "# Signature Tune: a paper card that plays a song made from your own words > Source: devto | Category: news | 2026-12-05T00:09:53Z I wrote this post as part of the Kiroween 2026 hackathon (the Kiroween Hackathon 2026 on Devpost)."
+  },
+  "4c2df64ca910a0fd": {
+    "file": "corpus/devto/dev_to_rajayami_the-pumps-stopped-the-ground-didnt-building-_f395df9fd2.md",
+    "source": "devto",
+    "title": "The Pumps Stopped. The Ground Didn't: Building SHUT-IN with Kiro's Spec-Driven Workflow",
+    "url": "https://dev.to/rajayami/the-pumps-stopped-the-ground-didnt-building-shut-in-with-kiros-spec-driven-workflow-4di8",
+    "keywords": [
+      "well — stopping",
+      "enhanced geothermal operations",
+      "pumps stopped",
+      "pumps stopped",
+      "injection ...",
+      "hydraulic fracturing",
+      "driven workflow",
+      "driven workflow",
+      "building shut",
+      "building shut"
+    ],
+    "summary": "The Ground Didn't: Building SHUT-IN with Kiro's Spec-Driven Workflow > Source: devto | Category: news | 2026-12-05T00:09:56Z In hydraulic fracturing and enhanced geothermal operations, shutting in a well—stopping the injection..."
+  },
+  "e393d8f4ba65050e": {
+    "file": "corpus/devto/dev_to_necoz_building-astraforxide-an-ultra-lightweight-nati_265fb3cc30.md",
+    "source": "devto",
+    "title": "Building AstraForxIDE: An Ultra-Lightweight, Highly Configurable Native IDE in Rust & SolidJS",
+    "url": "https://dev.to/necoz/building-astraforxide-an-ultra-lightweight-native-speed-ai-code-editor-in-rust-solidjs-2lo1",
+    "keywords": [
+      "highly configurable native ide",
+      "highly configurable native ide",
+      "56z modern ides",
+      "even open",
+      "building astraforxide",
+      "building astraforxide",
+      "5 gb",
+      "ultra",
+      "ultra",
+      "source"
+    ],
+    "summary": "# Building AstraForxIDE: An Ultra-Lightweight, Highly Configurable Native IDE in Rust & SolidJS > Source: devto | Category: news | 2026-12-05T00:09:56Z Modern IDEs are built on Electron, routinely consuming 500 MB–1.5 GB of RAM before you even open a..."
+  },
+  "b40729b78ad3fa16": {
+    "file": "corpus/devto/dev_to_getnivaro_saa-c03-s3-storage-classes-and-lifecycle-ru_4ac9594b2a.md",
+    "source": "devto",
+    "title": "SAA-C03: S3 storage classes and lifecycle rules, and the cost traps the exam hides in them",
+    "url": "https://dev.to/getnivaro/saa-c03-s3-storage-classes-and-lifecycle-rules-and-the-cost-traps-the-exam-hides-in-them-2fbp",
+    "keywords": [
+      "right s3 storage class",
+      "lifecycle rules really behave",
+      "s3 storage classes",
+      "s3 storage classes",
+      "3 practice questions",
+      "lifecycle rules",
+      "lifecycle rules",
+      "exam hides",
+      "exam hides",
+      "cost traps"
+    ],
+    "summary": "# SAA-C03: S3 storage classes and lifecycle rules, and the cost traps the exam hides in them > Source: devto | Category: news | 2026-12-05T00:09:55Z How to pick the right S3 storage class from an access pattern, how lifecycle rules really behave, and 3 practice questions in SAA-C03 style."
+  },
+  "fda968b9a26c3f82": {
+    "file": "corpus/devto/dev_to_markus_beer_64a37b3138c9a_i-built-an-offline-typescri_bd282a335b.md",
+    "source": "devto",
+    "title": "I built an offline TypeScript trainer – and had to stop myself from cheating",
+    "url": "https://dev.to/markus_beer_64a37b3138c9a/i-built-an-offline-typescript-trainer-and-had-to-stop-myself-from-cheating-1k41",
+    "keywords": [
+      "offline typescript trainer –",
+      "offline typescript trainer –",
+      "typescript tutorials show",
+      "wanted something",
+      "compiler ...",
+      "write code",
+      "code",
+      "stop",
+      "stop",
+      "source"
+    ],
+    "summary": "# I built an offline TypeScript trainer – and had to stop myself from cheating Most TypeScript tutorials show you code. I wanted something where you write code and the compiler..."
+  },
+  "621946aec0cbe50c": {
+    "file": "corpus/devto/dev_to_fmerian_mozilla-is-so-back-introducing-otariai-an-ope_96fbb70d2d.md",
+    "source": "devto",
+    "title": "Mozilla is so back. Introducing Otari.ai, an open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and ",
+    "url": "https://dev.to/fmerian/mozilla-is-so-back-introducing-otariai-an-open-source-ai-gateway-you-run-yourself-one-endpoint-4b1n",
+    "keywords": [
+      "https :// producthunt",
+      "source ai gateway",
+      "source ai gateway",
+      "56z producthunt",
+      "virtual keys",
+      "virtual keys",
+      "usage tracking",
+      "usage tracking",
+      "one endpoint",
+      "one endpoint"
+    ],
+    "summary": "Introducing Otari.ai, an open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking. > Source: devto | Category: news | 2026-12-05T00:09:56Z"
+  },
+  "a7910ca94fd1dda9": {
+    "file": "corpus/devto/dev_to_erkamyaman_rust-anything-port-your-app-to-rust-and-pr_92cbbeffef.md",
+    "source": "devto",
+    "title": "Rust Anything: port your app to Rust, and prove it still behaves the same",
+    "url": "https://dev.to/erkamyaman/rust-anything-port-your-app-to-rust-and-prove-it-still-behaves-the-same-4f2f",
+    "keywords": [
+      "everyone wants rust",
+      "still behaves",
+      "still behaves",
+      "nobody ...",
+      "rust anything",
+      "rust anything",
+      "rust anything",
+      "rust",
+      "rust",
+      "speed"
+    ],
+    "summary": "# Rust Anything: port your app to Rust, and prove it still behaves the same > Source: devto | Category: news | 2026-12-05T00:09:53Z By erKam, maker of Rust Anything (rustanything.ai)  Everyone wants Rust's speed and safety."
+  },
+  "5944232b094c89a5": {
+    "file": "corpus/devto/dev_to_d9e0e8cf1d78750485f339_self-hosted-secrets-pay-off-at_9eebd8e0b1.md",
+    "source": "devto",
+    "title": "Self-Hosted Secrets Pay Off at 19 Seats, or 6,600 Versions",
+    "url": "https://dev.to/_d9e0e8cf1d78750485f339/self-hosted-secrets-pay-off-at-19-seats-or-6600-versions-obm",
+    "keywords": [
+      "sixty machine identities",
+      "hosted secrets pay",
+      "hosted secrets pay",
+      "54z forty engineers",
+      "one hundred",
+      "600 versions",
+      "600 versions",
+      "19 seats",
+      "19 seats",
+      "source"
+    ],
+    "summary": "# Self-Hosted Secrets Pay Off at 19 Seats, or 6,600 Versions > Source: devto | Category: news | 2026-12-05T00:09:54Z Forty engineers, one hundred and sixty machine identities and 756 live secret versions cost $840 a..."
+  },
+  "b68e6bdcd34b9088": {
+    "file": "corpus/devto/dev_to_oivoodoo_whats-new-on-interviews-a-real-job-search-ag_589edcfdae.md",
+    "source": "devto",
+    "title": "What's new on Interviews: a real job-search agent on the homepage",
+    "url": "https://dev.to/oivoodoo/whats-new-on-interviews-a-real-job-search-agent-on-the-homepage-12j",
+    "keywords": [
+      "based vacancy search",
+      "interviews homepage chat",
+      "search agent",
+      "search agent",
+      "real job",
+      "real job",
+      "openai agent",
+      "memory embeddings",
+      "language detection",
+      "interviews"
+    ],
+    "summary": "# What's new on Interviews: a real job-search agent on the homepage > Source: devto | Category: news | 2026-12-05T00:09:55Z I rebuilt the Interviews homepage chat as an OpenAI agent with tool-based vacancy search, in-memory embeddings, language detection, and questions that fit the role."
+  },
+  "6db978858598b228": {
+    "file": "corpus/devto/dev_to_entropylogix_my-ai-agents-built-their-own-issue-track_0d331512b0.md",
+    "source": "devto",
+    "title": "My AI agents built their own issue tracker in nine days",
+    "url": "https://dev.to/entropylogix/my-ai-agents-built-their-own-issue-tracker-in-nine-days-4f6m",
+    "keywords": [
+      "based review loop",
+      "ai agents built",
+      "ai agents built",
+      "based issue tracker",
+      "issue tracker",
+      "issue tracker",
+      "nine days",
+      "nine days",
+      "claude code",
+      "source"
+    ],
+    "summary": "# My AI agents built their own issue tracker in nine days > Source: devto | Category: news | 2026-12-05T00:09:55Z From bugs.md to a file-based issue tracker and a role-based review loop for Claude Code, Codex, Gemini and Devin."
+  },
+  "ab77ff2ca4668fba": {
+    "file": "corpus/devto/dev_to_alenzacodes_payday-replay-i-brought-back-the-1980s-ch_852a7d3315.md",
+    "source": "devto",
+    "title": "Payday Replay: I brought back the 1980s check register and taught it to play the future",
+    "url": "https://dev.to/alenzacodes/payday-replay-i-brought-back-the-1980s-check-register-and-taught-it-to-play-the-future-1laa",
+    "keywords": [
+      "1980s check register",
+      "1980s check register",
+      "kiroween hackathon 2026",
+      "kiroween 2026 hackathon",
+      "payday replay",
+      "payday replay",
+      "devpost ).",
+      "brought back",
+      "brought back",
+      "2026"
+    ],
+    "summary": "# Payday Replay: I brought back the 1980s check register and taught it to play the future > Source: devto | Category: news | 2026-12-05T00:09:54Z I wrote this post as part of the Kiroween 2026 hackathon (the Kiroween Hackathon 2026 on Devpost)."
+  },
+  "0b000eb9290da1b0": {
+    "file": "corpus/finance/news_crunchbase_com_venture_november-2026-global-startup-fun_51baa752c4.md",
+    "source": "finance",
+    "title": "[crunchbase] 11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+    "url": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+    "keywords": [
+      "already raising capital earlier",
+      "43z 11 companies raised",
+      "month &# 8217",
+      "[&# 8230 ;]",
+      "11 companies raised",
+      "11 companies raised",
+      "crunchbase data shows",
+      "related companies",
+      "11 ai",
+      "startup funding"
+    ],
+    "summary": "# [crunchbase] 11 Companies Raised More Than Half Of November’s $50B In Startup Funding 11 Companies Raised More Than Half Of November’s $50B In Startup Funding More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year."
+  },
+  "270cf2b815264089": {
+    "file": "corpus/finance/news_crunchbase_com_health-wellness-biotech_startup-funding-_41daf3d05c.md",
+    "source": "finance",
+    "title": "[crunchbase] Biotech Startup Funding Hits Highest Level In Four Years",
+    "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+    "keywords": [
+      "double last year ’",
+      "four years companies",
+      "four years",
+      "four years",
+      "long shot",
+      "15 billion",
+      "year",
+      "total",
+      "source"
+    ],
+    "summary": "# [crunchbase] Biotech Startup Funding Hits Highest Level In Four Years Biotech Startup Funding Hits Highest Level In Four Years Companies at the intersection of biotech and AI have raised about $15 billion this year."
+  },
+  "b0e701bae4240e4e": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48861_hsbc-redirects-all-tech-e_d3b660f709.md",
+    "source": "finance",
+    "title": "[finextra] HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+    "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears",
+    "keywords": [
+      "resilience amid growing concerns",
+      "cybersecurity amid ai fears",
+      "cybersecurity amid ai fears",
+      "cybersecurity amid ai fears",
+      "mandatory technology work",
+      "entire tech workforce",
+      "sky news sky",
+      "finextra \"] date",
+      "sky news hsbc",
+      "43z hsbc redirects"
+    ],
+    "summary": "# [finextra] HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic weaknesses."
+  },
+  "0717cb4c28652b0c": {
+    "file": "corpus/finance/news_crunchbase_com_ai_anthropic-ipo-analysis-economic-impac_7bc716bfe5.md",
+    "source": "finance",
+    "title": "[crunchbase] The Frontier Is Now Priced. Next Comes The Hard Part.",
+    "url": "https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/",
+    "keywords": [
+      "economic value depends",
+      "next comes",
+      "next comes",
+      "next comes",
+      "hard part",
+      "hard part",
+      "hard part",
+      "every time",
+      "complex settings",
+      "capability describes"
+    ],
+    "summary": "# [crunchbase] The Frontier Is Now Priced. Capability describes what a system can do on its best day. Economic value depends on what it does every time, especially in complex settings where mistakes are expensive."
+  },
+  "1faceed61da0f11f": {
+    "file": "corpus/finance/news_crunchbase_com_venture_biggest-startup-rounds-cognition_c00c805adc.md",
+    "source": "finance",
+    "title": "[crunchbase] The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+    "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+    "keywords": [
+      "10 biggest funding rounds",
+      "10 biggest funding rounds",
+      "10 biggest funding rounds",
+      "large funding rounds",
+      "week ’",
+      "week ’",
+      "week ’",
+      "week brought",
+      "ai bent",
+      "ultra"
+    ],
+    "summary": "# [crunchbase] The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent."
+  },
+  "9180e7495b6d82e2": {
+    "file": "corpus/finance/news_crunchbase_com_media-entertainment_fly-media-brazil-mal_bdad5d6f15.md",
+    "source": "finance",
+    "title": "[crunchbase] Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
+    "url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+    "keywords": [
+      "several [&# 8230 ;]",
+      "fly media raises",
+      "fly media raises",
+      "fly media raises",
+      "fly media co",
+      "biggest influencer began",
+      "animated soap opera",
+      "become brazil ’",
+      "malu sinistra ’",
+      "brazil ’"
+    ],
+    "summary": "# [crunchbase] Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S. Malu Sinistra’s bid to become Brazil’s biggest influencer began in a series of short videos. Her animated soap opera now runs for half an hour or more each week on YouTube, and fans ask about her clothes and her life, according to Fly Media co-founder and CEO Victor “Eagle” Trindade."
+  },
+  "0b58f37048209223": {
+    "file": "corpus/finance/news_crunchbase_com_startups_why-european-founders-should-go_7d81fca69b.md",
+    "source": "finance",
+    "title": "[crunchbase] Why European Founders Should Go To Silicon Valley Early",
+    "url": "https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/",
+    "keywords": [
+      "silicon valley early",
+      "silicon valley early",
+      "european founders",
+      "european founders",
+      "european founders",
+      "european founders",
+      "best investors",
+      "back europe",
+      "source",
+      "mean"
+    ],
+    "summary": "# [crunchbase] Why European Founders Should Go To Silicon Valley Early Why European Founders Should Go To Silicon Valley Early Silicon Valley's best investors have decided they can back Europe from California."
+  },
+  "e2c9eba279b713a4": {
+    "file": "corpus/finance/techcrunch_com_2026_12_04_india-gives-global-startup-investo_a087b95f20.md",
+    "source": "finance",
+    "title": "[tc-venture] India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+    "keywords": [
+      "tiger global setback months",
+      "tiger global setback",
+      "tiger global setback",
+      "clearer tax playbook",
+      "clearer tax playbook",
+      "clearer tax playbook",
+      "industry lobbying",
+      "venture",
+      "venture"
+    ],
+    "summary": "# [tc-venture] India gives global startup investors a clearer tax playbook after Tiger Global setback India gives global startup investors a clearer tax playbook after Tiger Global setback Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
+  },
+  "c9e7142da151727f": {
+    "file": "corpus/hackernews/blog_darlinghq_org_2026_12_03_steam-webkit-and-the-road-to-m_178203a3a2.md",
+    "source": "hackernews",
+    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+    "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+    "keywords": [
+      "mac os 9",
+      "mac os 9",
+      "46z score",
+      "webkit",
+      "webkit",
+      "steam",
+      "steam",
+      "source",
+      "road",
+      "road"
+    ],
+    "summary": "# Darling: Steam, WebKit and the Road to Mac OS 9 > Source: hackernews | Category: news | 2026-12-05T00:09:46Z Score: 109 | Comments: 19"
+  },
+  "0bd60988f874cdfd": {
+    "file": "corpus/hackernews/ritmps_github_io_chumps_8e1bfe0a38.md",
+    "source": "hackernews",
+    "title": "Open Source Volumetric Capture",
+    "url": "https://ritmps.github.io/chumps/",
+    "keywords": [
+      "open source volumetric capture",
+      "open source volumetric capture",
+      "45z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "2026"
+    ],
+    "summary": "# Open Source Volumetric Capture > Source: hackernews | Category: news | 2026-12-05T00:09:45Z Score: 106 | Comments: 0"
+  },
+  "65fab3582dbbf285": {
+    "file": "corpus/hackernews/oaklandside_org_2026_11_25_pratum-rare-books-big-rig-crash-w_cb0cb86f37.md",
+    "source": "hackernews",
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "keywords": [
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      ">< p ><",
+      "29 &# x2f",
+      "29 &# x2f",
+      "15 &# x2f",
+      "15 &# x2f",
+      "07 &# x2f"
+    ],
+    "summary": "# Rare books destroyed in truck crash, upending Oakland man's future > Source: hackernews | Category: news | 2026-12-05T00:09:44Z <a href=\"https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-books-for-sale-oakland&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...</a><p><a href=\"https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;07&#x2F;29&#x2F;sold-oakland-bookseller-eviction-los-angeles-wuum&#x2F"
+  },
+  "597d9c285299bd9a": {
+    "file": "corpus/hackernews/sethmlarson_dev_how-to-find-and-upgrade-256-bit-curve-keys_430c650960.md",
+    "source": "hackernews",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "keywords": [
+      "upgrade ssh",
+      "upgrade ssh",
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "find",
+      "find",
+      "ed25519",
+      "ed25519"
+    ],
+    "summary": "# How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 > Source: hackernews | Category: news | 2026-12-05T00:09:44Z Score: 45 | Comments: 27"
+  },
+  "50825b98673597bf": {
+    "file": "corpus/hackernews/www_schneier_com_blog_archives_2026_12_nsa-urging-transition_662513d50a.md",
+    "source": "hackernews",
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "keywords": [
+      "ecc p",
+      "ecc p",
+      "45z score",
+      "reliable source",
+      "reliable source",
+      "source",
+      "news",
+      "heard",
+      "heard",
+      "hackernews"
+    ],
+    "summary": "# I just heard from a reliable source that ECC P-256 was broken > Source: hackernews | Category: news | 2026-12-05T00:09:45Z Score: 209 | Comments: 83"
+  },
+  "f632c7c9254f41e0": {
+    "file": "corpus/hackernews/bauer_codes_post_2026_12_post-quantum-github-ssh_7396f1d40f.md",
+    "source": "hackernews",
+    "title": "Post-Quantum GitHub SSH",
+    "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+    "keywords": [
+      "quantum github ssh",
+      "quantum github ssh",
+      "46z score",
+      "source",
+      "post",
+      "post",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Post-Quantum GitHub SSH > Source: hackernews | Category: news | 2026-12-05T00:09:46Z Score: 23 | Comments: 9"
+  },
+  "e399ca8ec82647b7": {
+    "file": "corpus/hackernews/blog_thunderbird_net_2026_12_our-next-chapter-thunderbird-te_1f57eeec6b.md",
+    "source": "hackernews",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+    "keywords": [
+      "thunderbird technologies corporation",
+      "thunderbird technologies corporation",
+      "next chapter",
+      "next chapter",
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Our next chapter: Thunderbird Technologies Corporation > Source: hackernews | Category: news | 2026-12-05T00:09:44Z Score: 155 | Comments: 93"
+  },
+  "81dc5587f863a75c": {
+    "file": "corpus/hackernews/zcoldwater_github_io_launch-audit-reports_indie-launch-bench_b95fdb44b0.md",
+    "source": "hackernews",
+    "title": "Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC",
+    "url": "https://zcoldwater.github.io/launch-audit-reports/indie-launch-benchmark-2026/",
+    "keywords": [
+      "100 show hn apps",
+      "100 show hn apps",
+      "enforce dmarc",
+      "enforce dmarc",
+      "51z score",
+      "txt",
+      "txt",
+      "source",
+      "news",
+      "llms"
+    ],
+    "summary": "# Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC > Source: hackernews | Category: news | 2026-12-05T00:09:51Z Score: 4 | Comments: 0"
+  },
+  "5cfcd6211b428154": {
+    "file": "corpus/hackernews/amiga-news_de_en_news_AN-2026-12-00023-EN_html_530eb2b7aa.md",
+    "source": "hackernews",
+    "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call",
+    "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+    "keywords": [
+      "hafenbaron –",
+      "hafenbaron –",
+      "economic simulation",
+      "economic simulation",
+      "49z score",
+      "style",
+      "style",
+      "source",
+      "ports",
+      "ports"
+    ],
+    "summary": "# Hafenbaron – an economic simulation in the style of 'Ports of Call' > Source: hackernews | Category: news | 2026-12-05T00:09:49Z Score: 28 | Comments: 2"
+  },
+  "6573d4be2f41a940": {
+    "file": "corpus/hackernews/blesswrong_com_db3d99bdaa.md",
+    "source": "hackernews",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
+    "keywords": [
+      "43z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "320",
+      "226",
+      "2026"
+    ],
+    "summary": "# Into which trinitarian heresy hath ye fallen? > Source: hackernews | Category: news | 2026-12-05T00:09:43Z Score: 320 | Comments: 226"
+  },
+  "d1f6510de87d2e67": {
+    "file": "corpus/hackernews/www_harvardmagazine_com_ai_ai-legal-responsibility_184e3a77cd.md",
+    "source": "hackernews",
+    "title": "Who is accountable for the acts of AI systems?",
+    "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+    "keywords": [
+      "ai systems",
+      "ai systems",
+      "49z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "acts",
+      "acts"
+    ],
+    "summary": "# Who is accountable for the acts of AI systems? > Source: hackernews | Category: news | 2026-12-05T00:09:49Z Score: 37 | Comments: 56"
+  },
+  "c3b6bc7a848f39da": {
+    "file": "corpus/hackernews/finance_yahoo_com_technology_ai_articles_ai-may-not-bubble-w_ff07ad9cd9.md",
+    "source": "hackernews",
+    "title": "AI may not be a bubble. But the way we're financing it might be",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+    "keywords": [
+      "ai may",
+      "ai may",
+      "52z score",
+      "way",
+      "way",
+      "source",
+      "news",
+      "might",
+      "might",
+      "hackernews"
+    ],
+    "summary": "# AI may not be a bubble. But the way we're financing it might be > Source: hackernews | Category: news | 2026-12-05T00:09:52Z"
+  },
+  "feb8a0d8ef9c90ab": {
+    "file": "corpus/hackernews/spectrum_ieee_org_anthropic-ipo-security_0c179031d1.md",
+    "source": "hackernews",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "keywords": [
+      "old jailbreak exploits",
+      "old jailbreak exploits",
+      "claude still falls",
+      "claude still falls",
+      "43z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Claude still falls for old jailbreak exploits > Source: hackernews | Category: news | 2026-12-05T00:09:43Z Score: 267 | Comments: 146"
+  },
+  "003714efed1c3c36": {
+    "file": "corpus/hackernews/psycnet_apa_org_fulltext_2026-76741-001_html_bd1e56e25d.md",
+    "source": "hackernews",
+    "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+    "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+    "keywords": [
+      "systematic review",
+      "systematic review",
+      "cognitive performance",
+      "cognitive performance",
+      "acute effects",
+      "acute effects",
+      "47z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Acute Effects of Fasting on Cognitive Performance: A Systematic Review > Source: hackernews | Category: news | 2026-12-05T00:09:47Z Score: 63 | Comments: 38"
+  },
+  "ef6ff9aee6e913f0": {
+    "file": "corpus/hackernews/artificialanalysis_ai_models_minimax-m4_b48e79ea58.md",
+    "source": "hackernews",
+    "title": "Minimax M4 Benchmarks on Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/minimax-m4",
+    "keywords": [
+      "minimax m4 benchmarks",
+      "minimax m4 benchmarks",
+      "artificial analysis",
+      "artificial analysis",
+      "47z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Minimax M4 Benchmarks on Artificial Analysis > Source: hackernews | Category: news | 2026-12-05T00:09:47Z Score: 30 | Comments: 9"
+  },
+  "e2e8fc47cb568ffe": {
+    "file": "corpus/hackernews/forcechains_jkool_dev_b450e551ab.md",
+    "source": "hackernews",
+    "title": "Show HN: Plastic disk force chain simulator",
+    "url": "https://forcechains.jkool.dev/",
+    "keywords": [
+      "process .< p",
+      "steve mould",
+      "show hn",
+      "show hn",
+      "polarizer filter",
+      "plastic disk",
+      "increase pressure",
+      "force redistibutes",
+      "add disks",
+      "49z score"
+    ],
+    "summary": "# Show HN: Plastic disk force chain simulator > Source: hackernews | Category: news | 2026-12-05T00:09:49Z I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.<p>You can add disks or increase pressure and see how the force redistibutes itself through the pile."
+  },
+  "69bf21df8f7fce46": {
+    "file": "corpus/hackernews/www_wsj_com_finance_regulation_nvidia-delays-quarterly-repor_8626d592da.md",
+    "source": "hackernews",
+    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+    "keywords": [
+      "material weaknesses",
+      "material weaknesses",
+      "internal controls",
+      "internal controls",
+      "48z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls > Source: hackernews | Category: news | 2026-12-05T00:09:48Z Score: 52 | Comments: 13"
+  },
+  "2d90ca7e584ea355": {
+    "file": "corpus/hackernews/www_anthropic_com_research_measuring-capabilities-pacing-fro_a01aee8183.md",
+    "source": "hackernews",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "keywords": [
+      "measuring model capabilities",
+      "measuring model capabilities",
+      "44z score",
+      "source",
+      "pacing",
+      "pacing",
+      "news",
+      "hackernews",
+      "frontier",
+      "frontier"
+    ],
+    "summary": "# Measuring model capabilities for pacing the frontier > Source: hackernews | Category: news | 2026-12-05T00:09:44Z Score: 118 | Comments: 49"
+  },
+  "d2a6d49c45856356": {
+    "file": "corpus/hackernews/rust_facepunch_com_news_skin-deep_RustEngine_ce89292530.md",
+    "source": "hackernews",
+    "title": "Rust (game) is being rewritten in C#",
+    "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+    "keywords": [
+      "46z score",
+      "source",
+      "rust",
+      "rust",
+      "rewritten",
+      "rewritten",
+      "news",
+      "hackernews",
+      "game",
+      "game"
+    ],
+    "summary": "# Rust (game) is being rewritten in C# > Source: hackernews | Category: news | 2026-12-05T00:09:46Z Score: 61 | Comments: 72"
+  },
+  "e18d2a8675ca56a6": {
+    "file": "corpus/hackernews/www_ft_com_content_5b6c122b-1b13-4d06-8f4e-b43705b68803_2a16c209bd.md",
+    "source": "hackernews",
+    "title": "Nvidia finds 'material weakness' in controls over financial reporting",
+    "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803",
+    "keywords": [
+      "nvidia finds",
+      "nvidia finds",
+      "material weakness",
+      "material weakness",
+      "financial reporting",
+      "financial reporting",
+      "50z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Nvidia finds 'material weakness' in controls over financial reporting > Source: hackernews | Category: news | 2026-12-05T00:09:50Z Score: 15 | Comments: 1"
+  },
+  "e533b39b343a2049": {
+    "file": "corpus/hackernews/offlaneai_com_582131a7fe.md",
+    "source": "hackernews",
+    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "url": "https://offlaneai.com/",
+    "keywords": [
+      "open souce .< p",
+      "tablet .< p",
+      "need expensive servers",
+      "gpu &# x2f",
+      "converter .< p",
+      "browser via webgpu",
+      "browser via webgpu",
+      "11 hi hn",
+      "fifty free tools",
+      ".< p"
+    ],
+    "summary": "# Show HN: AI tools that run in browser via WebGPU with no uploads For this tools I do not need expensive servers, everything works in my browser. Some examples: background removal, subtitles for video, speech to text, video compression, converter.<p>Files are not uploaded, everything stays on your device, the model downloads once and then it works offline."
+  },
+  "335fa7224138f0b8": {
+    "file": "corpus/hackernews/github_com_needlestack_lest-c64_c95369e818.md",
+    "source": "hackernews",
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "url": "https://github.com/needlestack/lest-c64",
+    "keywords": [
+      "45z score",
+      "source",
+      "news",
+      "llm",
+      "llm",
+      "hackernews",
+      "comments",
+      "category",
+      "assembly",
+      "assembly"
+    ],
+    "summary": "# C64 3D first person game written in assembly by an LLM > Source: hackernews | Category: news | 2026-12-05T00:09:45Z Score: 91 | Comments: 31"
+  },
+  "6fee2ff806014c5e": {
+    "file": "corpus/hackernews/twitter_com_WatcherGuru_status_2128990513831494106_0de21bc7a6.md",
+    "source": "hackernews",
+    "title": "BTC crashes under $42k as $1.9B is liquidated from the market in 30 mins",
+    "url": "https://twitter.com/WatcherGuru/status/2128990513831494106",
+    "keywords": [
+      "btc crashes",
+      "btc crashes",
+      "51z score",
+      "30 mins",
+      "30 mins",
+      "source",
+      "news",
+      "market",
+      "market",
+      "liquidated"
+    ],
+    "summary": "# BTC crashes under $42k as $1.9B is liquidated from the market in 30 mins > Source: hackernews | Category: news | 2026-12-05T00:09:51Z Score: 11 | Comments: 5"
+  },
+  "c1b0d73fa33fef74": {
+    "file": "corpus/product/techcrunch_com_2026_12_03_t-rowe-price-raises-880m-for-late-_1810fbfb37.md",
+    "source": "product",
+    "title": "[techcrunch-startups] T. Rowe Price raises $880M for late-stage startups",
+    "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "keywords": [
+      "old firm best known",
+      "big startups like anthropic",
+      "rowe price raises",
+      "rowe price raises",
+      "rowe price raises",
+      "rowe price",
+      "stage startups",
+      "stage startups",
+      "stage startups",
+      "mutual funds"
+    ],
+    "summary": "# [techcrunch-startups] T. Rowe Price raises $880M for late-stage startups T. Rowe Price raises $880M for late-stage startups T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
+  },
+  "3d42f212b3475fc0": {
+    "file": "corpus/product/techcrunch_com_2026_12_04_india-gives-global-startup-investo_a087b95f20.md",
+    "source": "product",
+    "title": "[techcrunch-startups] India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+    "keywords": [
+      "tiger global setback months",
+      "tiger global setback",
+      "tiger global setback",
+      "clearer tax playbook",
+      "clearer tax playbook",
+      "clearer tax playbook",
+      "industry lobbying",
+      "techcrunch",
+      "techcrunch",
+      "startups"
+    ],
+    "summary": "# [techcrunch-startups] India gives global startup investors a clearer tax playbook after Tiger Global setback India gives global startup investors a clearer tax playbook after Tiger Global setback Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
+  },
+  "c1b510e78edbc941": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_critical-jetbrains-te_759baee8b3.md",
+    "source": "security",
+    "title": "[bleeping-comp] Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "keywords": [
+      "hijack build agents hackers",
+      "hijack build agents",
+      "hijack build agents",
+      "hijack build agents",
+      "targeting jetbrains teamcity",
+      "critical vulnerability tracked",
+      "source",
+      "security",
+      "security",
+      "premises"
+    ],
+    "summary": "# [bleeping-comp] Critical JetBrains TeamCity flaw exploited to hijack build agents Critical JetBrains TeamCity flaw exploited to hijack build agents Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents."
+  },
+  "01a1a6203c971bd2": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_google-chrome-to-bloc_d683d40c56.md",
+    "source": "security",
+    "title": "[bleeping-comp] Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "keywords": [
+      "block ecdsa p",
+      "block ecdsa p",
+      "block ecdsa p",
+      "45z google chrome",
+      "google chrome",
+      "google chrome",
+      "quantum cryptography",
+      "march 2027",
+      "company accelerates",
+      "256 keys"
+    ],
+    "summary": "# [bleeping-comp] Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography."
+  },
+  "1bfc87ad50ee2df6": {
+    "file": "corpus/security/www_schneier_com_blog_archives_2026_12_friday-squid-blogging_8f17395ac3.md",
+    "source": "security",
+    "title": "[schneier] Friday Squid Blogging: Giant Squid in Newfoundland",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+    "keywords": [
+      "44z friday squid blogging",
+      "friday squid blogging",
+      "friday squid blogging",
+      "blog moderation policy",
+      "squid post",
+      "giant squid",
+      "giant squid",
+      "giant squid",
+      "interesting history",
+      "also use"
+    ],
+    "summary": "# [schneier] Friday Squid Blogging: Giant Squid in Newfoundland The two have an  interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered."
+  },
+  "a0e7fc5269a3be00": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_gskill-website-hacked_2fe91a352c.md",
+    "source": "security",
+    "title": "[bleeping-comp] G.SKILL website hacked to distribute malware in software downloads",
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "keywords": [
+      "modified software download links",
+      "computer accessory manufacturer g",
+      "skill website hacked",
+      "skill website hacked",
+      "skill website hacked",
+      "official website",
+      "software downloads",
+      "software downloads",
+      "software downloads",
+      "windows devices"
+    ],
+    "summary": "# [bleeping-comp] G.SKILL website hacked to distribute malware in software downloads G.SKILL website hacked to distribute malware in software downloads The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices."
+  },
+  "c4ff7c3b457365a9": {
+    "file": "corpus/security/www_darkreading_com_ics-ot-security_millions-plcs-risk-40-co_5124b6785a.md",
+    "source": "security",
+    "title": "[dark-reading] Millions of PLCs At Risk From 40 New CODESYS Bugs",
+    "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "keywords": [
+      "40 new codesys bugs",
+      "40 new codesys bugs",
+      "programmable logic controllers",
+      "could expose safety",
+      "simple solution",
+      "critical machinery",
+      "44z millions",
+      "millions",
+      "millions",
+      "source"
+    ],
+    "summary": "# [dark-reading] Millions of PLCs At Risk From 40 New CODESYS Bugs Millions of PLCs At Risk From 40 New CODESYS Bugs Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
   }
 }
