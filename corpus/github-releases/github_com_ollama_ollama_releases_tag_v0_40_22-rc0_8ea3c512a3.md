@@ -1,0 +1,26 @@
+---
+title: "ollama/ollama v0.40.22-rc0 released"
+url: "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
+source: "github-releases"
+category: "changelog"
+tags: ["github", "release", "changelog", "ollama"]
+date: "2026-12-05T22:50:54Z"
+metadata:
+  repo: "ollama/ollama"
+  version: "v0.40.22-rc0"
+---
+
+# ollama/ollama v0.40.22-rc0 released
+
+> Source: github-releases | Category: changelog | 2026-12-05T22:50:54Z
+
+## ollama/ollama — v0.40.22-rc0
+
+## What's Changed
+* renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178
+* inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127
+* mlxrunner: persist inactive conversation caches by @dhiltgen in https://github.com/ollama/ollama/pull/19745
+* llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in https://github.com/ollama/ollama/pull/20157
+
+
+**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.21...v0.40.22-rc0
