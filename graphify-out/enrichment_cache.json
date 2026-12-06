@@ -971355,5 +971355,583 @@
       "quantum standards"
     ],
     "summary": "# [openai-blog] Joint statement from OpenAI and Anthropic on recent advances in cryptography Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+  },
+  "a5d55b1210d18f3d": {
+    "file": "corpus/hn-hiring/news_ycombinator_com_item_id_50779278_7edbba54ed.md",
+    "source": "hn-hiring",
+    "title": "HN Hiring (Ask HN: Who is hiring? (December 2026))",
+    "url": "https://news.ycombinator.com/item?id=50779278",
+    "keywords": [
+      "without ai assistance ).",
+      "p >- flexible schedule",
+      "100 usd &# x2f",
+      "p >- fully remote",
+      "100 &# x2f",
+      "projects &# x2f",
+      "projects &# x2f",
+      "com &# x2f",
+      "com &# x2f",
+      "16 eligible countries"
+    ],
+    "summary": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100&#x2F;hr)<p>We&#x27;re helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents.<p>Engagement<p>- Independent contractor &#x2F; freelance<p>- Fully remote in 16 eligible countries<p>- At least 10 hours per week<p>- Up to $100 USD&#x2F;hour, depending on experience<p>- Flexible schedule, no shifts or on-call<p>There is a coding assessment before joining (comple"
+  },
+  "75b624fcfcced300": {
+    "file": "corpus/hn-hiring/news_ycombinator_com_item_id_50779805_0881a74ae6.md",
+    "source": "hn-hiring",
+    "title": "HN Hiring (Ask HN: Who is hiring? (December 2026))",
+    "url": "https://news.ycombinator.com/item?id=50779805",
+    "keywords": [
+      "15 hrs &# x2f",
+      "working react &# x2f",
+      "postgres &# x2f",
+      "independent pen test",
+      "build akademeia boardroom",
+      "44z akademeia technologies",
+      "december 2026 ))",
+      "december 2026 ))",
+      "supabase data model",
+      "time contract"
+    ],
+    "summary": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs&#x2F;week<p>We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React&#x2F;TypeScript prototype and need a senior engineer to own the production foundation: Postgres&#x2F;Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, "
+  },
+  "4c771ae7c86fe206": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_5_935a789f17.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.5 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.5",
+    "keywords": [
+      "share pool stats accounting",
+      "report config warnings without",
+      "order idle worker threads",
+      "102876 ### misc changes",
+      "5 ### core changes",
+      "next dev startup output",
+      "update font data",
+      "shrink analysis future",
+      "mark remaining ts",
+      "link object lazily"
+    ],
+    "summary": "- Show the MCP endpoint in next dev startup output: #102923 - MCP: report config warnings without a connected browser: #102895 - Enable turbopackSeedCacheFromWorktree by default on canary: #102870 - Update font data: #102876 - create-next-app: render templates in Geist instead of Arial: #102900 - next-code-frame: treat // as plain text in CSS: #102878 - docs: mark remaining TS/JS sample pairs as switcher pairs in bundled docs: #102891 - Turbopack: order idle worker threads by invested time and s"
+  },
+  "c1413b31d92581ca": {
+    "file": "corpus/devto/dev_to_thethirdcup_illusionist-reveal-their-cards-the-myster_84d65ace07.md",
+    "source": "devto",
+    "title": "Illusionist reveal their cards! The mysterry of the 3 words CV!",
+    "url": "https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0",
+    "keywords": [
+      "phrase things far",
+      "course nobody takes",
+      "3 words cv",
+      "3 words cv",
+      "illusionist reveal",
+      "illusionist reveal",
+      "dig ...",
+      "time",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Illusionist reveal their cards! > Source: devto | Category: news | 2026-12-06T03:33:57Z I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig..."
+  },
+  "65dead1a4f990eb9": {
+    "file": "corpus/devto/dev_to_alex_aslam_consensus-without-centralization-voting-pa_4dab77f846.md",
+    "source": "devto",
+    "title": "Consensus without centralization: voting patterns actually work for agent fleets — Byzantine fault-tolerant consensus mechanisms adapted.",
+    "url": "https://dev.to/alex_aslam/consensus-without-centralization-voting-patterns-actually-work-for-agent-fleets-byzantine-ga9",
+    "keywords": [
+      "voting patterns actually work",
+      "voting patterns actually work",
+      "tolerant consensus mechanisms adapted",
+      "tolerant consensus mechanisms adapted",
+      "consensus without centralization",
+      "consensus without centralization",
+      "scoring ...",
+      "every one",
+      "wrong",
+      "source"
+    ],
+    "summary": "# Consensus without centralization: voting patterns actually work for agent fleets — Byzantine fault-tolerant consensus mechanisms adapted. > Source: devto | Category: news | 2026-12-06T03:33:56Z I once watched nine agents vote unanimously, and every one of them was wrong."
+  },
+  "cc909ec095813171": {
+    "file": "corpus/devto/dev_to_arjankc_resort-reels-factory-a-morning-of-colab-ollam_54d605f14d.md",
+    "source": "devto",
+    "title": "Resort Reels Factory: a morning of Colab Ollama, story overlays, agent tooling, and scrubbing private media from git",
+    "url": "https://dev.to/arjankc/resort-reels-factory-a-morning-of-colab-ollama-story-overlays-agent-tooling-and-scrubbing-h2c",
+    "keywords": [
+      "scrubbing private media",
+      "scrubbing private media",
+      "resort reels factory",
+      "resort reels factory",
+      "resort reels factory",
+      "paid gemini credits",
+      "story overlays",
+      "story overlays",
+      "stopped leaning",
+      "real reel"
+    ],
+    "summary": "# Resort Reels Factory: a morning of Colab Ollama, story overlays, agent tooling, and scrubbing private media from git > Source: devto | Category: news | 2026-12-06T03:33:55Z This morning on Resort Reels Factory we stopped leaning on paid Gemini credits, got a real Reel out..."
+  },
+  "50349a98e816fe6f": {
+    "file": "corpus/devto/dev_to_harishteens_gccollect-after-every-task-held-the-gil-6_7d7be8a292.md",
+    "source": "devto",
+    "title": "gc.collect() after every task held the GIL 61–81% of the time.",
+    "url": "https://dev.to/harishteens/gccollect-after-every-task-held-the-gil-61-81-of-the-time-5g1e",
+    "keywords": [
+      "python garbage collector running",
+      "gil 61 – 81",
+      "gil 61 – 81",
+      "every task held",
+      "every task held",
+      "every unit",
+      "latency alert",
+      "four weeks",
+      "collect ()",
+      "collect ()"
+    ],
+    "summary": "# gc.collect() after every task held the GIL 61–81% of the time. > Source: devto | Category: news | 2026-12-06T03:33:55Z A latency alert, four weeks of measuring, and a Python garbage collector running after every unit of..."
+  },
+  "cb4d10c941c8f382": {
+    "file": "corpus/devto/dev_to_soumayaerradi_the-ai-was-right-but-the-ui-made-it-loo_1c50029f00.md",
+    "source": "devto",
+    "title": "The AI Was Right, but the UI Made It Look Wrong",
+    "url": "https://dev.to/soumayaerradi/the-ai-was-right-but-the-ui-made-it-look-wrong-4901",
+    "keywords": [
+      "time angular dashboard taught",
+      "ui made",
+      "ui made",
+      "look wrong",
+      "look wrong",
+      "asynchronous responses",
+      "source",
+      "snapshots",
+      "right",
+      "right"
+    ],
+    "summary": "# The AI Was Right, but the UI Made It Look Wrong > Source: devto | Category: news | 2026-12-06T03:33:54Z What building a real-time Angular dashboard taught me about snapshots, asynchronous responses, and..."
+  },
+  "607026a7d42b112d": {
+    "file": "corpus/devto/dev_to_puritanic_vram-for-local-llms-43c5_c180a8f07c.md",
+    "source": "devto",
+    "title": "VRAM for Local LLMs",
+    "url": "https://dev.to/puritanic/vram-for-local-llms-43c5",
+    "keywords": [
+      "hardware three years older",
+      "sweden runs",
+      "mine ....",
+      "local llms",
+      "local llms",
+      "llm setup",
+      "better local",
+      "vram",
+      "vram",
+      "source"
+    ],
+    "summary": "# VRAM for Local LLMs > Source: devto | Category: news | 2026-12-06T03:33:54Z A friend in Sweden runs a better local-LLM setup than I do, on hardware three years older than mine...."
+  },
+  "c5c003e1447f7c07": {
+    "file": "corpus/devto/dev_to_puritanic_measuring-which-parts-of-an-agentsmd-file-e_95cabe7ae8.md",
+    "source": "devto",
+    "title": "Measuring which parts of an AGENTS.md file earn their context",
+    "url": "https://dev.to/puritanic/measuring-which-parts-of-an-agentsmd-file-earn-their-context-3icp",
+    "keywords": [
+      "every claude code ...",
+      "ios reading app",
+      "md file earn",
+      "md file earn",
+      "source",
+      "reactions",
+      "parts",
+      "parts",
+      "news"
+    ],
+    "summary": "# Measuring which parts of an AGENTS.md file earn their context > Source: devto | Category: news | 2026-12-06T03:33:54Z This is about the AGENTS.md in an iOS reading app I'm building, which loads into every Claude Code..."
+  },
+  "16a26bed4f79f84f": {
+    "file": "corpus/devto/dev_to_yash_agarwal_2d65831b2c61_5-terraform-changes-that-lo_10d2e45a47.md",
+    "source": "devto",
+    "title": "5 Terraform changes that look harmless in a pull request (and what they really do)",
+    "url": "https://dev.to/yash_agarwal_2d65831b2c61/5-terraform-changes-that-look-harmless-in-a-pull-request-and-what-they-really-do-2eoi",
+    "keywords": [
+      "activity feed :...",
+      "5 terraform changes",
+      "5 terraform changes",
+      "pull request",
+      "pull request",
+      "pull request",
+      "look harmless",
+      "look harmless",
+      "waiting",
+      "thursday"
+    ],
+    "summary": "# 5 Terraform changes that look harmless in a pull request (and what they really do) It's Thursday, a little after six. A teammate's pull request is waiting for you:   Activity feed:..."
+  },
+  "15af6a674109f9a5": {
+    "file": "corpus/devto/dev_to_dingkit_writing-a-zero-dependency-stdio-mcp-server-in_d2f72f4a31.md",
+    "source": "devto",
+    "title": "Writing a zero-dependency stdio MCP server in pure Python stdlib (lessons from DingCode)",
+    "url": "https://dev.to/dingkit/writing-a-zero-dependency-stdio-mcp-server-in-pure-python-stdlib-lessons-from-dingcode-31g9",
+    "keywords": [
+      "885 kb swift ...",
+      "dependency stdio mcp server",
+      "dependency stdio mcp server",
+      "pure python stdlib",
+      "pure python stdlib",
+      "lightweight native screen",
+      "mcp server",
+      "pinning overlay",
+      "dingcode —",
+      "dingcode"
+    ],
+    "summary": "# Writing a zero-dependency stdio MCP server in pure Python stdlib (lessons from DingCode) > Source: devto | Category: news | 2026-12-06T03:33:55Z When I built the MCP server for DingCode — a lightweight native screen-pinning overlay (885 KB Swift..."
+  },
+  "ea4d6971b1cc6c92": {
+    "file": "corpus/devto/dev_to_charlotte_nelson_9aadde70_why-is-my-bmi-calculator-sh_8c6b2ea5b2.md",
+    "source": "devto",
+    "title": "Why Is My BMI Calculator Showing the Wrong BMI? A JavaScript Debugging Checklist (and a Bug Fingerprint Table)",
+    "url": "https://dev.to/charlotte_nelson_9aadde70/why-is-my-bmi-calculator-showing-the-wrong-bmi-a-javascript-debugging-checklist-and-a-bug-3659",
+    "keywords": [
+      "stack overflow question",
+      "javascript debugging checklist",
+      "javascript debugging checklist",
+      "bug fingerprint table",
+      "bug fingerprint table",
+      "bmi calculator showing",
+      "bmi calculator showing",
+      "bmi calculator showing",
+      "wrong bmi ?\"",
+      "wrong bmi"
+    ],
+    "summary": "# Why Is My BMI Calculator Showing the Wrong BMI? > Source: devto | Category: news | 2026-12-06T03:33:57Z That's the title of a Stack Overflow question from..."
+  },
+  "3adf84fc2f3aa3fa": {
+    "file": "corpus/hackernews/trifectatech_org_blog_implementing-128-bit-atomics-in-cranel_e033489eba.md",
+    "source": "hackernews",
+    "title": "Implementing 128-bit atomics in Cranelift",
+    "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+    "keywords": [
+      "implementing 128",
+      "implementing 128",
+      "bit atomics",
+      "bit atomics",
+      "51z score",
+      "source",
+      "news",
+      "hackernews",
+      "cranelift",
+      "cranelift"
+    ],
+    "summary": "# Implementing 128-bit atomics in Cranelift > Source: hackernews | Category: news | 2026-12-06T03:33:51Z Score: 23 | Comments: 1"
+  },
+  "413b7b71d4ad2949": {
+    "file": "corpus/hackernews/oleksgorpynich_com_blog_claude-drone_dcdb472b11.md",
+    "source": "hackernews",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "keywords": [
+      "gave claude",
+      "gave claude",
+      "48z score",
+      "100 drone",
+      "100 drone",
+      "source",
+      "news",
+      "instructions",
+      "instructions",
+      "hackernews"
+    ],
+    "summary": "# I gave Claude a $100 drone and some instructions > Source: hackernews | Category: news | 2026-12-06T03:33:48Z Score: 62 | Comments: 14"
+  },
+  "af80d76105c2e36c": {
+    "file": "corpus/hackernews/viva_pressbooks_pub_openmusictheory_ffaa0bcc13.md",
+    "source": "hackernews",
+    "title": "Open Music Theory",
+    "url": "https://viva.pressbooks.pub/openmusictheory/",
+    "keywords": [
+      "open music theory",
+      "open music theory",
+      "48z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Open Music Theory > Source: hackernews | Category: news | 2026-12-06T03:33:48Z Score: 32 | Comments: 9"
+  },
+  "ef8c83939b973d49": {
+    "file": "corpus/hackernews/www_roboticscenter_ai_research_papers_i-know-better-than-you_be74cb2044.md",
+    "source": "hackernews",
+    "title": "“I know better than you”: Evaluating silent instruction overrides",
+    "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+    "keywords": [
+      "know better",
+      "know better",
+      "50z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# “I know better than you”: Evaluating silent instruction overrides > Source: hackernews | Category: news | 2026-12-06T03:33:50Z Score: 40 | Comments: 26"
+  },
+  "19b87e1d31ad107d": {
+    "file": "corpus/hackernews/www_netmeister_org_blog_curveballs_html_9eb265224a.md",
+    "source": "hackernews",
+    "title": "Secret Elliptic Curveballs",
+    "url": "https://www.netmeister.org/blog/curveballs.html",
+    "keywords": [
+      "secret elliptic curveballs",
+      "secret elliptic curveballs",
+      "50z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Secret Elliptic Curveballs > Source: hackernews | Category: news | 2026-12-06T03:33:50Z Score: 42 | Comments: 7"
+  },
+  "74d697fd9323ed62": {
+    "file": "corpus/hackernews/github_com_ActionRetro_nugget-linux_f337d7ade2.md",
+    "source": "hackernews",
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "keywords": [
+      "linux 7",
+      "linux 7",
+      "48z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Linux 7.3 on a stock 4 MB Macintosh Plus > Source: hackernews | Category: news | 2026-12-06T03:33:48Z Score: 68 | Comments: 17"
+  },
+  "f03f2c17b7b3b8f1": {
+    "file": "corpus/hackernews/github_com_baidu_Unlimited-SVG_0350ba907f.md",
+    "source": "hackernews",
+    "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+    "url": "https://github.com/baidu/Unlimited-SVG/",
+    "keywords": [
+      "unlimited svg works",
+      "unlimited svg works",
+      "visual worlds",
+      "visual worlds",
+      "50z score",
+      "svg",
+      "svg",
+      "source",
+      "projection",
+      "projection"
+    ],
+    "summary": "# Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything > Source: hackernews | Category: news | 2026-12-06T03:33:50Z Score: 4 | Comments: 0"
+  },
+  "082dfb9efb8f5894": {
+    "file": "corpus/hackernews/calebkruse_com_10-projects_sextant_e89a0065e0.md",
+    "source": "hackernews",
+    "title": "Celestial Navigation",
+    "url": "https://calebkruse.com/10-projects/sextant/",
+    "keywords": [
+      "celestial navigation",
+      "celestial navigation",
+      "50z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Celestial Navigation > Source: hackernews | Category: news | 2026-12-06T03:33:50Z Score: 52 | Comments: 4"
+  },
+  "d059a0b194cd2904": {
+    "file": "corpus/hackernews/hazyresearch_stanford_edu_blog_2026-11-25-platos-key_274e613128.md",
+    "source": "hackernews",
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "keywords": [
+      "global scale let",
+      "global scale let",
+      "llm use",
+      "llm use",
+      "49z score",
+      "source",
+      "rotation",
+      "rotation",
+      "representations",
+      "representations"
+    ],
+    "summary": "# Plato's Key-a rotation and a global scale let an LLM use other's representations > Source: hackernews | Category: news | 2026-12-06T03:33:49Z Score: 8 | Comments: 0"
+  },
+  "490fae47c654e9d7": {
+    "file": "corpus/hackernews/ghollbeck_github_io_claude-coke-blog_cf2dfb4882.md",
+    "source": "hackernews",
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "keywords": [
+      "dark web",
+      "dark web",
+      "claude coke",
+      "claude coke",
+      "50z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Claude Coke: Would Al agents buy cocaine from the dark web? > Source: hackernews | Category: news | 2026-12-06T03:33:50Z Score: 20 | Comments: 13"
+  },
+  "2aebd228a4fbd96b": {
+    "file": "corpus/hackernews/owlsintowels_org_c5e468169f.md",
+    "source": "hackernews",
+    "title": "Owls in Towels",
+    "url": "https://owlsintowels.org/",
+    "keywords": [
+      "48z score",
+      "towels",
+      "towels",
+      "source",
+      "owls",
+      "owls",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Owls in Towels > Source: hackernews | Category: news | 2026-12-06T03:33:48Z Score: 220 | Comments: 23"
+  },
+  "c081301e5fd8b5dc": {
+    "file": "corpus/hackernews/hatchery_build_blog_the-bitter-lesson-for-agent-memory_9d0b38f897.md",
+    "source": "hackernews",
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "keywords": [
+      "bitter lesson",
+      "bitter lesson",
+      "agent memory",
+      "agent memory",
+      "48z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The bitter lesson for agent memory > Source: hackernews | Category: news | 2026-12-06T03:33:48Z Score: 153 | Comments: 46"
+  },
+  "2e0212cebf15ba0c": {
+    "file": "corpus/hackernews/ai-frontiers_org_articles_effective-altruism-is-too-tied-to-_a0dc8f60e1.md",
+    "source": "hackernews",
+    "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+    "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+    "keywords": [
+      "effective altruism",
+      "effective altruism",
+      "ai industry",
+      "ai industry",
+      "53z score",
+      "tied",
+      "tied",
+      "stop",
+      "stop",
+      "source"
+    ],
+    "summary": "# Effective Altruism Is Too Tied to the AI Industry to Stop It > Source: hackernews | Category: news | 2026-12-06T03:33:53Z Score: 9 | Comments: 0"
+  },
+  "e0cafd225ce2ebaf": {
+    "file": "corpus/hackernews/thereader_mitpress_mit_edu_six-experts-on-reclaiming-ai-for-_f6c73dbfa4.md",
+    "source": "hackernews",
+    "title": "Six Experts on Reclaiming AI for the Public Good",
+    "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+    "keywords": [
+      "six experts",
+      "six experts",
+      "reclaiming ai",
+      "reclaiming ai",
+      "public good",
+      "public good",
+      "51z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Six Experts on Reclaiming AI for the Public Good > Source: hackernews | Category: news | 2026-12-06T03:33:51Z Score: 7 | Comments: 1"
+  },
+  "a006010ee23fcb84": {
+    "file": "corpus/hackernews/blog_jetbrains_com_junie_2026_12_inkling-2-mini-junie-local_f775311ff2.md",
+    "source": "hackernews",
+    "title": "Running Inkling-2-Mini with 500k context on a 16 GB GPU",
+    "url": "https://blog.jetbrains.com/junie/2026/12/inkling-2-mini-junie-local/",
+    "keywords": [
+      "16 gb gpu",
+      "16 gb gpu",
+      "running inkling",
+      "running inkling",
+      "54z score",
+      "500k context",
+      "500k context",
+      "source",
+      "news",
+      "mini"
+    ],
+    "summary": "# Running Inkling-2-Mini with 500k context on a 16 GB GPU > Source: hackernews | Category: news | 2026-12-06T03:33:54Z Score: 5 | Comments: 0"
+  },
+  "5e8b456c20ec0366": {
+    "file": "corpus/hackernews/www_esa_int_articles_about-us_directorates_science_gaia_gaia_0125f82617.md",
+    "source": "hackernews",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "keywords": [
+      "gaia unveils two",
+      "gaia unveils two",
+      "star map",
+      "star map",
+      "51z score",
+      "source",
+      "news",
+      "hackernews",
+      "galaxy",
+      "galaxy"
+    ],
+    "summary": "# Gaia unveils two-billion-star map of our galaxy and beyond > Source: hackernews | Category: news | 2026-12-06T03:33:51Z Score: 3 | Comments: 0"
+  },
+  "08d4e81316480f5b": {
+    "file": "corpus/hackernews/qichat_ai_225969a8e2.md",
+    "source": "hackernews",
+    "title": "Streaming Gemma 4 directly to WebGPU and use the phone as a remote over WebRTC",
+    "url": "https://qichat.ai/",
+    "keywords": [
+      "streaming gemma 4 directly",
+      "streaming gemma 4 directly",
+      "53z score",
+      "webrtc",
+      "webrtc",
+      "webgpu",
+      "webgpu",
+      "use",
+      "use",
+      "source"
+    ],
+    "summary": "# Streaming Gemma 4 directly to WebGPU and use the phone as a remote over WebRTC > Source: hackernews | Category: news | 2026-12-06T03:33:53Z Score: 5 | Comments: 1"
+  },
+  "e5b0681b5d517beb": {
+    "file": "corpus/hackernews/www_nsf_gov_funding_opportunities_accelphd-accelerated-bache_5c17db4a08.md",
+    "source": "hackernews",
+    "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+    "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+    "keywords": [
+      "nsf – accelerated bachelor",
+      "nsf – accelerated bachelor",
+      "49z score",
+      "source",
+      "phd",
+      "phd",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# NSF – Accelerated Bachelor's to PhD (AccelPhD) > Source: hackernews | Category: news | 2026-12-06T03:33:49Z Score: 18 | Comments: 14"
   }
 }
