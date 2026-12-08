@@ -1,0 +1,24 @@
+---
+title: "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac"
+url: "https://shahidhussain.com/projects/platen-reader/"
+source: "hackernews"
+category: "news"
+tags: ["hackernews", "tech-news"]
+date: "2026-12-08T22:25:05Z"
+metadata:
+  score: "26"
+---
+
+# Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac
+
+> Source: hackernews | Category: news | 2026-12-08T22:25:05Z
+
+Score: 26 | Comments: 11
+
+I’m a nerd, avid reader, occasional author. I created Platen Reader, a reading app for iOS and Mac.<p>I created it because when I open an ebook, I just want it to open. I don’t want it to start Apple Books, sync to iCloud and try to sell me stuff. VLC is my spirit animal. Quick summary:<p>- Includes a Read Aloud function with a natural voice so you don’t have to listen to Apple’s TTS
+ - Lets you add in folders from your device, iCloud, SMB so you can get straight to where your books are filed without having to set up a library
+ - Doesn’t include any logins, tracking, ads, subscriptions, upsells, or cost anything at all (it’s MPL 2.0).<p>There are some great reading apps out there already. But when I found myself fiddling with setting up an OPDS server in docker on my NAS I was like … this is some BS. I just wanted to read a book which was right there … RIGHT THERE on an SMB share. And when reading, especially PDFs, I’d always find some way that the viewer was not quite right, like pages 2 and 3 showing in a two page spread rather than 3 and 4, with no way to fix it.<p>Time to build my own theme park.<p>To be clear, I suck at coding and I’m never going to get better. But I’ve been a PM for a long time, so I’m arrogant enough to point out stuff I think is wrong. I squeezed 125 iterations from Opus 5.5 over the space of about four weeks – we added and fixed as we went, and that got us to launch.<p>Video: <a href="https:&#x2F;&#x2F;youtube.com&#x2F;shorts&#x2F;dFTk5oRmTNo" rel="nofollow">https:&#x2F;&#x2F;youtube.com&#x2F;shorts&#x2F;dFTk5oRmTNo</a><p>I have been reading HPMOR (yes I know I’m a decade behind), switching between reading normally and using Read Aloud when I can’t look at the screen (while biking). There’s none of this audiobook sync stuff needed. It’s great. And finally I can get PDFs of picture books to connect properly (rotate from portrait to landscape, and the current page is the left one in the spread).<p>Platen Reader is native Swift on Mac and iOS. (I would happily have shipped on Android, but there’s already some great reader apps there.)<p>The reading app itself has one shared core for the zip reader, EPUB parsing, font de-obfuscation and book identity. Books are drawn by foliate-js inside WKWebView, and PDFs by PDFKit. Nothing is unzipped to disk. A book is read into memory once, and handed to the web view through a custom URL scheme, so a book from a NAS keeps working even if the NAS goes to sleep. Scripts in books never run, and anything a book tries to load from the web is blocked. Huge thanks to all the contributors at <a href="https:&#x2F;&#x2F;github.com&#x2F;johnfactotum&#x2F;foliate-js" rel="nofollow">https:&#x2F;&#x2F;github.com&#x2F;johnfactotum&#x2F;foliate-js</a>.<p>The “OMG this actually works” moment was adding Read Aloud, which … reads your books aloud. Apple&#x27;s voices are exhausting to listen to, so we switched to Kokoro-82M. Initially we used the ONNX Runtime, but it added about 40 MB to every install and sent telemetry to Microsoft by default – in the iOS Simulator we saw the app connect to mobile.events.data.microsoft.com as soon as the model loaded. That felt like being forced to wear yesterday’s underwear. So Claude Code just … ported to plain Swift on Apple&#x27;s Accelerate framework, with no ML runtime. The weights are int8 and memory-mapped, and the 82 MB voice is an optional download in the app. It’s amazing how good it sounds. It doesn’t have the emotion of an actual audiobook, but it’s easily good enough to listen to a whole book with. None of this would have been possible without the contributors at <a href="https:&#x2F;&#x2F;github.com&#x2F;hexgrad&#x2F;kokoro" rel="nofollow">https:&#x2F;&#x2F;github.com&#x2F;hexgrad&#x2F;kokoro</a>.<p>Other things I learned:<p>- Only one engineering thread in Claude Code at a time. I had a few going and they got a little confused with each other’s changes
+ - The testing suite was comprehensive but there’s no substitute for dogfooding
+ - Apple’s platform has a lot of rough edges. Like, the file open dialog on iOS is just awful, and there’s not really a way to fix it<p>Please try the app and let me know:
+ - If there are features you’d want, that it doesn’t have
+ - Bugs. Weird PDFs or EPUBs doing unusual things are most welcome. Files stored in an odd place that work in Files app but not in Platen Reader. And so on<p>With heartfelt thanks for any feedback!
