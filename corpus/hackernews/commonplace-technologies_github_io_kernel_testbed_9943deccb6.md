@@ -1,0 +1,18 @@
+---
+title: "Show HN: A modeling kernel for architecture based on paper surfaces, built solo"
+url: "https://commonplace-technologies.github.io/kernel/testbed/"
+source: "hackernews"
+category: "news"
+tags: ["hackernews", "tech-news"]
+date: "2026-12-09T21:50:59Z"
+metadata:
+  score: "5"
+---
+
+# Show HN: A modeling kernel for architecture based on paper surfaces, built solo
+
+> Source: hackernews | Category: news | 2026-12-09T21:50:59Z
+
+Score: 5 | Comments: 0
+
+Hi HN,<p>My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript and runs fully in the browser (or Node). No native code, no wasm. I&#x27;m releasing it open source under Apache 2.0.<p>There is a base kernel, an interoperability add-on for STEP import and export, and an MCP server to give LLMs direct access to the kernel.<p>I&#x27;ve been working on 3D modeling tools for architects for over 25 years, including some modelers you&#x27;ve probably heard of. I&#x27;ve learned that, in the end, the user interface can only be as good, as intuitive, and as predictable as it needs to be if it sits on a solid geometric foundation: a geometry kernel.<p>Geometry kernels have historically been hard problems to solve, and as a result there are very few of them in practical use today. ACIS, Parasolid, and the (amazing) OpenCASCADE are all very capable and mature, but were all designed with machined parts in mind. Machined parts abound with blends and fillets, and the vast majority of problem cases in existing kernels come from that kind of geometry.<p>Buildings, on the other hand, have very few blends and fillets. Instead, buildings are mostly made from materials that arrive on the construction site in sheet form: plywood, glass, sheet metal for facades, and concrete formwork. So I focused on &#x27;paper surface&#x27; geometry instead. Surfaces you model in this kernel can be unfolded and saved as flat patterns that can be cut and reassembled.<p>This kernel models flat, ruled, and developable surfaces best. It works with exact surfaces, not approximated triangle meshes. It has a flexible tolerance system, and it is honest about its limits.<p>I am using AI extensively to manage the codebase, but all the design decisions (documented in the codebase) are mine. I have been working with architecture-scale modeling for a long time, so I am a bit opinionated about this. I couldn&#x27;t handle the testing surface alone without AI managing it for me.<p>I&#x27;m looking for collaborators, critics, or people who can share problematic models (or modeling cases) that I can use to improve the kernel as it develops. I&#x27;m releasing this because I want to see other people build amazing new kinds of geometry modelers for architecture, design, or whatever they imagine!<p>Try it in your browser: <a href="https:&#x2F;&#x2F;commonplace-technologies.github.io&#x2F;kernel&#x2F;testbed&#x2F;" rel="nofollow">https:&#x2F;&#x2F;commonplace-technologies.github.io&#x2F;kernel&#x2F;testbed&#x2F;</a><p>Repo: <a href="https:&#x2F;&#x2F;github.com&#x2F;commonplace-technologies&#x2F;kernel" rel="nofollow">https:&#x2F;&#x2F;github.com&#x2F;commonplace-technologies&#x2F;kernel</a><p>Docs: <a href="https:&#x2F;&#x2F;commonplace-technologies.github.io&#x2F;kernel&#x2F;" rel="nofollow">https:&#x2F;&#x2F;commonplace-technologies.github.io&#x2F;kernel&#x2F;</a><p>Known limitations: <a href="https:&#x2F;&#x2F;github.com&#x2F;commonplace-technologies&#x2F;kernel&#x2F;blob&#x2F;main&#x2F;docs&#x2F;limitations&#x2F;README.md" rel="nofollow">https:&#x2F;&#x2F;github.com&#x2F;commonplace-technologies&#x2F;kernel&#x2F;blob&#x2F;main...</a>

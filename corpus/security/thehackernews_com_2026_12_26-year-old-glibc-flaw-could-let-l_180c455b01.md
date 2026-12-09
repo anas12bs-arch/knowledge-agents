@@ -1,0 +1,20 @@
+---
+title: "[hacker-news-sec] 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian"
+url: "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+source: "security"
+category: "security"
+tags: ["security", "cybersecurity", "infosec", "hacker-news-sec"]
+date: "2026-12-09T21:50:56Z"
+metadata:
+  {}
+---
+
+# [hacker-news-sec] 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian
+
+> Source: security | Category: security | 2026-12-09T21:50:56Z
+
+26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian
+
+A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.
+
+glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through
