@@ -1,0 +1,22 @@
+---
+title: "[hacker-news-sec] Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups"
+url: "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+source: "security"
+category: "security"
+tags: ["security", "cybersecurity", "infosec", "hacker-news-sec"]
+date: "2026-12-10T10:02:55Z"
+metadata:
+  {}
+---
+
+# [hacker-news-sec] Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups
+
+> Source: security | Category: security | 2026-12-10T10:02:55Z
+
+Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups
+
+A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.
+
+Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.
+
+The Apache Software Foundation
