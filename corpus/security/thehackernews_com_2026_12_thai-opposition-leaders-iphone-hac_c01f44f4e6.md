@@ -1,0 +1,20 @@
+---
+title: "[hacker-news-sec] Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates"
+url: "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+source: "security"
+category: "security"
+tags: ["security", "cybersecurity", "infosec", "hacker-news-sec"]
+date: "2026-12-11T19:18:53Z"
+metadata:
+  {}
+---
+
+# [hacker-news-sec] Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates
+
+> Source: security | Category: security | 2026-12-11T19:18:53Z
+
+Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates
+
+The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.
+
+Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the

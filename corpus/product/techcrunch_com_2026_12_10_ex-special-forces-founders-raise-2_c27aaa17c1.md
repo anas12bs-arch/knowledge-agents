@@ -1,0 +1,18 @@
+---
+title: "[techcrunch-startups] Ex-special forces founders raise $24.5M to bring military tactics to disasters"
+url: "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+source: "product"
+category: "business"
+tags: ["product", "startup", "saas", "growth", "techcrunch-startups"]
+date: "2026-12-11T19:18:53Z"
+metadata:
+  {}
+---
+
+# [techcrunch-startups] Ex-special forces founders raise $24.5M to bring military tactics to disasters
+
+> Source: product | Category: business | 2026-12-11T19:18:53Z
+
+Ex-special forces founders raise $24.5M to bring military tactics to disasters
+
+Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.
