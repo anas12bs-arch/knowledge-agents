@@ -1,0 +1,23 @@
+---
+title: "HN Hiring (Ask HN: Who is hiring? (December 2026))"
+url: "https://news.ycombinator.com/item?id=50889573"
+source: "hn-hiring"
+category: "job-skills"
+tags: ["hiring", "tech-stack", "skills", "market-demand"]
+date: "2026-12-14T23:36:22Z"
+metadata:
+  {}
+---
+
+# HN Hiring (Ask HN: Who is hiring? (December 2026))
+
+> Source: hn-hiring | Category: job-skills | 2026-12-14T23:36:22Z
+
+Revieve | Senior Infrastructure Engineer | REMOTE | Full-time |<p><a href="https:&#x2F;&#x2F;www.revieve.com&#x2F;about&#x2F;careers" rel="nofollow">https:&#x2F;&#x2F;www.revieve.com&#x2F;about&#x2F;careers</a><p>Revieve builds BeautyCatalyst, the beauty commerce intelligence platform: skin diagnostics, AR try-on, product recommendations and AI advisors, used by 200+ beauty brands and retailers on five continents and served from Europe, North America and Asia. Our AI reaches 100M+ consumers a year. Founded in Helsinki in 2016, small team, real scale.<p>We&#x27;re hiring a senior engineer who writes code and ships to production like everyone else, but owns the infrastructure behind it:<p>- End-user performance on real phones and networks (CDN, API, model calls, front end)
+- A platform where nothing reaches any environment by hand, and nobody does the same job twice
+- Uptime and SLAs across regions
+- Security and privacy (we analyse faces and serve customers under GDPR)
+- Automating SOC 2 Type II controls, evidence and customer security questionnaires
+- Leading incidents start to finish, then making sure they can&#x27;t happen again
+- AI workloads: model endpoints, LLM APIs and MCP servers as production infrastructure, plus what coding agents are allowed to do to our systems
+- Cost per session, image analysis and model call, kept falling as usage grows<p>The roadmap is yours, and so are the tools. Stack: Google Cloud, Vercel, CloudFront, MongoDB, Postgres, Sentry, MCP servers, LLM APIs, and whatever you add.<p>You&#x27;ve run production for years, across regions, and learned it before AI tooling existed, so you can tell when an agent is wrong. You use AI tools on real infrastructure work every day. You know one major cloud deeply (ours is mostly GCP). Strong plus: front-end or mobile web performance, AI services in production, a security incident you led, SOC 2 or GDPR work you automated.<p>Remote, flexible hours, five weeks of paid vacation, paid parental leave, equipment budget.<p>Skip the cover letter. Apply at the link above and send something you shipped, something you automated, or an incident you wrote up.
