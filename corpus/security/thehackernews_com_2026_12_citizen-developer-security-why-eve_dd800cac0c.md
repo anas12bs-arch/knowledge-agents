@@ -1,0 +1,22 @@
+---
+title: "[hacker-news-sec] Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands"
+url: "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+source: "security"
+category: "security"
+tags: ["security", "cybersecurity", "infosec", "hacker-news-sec"]
+date: "2026-12-15T17:01:13Z"
+metadata:
+  {}
+---
+
+# [hacker-news-sec] Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands
+
+> Source: security | Category: security | 2026-12-15T17:01:13Z
+
+Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands
+
+TL;DR:
+
+
+  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.
+  Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from

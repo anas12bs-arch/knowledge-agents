@@ -1,0 +1,18 @@
+---
+title: "[bleeping-comp] Cloud security: Credentials can be rotated, but trust can't"
+url: "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
+source: "security"
+category: "security"
+tags: ["security", "cybersecurity", "infosec", "bleeping-comp"]
+date: "2026-12-15T17:01:15Z"
+metadata:
+  {}
+---
+
+# [bleeping-comp] Cloud security: Credentials can be rotated, but trust can't
+
+> Source: security | Category: security | 2026-12-15T17:01:15Z
+
+Cloud security: Credentials can be rotated, but trust can't
+
+The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]
