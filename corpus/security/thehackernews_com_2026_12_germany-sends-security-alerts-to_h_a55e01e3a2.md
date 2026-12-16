@@ -1,0 +1,20 @@
+---
+title: "[hacker-news-sec] Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself"
+url: "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+source: "security"
+category: "security"
+tags: ["security", "cybersecurity", "infosec", "hacker-news-sec"]
+date: "2026-12-16T18:29:43Z"
+metadata:
+  {}
+---
+
+# [hacker-news-sec] Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself
+
+> Source: security | Category: security | 2026-12-16T18:29:43Z
+
+Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself
+
+Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.
+
+The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the

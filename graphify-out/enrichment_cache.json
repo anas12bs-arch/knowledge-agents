@@ -1014631,5 +1014631,3156 @@
       "video"
     ],
     "summary": "# [hf-blog] Introducing Diffusers.js: local image, video and music generation in your browser > Source: ai-research | Category: research | 2026-12-16T07:53:50Z Introducing Diffusers.js: local image, video and music generation in your browser"
+  },
+  "deaacc2802d97ad4": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_aws-assurance-ga_utm_campaign_inf_2fe5533ab0.md",
+    "source": "engineering",
+    "title": "[infoq] AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
+    "url": "https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "continuously collects audit evidence",
+      "scans bedrock agentcore agents",
+      "including soc 2",
+      "ai agents aws",
+      "ai agents",
+      "ai agents",
+      "powered service",
+      "mcp server",
+      "jan wiggers",
+      "arriving months"
+    ],
+    "summary": "# [infoq] AWS Assurance Automates Audit Evidence Across Accounts and AI Agents AWS has made AWS Assurance generally available, an AI-powered service that continuously collects audit evidence and maps it to more than 15 frameworks, including SOC 2 and FedRAMP. It scans Bedrock AgentCore agents, exposes an MCP server, and bills per Assurance Processing Unit, arriving months after Audit Manager entered maintenance mode."
+  },
+  "00d1936abe9e773f": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_github-agent-host-protocol_utm_ca_aa5ed2059f.md",
+    "source": "engineering",
+    "title": "[infoq] Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+    "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "open agent host protocol",
+      "device ai agent sessions",
+      "device ai agent sessions",
+      "reconcile interrupted actions",
+      "continue across editors",
+      "uses uri",
+      "synchronize clients",
+      "support typescript",
+      "rust implementations",
+      "mobile apps"
+    ],
+    "summary": "# [infoq] Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations."
+  },
+  "e61b79115b1cd5b1": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_pixel-react-terminal_utm_campaign_ad659a5fc2.md",
+    "source": "engineering",
+    "title": "[infoq] Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+    "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "rust rendering engine using",
+      "building graphical terminal applications",
+      "perfect graphical apps",
+      "perfect graphical apps",
+      "perfect graphical apps",
+      "kitty graphics protocol",
+      "chromium webview component",
+      "typescript react api",
+      "react toolkit",
+      "react toolkit"
+    ],
+    "summary": "# [infoq] Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol."
+  },
+  "d65da5897b3b5c4f": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_jaeger-ai-troubleshooting-otel_ut_2fadf48739.md",
+    "source": "engineering",
+    "title": "[infoq] Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+    "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "native model context protocol",
+      "graduated distributed tracing project",
+      "43z jaeger previews ai",
+      "jaeger previews ai",
+      "jaeger previews ai",
+      "generative ai workloads",
+      "first integrated ai",
+      "specialised trace views",
+      "reusable diagnostic skills",
+      "genai observability experience"
+    ],
+    "summary": "# [infoq] Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language assistant, native Model Context Protocol (MCP) tools, reusable diagnostic skills and specialised trace views for generative AI workloads."
+  },
+  "ec0ae04ab7708b83": {
+    "file": "corpus/engineering/blog_bytebytego_com_p_how-uber-evaluates-a-million-agentic_a16eeef939.md",
+    "source": "engineering",
+    "title": "[bytebytego] How Uber Evaluates A Million Agentic Skill Calls Every Month",
+    "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+    "keywords": [
+      "uber evaluates",
+      "uber evaluates",
+      "uber evaluates",
+      "&# 8217",
+      "source",
+      "look",
+      "engineering",
+      "engineering",
+      "category",
+      "bytebytego"
+    ],
+    "summary": "# [bytebytego] How Uber Evaluates A Million Agentic Skill Calls Every Month How Uber Evaluates A Million Agentic Skill Calls Every Month In this article, we&#8217;ll look at how Uber improved AI agent skills."
+  },
+  "ff0188b40b12c826": {
+    "file": "corpus/engineering/www_infoq_com_podcasts_paradigms-matter-ai-writes-code_utm_c_5b626034b1.md",
+    "source": "engineering",
+    "title": "[infoq] Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code",
+    "url": "https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "paradigms still matter even",
+      "paradigms still matter even",
+      "paradigms still matter even",
+      "developers remain fully accountable",
+      "speaker venkat subramaniam emphasises",
+      "software design expert",
+      "venkat subramaniam",
+      "venkat subramaniam",
+      "venkat subramaniam",
+      "venkat subramaniam"
+    ],
+    "summary": "# [infoq] Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code In this episode, software design expert, author, and speaker Venkat Subramaniam emphasises that while AI tools can assist with code generation, developers remain fully accountable for system reliability, correctness, and architectural integrity."
+  },
+  "b0d334a1053aad61": {
+    "file": "corpus/engineering/newsletter_pragmaticengineer_com_p_building-ai-agents-with-a_691cda6ef4.md",
+    "source": "engineering",
+    "title": "[pragmatic-engineer] Building AI agents with Angie Jones",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "keywords": [
+      "44z building ai agents",
+      "building ai agents",
+      "building ai agents",
+      "secure agents",
+      "roughly 95",
+      "angie jones",
+      "angie jones",
+      "test",
+      "source",
+      "pragmatic"
+    ],
+    "summary": "# [pragmatic-engineer] Building AI agents with Angie Jones Building AI agents with Angie Jones Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own."
+  },
+  "80cd8b60f5870b66": {
+    "file": "corpus/engineering/www_infoq_com_articles_privacy-aware-mcp-servers-runbook_utm_8025552cfd.md",
+    "source": "engineering",
+    "title": "[infoq] Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+    "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "measures reduce data exposure",
+      "stage runbook covering classification",
+      "article examines privacy risks",
+      "reference implementation demonstrate",
+      "adwait arun sathe",
+      "aware mcp servers",
+      "aware mcp servers",
+      "aware mcp servers",
+      "mcp servers",
+      "personal data"
+    ],
+    "summary": "# [infoq] Article: Building Privacy-Aware MCP Servers: An Engineering Runbook This article examines privacy risks in MCP servers that return more personal data than a task requires. A synthetic customer-support example and reference implementation demonstrate how these measures reduce data exposure."
+  },
+  "631aaf67aee9478a": {
+    "file": "corpus/engineering/www_infoq_com_presentations_production-rag-retrieval-archite_70054f9ab2.md",
+    "source": "engineering",
+    "title": "[infoq] Presentation: Reliable Retrieval for Production AI Systems",
+    "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "utilizing bootstrap statistical evals",
+      "survive strict banking governance",
+      "discusses replacing naive ocr",
+      "textual temporal signals",
+      "establishing continuous observability",
+      "agentic multimodal parsing",
+      "production ai systems",
+      "production ai systems",
+      "prevent outdated retrieval",
+      "build production"
+    ],
+    "summary": "# [infoq] Presentation: Reliable Retrieval for Production AI Systems Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval, utilizing bootstrap statistical evals, and establishing continuous observability to survive strict banking governance."
+  },
+  "9310b9a0aa2aee3c": {
+    "file": "corpus/design/css-tricks_com_scrollytelling-css-animation-timelines_badd34b190.md",
+    "source": "design",
+    "title": "[css-tricks] Remixable Scrollytelling With Animation Timelines",
+    "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+    "keywords": [
+      "animation timelines originally handwritten",
+      "44z remixable scrollytelling",
+      "animation timelines",
+      "animation timelines",
+      "animation timelines",
+      "remixable scrollytelling",
+      "remixable scrollytelling",
+      "remixable scrollytelling",
+      "technical —",
+      "really get"
+    ],
+    "summary": "# [css-tricks] Remixable Scrollytelling With Animation Timelines Remixable Scrollytelling With Animation Timelines  originally handwritten and published with love on  CSS-Tricks . You should really  get the newsletter  as well."
+  },
+  "5c7e106d4d387f4b": {
+    "file": "corpus/hackernews/spaq_in_blog_pov-fpv-path_14337b72c5.md",
+    "source": "hackernews",
+    "title": "Path to Flying FPV Quads",
+    "url": "https://spaq.in/blog/pov-fpv-path",
+    "keywords": [
+      "flying fpv quads",
+      "flying fpv quads",
+      "47z score",
+      "source",
+      "path",
+      "path",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Path to Flying FPV Quads > Source: hackernews | Category: news | 2026-12-16T18:29:47Z Score: 28 | Comments: 20"
+  },
+  "bba13e437ee69d2c": {
+    "file": "corpus/hackernews/www_tandfonline_com_doi_full_10_1080_14623528_2026_2774869_cf4107bac8.md",
+    "source": "hackernews",
+    "title": "Hebrew Wikipedia's Erasure of Palestinians",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+    "keywords": [
+      "hebrew wikipedia",
+      "hebrew wikipedia",
+      "44z score",
+      "source",
+      "palestinians",
+      "palestinians",
+      "news",
+      "hackernews",
+      "erasure",
+      "erasure"
+    ],
+    "summary": "# Hebrew Wikipedia's Erasure of Palestinians > Source: hackernews | Category: news | 2026-12-16T18:29:44Z Score: 118 | Comments: 4"
+  },
+  "cadc59f68c37dd8d": {
+    "file": "corpus/hackernews/www_allstate_com_serviceupdate_137ac44639.md",
+    "source": "hackernews",
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "keywords": [
+      "attacked almost continuously",
+      "attacked almost continuously",
+      "ai tools",
+      "ai tools",
+      "43z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Allstate has been attacked almost continuously by AI tools > Source: hackernews | Category: news | 2026-12-16T18:29:43Z Score: 200 | Comments: 134"
+  },
+  "7c48be98889d963c": {
+    "file": "corpus/hackernews/www_anthropic_com_news_model-hardware-standard-arm_cf141fdc12.md",
+    "source": "hackernews",
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "keywords": [
+      "model hardware standard",
+      "model hardware standard",
+      "47z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "arm",
+      "arm"
+    ],
+    "summary": "# Advancing the Model Hardware Standard with Arm > Source: hackernews | Category: news | 2026-12-16T18:29:47Z Score: 5 | Comments: 0"
+  },
+  "83d239a6fd66148b": {
+    "file": "corpus/hackernews/mrinank_substack_com_p_why-i-believe-anthropic-is-not-trustw_213b014f10.md",
+    "source": "hackernews",
+    "title": "Why I believe Anthropic is not trustworthy",
+    "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+    "keywords": [
+      "believe anthropic",
+      "believe anthropic",
+      "48z score",
+      "trustworthy",
+      "trustworthy",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Why I believe Anthropic is not trustworthy > Source: hackernews | Category: news | 2026-12-16T18:29:48Z Score: 99 | Comments: 33"
+  },
+  "a0b360143d060216": {
+    "file": "corpus/hackernews/github_com_kaicianflone_LoomNano_e2dbf49a37.md",
+    "source": "hackernews",
+    "title": "LoomNano: Three tiny transformers you can train from scratch",
+    "url": "https://github.com/kaicianflone/LoomNano",
+    "keywords": [
+      "three tiny transformers",
+      "three tiny transformers",
+      "45z score",
+      "train",
+      "train",
+      "source",
+      "scratch",
+      "scratch",
+      "news",
+      "loomnano"
+    ],
+    "summary": "# LoomNano: Three tiny transformers you can train from scratch > Source: hackernews | Category: news | 2026-12-16T18:29:45Z Score: 6 | Comments: 0"
+  },
+  "2cdaacaadde2f516": {
+    "file": "corpus/hackernews/dcnnmagazine_com_news_toronto-approves-one-year-data-centre-_f92d501533.md",
+    "source": "hackernews",
+    "title": "Toronto approves one-year data centre moratorium",
+    "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+    "keywords": [
+      "year data centre moratorium",
+      "year data centre moratorium",
+      "toronto approves one",
+      "toronto approves one",
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Toronto approves one-year data centre moratorium > Source: hackernews | Category: news | 2026-12-16T18:29:44Z Score: 9 | Comments: 4"
+  },
+  "ee86bdfe3bcb19a2": {
+    "file": "corpus/hackernews/www_fast_ai_posts_2026-12-09-problem-finding_76b5e6c25a.md",
+    "source": "hackernews",
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "keywords": [
+      "effective problem solving",
+      "effective problem solving",
+      "ai undermines decades",
+      "ai undermines decades",
+      "43z score",
+      "source",
+      "research",
+      "research",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# AI undermines decades of research on effective problem solving > Source: hackernews | Category: news | 2026-12-16T18:29:43Z Score: 75 | Comments: 31"
+  },
+  "562a502d33875119": {
+    "file": "corpus/hackernews/openai_com_index_dynamic-weird-machine-programming_cd87ee94e4.md",
+    "source": "hackernews",
+    "title": "OpenAI: Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+    "keywords": [
+      "dynamic weird machine programming",
+      "dynamic weird machine programming",
+      "45z score",
+      "source",
+      "openai",
+      "openai",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# OpenAI: Dynamic Weird Machine Programming > Source: hackernews | Category: news | 2026-12-16T18:29:45Z Score: 75 | Comments: 42"
+  },
+  "a489f08bfe250656": {
+    "file": "corpus/hackernews/www_upi_com_Top_News_World-News_2026_12_16_North-Korea-crypt_7e5015ce1e.md",
+    "source": "hackernews",
+    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+    "keywords": [
+      "north korea behind 83",
+      "north korea behind 83",
+      "global crypto theft",
+      "global crypto theft",
+      "report says",
+      "report says",
+      "47z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# North Korea behind 83% of global crypto theft in 2026, report says > Source: hackernews | Category: news | 2026-12-16T18:29:47Z Score: 298 | Comments: 194"
+  },
+  "6ade265af1e17693": {
+    "file": "corpus/hackernews/www_blocksandfiles_com_disk_2026_12_08_wd-trackflex-switches_de83633e1a.md",
+    "source": "hackernews",
+    "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+    "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
+    "keywords": [
+      "wd trackflex switches",
+      "wd trackflex switches",
+      "shingled capacity levels",
+      "shingled capacity levels",
+      "45z score",
+      "source",
+      "news",
+      "hackernews",
+      "conventional",
+      "conventional"
+    ],
+    "summary": "# WD TrackFlex switches between conventional and shingled capacity levels > Source: hackernews | Category: news | 2026-12-16T18:29:45Z Score: 34 | Comments: 12"
+  },
+  "c67497a0577b5e1d": {
+    "file": "corpus/hackernews/decomposition_al_blog_2026_12_15_some-final-thoughts-for-the_fe412b9b11.md",
+    "source": "hackernews",
+    "title": "Some final thoughts for the students in my grad PL class",
+    "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+    "keywords": [
+      "grad pl class",
+      "grad pl class",
+      "final thoughts",
+      "final thoughts",
+      "47z score",
+      "students",
+      "students",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Some final thoughts for the students in my grad PL class > Source: hackernews | Category: news | 2026-12-16T18:29:47Z Score: 5 | Comments: 1"
+  },
+  "ccd0f622b3ea22ac": {
+    "file": "corpus/hackernews/github_com_saadkamal_opensky_d753bf71ac.md",
+    "source": "hackernews",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "keywords": [
+      "opensky – open",
+      "opensky – open",
+      "openai skydive",
+      "openai skydive",
+      "43z score",
+      "source alternative",
+      "source alternative",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Opensky – Open-source alternative to OpenAI Skydive > Source: hackernews | Category: news | 2026-12-16T18:29:43Z Score: 215 | Comments: 64"
+  },
+  "60e769859644f84c": {
+    "file": "corpus/hackernews/www_ft_com_content_7113f4f7-7e41-493f-be6a-20a53878bc6b_aee78a7f34.md",
+    "source": "hackernews",
+    "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+    "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+    "keywords": [
+      "lutnick demanded",
+      "lutnick demanded",
+      "last year",
+      "last year",
+      "korea summit",
+      "korea summit",
+      "49z score",
+      "stake"
+    ],
+    "summary": "# Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit > Source: hackernews | Category: news | 2026-12-16T18:29:49Z Score: 371 | Comments: 347"
+  },
+  "124611efb5e5d251": {
+    "file": "corpus/hackernews/www_europeana_eu_en_stories_the-visual-culture-of-eating-spa_038503132f.md",
+    "source": "hackernews",
+    "title": "The visual culture of eating spaghetti",
+    "url": "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti",
+    "keywords": [
+      "visual culture",
+      "visual culture",
+      "eating spaghetti",
+      "eating spaghetti",
+      "46z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The visual culture of eating spaghetti > Source: hackernews | Category: news | 2026-12-16T18:29:46Z Score: 11 | Comments: 1"
+  },
+  "9f90da65eef44acb": {
+    "file": "corpus/hackernews/www_requesty_ai_blog_deepseek-v4-1-flash-1214-coding-benchma_f30172a6e2.md",
+    "source": "hackernews",
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "keywords": [
+      "coding benchmark",
+      "coding benchmark",
+      "6 astra",
+      "6 astra",
+      "45z score",
+      "source",
+      "news",
+      "hackernews",
+      "gpt",
+      "gpt"
+    ],
+    "summary": "# New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark > Source: hackernews | Category: news | 2026-12-16T18:29:45Z Score: 75 | Comments: 23"
+  },
+  "09273894c7491c7e": {
+    "file": "corpus/hackernews/www_troyhunt_com_introducing-pwned-rewind-your-data-breach-h_ce4bd012a7.md",
+    "source": "hackernews",
+    "title": "Pwned Rewind: Your Data Breach History in Review",
+    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+    "keywords": [
+      "data breach history",
+      "data breach history",
+      "pwned rewind",
+      "pwned rewind",
+      "46z score",
+      "source",
+      "review",
+      "review",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Pwned Rewind: Your Data Breach History in Review > Source: hackernews | Category: news | 2026-12-16T18:29:46Z Score: 99 | Comments: 25"
+  },
+  "521b220b3905ebf9": {
+    "file": "corpus/hackernews/www_techspot_com_news_114988-799-month-water-heater-uses-two_07f52b38b4.md",
+    "source": "hackernews",
+    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+    "keywords": [
+      "run ai",
+      "run ai",
+      "44z score",
+      "source",
+      "shower",
+      "shower",
+      "news",
+      "heat",
+      "heat",
+      "hackernews"
+    ],
+    "summary": "# $799-a-month water heater uses two RTX 4090s to heat your shower and run AI > Source: hackernews | Category: news | 2026-12-16T18:29:44Z Score: 89 | Comments: 90"
+  },
+  "d4b254952bf3cb21": {
+    "file": "corpus/hackernews/marlinski_org_2026_12_13_bumblebee-toy-drones-3d-mapping_htm_3fbf00220e.md",
+    "source": "hackernews",
+    "title": "Mapping my living room with a toy drone",
+    "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+    "keywords": [
+      "toy drone",
+      "toy drone",
+      "living room",
+      "living room",
+      "46z score",
+      "source",
+      "news",
+      "mapping",
+      "mapping",
+      "hackernews"
+    ],
+    "summary": "# Mapping my living room with a toy drone > Source: hackernews | Category: news | 2026-12-16T18:29:46Z Score: 82 | Comments: 11"
+  },
+  "70a4f2e9f39b6d11": {
+    "file": "corpus/hackernews/arxiv_org_abs_2612_23815_c3b58ac48b.md",
+    "source": "hackernews",
+    "title": "Decoupling the Unix Dynamic Linker from the C Library",
+    "url": "https://arxiv.org/abs/2612.23815",
+    "keywords": [
+      "unix dynamic linker",
+      "unix dynamic linker",
+      "c library",
+      "c library",
+      "43z score",
+      "source",
+      "news",
+      "hackernews",
+      "decoupling",
+      "decoupling"
+    ],
+    "summary": "# Decoupling the Unix Dynamic Linker from the C Library > Source: hackernews | Category: news | 2026-12-16T18:29:43Z Score: 153 | Comments: 48"
+  },
+  "6265ff3e11260f70": {
+    "file": "corpus/hackernews/www_jeremykun_com_2026_12_15_computing-an-inverse-modulo-a-p_e03b6a6a71.md",
+    "source": "hackernews",
+    "title": "Computing an inverse modulo a power of two",
+    "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+    "keywords": [
+      "inverse modulo",
+      "inverse modulo",
+      "48z score",
+      "two",
+      "two",
+      "source",
+      "power",
+      "power",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Computing an inverse modulo a power of two > Source: hackernews | Category: news | 2026-12-16T18:29:48Z Score: 24 | Comments: 6"
+  },
+  "e7fc7bc0a2c88c33": {
+    "file": "corpus/hackernews/plus_maths_org_myths-maths-golden-ratio_45c5abe030.md",
+    "source": "hackernews",
+    "title": "Myths of Maths: The Golden Ratio",
+    "url": "https://plus.maths.org/myths-maths-golden-ratio",
+    "keywords": [
+      "golden ratio",
+      "golden ratio",
+      "45z score",
+      "source",
+      "news",
+      "myths",
+      "myths",
+      "maths",
+      "maths",
+      "hackernews"
+    ],
+    "summary": "# Myths of Maths: The Golden Ratio > Source: hackernews | Category: news | 2026-12-16T18:29:45Z Score: 187 | Comments: 61"
+  },
+  "be54229616c7c70a": {
+    "file": "corpus/hackernews/appleinsider_com_articles_26_12_16_apple-extends-long-runnin_ba50a6f9ec.md",
+    "source": "hackernews",
+    "title": "Apple extends long-running partnership with Micron to fabricate RAM in the US",
+    "url": "https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us",
+    "keywords": [
+      "apple extends long",
+      "apple extends long",
+      "running partnership",
+      "running partnership",
+      "fabricate ram",
+      "fabricate ram",
+      "47z score",
+      "source"
+    ],
+    "summary": "# Apple extends long-running partnership with Micron to fabricate RAM in the US > Source: hackernews | Category: news | 2026-12-16T18:29:47Z Score: 5 | Comments: 0"
+  },
+  "e9eb10995b13ba4a": {
+    "file": "corpus/hackernews/www_reuters_com_business_google-pay-1-billion-let-schools-op_aaa6c19cde.md",
+    "source": "hackernews",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "keywords": [
+      "let schools opt",
+      "let schools opt",
+      "ftc settlement",
+      "ftc settlement",
+      "ai mode",
+      "ai mode",
+      "43z score",
+      "source",
+      "pay",
+      "pay"
+    ],
+    "summary": "# Google to pay $1B, let schools opt out of AI mode in FTC settlement > Source: hackernews | Category: news | 2026-12-16T18:29:43Z Score: 306 | Comments: 99"
+  },
+  "8fa425979059cb14": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_50922488_bb31b46690.md",
+    "source": "hackernews",
+    "title": "Why is there such glee for AI subsuming humanity?",
+    "url": "https://news.ycombinator.com/item?id=50922488",
+    "keywords": [
+      "see waymo .< p",
+      "maybe betrayal .< p",
+      "original contribution .< p",
+      "thought .< p",
+      "devices .< p",
+      "shared vendor lock",
+      "feels like people",
+      "ai subsuming humanity",
+      "ai subsuming humanity",
+      "ai companies training"
+    ],
+    "summary": "# Why is there such glee for AI subsuming humanity? For some topics, it&#x27;s obviously bots - see Waymo.<p>I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices.<p>But I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians.. I feel no glee at mathematics becomin"
+  },
+  "7e8521ea9fc1eca7": {
+    "file": "corpus/hackernews/cloud-lab-lovis_vercel_app_11a94563ae.md",
+    "source": "hackernews",
+    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+    "url": "https://cloud-lab-lovis.vercel.app",
+    "keywords": [
+      "webgl 2",
+      "webgl 2",
+      "volumetric clouds",
+      "volumetric clouds",
+      "real time",
+      "real time",
+      "44z score",
+      "source",
+      "rendered",
+      "rendered"
+    ],
+    "summary": "# Volumetric clouds in WebGL 2, rendered in real time in the browser > Source: hackernews | Category: news | 2026-12-16T18:29:44Z Score: 377 | Comments: 74"
+  },
+  "ee5e8a3fbbbeecba": {
+    "file": "corpus/hackernews/wiki-numbers_grahn_dev_numbers_whole_where_prose_list_table__6fcba0b46f.md",
+    "source": "hackernews",
+    "title": "Wiki-numbers: Every number in English Wikipedia",
+    "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
+    "keywords": [
+      "every number",
+      "every number",
+      "english wikipedia",
+      "english wikipedia",
+      "45z score",
+      "wiki",
+      "wiki",
+      "source",
+      "numbers",
+      "numbers"
+    ],
+    "summary": "# Wiki-numbers: Every number in English Wikipedia > Source: hackernews | Category: news | 2026-12-16T18:29:45Z Score: 40 | Comments: 7"
+  },
+  "b279f0c3760015aa": {
+    "file": "corpus/hackernews/blog_ui_com_article_introducing-unifi-remote_65813f7641.md",
+    "source": "hackernews",
+    "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+    "url": "https://blog.ui.com/article/introducing-unifi-remote",
+    "keywords": [
+      "ubiquiti introduces unifi remote",
+      "ubiquiti introduces unifi remote",
+      "hardware kvm",
+      "hardware kvm",
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Ubiquiti Introduces UniFi Remote and Hardware KVM > Source: hackernews | Category: news | 2026-12-16T18:29:44Z Score: 213 | Comments: 86"
+  },
+  "20216ceb4e64de06": {
+    "file": "corpus/hackernews/blog_google_innovation-and-ai_models-and-research_gemini-mod_ebba7d7b1d.md",
+    "source": "hackernews",
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "keywords": [
+      "gemini titanium",
+      "gemini titanium",
+      "43z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "377"
+    ],
+    "summary": "# Gemini Titanium > Source: hackernews | Category: news | 2026-12-16T18:29:43Z Score: 377 | Comments: 180"
+  },
+  "ddf0339532d81791": {
+    "file": "corpus/hackernews/hackaday_io_project_207324-sdr32-a-modern-rtl-sdr-alternativ_2bee64f6b5.md",
+    "source": "hackernews",
+    "title": "SDR32 – A Modern RTL-SDR Alternative",
+    "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+    "keywords": [
+      "sdr32 –",
+      "sdr32 –",
+      "sdr alternative",
+      "sdr alternative",
+      "modern rtl",
+      "modern rtl",
+      "45z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# SDR32 – A Modern RTL-SDR Alternative > Source: hackernews | Category: news | 2026-12-16T18:29:45Z Score: 6 | Comments: 2"
+  },
+  "3b59b1be72b8072b": {
+    "file": "corpus/hackernews/www_politico_eu_article_finland-alexander-stubb-predicts-ai-_3756eaa471.md",
+    "source": "hackernews",
+    "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
+    "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+    "keywords": [
+      "driven catastrophe within months",
+      "driven catastrophe within months",
+      "world leaders warn",
+      "world leaders warn",
+      "possibly weeks",
+      "possibly weeks",
+      "49z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# World leaders warn of AI-driven catastrophe within months, possibly weeks > Source: hackernews | Category: news | 2026-12-16T18:29:49Z Score: 6 | Comments: 0"
+  },
+  "bb0ab9bd9efe1764": {
+    "file": "corpus/hackernews/www_apple_com_newsroom_2026_12_micron-and-apple-expand-partn_1f799485af.md",
+    "source": "hackernews",
+    "title": "Micron and Apple expand partnership with American-made memory",
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "keywords": [
+      "apple expand partnership",
+      "apple expand partnership",
+      "made memory",
+      "made memory",
+      "43z score",
+      "source",
+      "news",
+      "micron",
+      "micron",
+      "hackernews"
+    ],
+    "summary": "# Micron and Apple expand partnership with American-made memory > Source: hackernews | Category: news | 2026-12-16T18:29:43Z Score: 252 | Comments: 98"
+  },
+  "1184d778194bfb10": {
+    "file": "corpus/finance/news_crunchbase_com_startups_new-unicorns-crunchbase-board-v_a1ebb0ad20.md",
+    "source": "finance",
+    "title": "[crunchbase] New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+    "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+    "keywords": [
+      "43z new unicorns hit",
+      "1 trillion private valuation",
+      "new unicorns hit",
+      "new unicorns hit",
+      "[&# 8230 ;]",
+      "23 companies joined",
+      "ipo took nearly",
+      "ipo took nearly",
+      "ipo took nearly",
+      "crunchbase unicorn board"
+    ],
+    "summary": "# [crunchbase] New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard The board’s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropic went public last month and took its nearly $1 trillion private valuation with it."
+  },
+  "774aab4982a6d0c0": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48906_klarna-pays-16m-to-settle_aa1af1e32c.md",
+    "source": "finance",
+    "title": "[finextra] Klarna pays $16m to settle FTC buyer protection case",
+    "url": "https://www.finextra.com/newsarticle/48906/klarna-pays-16m-to-settle-ftc-buyer-protection-case?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "keywords": [
+      "bnpl provider deceived consumers",
+      "provides buyer protection",
+      "44z klarna pays",
+      "klarna pays",
+      "klarna pays",
+      "falsely claiming",
+      "every purchase",
+      "16 million",
+      "source",
+      "pay"
+    ],
+    "summary": "# [finextra] Klarna pays $16m to settle FTC buyer protection case Klarna pays $16m to settle FTC buyer protection case Klarna will pay $16 million to settle Federal Trade Commission allegations that the BNPL provider deceived consumers by falsely claiming that it provides buyer protection on every purchase."
+  },
+  "c69eae1df5264b4e": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48902_inside-oaknorth-a-convers_dbd8ab5b0b.md",
+    "source": "finance",
+    "title": "[finextra] Inside OakNorth: A conversation with chief product and technology officer Tom Harris",
+    "url": "https://www.finextra.com/newsarticle/48902/inside-oaknorth-a-conversation-with-chief-product-and-technology-officer-tom-harris?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "keywords": [
+      "technology officer tom harris",
+      "technology officer tom harris",
+      "new cxo interview series",
+      "employees outside engineering",
+      "44z inside oaknorth",
+      "inside oaknorth",
+      "inside oaknorth",
+      "oaknorth ’",
+      "chief product",
+      "chief product"
+    ],
+    "summary": "# [finextra] Inside OakNorth: A conversation with chief product and technology officer Tom Harris Inside OakNorth: A conversation with chief product and technology officer Tom Harris Speaking to Finextra as part of a new CXO interview series, OakNorth’s chief product and technology officer Tom Harris explains why the bank built its own AI platform, how employees outside engineering are building tools, and where AI agents are helping with lending."
+  },
+  "33adfef2afc346f2": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48908_ramp-raises-3bn-at-78bn-v_8f554558a0.md",
+    "source": "finance",
+    "title": "[finextra] Ramp raises $3bn at $78bn valuation",
+    "url": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "keywords": [
+      "third major raise",
+      "primary financing round",
+      "78 billion valuation",
+      "44z ramp raises",
+      "ramp raises",
+      "ramp raises",
+      "3 billion",
+      "78bn valuation",
+      "78bn valuation",
+      "source"
+    ],
+    "summary": "# [finextra] Ramp raises $3bn at $78bn valuation Ramp raises $3bn at $78bn valuation Expense management behemoth Ramp has closed its third major raise in a matter of months, securing $3 billion in a primary financing round at a $78 billion valuation."
+  },
+  "5b96a32b48cec783": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48907_googles-revamped-gemini-a_528aa34f90.md",
+    "source": "finance",
+    "title": "[finextra] Google's revamped Gemini agent gets purchasing power",
+    "url": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "keywords": [
+      "wider revamp designed",
+      "gemini ai agent",
+      "make purchases",
+      "44z google",
+      "google",
+      "google",
+      "users",
+      "source",
+      "part",
+      "openai"
+    ],
+    "summary": "# [finextra] Google's revamped Gemini agent gets purchasing power Google's revamped Gemini agent gets purchasing power Google has given its Gemini AI agent the ability to make purchases for users as part of a wider revamp designed to help it compete with Meta's Muse and OpenAI's Dots."
+  },
+  "ea615be41c40f6f4": {
+    "file": "corpus/finance/techcrunch_com_2026_12_16_orange-collective-has-a-new-playbo_2790e91605.md",
+    "source": "finance",
+    "title": "[tc-venture] Orange Collective has a new playbook for AI-native venture capital",
+    "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+    "keywords": [
+      "native venture capital focused",
+      "native venture capital",
+      "native venture capital",
+      "56 million fund",
+      "43z orange collective",
+      "orange collective",
+      "orange collective",
+      "proactive diligence",
+      "powered research",
+      "early investments"
+    ],
+    "summary": "# [tc-venture] Orange Collective has a new playbook for AI-native venture capital Orange Collective has a new playbook for AI-native venture capital Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund."
+  },
+  "6aa9cc2b832a401c": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48905_brits-flock-to-withdraw-c_68173968d9.md",
+    "source": "finance",
+    "title": "[finextra] Brits flock to withdraw cash as Burnham warns of AI-led attack on banks",
+    "url": "https://www.finextra.com/newsarticle/48905/brits-flock-to-withdraw-cash-as-burnham-warns-of-ai-led-attack-on-banks?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "keywords": [
+      "leaves people unable",
+      "withdraw money could",
+      "44z brits flock",
+      "brits flock",
+      "brits flock",
+      "withdraw cash",
+      "withdraw cash",
+      "withdraw cash",
+      "withdraw cash",
+      "weeks away"
+    ],
+    "summary": "# [finextra] Brits flock to withdraw cash as Burnham warns of AI-led attack on banks Brits flock to withdraw cash as Burnham warns of AI-led attack on banks Brits have been rushing to withdraw cash as UK prime minister Andy Burnham warns that an AI-powered cyber-attack that leaves people unable to withdraw money could be weeks away."
+  },
+  "1830c912e93bad05": {
+    "file": "corpus/devto/dev_to_gabriellaandrews_4-browser-graphics-bugs-building-a-p_1be5442355.md",
+    "source": "devto",
+    "title": "4 Browser Graphics Bugs Building a Pure-Client SVG, 9K PNG & TGA Flag Designer",
+    "url": "https://dev.to/gabriellaandrews/4-browser-graphics-bugs-building-a-pure-client-svg-9k-png-tga-flag-designer-1cid",
+    "keywords": [
+      "based graphic studio without",
+      "tga flag designer",
+      "tga flag designer",
+      "try ...",
+      "client svg",
+      "client svg",
+      "9k png",
+      "9k png",
+      "50z building",
+      "source"
+    ],
+    "summary": "# 4 Browser Graphics Bugs Building a Pure-Client SVG, 9K PNG & TGA Flag Designer > Source: devto | Category: news | 2026-12-16T18:29:50Z Building a browser-based graphic studio without a backend image pipeline sounds simple until you try..."
+  },
+  "29e719194dc6ca8c": {
+    "file": "corpus/devto/dev_to_umerwaqas92_turn-google-flow-into-an-mcp-server-with-_3fd0b9483d.md",
+    "source": "devto",
+    "title": "Turn Google Flow into an MCP server with a Chrome extension (no API key)",
+    "url": "https://dev.to/umerwaqas92/turn-google-flow-into-an-mcp-server-with-a-chrome-extension-no-api-key-3eic",
+    "keywords": [
+      "nano banana ...",
+      "fun creative tools",
+      "turn google flow",
+      "turn google flow",
+      "53z google flow",
+      "used lately",
+      "mcp server",
+      "mcp server",
+      "chrome extension",
+      "chrome extension"
+    ],
+    "summary": "# Turn Google Flow into an MCP server with a Chrome extension (no API key) > Source: devto | Category: news | 2026-12-16T18:29:53Z Google Flow (flow.google.com) is one of the most fun creative tools I've used lately: Nano Banana..."
+  },
+  "74934e5cdd5f31b6": {
+    "file": "corpus/devto/dev_to_emecas_one-clock-for-every-coding-agent-3ffl_9effb9d620.md",
+    "source": "devto",
+    "title": "One clock for every coding agent",
+    "url": "https://dev.to/emecas/one-clock-for-every-coding-agent-3ffl",
+    "keywords": [
+      "one ai coding agent",
+      "every coding agent",
+      "every coding agent",
+      "one clock",
+      "one clock",
+      "work across",
+      "comes next",
+      "source",
+      "record",
+      "reactions"
+    ],
+    "summary": "# One clock for every coding agent I build with more than one AI coding agent. This is how I measure the work across all of them, how I check that the record is accurate, and what comes next."
+  },
+  "4c36d85a88e6fafc": {
+    "file": "corpus/devto/dev_to_tonycantave_how-i-save-files-in-python-without-corrup_ce5571fdc9.md",
+    "source": "devto",
+    "title": "How I Save Files in Python Without Corrupting Them",
+    "url": "https://dev.to/tonycantave/how-i-save-files-in-python-without-corrupting-them-3bji",
+    "keywords": [
+      "small python scripts end",
+      "python without corrupting",
+      "python without corrupting",
+      "save files",
+      "save files",
+      "json config",
+      "csv report",
+      "write",
+      "way",
+      "source"
+    ],
+    "summary": "# How I Save Files in Python Without Corrupting Them > Source: devto | Category: news | 2026-12-16T18:29:49Z Most of my small Python scripts end the same way: they write a file."
+  },
+  "dc4aa40fabe478c1": {
+    "file": "corpus/devto/dev_to_weichen31490_one-missing-day-cost-us-more-than-1000-d_da441222c7.md",
+    "source": "devto",
+    "title": "One Missing Day Cost Us More Than 1,000 Devices: A Lesson in Software Testing",
+    "url": "https://dev.to/weichen31490/one-missing-day-cost-us-more-than-1000-devices-a-lesson-in-software-testing-524d",
+    "keywords": [
+      "people barely notice",
+      "never forget ...",
+      "software testing",
+      "software testing",
+      "leap year",
+      "000 devices",
+      "000 devices",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# One Missing Day Cost Us More Than 1,000 Devices: A Lesson in Software Testing February 29 comes around only in a leap year. Most people barely notice it."
+  },
+  "f521161e97c91043": {
+    "file": "corpus/devto/dev_to_vidyalifedotcom_i-read-337-universities-nirf-2025-dat_c804f53b73.md",
+    "source": "devto",
+    "title": "I read 337 universities' NIRF 2025 data sheets. Here is what their graduates earn.",
+    "url": "https://dev.to/vidyalifedotcom/i-read-337-universities-nirf-2025-data-sheets-here-is-what-their-graduates-earn-56ij",
+    "keywords": [
+      "nirf 2025 data sheets",
+      "nirf 2025 data sheets",
+      "52z every year",
+      "read 337 universities",
+      "read 337 universities",
+      "indian universities",
+      "take part",
+      "ranking framework",
+      "graduates earn",
+      "graduates earn"
+    ],
+    "summary": "# I read 337 universities' NIRF 2025 data sheets. Here is what their graduates earn. Every year, Indian universities that take part in NIRF (the government's ranking framework) publish a..."
+  },
+  "9fbe97c554a3c95d": {
+    "file": "corpus/devto/dev_to_dailydotdev_we-cut-our-cloud-bill-42-in-a-week-using-_a6693b613b.md",
+    "source": "devto",
+    "title": "We cut our cloud bill 42% in a week using Claude Code (with prompts)",
+    "url": "https://dev.to/dailydotdev/we-cut-our-cloud-bill-42-in-a-week-using-claude-code-with-prompts-hab",
+    "keywords": [
+      "week using claude code",
+      "week using claude code",
+      "cloud bill 42",
+      "cloud bill 42",
+      "cloud bill",
+      "audit prompt",
+      "cut saved",
+      "cut",
+      "cut",
+      "workflow"
+    ],
+    "summary": "# We cut our cloud bill 42% in a week using Claude Code (with prompts) 233 merged PRs across 25 repos took our cloud bill from $25k to $14.4k a month. The workflow, the audit prompt, and what each cut saved."
+  },
+  "2a2cbb9f0820c8e4": {
+    "file": "corpus/devto/dev_to_podran_i-tried-to-run-a-tiny-local-llm-in-my-chrome-e_82bc11d2b0.md",
+    "source": "devto",
+    "title": "I tried to run a tiny local LLM in my Chrome extension. It flipped the meaning of the news.",
+    "url": "https://dev.to/podran/i-tried-to-run-a-tiny-local-llm-in-my-chrome-extension-it-flipped-the-meaning-of-the-news-3fn7",
+    "keywords": [
+      "tiny local llm",
+      "tiny local llm",
+      "chrome extension",
+      "chrome extension",
+      "chrome extension",
+      "build textla",
+      "tried",
+      "tried",
+      "summarizes",
+      "source"
+    ],
+    "summary": "# I tried to run a tiny local LLM in my Chrome extension. > Source: devto | Category: news | 2026-12-16T18:29:49Z I build Textla, a Chrome extension that summarizes and rewrites text using Gemini Nano, the AI that..."
+  },
+  "9eec685cdc8e8e12": {
+    "file": "corpus/devto/dev_to_raja_rajak_how-we-cut-static-security-false-positives_b744bb6f6d.md",
+    "source": "devto",
+    "title": "How We Cut Static Security False Positives to 0.83% (and Caught a new Function() RCE in a 1.8k-Star AI Repo)",
+    "url": "https://dev.to/raja_rajak/how-we-cut-static-security-false-positives-to-083-and-caught-a-new-function-rce-in-a-18k-star-6il",
+    "keywords": [
+      "new function () rce",
+      "new function () rce",
+      "developers mute sast bots",
+      "star ai repo",
+      "star ai repo",
+      "week —",
+      "static analysis",
+      "ci within",
+      "useful",
+      "source"
+    ],
+    "summary": "# How We Cut Static Security False Positives to 0.83% (and Caught a new Function() RCE in a 1.8k-Star AI Repo) > Source: devto | Category: news | 2026-12-16T18:29:51Z Most developers mute SAST bots in CI within a week — not because static analysis isn't useful, but..."
+  },
+  "12710ad884a39b21": {
+    "file": "corpus/devto/dev_to_sylwia-lask_will-mcp-apps-kill-the-web-lets-find-out-_f79771a8cc.md",
+    "source": "devto",
+    "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+    "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+    "keywords": [
+      "nobody use browsers anymore",
+      "mcp apps kill",
+      "mcp apps kill",
+      "live demo 🚀)",
+      "live demo 🚀)",
+      "websites popping",
+      "web",
+      "web",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Will MCP Apps Kill the Web? > Source: devto | Category: news | 2026-12-16T18:29:50Z Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with..."
+  },
+  "ddc20574dfebeee9": {
+    "file": "corpus/devto/dev_to_devopsdaily_5-best-email-apis-for-indie-hackers-in-20_25d1e4035d.md",
+    "source": "devto",
+    "title": "5 Best Email APIs for Indie Hackers in 2027",
+    "url": "https://dev.to/devopsdaily/5-best-email-apis-for-indie-hackers-in-2027-59gk",
+    "keywords": [
+      "5 best email apis",
+      "5 best email apis",
+      "saas needs email",
+      "weeks ...",
+      "signup confirmation",
+      "password reset",
+      "indie hackers",
+      "indie hackers",
+      "day one"
+    ],
+    "summary": "# 5 Best Email APIs for Indie Hackers in 2027 > Source: devto | Category: news | 2026-12-16T18:29:50Z Your SaaS needs email on day one."
+  },
+  "8f76a73f343c1c57": {
+    "file": "corpus/devto/dev_to_sudipta_biswas_f62468018f_null-in-sql-5-queries-that-_7211570fad.md",
+    "source": "devto",
+    "title": "NULL in SQL: 5 queries that lose rows without an error",
+    "url": "https://dev.to/sudipta_biswas_f62468018f/null-in-sql-5-queries-that-lose-rows-without-an-error-3hjh",
+    "keywords": [
+      "many come back",
+      "lose rows without",
+      "lose rows without",
+      "select name",
+      "city ...",
+      "7 customers",
+      "5 queries",
+      "5 queries",
+      "sql",
+      "sql"
+    ],
+    "summary": "# NULL in SQL: 5 queries that lose rows without an error You have 7 customers, and 2 of them live in Pune. How many come back from this?"
+  },
+  "41a168521c464ed1": {
+    "file": "corpus/devto/dev_to_faidterence_i-built-26-pdf-and-image-tools-that-never_5a7ecf5f87.md",
+    "source": "devto",
+    "title": "I built 26 PDF and image tools that never upload your files (and tests that prove it)",
+    "url": "https://dev.to/faidterence/i-built-26-pdf-and-image-tools-that-never-upload-your-files-and-tests-that-prove-it-4lim",
+    "keywords": [
+      "built 26 pdf",
+      "built 26 pdf",
+      "updated contract",
+      "never upload",
+      "never upload",
+      "image tools",
+      "image tools",
+      "hotel asks",
+      "pdf",
+      "tests"
+    ],
+    "summary": "# I built 26 PDF and image tools that never upload your files (and tests that prove it) > Source: devto | Category: news | 2026-12-16T18:29:50Z Every week someone sends me \"the updated contract\" as a PDF, or a hotel asks for a photo of my ID on..."
+  },
+  "d27de1d76ab831b8": {
+    "file": "corpus/devto/dev_to_oscarnowak832_interview-take-home-member-setup-vs-mod_762f7f4431.md",
+    "source": "devto",
+    "title": "Interview Take-Home: Member Setup vs. Model Grants in MonkeyAI",
+    "url": "https://dev.to/oscarnowak832/interview-take-home-member-setup-vs-model-grants-in-monkeyai-27h2",
+    "keywords": [
+      "member setup vs",
+      "member setup vs",
+      "member cannot find",
+      "team model",
+      "provisioning problem",
+      "model grants",
+      "model grants",
+      "interview take",
+      "interview take",
+      "member"
+    ],
+    "summary": "# Interview Take-Home: Member Setup vs. Model Grants in MonkeyAI > Source: devto | Category: news | 2026-12-16T18:29:52Z When a member cannot find a team model after signing in, is that a member-provisioning problem or a..."
+  },
+  "f341c97201def48f": {
+    "file": "corpus/devto/dev_to_canro91_do-you-agree-3h23_1af72a0a38.md",
+    "source": "devto",
+    "title": "Do you agree?",
+    "url": "https://dev.to/canro91/do-you-agree-3h23",
+    "keywords": [
+      "indeed going",
+      "coding jobs",
+      "take",
+      "source",
+      "reactions",
+      "pace",
+      "news",
+      "making",
+      "easier",
+      "devto"
+    ],
+    "summary": "# Do you agree? > Source: devto | Category: news | 2026-12-16T18:29:52Z At This Pace, AI Is Indeed Going to Take Our Coding Jobs (We're Only Making It Easier)         ..."
+  },
+  "e50b39785e7f1986": {
+    "file": "corpus/devto/dev_to_chenxilol_i-hand-wrote-20-aarch64-assembly-kernels-to_dbc7731019.md",
+    "source": "devto",
+    "title": "I Hand-Wrote 20 AArch64 Assembly Kernels to Push RK3588 YOLO from 206 to 306.6 FPS (Near-Zero Accuracy Loss, True-FP32 Heads)",
+    "url": "https://dev.to/chenxilol/i-hand-wrote-20-aarch64-assembly-kernels-to-push-rk3588-yolo-from-206-to-3066-fps-near-zero-2ab0",
+    "keywords": [
+      "zero accuracy loss",
+      "zero accuracy loss",
+      "stream object detection",
+      "push rk3588 yolo",
+      "push rk3588 yolo",
+      "rockchip rk3588",
+      "running multi",
+      "fp32 heads",
+      "fp32 heads",
+      "6 fps"
+    ],
+    "summary": "# I Hand-Wrote 20 AArch64 Assembly Kernels to Push RK3588 YOLO from 206 to 306.6 FPS (Near-Zero Accuracy Loss, True-FP32 Heads) > Source: devto | Category: news | 2026-12-16T18:29:53Z When running multi-stream object detection on Rockchip RK3588 with official rknn_model_zoo 640×640..."
+  },
+  "aad2ba99999f7e92": {
+    "file": "corpus/devto/dev_to_thethirdcup_nobody-orders-the-documentation-1m1o_c937c07eb0.md",
+    "source": "devto",
+    "title": "Nobody Orders the Documentation ☕",
+    "url": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
+    "keywords": [
+      "50z first time",
+      "nobody orders",
+      "nobody orders",
+      "finally came",
+      "documentation ☕",
+      "documentation ☕",
+      "window",
+      "weeks",
+      "today",
+      "source"
+    ],
+    "summary": "# Nobody Orders the Documentation ☕ First time in here. I have been reading from the window for a few weeks, and today I finally came in..."
+  },
+  "e9fd68ea43ef7909": {
+    "file": "corpus/devto/dev_to_necoz_is-kit-joins-standard-schema-5o4_c9688a86c3.md",
+    "source": "devto",
+    "title": "is-kit Joins Standard Schema!!! 🎉🐈🚪",
+    "url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
+    "keywords": [
+      "😸 yay !!!",
+      "50z hoi hoi",
+      "🎉🐈🚪",
+      "🎉🐈🚪",
+      "🎉🎉🎉",
+      "source",
+      "reactions",
+      "news",
+      "listed",
+      "kit"
+    ],
+    "summary": "# is-kit Joins Standard Schema!!! > Source: devto | Category: news | 2026-12-16T18:29:50Z 🎉🎉🎉  is-kit is now listed on the official Standard Schema website!!!"
+  },
+  "4a68828e8a5e7f25": {
+    "file": "corpus/devto/dev_to_vikruthasn_my-weather-agent-read-16-days-of-forecast-_abbce22f64.md",
+    "source": "devto",
+    "title": "My weather agent read 16 days of forecast to answer a 6-hour question — Sentry traces showed the 62x token waste",
+    "url": "https://dev.to/vikruthasn/my-weather-agent-read-16-days-of-forecast-to-answer-a-6-hour-question-sentry-traces-showed-the-37mj",
+    "keywords": [
+      "62x token waste",
+      "62x token waste",
+      "ai ...",
+      "submission",
+      "source",
+      "reactions",
+      "news",
+      "forecast",
+      "forecast",
+      "devto"
+    ],
+    "summary": "# My weather agent read 16 days of forecast to answer a 6-hour question — Sentry traces showed the 62x token waste > Source: devto | Category: news | 2026-12-16T18:29:51Z This is a submission for the Sentry Agent Tracing Challenge   Disclosure: I built this with AI..."
+  },
+  "bdceaad08c0e14ee": {
+    "file": "corpus/devto/dev_to_arpitaraval_best-python-libraries-for-web-scraping-to_4e2a2862dd.md",
+    "source": "devto",
+    "title": "Best Python Libraries for Web Scraping: Top 7 I Compared",
+    "url": "https://dev.to/arpitaraval/best-python-libraries-for-web-scraping-top-7-i-compared-175b",
+    "keywords": [
+      "best python libraries",
+      "best python libraries",
+      "web scraping",
+      "web scraping",
+      "top 7",
+      "top 7",
+      "seleniumbase ,...",
+      "beautiful soup",
+      "source",
+      "selenium"
+    ],
+    "summary": "# Best Python Libraries for Web Scraping: Top 7 I Compared > Source: devto | Category: news | 2026-12-16T18:29:51Z I compared seven Python web scraping libraries: Selenium, Requests, Beautiful Soup, SeleniumBase,..."
+  },
+  "6ef47bfc2d1dbdb9": {
+    "file": "corpus/devto/dev_to_doop666_api-key-correct-but-still-getting-401404403-c_2cd25d2e22.md",
+    "source": "devto",
+    "title": "API Key Correct but Still Getting 401/404/403? Check These 3 Things",
+    "url": "https://dev.to/doop666/api-key-correct-but-still-getting-401404403-check-these-3-things-b2d",
+    "keywords": [
+      "api key looks right",
+      "api key correct",
+      "api key correct",
+      "still getting 401",
+      "still getting 401",
+      "request still fails",
+      "reinstalling everything",
+      "3 things",
+      "3 things",
+      "source"
+    ],
+    "summary": "# API Key Correct but Still Getting 401/404/403? Your API key looks right, but the request still fails. Before reinstalling everything or generating a..."
+  },
+  "dc6ab4bd26efb811": {
+    "file": "corpus/devto/dev_to_jamie_duncan_3738b0805ed5_lessons-from-nearly-20-year_0899127dc7.md",
+    "source": "devto",
+    "title": "Lessons From Nearly 20 Years in Tech",
+    "url": "https://dev.to/jamie_duncan_3738b0805ed5/lessons-from-nearly-20-years-in-tech-49hg",
+    "keywords": [
+      "share bad ideas",
+      "nearly 20 years",
+      "nearly 20 years",
+      "almost 20 years",
+      "make room",
+      "hero myth",
+      "52z thoughts",
+      "write",
+      "value",
+      "tech"
+    ],
+    "summary": "# Lessons From Nearly 20 Years in Tech > Source: devto | Category: news | 2026-12-16T18:29:52Z Thoughts I value the most after almost 20 years in IT: share bad ideas, be the glue, write your own news, make room, and drop the hero myth."
+  },
+  "a358d687ec77b3cb": {
+    "file": "corpus/devto/dev_to_gde_twenty-runs-per-case-evaluating-the-agents-of-an-_7a61aea333.md",
+    "source": "devto",
+    "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+    "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
+    "keywords": [
+      "twenty runs per case",
+      "twenty runs per case",
+      "every pass rate",
+      "every count computed",
+      "adk research loop",
+      "adk research loop",
+      "adk eval",
+      "adk eval",
+      "adk 2",
+      "content builder"
+    ],
+    "summary": "# Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval > Source: devto | Category: news | 2026-12-16T18:29:50Z Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-adk 2.16.1, with every count computed in code and a 95% range on every pass rate."
+  },
+  "4423c224f918c25f": {
+    "file": "corpus/devto/dev_to_userxnom_what-did-you-delete-that-made-your-project-b_90ac26f0cf.md",
+    "source": "devto",
+    "title": "What did you delete that made your project better?",
+    "url": "https://dev.to/userxnom/what-did-you-delete-that-made-your-project-better-438a",
+    "keywords": [
+      "us keep",
+      "project better",
+      "project better",
+      "wasted",
+      "source",
+      "reactions",
+      "news",
+      "made",
+      "made",
+      "hours"
+    ],
+    "summary": "# What did you delete that made your project better? > Source: devto | Category: news | 2026-12-16T18:29:53Z Deleting code feels like admitting the hours were wasted, so most of us keep the feature, the..."
+  },
+  "5869d47fa0010607": {
+    "file": "corpus/devto/dev_to_aheadkit_the-scope-line-didnt-stop-the-widening-it-ma_ea58694661.md",
+    "source": "devto",
+    "title": "The Scope Line Didn't Stop the Widening. It Made the Widening Returnable.",
+    "url": "https://dev.to/aheadkit/the-scope-line-didnt-stop-the-widening-it-made-the-widening-returnable-182f",
+    "keywords": [
+      "52z done means",
+      "py rounds half",
+      "py ....",
+      "scope line",
+      "scope line",
+      "may touch",
+      "widening returnable",
+      "widening returnable",
+      "widening",
+      "widening"
+    ],
+    "summary": "It Made the Widening Returnable. > Source: devto | Category: news | 2026-12-16T18:29:52Z Done means: totals.py rounds half-cents the same way the invoice does."
+  },
+  "c70deb281f303b8e": {
+    "file": "corpus/devto/dev_to_dhaval_agrvat_6e65394a83_understanding-debt-are-we-sh_f98d9e4d47.md",
+    "source": "devto",
+    "title": "Understanding Debt: Are We Shipping Faster Than We Understand?",
+    "url": "https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h",
+    "keywords": [
+      "understood well enough",
+      "49z technical debt",
+      "understanding debt",
+      "understanding debt",
+      "understanding debt",
+      "shipping faster",
+      "shipping faster",
+      "shipping ai",
+      "generated code",
+      "code"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-16T18:29:49Z Technical debt is the cost of shortcuts in code. Understanding Debt is the cost of shipping AI-generated code we haven't understood well enough to maintain."
+  },
+  "270cb526c2784f5e": {
+    "file": "corpus/devto/dev_to_marcobblk_local-qwen4-is-not-opus-but-a-hybrid-workfl_baef9ba750.md",
+    "source": "devto",
+    "title": "Local Qwen4 Is Not Opus—But a Hybrid Workflow Turns a $20 Plan into a $200 One",
+    "url": "https://dev.to/marcobblk/local-qwen4-is-not-opus-but-a-hybrid-workflow-turns-a-20-plan-into-a-200-one-1ldp",
+    "keywords": [
+      "hybrid workflow turns",
+      "hybrid workflow turns",
+      "52z local inference",
+      "local qwen4",
+      "local qwen4",
+      "rage right",
+      "opus —",
+      "opus —",
+      "latest wave",
+      "around qwen4"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-16T18:29:52Z Local inference is all the rage right now. The latest wave of hype is around Qwen4, specifically the..."
+  },
+  "d836aab588b58077": {
+    "file": "corpus/devto/dev_to_ilya_mozerov_867dbdd91feb_a-read-back-that-compared-b_0f60c03c84.md",
+    "source": "devto",
+    "title": "A read-back that compared bytes the server was always going to rewrite",
+    "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-read-back-that-compared-bytes-the-server-was-always-going-to-rewrite-2k63",
+    "keywords": [
+      "came back ...",
+      "publisher writes",
+      "markdown article",
+      "compared bytes",
+      "compared bytes",
+      "always going",
+      "always going",
+      "back",
+      "back",
+      "back"
+    ],
+    "summary": "# A read-back that compared bytes the server was always going to rewrite > Source: devto | Category: news | 2026-12-16T18:29:51Z Our publisher writes a markdown article to dev.to, then reads it back and compares what came back..."
+  },
+  "bce6cf30cdf079bc": {
+    "file": "corpus/devto/dev_to_robertpaschal_the-halfway-rule-2g0p_3ccd16cde8.md",
+    "source": "devto",
+    "title": "The Halfway Rule",
+    "url": "https://dev.to/robertpaschal/the-halfway-rule-2g0p",
+    "keywords": [
+      "three steps",
+      "new one",
+      "halfway rule",
+      "halfway rule",
+      "finished two",
+      "source",
+      "rename",
+      "reactions",
+      "news",
+      "migration"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-16T18:29:49Z The migration had three steps. Backfill the new one."
+  },
+  "21973402b6716ba8": {
+    "file": "corpus/devto/dev_to_mohakbajaj_i-asked-builders-where-their-coding-agents_031fae1c4e.md",
+    "source": "devto",
+    "title": "I asked builders where their coding agents keep memory. Almost nobody said 'vector database'.",
+    "url": "https://dev.to/mohakbajaj/i-asked-builders-where-their-coding-agents-keep-memory-almost-nobody-said-vector-database-4g87",
+    "keywords": [
+      "coding agents keep memory",
+      "coding agents keep memory",
+      "vector database '.",
+      "vector database \".",
+      "markdown keeps beating",
+      "almost nobody said",
+      "almost nobody said",
+      "49z 23 replies",
+      "recall layer",
+      "last month"
+    ],
+    "summary": "# I asked builders where their coding agents keep memory. Almost nobody said \"vector database\". 23 replies, five setups, and why a folder of Markdown keeps beating the recall layer."
+  },
+  "3a076f817ec0c9ed": {
+    "file": "corpus/devto/dev_to_serikbay_a_25-flutter-interview-questions-that-actual_4e0ca25526.md",
+    "source": "devto",
+    "title": "25 Flutter interview questions that actually come up in 2026 (with short answers)",
+    "url": "https://dev.to/serikbay_a/25-flutter-interview-questions-that-actually-come-up-in-2026-with-short-answers-5eo7",
+    "keywords": [
+      "25 flutter interview questions",
+      "25 flutter interview questions",
+      "100 flutter interview questions",
+      "trivia nobody asks",
+      "short answers",
+      "short answers",
+      "actually come",
+      "actually come",
+      "source",
+      "reactions"
+    ],
+    "summary": "# 25 Flutter interview questions that actually come up in 2026 (with short answers) Most \"100 Flutter interview questions\" lists are padding. Half of them are trivia nobody asks, and..."
+  },
+  "e621362c84b7960d": {
+    "file": "corpus/devto/dev_to_aiexplore369zoho_airflow-backfills-expose-ml-label-le_9b9add55fb.md",
+    "source": "devto",
+    "title": "Airflow Backfills Expose ML Label Leakage: Logical Dates Are a Contract",
+    "url": "https://dev.to/aiexplore369zoho/airflow-backfills-expose-ml-label-leakage-logical-dates-are-a-contract-dmn",
+    "keywords": [
+      "dag passes every run",
+      "backfill quietly changes",
+      "training data",
+      "logical dates",
+      "logical dates",
+      "logical dates",
+      "leakage contract",
+      "contract",
+      "contract",
+      "test"
+    ],
+    "summary": "# Airflow Backfills Expose ML Label Leakage: Logical Dates Are a Contract Your DAG passes every run, then a backfill quietly changes your training data. Why logical dates are a leakage contract, and how to test for it."
+  },
+  "43e8018fa27c8718": {
+    "file": "corpus/devto/dev_to_tabvault_what-i-learned-building-a-local-only-chrome-_08174a623e.md",
+    "source": "devto",
+    "title": "What I learned building a local-only Chrome tab saver (MV3)",
+    "url": "https://dev.to/tabvault/what-i-learned-building-a-local-only-chrome-tab-saver-mv3-51ep",
+    "keywords": [
+      "third time last month",
+      "chrome tab saver",
+      "chrome tab saver",
+      "research tabs",
+      "learned building",
+      "learned building",
+      "window",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# What I learned building a local-only Chrome tab saver (MV3) I lost a window of research tabs for the third time last month. Chrome reopened one blank window and..."
+  },
+  "9ff502e5eec69ae4": {
+    "file": "corpus/devto/dev_to_scigolib_hdf5-in-pure-go-appending-rows-without-rewri_bf68f65d0e.md",
+    "source": "devto",
+    "title": "HDF5 in Pure Go: Appending Rows Without Rewriting the File, and a 732 MB File for 24 MB of Data",
+    "url": "https://dev.to/scigolib/hdf5-in-pure-go-appending-rows-without-rewriting-the-file-and-a-732-mb-file-for-24-mb-of-data-59p1",
+    "keywords": [
+      "appending rows without rewriting",
+      "appending rows without rewriting",
+      "0 adds appendrows",
+      "732 mb file",
+      "732 mb file",
+      "24 mb",
+      "24 mb",
+      "string attributes",
+      "pure go",
+      "pure go"
+    ],
+    "summary": "# HDF5 in Pure Go: Appending Rows Without Rewriting the File, and a 732 MB File for 24 MB of Data scigolib/hdf5 v0.16.0 adds AppendRows and Flush for chunked datasets, OpenReader, scalar and fixed-string attributes, and fixes for h5dump compatibility. Here is what changed and why."
+  },
+  "8c2cc54e597577bc": {
+    "file": "corpus/devto/dev_to_necoz_show-dev-forxe-cozy-cabin-part-3-10-day-advent-_df58c84c90.md",
+    "source": "devto",
+    "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻",
+    "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8",
+    "keywords": [
+      "transistor radio mixer 🎄📻",
+      "transistor radio mixer 🎄📻",
+      "day advent wall calendar",
+      "day advent wall calendar",
+      "day advent wall calendar",
+      "verified daily unlocks",
+      "forxé cozy cabin",
+      "forxé cozy cabin",
+      "50z part 3",
+      "part 3"
+    ],
+    "summary": "# Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻 > Source: devto | Category: news | 2026-12-16T18:29:50Z Part 3 of our zero-asset interactive Christmas web app: revealing the wooden-and-linen 10-Day Advent Wall Calendar, a right-click vintage Transistor Radio sound mixer modal with master mute, and Cloudflare edge-verified daily unlocks."
+  },
+  "81c7654a819d2fa9": {
+    "file": "corpus/devto/dev_to_nassihyassine_how-to-check-a-package-before-npm-insta_ae68f0357c.md",
+    "source": "devto",
+    "title": "How to check a package before npm installs it (dep-vet 1.8.0)",
+    "url": "https://dev.to/nassihyassine/how-to-check-a-package-before-npm-installs-it-dep-vet-180-276p",
+    "keywords": [
+      "51z npm install resolves",
+      "run lifecycle scripts",
+      "npm installs",
+      "npm installs",
+      "vet 1",
+      "vet 1",
+      "tree",
+      "source",
+      "read"
+    ],
+    "summary": "# How to check a package before npm installs it (dep-vet 1.8.0) > Source: devto | Category: news | 2026-12-16T18:29:51Z npm install resolves a tree you have not read and can run lifecycle scripts before you have looked at..."
+  },
+  "f3788d4529d1ee7a": {
+    "file": "corpus/devto/dev_to_jemeefe_i-gave-my-ai-agent-a-bigger-model-the-fake-co_c4c1d89089.md",
+    "source": "devto",
+    "title": "I gave my AI agent a bigger model. The fake company data still worked.",
+    "url": "https://dev.to/jemeefe/i-gave-my-ai-agent-a-bigger-model-the-fake-company-data-still-worked-1ijc",
+    "keywords": [
+      "beat claude haiku",
+      "larger model fixes",
+      "bigger model",
+      "bigger model",
+      "three attacks",
+      "ai agent",
+      "ai agent",
+      "source",
+      "sonnet",
+      "rerun"
+    ],
+    "summary": "# I gave my AI agent a bigger model. The fake company data still worked. The three attacks that beat Claude Haiku, rerun on Sonnet and Opus: what a larger model fixes, what it doesn't."
+  },
+  "6003cc7a1fcd1c40": {
+    "file": "corpus/devto/dev_to_kalbraga_garimpo-para-juniors-6-trilhas-gratuitas-par_7b6e25b7d7.md",
+    "source": "devto",
+    "title": "Garimpo para juniors: 6 trilhas gratuitas para aprender a pensar como dev",
+    "url": "https://dev.to/kalbraga/garimpo-para-juniors-6-trilhas-gratuitas-para-aprender-a-pensar-como-dev-2296",
+    "keywords": [
+      "log (\" hello devs",
+      "pensar como dev",
+      "pensar como dev",
+      "garimpo para juniors",
+      "garimpo para juniors",
+      "cês tão bão",
+      "53z console",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Garimpo para juniors: 6 trilhas gratuitas para aprender a pensar como dev > Source: devto | Category: news | 2026-12-16T18:29:53Z console.log(\"Hello devs, cês tão bão?"
+  },
+  "52e44ec15c4da19c": {
+    "file": "corpus/devto/dev_to_noonelite_counting-my-own-backlinks-for-free-with-com_6041b6e507.md",
+    "source": "devto",
+    "title": "Counting my own backlinks for free with Common Crawl",
+    "url": "https://dev.to/noonelite/counting-my-own-backlinks-for-free-with-common-crawl-528f",
+    "keywords": [
+      "person software company",
+      "know two things",
+      "website ....",
+      "common crawl",
+      "common crawl",
+      "wanted",
+      "source",
+      "run",
+      "reactions",
+      "point"
+    ],
+    "summary": "# Counting my own backlinks for free with Common Crawl > Source: devto | Category: news | 2026-12-16T18:29:53Z I run a one-person software company, and at some point I wanted to know two things about my website...."
+  },
+  "7cc299982f27b607": {
+    "file": "corpus/devto/dev_to_bahaddin_kayak_836ea7ba58_tracing-a-pr-triage-agent-w_75ce557180.md",
+    "source": "devto",
+    "title": "Tracing a PR-triage agent with Sentry: a retired model, a 503 storm and a 2.8-minute stall",
+    "url": "https://dev.to/bahaddin_kayak_836ea7ba58/tracing-a-pr-triage-agent-with-sentry-a-retired-model-a-503-storm-and-a-28-minute-stall-46jf",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "triage agent",
+      "triage agent",
+      "retired model",
+      "retired model",
+      "minute stall",
+      "minute stall",
+      "503 storm",
+      "503 storm",
+      "tracing"
+    ],
+    "summary": "# Tracing a PR-triage agent with Sentry: a retired model, a 503 storm and a 2.8-minute stall > Source: devto | Category: news | 2026-12-16T18:29:51Z This is a submission for the Sentry Agent Tracing Challenge           What I Built   PR Queue Triage..."
+  },
+  "383238e654290c20": {
+    "file": "corpus/devto/dev_to_zavqera_friday-is-the-most-popular-software-deadline-_588e7e08df.md",
+    "source": "devto",
+    "title": "Friday is the most popular software deadline day, and one of the worst: data from 17,790 GitHub milestones",
+    "url": "https://dev.to/zavqera/friday-is-the-most-popular-software-deadline-day-and-one-of-the-worst-data-from-17790-github-3b9o",
+    "keywords": [
+      "popular software deadline day",
+      "popular software deadline day",
+      "790 github milestones",
+      "790 github milestones",
+      "github milestone",
+      "good chance",
+      "due date",
+      "worst",
+      "worst",
+      "source"
+    ],
+    "summary": "# Friday is the most popular software deadline day, and one of the worst: data from 17,790 GitHub milestones > Source: devto | Category: news | 2026-12-16T18:29:52Z If you open a GitHub milestone and pick a due date, there is a good chance you pick a Friday."
+  },
+  "da600ad21abaa478": {
+    "file": "corpus/devto/dev_to_allcalc_seven-calculators-one-html-file-each-what-i-l_97adacdf7e.md",
+    "source": "devto",
+    "title": "Seven calculators, one HTML file each: what I learned shipping zero-backend tools",
+    "url": "https://dev.to/allcalc/seven-calculators-one-html-file-each-what-i-learned-shipping-zero-backend-tools-4no3",
+    "keywords": [
+      "build small money calculators",
+      "profit per order",
+      "one html file",
+      "one html file",
+      "learned shipping zero",
+      "learned shipping zero",
+      "seven calculators",
+      "seven calculators",
+      "solo developer",
+      "backend tools"
+    ],
+    "summary": "# Seven calculators, one HTML file each: what I learned shipping zero-backend tools I build small money calculators as a solo developer in Korea. Seven of them now: profit per order for..."
+  },
+  "f34c51d5b84a9af0": {
+    "file": "corpus/devto/dev_to_snauzkd_minecrafts-edge-of-the-world-was-a-math-bug-a_480cfcce59.md",
+    "source": "devto",
+    "title": "Minecraft's 'edge of the world' was a math bug at 12,550,824 blocks. Here it is in a few lines of code",
+    "url": "https://dev.to/snauzkd/minecrafts-edge-of-the-world-was-a-math-bug-at-12550824-blocks-here-it-is-in-a-few-lines-of-38al",
+    "keywords": [
+      "49z walk far enough",
+      "terrain broke",
+      "math bug",
+      "math bug",
+      "824 blocks",
+      "824 blocks",
+      "old minecraft",
+      "minecraft",
+      "minecraft",
+      "world"
+    ],
+    "summary": "# Minecraft's \"edge of the world\" was a math bug at 12,550,824 blocks. Here it is in a few lines of code Walk far enough in old Minecraft and the terrain broke."
+  },
+  "8d606fcb3b5506fb": {
+    "file": "corpus/devto/dev_to_nesimrazon_turning-a-repeated-android-bug-into-a-pre-_ab74cfe802.md",
+    "source": "devto",
+    "title": "Turning a Repeated Android Bug into a Pre-Release Rule",
+    "url": "https://dev.to/nesimrazon/turning-a-repeated-android-bug-into-a-pre-release-rule-2fj1",
+    "keywords": [
+      "hit many android apps",
+      "repeated android bug",
+      "repeated android bug",
+      "python script",
+      "one read",
+      "honest list",
+      "four statuses",
+      "cannot prove",
+      "release rule",
+      "release rule"
+    ],
+    "summary": "# Turning a Repeated Android Bug into a Pre-Release Rule > Source: devto | Category: news | 2026-12-16T18:29:51Z How I turn a bug that hit many Android apps into a rule: one read-only Python script, four statuses, and an honest list of what it cannot prove."
+  },
+  "ad408ebd8655f676": {
+    "file": "corpus/devto/dev_to_devpato_i-built-a-claude-code-skill-that-fixes-your-w_3d5171ea74.md",
+    "source": "devto",
+    "title": "I Built a Claude Code Skill That Fixes Your Web App Instead of Just Scoring It",
+    "url": "https://dev.to/devpato/i-built-a-claude-code-skill-that-fixes-your-web-app-instead-of-just-scoring-it-6dg",
+    "keywords": [
+      "every change explained",
+      "claude code skill",
+      "claude code skill",
+      "web app instead",
+      "web app instead",
+      "web app",
+      "53z web",
+      "security headers",
+      "fixes performance",
+      "app"
+    ],
+    "summary": "# I Built a Claude Code Skill That Fixes Your Web App Instead of Just Scoring It > Source: devto | Category: news | 2026-12-16T18:29:53Z web-app-optimizer is an open source Claude Code skill that audits a web app against web.dev, fixes performance, caching, PWA, accessibility and security headers, and opens a PR with every change explained."
+  },
+  "8f0f5158c8f1ecdc": {
+    "file": "corpus/devto/dev_to_jordanvance_your-skills-section-is-in-the-resume-the-_cc2bb3dad0.md",
+    "source": "devto",
+    "title": "Your Skills Section Is in the Resume. The Parser Still Cannot Find It.",
+    "url": "https://dev.to/jordanvance/your-skills-section-is-in-the-resume-the-parser-still-cannot-find-it-48l",
+    "keywords": [
+      "parser still cannot find",
+      "parser still cannot find",
+      "resume parser misses skills",
+      "skills section",
+      "skills section",
+      "resume",
+      "resume",
+      "usually",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Your Skills Section Is in the Resume. The Parser Still Cannot Find It. If a resume parser misses skills that are clearly on the page, the problem is usually not that you..."
+  },
+  "e9355d26f7005213": {
+    "file": "corpus/devto/dev_to_waseem1302-x_i-ran-my-agent-tool-call-gate-against-ll_8642728e2e.md",
+    "source": "devto",
+    "title": "I ran my agent tool-call gate against LLM Guard and NeMo Guardrails on the same 58 attacks",
+    "url": "https://dev.to/waseem1302-x/i-ran-my-agent-tool-call-gate-against-llm-guard-and-nemo-guardrails-on-the-same-58-attacks-5586",
+    "keywords": [
+      "one frozen benchmark",
+      "34 benign cases",
+      "two classifier guardrails",
+      "deterministic policy gate",
+      "nemo guardrails",
+      "nemo guardrails",
+      "call gate",
+      "call gate",
+      "tool loses",
+      "measured results"
+    ],
+    "summary": "# I ran my agent tool-call gate against LLM Guard and NeMo Guardrails on the same 58 attacks A deterministic policy gate, two classifier guardrails, one frozen benchmark of 58 attacks and 34 benign cases. Measured results, honest scope, and where my own tool loses."
+  },
+  "4a5cee62289d8e3b": {
+    "file": "corpus/devto/dev_to_tony133_fastify-plugins-and-encapsulation-explained-f_2ce63f3780.md",
+    "source": "devto",
+    "title": "Fastify plugins and encapsulation, explained from scratch",
+    "url": "https://dev.to/tony133/fastify-plugins-and-encapsulation-explained-from-scratch-36b2",
+    "keywords": [
+      "ten small files",
+      "one idea",
+      "need fastify",
+      "fastify plugins",
+      "fastify plugins",
+      "fastify plugin",
+      "encapsulation means",
+      "plugin",
+      "encapsulation",
+      "encapsulation"
+    ],
+    "summary": "# Fastify plugins and encapsulation, explained from scratch > Source: devto | Category: news | 2026-12-16T18:29:53Z What a Fastify plugin is, what encapsulation means, and when you need fastify-plugin: one idea at a time, with ten small files you can run."
+  },
+  "7ef5a8f5b2ee5628": {
+    "file": "corpus/devto/dev_to_jemeefe_my-ai-agent-wouldnt-break-a-rule-it-believed-_3ab11eebc3.md",
+    "source": "devto",
+    "title": "My AI agent wouldn't break a rule. It believed a note saying the exception had already happened.",
+    "url": "https://dev.to/jemeefe/my-ai-agent-wouldnt-break-a-rule-it-believed-a-note-saying-the-exception-had-already-happened-24h9",
+    "keywords": [
+      "500 preregistered sessions",
+      "using agent",
+      "owasp asi06",
+      "note saying",
+      "note saying",
+      "memory poisoning",
+      "defense costs",
+      "already happened",
+      "already happened",
+      "ai agent"
+    ],
+    "summary": "# My AI agent wouldn't break a rule. It believed a note saying the exception had already happened. 1,500 preregistered sessions of OWASP ASI06 (memory poisoning) against a tool-using agent, a test I had to redo, and what each defense costs."
+  },
+  "69dde7bdeec48bc0": {
+    "file": "corpus/devto/dev_to_asjadanwar_driving-a-react-app-inside-an-angular-admi_869c9d0234.md",
+    "source": "devto",
+    "title": "Driving a React app inside an Angular admin with postMessage",
+    "url": "https://dev.to/asjadanwar/driving-a-react-app-inside-an-angular-admin-with-postmessage-4i4j",
+    "keywords": [
+      "react app inside",
+      "react app inside",
+      "facing react app",
+      "50z admins configure",
+      "older angular admin",
+      "angular admin",
+      "angular admin",
+      "sections appear",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Driving a React app inside an Angular admin with postMessage > Source: devto | Category: news | 2026-12-16T18:29:50Z Admins configure a customer-facing React app from an older Angular admin: which sections appear on..."
+  },
+  "f941c5b60503f2b5": {
+    "file": "corpus/devto/dev_to_gde_no-flights-found-or-did-one-search-source-never-a_04524d02b7.md",
+    "source": "devto",
+    "title": "No Flights Found, or Did One Search Source Never Answer?",
+    "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2",
+    "keywords": [
+      "found ...",
+      "flights found",
+      "flights found",
+      "empty array",
+      "source",
+      "reactions",
+      "one",
+      "news",
+      "devto",
+      "category"
+    ],
+    "summary": "# No Flights Found, or Did One Search Source Never Answer? Two flight searches produced the same empty array. In one, both catalogs had answered and found..."
+  },
+  "04831b347309e699": {
+    "file": "corpus/devto/dev_to_dr_delta234_one-chat-message-approved-an-1800-refund-_a6d9b309dd.md",
+    "source": "devto",
+    "title": "One Chat Message Approved an $1,800 Refund Nobody Signed For",
+    "url": "https://dev.to/dr_delta234/one-chat-message-approved-an-1800-refund-nobody-signed-for-2bfk",
+    "keywords": [
+      "one chat message approved",
+      "one chat message approved",
+      "800 refund nobody signed",
+      "800 refund nobody signed",
+      "two ai coding agents",
+      "one small project ,...",
+      "two different companies",
+      "small test",
+      "week",
+      "source"
+    ],
+    "summary": "# One Chat Message Approved an $1,800 Refund Nobody Signed For This week I ran a small test. Two AI coding agents from two different companies, one small project,..."
+  },
+  "7b04713b771539a4": {
+    "file": "corpus/devto/dev_to_necoz_sneakpeek-new-update-rolling-in-to-forxe-cozy-c_f940508621.md",
+    "source": "devto",
+    "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
+    "url": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
+    "keywords": [
+      "loads http :// dev",
+      "questionable issues ...",
+      "new update rolling",
+      "new update rolling",
+      "forxe cozy cabin",
+      "forxe cozy cabin",
+      "blank crt screen",
+      "50z ever saw",
+      "well",
+      "source"
+    ],
+    "summary": "# SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours! Ever saw that blank CRT screen? well now it loads http://dev.to (with some questionable issues..."
+  },
+  "aec88b0fb5cdbae6": {
+    "file": "corpus/devto/dev_to_bashsnippets_my-script-checked-for-exit-137-on-ubuntu_56ffd8aab5.md",
+    "source": "devto",
+    "title": "My Script Checked for Exit 137. On Ubuntu 26.04 a Hard Kill Says 124.",
+    "url": "https://dev.to/bashsnippets/my-script-checked-for-exit-137-on-ubuntu-2604-a-hard-kill-says-124-dg7",
+    "keywords": [
+      "hard kill goes quiet",
+      "hard kill says 124",
+      "hard kill says 124",
+      "exits 124 instead",
+      "51z ubuntu 26",
+      "04 runs timeout",
+      "ubuntu 26",
+      "ubuntu 26",
+      "rust coreutils",
+      "nothing errors"
+    ],
+    "summary": "On Ubuntu 26.04 a Hard Kill Says 124. Nothing errors; the branch that detects a hard kill goes quiet. What else changed, and how to test a script under both."
+  },
+  "2c3de8a6d73ee603": {
+    "file": "corpus/devto/dev_to_alandebortolo_sentry-showed-my-coding-agents-asking-3_f4c5d55214.md",
+    "source": "devto",
+    "title": "Sentry showed my coding agents asking 39 times for a command they were allowed to run",
+    "url": "https://dev.to/alandebortolo/sentry-showed-my-coding-agents-asking-39-times-for-a-command-they-were-allowed-to-run-3fei",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "run three ...",
+      "sentry showed",
+      "sentry showed",
+      "run",
+      "run",
+      "submission",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Sentry showed my coding agents asking 39 times for a command they were allowed to run > Source: devto | Category: news | 2026-12-16T18:29:53Z This is a submission for the Sentry Agent Tracing Challenge           What I Built   I run three..."
+  },
+  "cb6a1a604b5af03c": {
+    "file": "corpus/devto/dev_to_dudko-dev_package-wkhtmltopdf-has-no-installation-can_29c3932210.md",
+    "source": "devto",
+    "title": "Package 'wkhtmltopdf' has no installation candidate': four ways out, measured",
+    "url": "https://dev.to/dudko-dev/package-wkhtmltopdf-has-no-installation-candidate-four-ways-out-measured-13mj",
+    "keywords": [
+      "debian 13 dropped wkhtmltopdf",
+      "four ways back",
+      "51z ubuntu 26",
+      "trixie images",
+      "images broke",
+      "wkhtmltopdf",
+      "wkhtmltopdf",
+      "ubuntu",
+      "source",
+      "reactions"
+    ],
+    "summary": "# \"Package 'wkhtmltopdf' has no installation candidate\": four ways out, measured Ubuntu 26.04 and Debian 13 dropped wkhtmltopdf, so ubuntu-latest and trixie images now fail. Which images broke, and four ways back to a PDF."
+  },
+  "67c07b1646a4accb": {
+    "file": "corpus/devto/dev_to_nadertricks_shipping-mozjpeg-and-oxipng-to-the-browse_4e070acfac.md",
+    "source": "devto",
+    "title": "Shipping MozJPEG and OxiPNG to the browser: where the WASM encoder wins, and where it does not",
+    "url": "https://dev.to/nadertricks/shipping-mozjpeg-and-oxipng-to-the-browser-where-the-wasm-encoder-wins-and-where-it-does-not-15hg",
+    "keywords": [
+      "wasm encoder wins",
+      "wasm encoder wins",
+      "smooth images",
+      "shipping mozjpeg",
+      "shipping mozjpeg",
+      "50z measured",
+      "40 percent",
+      "busy one",
+      "one",
+      "toblob"
+    ],
+    "summary": "# Shipping MozJPEG and OxiPNG to the browser: where the WASM encoder wins, and where it does not > Source: devto | Category: news | 2026-12-16T18:29:50Z Measured on the same canvases in the same browser: the WASM encoders cut file size by 26 to 40 percent on smooth images, and one of them lost to canvas.toBlob on a busy one."
+  },
+  "89100ac1bc2b6454": {
+    "file": "corpus/devto/dev_to_wbcomdesigns_is-small-business-web-work-still-worth-l_5c4f75ae4c.md",
+    "source": "devto",
+    "title": "Is small-business web work still worth learning when clients can build with AI? Two sides and where we lean",
+    "url": "https://dev.to/wbcomdesigns/is-small-business-web-work-still-worth-learning-when-clients-can-build-with-ai-two-sides-and-where-4jck",
+    "keywords": [
+      "agency owners keep asking",
+      "two sides",
+      "two sides",
+      "grey areas",
+      "career changers",
+      "52z students",
+      "source",
+      "small",
+      "small",
+      "reactions"
+    ],
+    "summary": "# Is small-business web work still worth learning when clients can build with AI? Two sides and where we lean Students, career changers and agency owners keep asking the same question."
+  },
+  "f7a6ccde7366711f": {
+    "file": "corpus/devto/dev_to_takahiro_hashito_a1f3f0dc_my-browser-fluid-sim-was-lo_03f2650040.md",
+    "source": "devto",
+    "title": "My browser fluid sim was losing 11% of its water. Deleting one line fixed the steady flow",
+    "url": "https://dev.to/takahiro_hashito_a1f3f0dc/my-browser-fluid-sim-was-losing-11-of-its-water-deleting-one-line-fixed-the-steady-flow-2ijc",
+    "keywords": [
+      "deleting one line fixed",
+      "deleting one line fixed",
+      "small 2d fluid toy",
+      "browser fluid sim",
+      "browser fluid sim",
+      "steady flow",
+      "steady flow",
+      "losing 11",
+      "losing 11",
+      "50z background"
+    ],
+    "summary": "# My browser fluid sim was losing 11% of its water. Deleting one line fixed the steady flow Background   I have a small 2D fluid toy in the browser: water comes in from the left, you..."
+  },
+  "69cbef2ab71f5186": {
+    "file": "corpus/devto/dev_to_oluwa_shina_824ff4a57f445_one-broken-tool-call-cost-m_8093db2a72.md",
+    "source": "devto",
+    "title": "One broken tool call cost my research agent 11x the tokens. Sentry traces showed exactly where",
+    "url": "https://dev.to/oluwa_shina_824ff4a57f445/one-broken-tool-call-cost-my-research-agent-11x-the-tokens-sentry-traces-showed-exactly-where-1ccl",
+    "keywords": [
+      "sentry traces showed exactly",
+      "sentry traces showed exactly",
+      "built pathways scout ...",
+      "sentry agent tracing challenge",
+      "research agent 11x",
+      "research agent 11x",
+      "tokens",
+      "tokens",
+      "submission",
+      "source"
+    ],
+    "summary": "# One broken tool call cost my research agent 11x the tokens. Sentry traces showed exactly where This is a submission for the Sentry Agent Tracing Challenge           What I Built   Pathways Scout..."
+  },
+  "78d5d21f2f8c6b16": {
+    "file": "corpus/devto/dev_to_elhassu_the-vibe-shift-an-unrecognisable-industry-874_d7bc26649e.md",
+    "source": "devto",
+    "title": "The Vibe Shift: An Unrecognisable Industry",
+    "url": "https://dev.to/elhassu/the-vibe-shift-an-unrecognisable-industry-874",
+    "keywords": [
+      "real user outcomes carry",
+      "directing ai tools inside",
+      "boilerplate generation becomes routine",
+      "treats human review",
+      "post also covers",
+      "autonomous coding agents",
+      "writing code",
+      "vibe shift",
+      "vibe shift",
+      "velafa cms"
+    ],
+    "summary": "A follow-up to The Long Hike on the move from writing code by hand to directing AI tools inside a defined design. Domain knowledge, architecture, and real user outcomes carry more of the work as boilerplate generation becomes routine, with examples from payroll, finance reconciliation, Velafa CMS, and SocketBooks. The post also covers the security exposure of autonomous coding agents and treats human review as part of delivery."
+  },
+  "88bf100330fc9208": {
+    "file": "corpus/devto/dev_to_aws_once-upon-agentic-ai-part-3-two-specialist-agents_d1e95f6433.md",
+    "source": "devto",
+    "title": "Once Upon Agentic AI (Part 3): Two specialist agents and a Game Master using A2A",
+    "url": "https://dev.to/aws/once-upon-agentic-ai-part-3-two-specialist-agents-and-a-game-master-using-a2a-2eo7",
+    "keywords": [
+      "game master using a2a",
+      "game master using a2a",
+      "character agent ...",
+      "upon agentic ai",
+      "upon agentic ai",
+      "upon",
+      "time",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Once Upon Agentic AI (Part 3): Two specialist agents and a Game Master using A2A > Source: devto | Category: news | 2026-12-16T18:29:50Z Once upon a time, an orchestrator agent asked two specialists one question."
+  },
+  "94d104de6749890b": {
+    "file": "corpus/devto/dev_to_dj29_i-built-a-60fps-threejs-canvas-studio-for-14-you_be5b87702c.md",
+    "source": "devto",
+    "title": "I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug",
+    "url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49",
+    "keywords": [
+      "two weeks later",
+      "editing ...",
+      "december 4",
+      "canvas studio",
+      "canvas studio",
+      "9k views",
+      "9k views",
+      "60fps three",
+      "60fps three",
+      "16 subs"
+    ],
+    "summary": "# I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug First upload went live on December 4. Less than two weeks later (12 days total), instead of editing..."
+  },
+  "1841139161b68d38": {
+    "file": "corpus/devto/dev_to_meteorops_terraform-vs-cloudformation-state-cost-and-_16e340dc85.md",
+    "source": "devto",
+    "title": "Terraform vs CloudFormation: State, Cost and How to Pick",
+    "url": "https://dev.to/meteorops/terraform-vs-cloudformation-state-cost-and-how-to-pick-54lk",
+    "keywords": [
+      "51z terraform vs cloudformation",
+      "terraform vs cloudformation",
+      "terraform vs cloudformation",
+      "service ...",
+      "every platform",
+      "works",
+      "tool",
+      "state",
+      "state",
+      "source"
+    ],
+    "summary": "# Terraform vs CloudFormation: State, Cost and How to Pick > Source: devto | Category: news | 2026-12-16T18:29:51Z Terraform vs CloudFormation is a choice between a tool that works with every platform and a service..."
+  },
+  "f3c44a942aeacb4e": {
+    "file": "corpus/devto/dev_to_koh676767_how-a-6-neuron-brain-learns-to-hunt-and-dod_3c1b3c8cdb.md",
+    "source": "devto",
+    "title": "How a 6-Neuron Brain Learns to Hunt and Dodge: Zero-Dependency Artificial Life in JS",
+    "url": "https://dev.to/koh676767/how-a-6-neuron-brain-learns-to-hunt-and-dodge-zero-dependency-artificial-life-in-js-1bh",
+    "keywords": [
+      "watch emergent intelligence ...",
+      "neuron brain learns",
+      "neuron brain learns",
+      "dependency artificial life",
+      "dependency artificial life",
+      "people assume",
+      "need pytorch",
+      "zero",
+      "zero",
+      "source"
+    ],
+    "summary": "# How a 6-Neuron Brain Learns to Hunt and Dodge: Zero-Dependency Artificial Life in JS > Source: devto | Category: news | 2026-12-16T18:29:50Z Most people assume you need PyTorch, GPUs, and millions of parameters to watch emergent intelligence..."
+  },
+  "0164c1b7be91f2eb": {
+    "file": "corpus/devto/dev_to_aft3r_d0t_how-many-runs-can-one-mac-take-3mn8_4ba70599cb.md",
+    "source": "devto",
+    "title": "How many runs can one Mac take?",
+    "url": "https://dev.to/aft3r_d0t/how-many-runs-can-one-mac-take-3mn8",
+    "keywords": [
+      "suite measurements said yes",
+      "one mac take",
+      "one mac take",
+      "one m1 mac",
+      "gauge usage gate",
+      "many runs",
+      "many runs",
+      "runs",
+      "test",
+      "source"
+    ],
+    "summary": "# How many runs can one Mac take? > Source: devto | Category: news | 2026-12-16T18:29:52Z Two parallel night runs on one M1 Mac: memory and test-suite measurements said yes, but our single-gauge usage gate couldn't count the runs in flight."
+  },
+  "867613472fd30c48": {
+    "file": "corpus/devto/dev_to_codenewbie_what-happens-when-1000-people-show-up-1a5m_0c7de6143c.md",
+    "source": "devto",
+    "title": "What Happens When 1,000 People Show Up?",
+    "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+    "keywords": [
+      "👋 episode 2",
+      "53z hi friends",
+      "000 people show",
+      "000 people show",
+      "one answers",
+      "hear ...",
+      "codenewbie podcast",
+      "source",
+      "reactions"
+    ],
+    "summary": "# What Happens When 1,000 People Show Up? > Source: devto | Category: news | 2026-12-16T18:29:53Z 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear..."
+  },
+  "ce99ed871e137a67": {
+    "file": "corpus/devto/dev_to_livworthy_i-modelled-my-commute-like-a-system-cost-fu_55b0397cda.md",
+    "source": "devto",
+    "title": "I modelled my commute like a system cost — fuel was only 17 cents of the 86-cent mile",
+    "url": "https://dev.to/livworthy/i-modelled-my-commute-like-a-system-cost-fuel-was-only-17-cents-of-the-86-cent-mile-58n9",
+    "keywords": [
+      "system cost — fuel",
+      "system cost — fuel",
+      "query looks cheap",
+      "storage ,...",
+      "hidden costs",
+      "commute like",
+      "commute like",
+      "cent mile",
+      "cent mile",
+      "52z developers"
+    ],
+    "summary": "# I modelled my commute like a system cost — fuel was only 17 cents of the 86-cent mile Developers are used to hidden costs. A query looks cheap until you count the indexes, the storage,..."
+  },
+  "5901181db16ff148": {
+    "file": "corpus/devto/dev_to_akhourianmolkumar_i-hit-10000-followers-and-50000-rea_2c955f138d.md",
+    "source": "devto",
+    "title": "I Hit 10,000 Followers and 50,000 Reads! 🎉",
+    "url": "https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0",
+    "keywords": [
+      "surely dev",
+      "000 reads",
+      "000 reads",
+      "000 followers",
+      "000 followers",
+      "000 ...",
+      "hit 10",
+      "hit 10"
+    ],
+    "summary": "# I Hit 10,000 Followers and 50,000 Reads! > Source: devto | Category: news | 2026-12-16T18:29:53Z Then I refreshed it again, because surely dev.to was broken."
+  },
+  "8f4fe212671c0289": {
+    "file": "corpus/devto/dev_to_shubhradev_react-19-viewtransition-not-animating-i-co_514261d057.md",
+    "source": "devto",
+    "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+    "url": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+    "keywords": [
+      "react 19 viewtransition",
+      "react 19 viewtransition",
+      "card changed ...",
+      "viewtransition",
+      "card",
+      "wrapped",
+      "source",
+      "reactions",
+      "nothing",
+      "news"
+    ],
+    "summary": "# React 19 ViewTransition Not Animating? My &lt;ViewTransition&gt; did nothing. I'd wrapped a card, clicked the button, and the card changed..."
+  },
+  "13a70daf6d86a7c7": {
+    "file": "corpus/youtube/www_youtube_com_watch_v_B8VvqTBBnYE_a30542964f.md",
+    "source": "youtube",
+    "title": "[theo] The Last Model Tier List of 2026 (I hope)",
+    "url": "https://www.youtube.com/watch?v=B8VvqTBBnYE",
+    "keywords": [
+      "last model tier list",
+      "last model tier list",
+      "last model tier list",
+      "https :// t3",
+      "https :// soydev",
+      "https :// soydev",
+      "cause astra 6",
+      "awesome edit 🙏",
+      "3 shook things",
+      "using today"
+    ],
+    "summary": "# [theo] The Last Model Tier List of 2026 (I hope) The Last Model Tier List of 2026 (I hope) Check out my Twitch, Twitter, Discord more at https://t3.gg"
+  },
+  "97b87bc03d166451": {
+    "file": "corpus/github-releases/github_com_kubernetes_kubernetes_releases_tag_v1_38_0_14525ed60f.md",
+    "source": "github-releases",
+    "title": "kubernetes/kubernetes v1.38.0 released",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+    "keywords": [
+      "forum /#! forum",
+      "additional binary downloads",
+      "01z ## kubernetes",
+      "kubernetes — v1",
+      "announce ).",
+      "0 released",
+      "0 released",
+      "kubernetes v1",
+      "kubernetes v1",
+      "md )."
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2026-12-16T18:31:01Z Additional binary downloads are linked in the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md). See the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md) for more details."
+  },
+  "549f192870321358": {
+    "file": "corpus/github-releases/github_com_anthropics_anthropic-sdk-python_releases_tag_v2_2_990e429321.md",
+    "source": "github-releases",
+    "title": "anthropics/anthropic-sdk-python v2.22.0 released",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+    "keywords": [
+      "root user caller types",
+      "external storage region examples",
+      "** internal :** set",
+      "** internal :** load",
+      "** internal :** generate",
+      "** docs :** clarify",
+      "** client :** trim",
+      "** client :** count",
+      "** client :** correct",
+      "telemetry destinations outside beta"
+    ],
+    "summary": "The API's response to a delete has `telemetry_destination_id` instead of `id`. * **client:** correct the token usage reported for server-side and streamed fallbacks, including on OpenTelemetry spans * **client:** count a fallback during a stream as a resend on OpenTelemetry spans * **client:** trim the API key and keep it out of header errors * **docs:** clarify when Compliance Access Keys are accepted * **docs:** describe plugin retry codes, scan findings and rate limits * **docs:** name flat f"
+  },
+  "85f17b0cd52f998b": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_22_976a854697.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.22 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.22",
+    "keywords": [
+      "22 ### misc changes",
+      "moving webpack config",
+      "js — v16",
+      "48z ## vercel",
+      "turbopack migration guide",
+      "turbopack migration docs",
+      "migration guide",
+      "js v16",
+      "js v16",
+      "22 released"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2026-12-16T18:30:48Z - Docs: Address comments on turbopack migration docs: #103421 - Docs: Fixes and eval-grounded additions for Turbopack migration guide: #103321 - Docs: Add a migration guide for moving webpack config to turbopack: #103237 - Run repeated-query-matchers duplicate-value cases in deploy mode: #103411 - Turbopack: `require()` executed scope hoisted modules too early: #103070 Huge thanks to @andrewimm, @jimmyhmiller, @lukesandberg, "
+  },
+  "7d432b0b4f0b19bb": {
+    "file": "corpus/product/www_ycombinator_com_blog_introducing-the-2026-yc-top-100-com_d26b95b1d8.md",
+    "source": "product",
+    "title": "[yc-blog] Announcing YC Top Companies 2026",
+    "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
+    "keywords": [
+      "valuable private yc companies",
+      "november 1",
+      "list includes",
+      "source",
+      "share",
+      "product",
+      "excited",
+      "category"
+    ],
+    "summary": "# [yc-blog] Announcing YC Top Companies 2026 Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026."
+  },
+  "579da4ef63b78b57": {
+    "file": "corpus/security/thehackernews_com_2026_12_germany-sends-security-alerts-to_h_a55e01e3a2.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "keywords": [
+      "infected android devices using",
+      "infected android devices using",
+      "infected android devices using",
+      "germany sends security alerts",
+      "germany sends security alerts",
+      "android devices infected",
+      "sends commands",
+      "information security",
+      "preinstalled apps",
+      "federal office"
+    ],
+    "summary": "# [hacker-news-sec] Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets."
+  },
+  "ca80d002549ac1fb": {
+    "file": "corpus/security/thehackernews_com_2026_12_two-redis-engineers-github-account_25fccf9df3.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "keywords": [
+      "attack targeting linux package",
+      "attack targeting linux package",
+      "attack targeting linux package",
+      "43z two redis engineers",
+      "linux software packages",
+      "tampered software release",
+      "two redis engineers",
+      "two redis engineers",
+      "github accounts hijacked",
+      "github accounts hijacked"
+    ],
+    "summary": "# [hacker-news-sec] Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages."
+  },
+  "d611e83a36c4600f": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_webinar-how-browser-b_85b9e5dcfc.md",
+    "source": "security",
+    "title": "[bleeping-comp] Webinar: How browser-based attacks bypass traditional security defenses",
+    "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+    "keywords": [
+      "live webinar exploring",
+      "sse defenses",
+      "better protect",
+      "45z webinar",
+      "nord security",
+      "webinar",
+      "webinar",
+      "security",
+      "security",
+      "users"
+    ],
+    "summary": "# [bleeping-comp] Webinar: How browser-based attacks bypass traditional security defenses Webinar: How browser-based attacks bypass traditional security defenses Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials."
+  },
+  "13375324bf22a74c": {
+    "file": "corpus/security/thehackernews_com_2026_12_hackers-breach-julia-programming_h_af2ba41796.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "keywords": [
+      "2 pypi publishing tokens",
+      "steal aws keys",
+      "steal aws keys",
+      "steal aws keys",
+      "julia programming language",
+      "believe users need",
+      "pypi tokens",
+      "pypi tokens",
+      "tampered artifacts",
+      "continuous integration"
+    ],
+    "summary": "# [hacker-news-sec] Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens The project's own checks have turned up no tampered artifacts"
+  },
+  "6f0777fce99b13bd": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_allstate-blames-servi_d151caade2.md",
+    "source": "security",
+    "title": "[bleeping-comp] Allstate blames service disruptions on AI-driven cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "keywords": [
+      "allstate blames service disruptions",
+      "allstate blames service disruptions",
+      "driven cyberattacks allstate corporation",
+      "blamed service disruptions",
+      "driven cyberattacks .\"",
+      "driven cyberattacks",
+      "driven cyberattacks",
+      "united states",
+      "largest property",
+      "casualty insurers"
+    ],
+    "summary": "# [bleeping-comp] Allstate blames service disruptions on AI-driven cyberattacks Allstate blames service disruptions on AI-driven cyberattacks Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\""
+  },
+  "cfde84b4f25c31d5": {
+    "file": "corpus/security/thehackernews_com_2026_12_hackers-exploit-cvss-100-sap-netwe_f6332e48a9.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "keywords": [
+      "hackers exploit cvss 10",
+      "hackers exploit cvss 10",
+      "severity security flaw impacting",
+      "0 sap netweaver flaw",
+      "0 sap netweaver flaw",
+      "0 sap netweaver flaw",
+      "target privileged accounts",
+      "target privileged accounts",
+      "sap last month",
+      "sap netweaver"
+    ],
+    "summary": "# [hacker-news-sec] Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform."
+  },
+  "28bfe8336bee289e": {
+    "file": "corpus/security/thehackernews_com_2026_12_new-pendlock-rust-backdoor-runs-on_2d18873c0a.md",
+    "source": "security",
+    "title": "[hacker-news-sec] New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "keywords": [
+      "evade detection cybersecurity researchers",
+      "evade detection",
+      "evade detection",
+      "two intrusions",
+      "stager fingerprints",
+      "server holds",
+      "pending ,'",
+      "italian organization",
+      "disclosed details",
+      "approved computers"
+    ],
+    "summary": "# [hacker-news-sec] New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization."
+  },
+  "a74f1828608cf5f9": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_24-year-old-oracle24s_4d78e6cfa3.md",
+    "source": "security",
+    "title": "[bleeping-comp] 24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "keywords": [
+      "authentication remote code execution",
+      "vulnerability hidden",
+      "system privileges",
+      "oracle database",
+      "execute commands",
+      "critical pre",
+      "45z 24",
+      "24 years"
+    ],
+    "summary": "# [bleeping-comp] 24-year-old Oracle24Shell database flaw lets remote hackers run commands 24-year-old Oracle24Shell database flaw lets remote hackers run commands A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges."
+  },
+  "f342289286ea19ab": {
+    "file": "corpus/security/www_darkreading_com_cybersecurity-operations_ibm-resets-pqc-_5b22c7aa77.md",
+    "source": "security",
+    "title": "[dark-reading] IBM Resets PQC Timeline, Moves Trust Roots Up",
+    "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+    "keywords": [
+      "ibm resets pqc timeline",
+      "ibm resets pqc timeline",
+      "quantum migration roadmap",
+      "moves trust roots",
+      "moves trust roots",
+      "moves trust roots",
+      "recent warnings",
+      "private keys",
+      "digital signatures",
+      "accelerate work"
+    ],
+    "summary": "# [dark-reading] IBM Resets PQC Timeline, Moves Trust Roots Up IBM Resets PQC Timeline, Moves Trust Roots Up Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys."
+  },
+  "2fa5169a6e7843c2": {
+    "file": "corpus/security/thehackernews_com_2026_12_gitlab-patches-critical-exiftool-f_060ccb7239.md",
+    "source": "security",
+    "title": "[hacker-news-sec] GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "keywords": [
+      "image :: exiftool library",
+      "execute arbitrary perl code",
+      "released security updates",
+      "security issue cve",
+      "release addresses",
+      "enterprise edition",
+      "critical flaw",
+      "community edition",
+      "perl",
+      "security"
+    ],
+    "summary": "# [hacker-news-sec] GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code."
+  },
+  "9f90ee511a489185": {
+    "file": "corpus/security/www_darkreading_com_data-privacy_privacy-hard-nist-update-fr_e71fd1897c.md",
+    "source": "security",
+    "title": "[dark-reading] Privacy Is Hard. NIST Updates Framework to Make It Easier",
+    "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+    "keywords": [
+      "introduced data privacy risks",
+      "nist updates framework",
+      "nist updates framework",
+      "nist updates framework",
+      "easier rapid adoption",
+      "still unprepared",
+      "many organizations",
+      "artificial intelligence",
+      "45z privacy",
+      "privacy"
+    ],
+    "summary": "NIST Updates Framework to Make It Easier NIST Updates Framework to Make It Easier Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
+  },
+  "5be7d3513def7734": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_cisa-vmware-auth-bypa_acb43ccfff.md",
+    "source": "security",
+    "title": "[bleeping-comp] CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "keywords": [
+      "infrastructure security agency",
+      "us cybersecurity",
+      "ransomware gangs",
+      "ransomware gangs",
+      "ransomware gangs",
+      "actively exploiting",
+      "45z cisa",
+      "security",
+      "security",
+      "cisa"
+    ],
+    "summary": "# [bleeping-comp] CISA: Ransomware gangs now exploiting VMware auth bypass flaw CISA: Ransomware gangs now exploiting VMware auth bypass flaw Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday."
+  },
+  "7bc797d74e4a45ee": {
+    "file": "corpus/security/thehackernews_com_2026_12_new-randreaper-uefi-wiper-targets__a2a123c487.md",
+    "source": "security",
+    "title": "[hacker-news-sec] New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "keywords": [
+      "wiper called randreaper",
+      "render systems inoperable",
+      "newly identified iran",
+      "military ties using",
+      "destroy disk data",
+      "destroy disk data",
+      "destroy disk data",
+      "aligned threat group",
+      "device manufacturing company",
+      "israeli company"
+    ],
+    "summary": "# [hacker-news-sec] New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable."
+  },
+  "9545dba889bf93a0": {
+    "file": "corpus/security/thehackernews_com_2026_12_rebuild-planet_html_1d74479360.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Rebuild the planet",
+    "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+    "keywords": [
+      "last twelve months",
+      "every single person",
+      "every time",
+      "would change",
+      "terrible vulnerabilities",
+      "looked back",
+      "frontier access",
+      "43z rebuild",
+      "rebuild",
+      "rebuild"
+    ],
+    "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every single person and company I’ve talked to with frontier access is staring at a wall. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in"
+  },
+  "2c5ba4ce9129483e": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_cisa-warns-of-critica_3e6b682001.md",
+    "source": "security",
+    "title": "[bleeping-comp] CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "keywords": [
+      "exploiting two critical vulnerabilities",
+      "vmware vcenter server",
+      "gain unauthenticated access",
+      "execute arbitrary commands",
+      "infrastructure security agency",
+      "45z cisa warns",
+      "cisa warns",
+      "cisa warns",
+      "onlyoffice workspace",
+      "cisa"
+    ],
+    "summary": "# [bleeping-comp] CISA warns of critical VMware vCenter Server flaw exploited in attacks CISA warns of critical VMware vCenter Server flaw exploited in attacks The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands."
+  },
+  "ba0543330aff8818": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_randreaper-uefi-data-_cac0368112.md",
+    "source": "security",
+    "title": "[bleeping-comp] RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "keywords": [
+      "based uefi wiper named",
+      "legitimate windows chkdsk operation",
+      "windows chkdsk",
+      "windows chkdsk",
+      "windows chkdsk",
+      "removable drives",
+      "israeli company",
+      "erasing drives",
+      "erasing drives",
+      "erasing drives"
+    ],
+    "summary": "# [bleeping-comp] RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation."
+  },
+  "9779245af4143bfe": {
+    "file": "corpus/security/www_darkreading_com_cyberattacks-data-breaches_operation-fak_f1a739c162.md",
+    "source": "security",
+    "title": "[dark-reading] 'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+    "keywords": [
+      "typical enterprise operations",
+      "remote system takeover",
+      "remote system takeover",
+      "remote system takeover",
+      "operation fake badge",
+      "operation fake badge",
+      "operation fake badge",
+      "legitimate rmm tool",
+      "targets israelis",
+      "targets israelis"
+    ],
+    "summary": "# [dark-reading] 'Operation Fake Badge' Targets Israelis for Remote System Takeover 'Operation Fake Badge' Targets Israelis for Remote System Takeover The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations."
+  },
+  "1915d948e647fac1": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_microsoft_microsoft-fixes-wind_f58ec63d72.md",
+    "source": "security",
+    "title": "[bleeping-comp] Microsoft fixes Windows Hello issues caused by December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+    "keywords": [
+      "caused windows hello sign",
+      "december updates microsoft",
+      "december updates",
+      "december updates",
+      "known issue",
+      "source",
+      "security",
+      "security",
+      "resolved",
+      "problems"
+    ],
+    "summary": "# [bleeping-comp] Microsoft fixes Windows Hello issues caused by December updates Microsoft fixes Windows Hello issues caused by December updates Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates."
+  },
+  "fc19da8a98984d24": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_the-real-challenge-is_49e7d9c0e6.md",
+    "source": "security",
+    "title": "[bleeping-comp] The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "keywords": [
+      "help teams prioritize remediation",
+      "continuous vulnerability intelligence",
+      "runtime visibility",
+      "real challenge",
+      "real challenge",
+      "real challenge",
+      "rapidfort explains",
+      "quickly determine",
+      "container hardening",
+      "actual exposure"
+    ],
+    "summary": "# [bleeping-comp] The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation."
+  },
+  "c256251ebfbfa919": {
+    "file": "corpus/security/www_schneier_com_blog_archives_2026_12_hacking-the-law_html_cc21086241.md",
+    "source": "security",
+    "title": "[schneier] Hacking the Law",
+    "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+    "keywords": [
+      "large investment banks right",
+      "human hackers &# 8212",
+      "exploits &# 8212",
+      "accountants &# 8212",
+      "highlighting candidate loopholes",
+      "us tax code",
+      "tax code",
+      "&# 8217",
+      "&# 8217",
+      "find loopholes"
+    ],
+    "summary": "Someone  just   compiled  a LEAN proof to find loopholes in the US tax code, and then in the  tax law  of 202 countries. Don&#8217;t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers&#8212;attorneys and accountants&#8212;before use."
+  },
+  "cbbed955f606e297": {
+    "file": "corpus/devops/www_cncf_io_blog_2026_12_16_the-neuroinclusive-social-contra_4496f7b477.md",
+    "source": "devops",
+    "title": "[cncf] The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
+    "url": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
+    "keywords": [
+      "salt lake city marked",
+      "inclusive cloud native ...",
+      "cloudnativecon north america 2026",
+      "cloud native ecosystem kubecon",
+      "cloud native ecosystem",
+      "cloud native ecosystem",
+      "neuroinclusive social contract",
+      "neuroinclusive social contract",
+      "neuroinclusive social contract",
+      "cncf neurodiversity community"
+    ],
+    "summary": "# [cncf] The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem KubeCon + CloudNativeCon North America 2026 in Salt Lake City marked an important milestone for the CNCF Neurodiversity community: one year of building connections, raising awareness, sharing experiences, and working towards a more inclusive cloud native..."
+  },
+  "b3c6bd1627e6ef27": {
+    "file": "corpus/devops/devops_com_your-login-system-is-the-last-thing-you-still-con_b478fb8096.md",
+    "source": "devops",
+    "title": "[devops-com] Your Login System is the Last Thing You Still Configure by Hand",
+    "url": "https://devops.com/your-login-system-is-the-last-thing-you-still-configure-by-hand",
+    "keywords": [
+      "version control",
+      "using keycloak",
+      "transactional updates",
+      "still configure",
+      "still configure",
+      "still configure",
+      "login system",
+      "login system",
+      "login system",
+      "last thing"
+    ],
+    "summary": "# [devops-com] Your Login System is the Last Thing You Still Configure by Hand DevOps teams routinely manage infrastructure as code, yet identity providers often escape the same change controls. Using Keycloak as an example, this article explores how Terraform, transactional updates and version control can help prevent widespread login failures."
+  },
+  "9e4ca3abd29924b9": {
+    "file": "corpus/devops/devops_com_we-used-to-cover-tech-for-geeks-then-it-became-ev_00b3a928d6.md",
+    "source": "devops",
+    "title": "[devops-com] We Used to Cover Tech for Geeks. Then It Became Everybody’s Beat",
+    "url": "https://devops.com/we-used-to-cover-tech-for-geeks-then-it-became-everybodys-beat",
+    "keywords": [
+      "found silicon valley everywhere",
+      "beat michael hirschorn spent",
+      "became everybody ’",
+      "became everybody ’",
+      "became everybody ’",
+      "world acquire",
+      "cover tech",
+      "cover tech",
+      "cover tech",
+      "beat"
+    ],
+    "summary": "# [devops-com] We Used to Cover Tech for Geeks. Michael Hirschorn spent a career in media and found Silicon Valley everywhere he looked. From my seat at Techstrong, I watched the rest of the world acquire a stake in what used to be our beat."
+  },
+  "81f92d3994e0abbb": {
+    "file": "corpus/devops/devops_com_broadcom-extends-curated-remediation-service-to-a_ac571fe555.md",
+    "source": "devops",
+    "title": "[devops-com] Broadcom Extends Curated Remediation Service to Additional Open Source Platforms",
+    "url": "https://devops.com/broadcom-extends-curated-remediation-service-to-additional-open-source-platforms",
+    "keywords": [
+      "additional open source platforms",
+      "additional open source platforms",
+      "adding cve scanning",
+      "rabbitmq distributions",
+      "driven testing",
+      "bulk patching",
+      "source",
+      "valkey",
+      "postgres",
+      "mysql"
+    ],
+    "summary": "# [devops-com] Broadcom Extends Curated Remediation Service to Additional Open Source Platforms Broadcom Extends Curated Remediation Service to Additional Open Source Platforms Broadcom extended TrueSource curated remediation to its Postgres, DocumentDB, MySQL, Valkey and RabbitMQ distributions, adding CVE scanning, AI-driven testing and bulk patching."
+  },
+  "34c09d3e4ba0545e": {
+    "file": "corpus/hn-hiring/news_ycombinator_com_item_id_50919474_311ab66c06.md",
+    "source": "hn-hiring",
+    "title": "HN Hiring (Ask HN: Who is hiring? (December 2026))",
+    "url": "https://news.ycombinator.com/item?id=50919474",
+    "keywords": [
+      "senior individual contributor role",
+      "gpu fleet across clouds",
+      "managing people .< p",
+      "globally distributed gpu fabric",
+      "developer platform .< p",
+      "years running live systems",
+      "latency distributed systems",
+      "staff platform engineer",
+      "staff platform engineer",
+      "offer visa sponsorship"
+    ],
+    "summary": "Ojin | Staff Platform Engineer | HYBRID (Berlin) or REMOTE (CET ±2h) | Full-time<p>Hi HN! We&#x27;re looking for someone who still loves writing code.<p>Looking for: 10+ years running live systems on AWS, GPU workloads in production, low-latency distributed systems, TypeScript or Go, and daily work with AI agents. Not a fit if you&#x27;ve moved into managing people.<p>We&#x27;re unable to offer visa sponsorship or relocation."
+  },
+  "c17f9f8d8b570559": {
+    "file": "corpus/hn-hiring/news_ycombinator_com_item_id_50922007_19ffbb6998.md",
+    "source": "hn-hiring",
+    "title": "HN Hiring (Ask HN: Who is hiring? (December 2026))",
+    "url": "https://news.ycombinator.com/item?id=50922007",
+    "keywords": [
+      "ramp quickly .< p",
+      "team grows .< p",
+      "cent .< p",
+      "small engineering team",
+      "unit restaurant operators",
+      "side framework works",
+      "r365 integrations ).",
+      "new york city",
+      "individual contributor role",
+      "175k -$ 190k"
+    ],
+    "summary": "We give them charge cards, bill pay, loans and an AI-powered Accountant in one platform. Rails is strongly preferred, but depth in another server-side framework works if you ramp quickly.<p>Senior Software Engineer ($175k-$190k): 4+ years of full-stack engineering, and direct experience in fintech (payments, money movement, lending) or accounting systems (general ledger, reconciliation, QuickBooks&#x2F;Sage&#x2F;R365 integrations). Individual contributor role with a path to leading engineers as "
+  },
+  "dc882d84588843bf": {
+    "file": "corpus/hn-hiring/news_ycombinator_com_item_id_50916734_6b1bb2d86c.md",
+    "source": "hn-hiring",
+    "title": "HN Hiring (Ask HN: Who is hiring? (December 2026))",
+    "url": "https://news.ycombinator.com/item?id=50916734",
+    "keywords": [
+      "solving capabilities .< p",
+      "08z osean labs k",
+      "com .< p ><",
+      "necessary .< p",
+      "osean labs k",
+      "software engineering backgrounds",
+      "machine learning experience",
+      "experienced software developers",
+      "evaluation company based",
+      "github &# x2f"
+    ],
+    "summary": "We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities.<p>We&#x27;re looking for experienced software developers to contribute to programming-focused AI projects. Strong proficiency in Python, JavaScript, TypeScript, Go, Rust, Java, C++, or other programming languages is welcome. No prior AI or machine learning experience is necessary.<p>Remote, flexible schedule, approximately 10–30 hours&#x2F;week de"
+  },
+  "bf84bdd1d4e2e684": {
+    "file": "corpus/podcast/changelog_com_podcast_695_7e34dc722d.md",
+    "source": "podcast",
+    "title": "[changelog] Let Detail sweat the details (Interview)",
+    "url": "https://changelog.com/podcast/695",
+    "keywords": [
+      "accidental bug finder became",
+      "19z let detail sweat",
+      "let detail sweat",
+      "let detail sweat",
+      "codebase every night",
+      "detail grinds",
+      "vibe debug",
+      "vibe code",
+      "three years",
+      "open models"
+    ],
+    "summary": "This week I'm talking with Dan Robinson, founder of Detail and former CTO of Heap, about the part that comes after: the bugs. Detail grinds on your codebase every night and sends you fixes for the bugs you'll actually care about. We cover the three years of ideas that didn't land before an accidental bug finder became the product, why picking bugs is more like Netflix than Claude Code, running on open models and the cheapest compute on the planet, and why Dan says most of his ideas were stupid."
+  },
+  "453e2bae6dbbbcc1": {
+    "file": "corpus/podcast/syntax_fm_1064_e0e51e2c15.md",
+    "source": "podcast",
+    "title": "[syntax-fm] 1064:  Stop writing markdown for your AI",
+    "url": "https://syntax.fm/1064",
+    "keywords": [
+      "x instagram youtube threads",
+      "grand theft auto vi",
+      "ci checks grok build",
+      "07 cursor cloud agents",
+      "first programming language bring",
+      "16 banning code comments",
+      "agent memory systems 06",
+      "first programming languages",
+      "banning code comments",
+      "agents make cheap"
+    ],
+    "summary": "Scott and CJ sit down with Lauren Tan (aka Poteto) of Grok Bot to talk about shipping 3,000 PRs a month without drowning in slop. 00:40 Shipping 3,000 PRs a Month: Can Any of That Code Be Good? 17:08 What Used to Be Hard That Agents Make Cheap Now?"
+  },
+  "e498147a9ae9c23a": {
+    "file": "corpus/vercel-blog/vercel_com_blog_patching-the-linux-kernel-for-99-faster-buil_e7e5a4147a.md",
+    "source": "vercel-blog",
+    "title": "Patching the Linux kernel for 99% faster build cache initialization",
+    "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+    "keywords": [
+      "faster build cache initialization",
+      "faster build cache initialization",
+      "faster build cache initialization",
+      "linux kernel",
+      "linux kernel",
+      "linux kernel",
+      "54z patching",
+      "patching",
+      "patching",
+      "vercel"
+    ],
+    "summary": "# Patching the Linux kernel for 99% faster build cache initialization > Source: vercel-blog | Category: news | 2026-12-16T18:29:54Z Patching the Linux kernel for 99% faster build cache initialization"
+  },
+  "62cc99a7ea388a37": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_harnessagent-v2-durable-execution_446681ef8c.md",
+    "source": "vercel-blog",
+    "title": "HarnessAgent v2 adds durable execution",
+    "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+    "keywords": [
+      "vercel",
+      "source",
+      "news",
+      "category",
+      "blog",
+      "2026",
+      "16t18"
+    ],
+    "summary": "# HarnessAgent v2 adds durable execution > Source: vercel-blog | Category: news | 2026-12-16T18:29:54Z HarnessAgent v2 adds durable execution"
+  },
+  "2e8fa81a1e36b210": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_16_fbi-agents-surged-to-dc-are-tire_cec14063aa.md",
+    "source": "legal",
+    "title": "[techdirt] FBI Agents ‘Surged’ To DC Are Tired Of Being Part Of Trump’s Petty, Performative Revenge Operations",
+    "url": "https://www.techdirt.com/2026/12/16/fbi-agents-surged-to-dc-are-tired-of-being-part-of-trumps-petty-performative-revenge-operations/",
+    "keywords": [
+      "level martial law exploration",
+      "performative revenge operations",
+      "performative revenge operations",
+      "[&# 8230 ;]",
+      "meant every place",
+      "office also meant",
+      "various levels",
+      "trump ’",
+      "trump ’",
+      "trump ’"
+    ],
+    "summary": "# [techdirt] FBI Agents ‘Surged’ To DC Are Tired Of Being Part Of Trump’s Petty, Performative Revenge Operations Which meant every place that didn&#8217;t vote for him was going to be subjected to various levels of harassment. In California, that meant some entry-level martial law exploration when Trump sent the [&#8230;]"
+  },
+  "ce64ca1f3d0acce8": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_16_trump-media-merges-with-nuclear-_15e402e40c.md",
+    "source": "legal",
+    "title": "[techdirt] Trump Media Merges With ‘Nuclear Fusion Company’ That Hasn’t Produced Anything",
+    "url": "https://www.techdirt.com/2026/12/16/trump-media-merges-with-nuclear-fusion-company-that-hasnt-produced-anything/",
+    "keywords": [
+      "43z trump media merges",
+      "produced anything trump media",
+      "trump media merges",
+      "trump media merges",
+      "insider trading company",
+      "facing margin calls",
+      "2 billion investment",
+      "president &# 8217",
+      "company &# 8217",
+      "produced anything"
+    ],
+    "summary": "# [techdirt] Trump Media Merges With ‘Nuclear Fusion Company’ That Hasn’t Produced Anything Trump Media, the president&#8217;s money laundering, propaganda, and insider trading company, shockingly hasn&#8217;t been doing all that well. The company&#8217;s attempt to launch a right wing streaming TV platform has gone nowhere, its $2 billion investment in Bitcoin is sagging and facing margin calls, former partners are running for the exits, and Trump Media stock [&#8230;]"
+  },
+  "de00bc8eebae7eea": {
+    "file": "corpus/legal/arstechnica_com_tech-policy_2026_12_china-says-donald-trump-_10f6f099e1.md",
+    "source": "legal",
+    "title": "[ars-policy] China says Donald Trump and Xi Jinping agreed to 'cooperate' on chips",
+    "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+    "keywords": [
+      "china says donald trump",
+      "china says donald trump",
+      "chips us president offered",
+      "xi jinping agreed",
+      "xi jinping agreed",
+      "xi jinping agreed",
+      "semiconductors despite scrutiny",
+      "nvidia scandal",
+      "chips",
+      "chips"
+    ],
+    "summary": "# [ars-policy] China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips US president offered to export more semiconductors despite scrutiny over Nvidia scandal."
+  },
+  "6d3fb6802a2afc51": {
+    "file": "corpus/legal/arstechnica_com_tech-policy_2026_12_google-will-pay-1b-ftc-s_6cb4396454.md",
+    "source": "legal",
+    "title": "[ars-policy] Google’s hard stance on AI search in schools just cost it $1 billion",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "keywords": [
+      "parents ’ demands",
+      "44z google ’",
+      "google ’",
+      "google ’",
+      "hard stance",
+      "hard stance",
+      "hard stance",
+      "ai search",
+      "ai search",
+      "ai search"
+    ],
+    "summary": "# [ars-policy] Google’s hard stance on AI search in schools just cost it $1 billion Google’s hard stance on AI search in schools just cost it $1 billion FTC gets Google to cave to parents’ demands on AI search in schools."
+  },
+  "83cc4aaba03d7e59": {
+    "file": "corpus/legal/arstechnica_com_tech-policy_2026_12_his-lawyer-is-chatgpt-wh_4c0036e122.md",
+    "source": "legal",
+    "title": "[ars-policy] ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+    "keywords": [
+      "man fight airbnb",
+      "man fight airbnb",
+      "man fight airbnb",
+      "ai could cost",
+      "ai could cost",
+      "ai could cost",
+      "44z chatgpt helped",
+      "chatgpt helped",
+      "chatgpt helped",
+      "ai use"
+    ],
+    "summary": "But his use of AI could cost him. But his use of AI could cost him. Kansas man fighting Airbnb faces sanctions over his AI use."
+  },
+  "b7641af296420e4d": {
+    "file": "corpus/sales/www_saastr_com_its-time-for-the-annual-contract-to-die-its-t_fbfa48244a.md",
+    "source": "sales",
+    "title": "[saastr] It’s Time for the Annual Contract to Die. It’s the Age of Agents.",
+    "url": "https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/",
+    "keywords": [
+      "earn every month instead",
+      "challenge every b2b vendor",
+      "monthly ends renewal drama",
+      "buying 100x easier",
+      "monthly pricing",
+      "three reasons",
+      "makes onboarding",
+      "locking customers",
+      "annual contract",
+      "annual contract"
+    ],
+    "summary": "# [saastr] It’s Time for the Annual Contract to Die. It’s the Age of Agents. It’s Time for the Annual Contract to Die."
+  },
+  "2cf3de173585b195": {
+    "file": "corpus/sales/www_saastr_com_dear-saastr-whats-the-best-way-to-retain-cont_ec0e5d5ae7.md",
+    "source": "sales",
+    "title": "[saastr] Dear SaaStr:  What’s The Best Way to Retain Control of Our Startup?",
+    "url": "https://www.saastr.com/dear-saastr-whats-the-best-way-to-retain-control-of-our-startup/",
+    "keywords": [
+      "raise fewer venture rounds",
+      "... continue reading",
+      "raise outside capital",
+      "46z dear saastr",
+      "dear saastr",
+      "dear saastr",
+      "dear saastr",
+      "sell less",
+      "retain control",
+      "retain control"
+    ],
+    "summary": "Dear SaaStr:  What’s The Best Way to Retain Control of Our Startup? Dear SaaStr:  What’s The Best Way to Retain Control of Our Startup Once We Start to Raise Outside Capital? Let me give you my learnings on the B2B side."
+  },
+  "e24fe5e6dbb6f1c5": {
+    "file": "corpus/sales/www_saastr_com_top-5-learnings-from-the-100-fastest-growing-_cad72d14ee.md",
+    "source": "sales",
+    "title": "[saastr] Top 5 Learnings from the 100 Fastest-Growing AI Companies on Stripe: 378% Growth, 142 Countries, and 18 That Didn’t Start in AI",
+    "url": "https://www.saastr.com/top-5-learnings-from-the-100-fastest-growing-ai-companies-on-stripe-378-growth-142-countries-and-18-that-didnt-start-in-ai/",
+    "keywords": [
+      "every company included processed",
+      "46z top 5 learnings",
+      "top 5 learnings",
+      "top 5 learnings",
+      "growing ai companies",
+      "growing ai companies",
+      "growing ai companies",
+      "growing ai companies",
+      "ai companies",
+      "top 100"
+    ],
+    "summary": "Stripe just published data on the 100 fastest-growing AI companies on its platform and compared them with a broader group of 3,500+ AI companies. Every company included processed at least $20,000 a quarter on Stripe from Q3 2025 through Q3 2026. The top 100 were scored on annual growth,...   Continue Reading"
+  },
+  "e77225bf947e8d7a": {
+    "file": "corpus/ai-research/huggingface_co_blog_huggingface_hugging-face-memo-series-sec_b274f631b7.md",
+    "source": "ai-research",
+    "title": "[hf-blog] Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "keywords": [
+      "hugging face memo series",
+      "hugging face memo series",
+      "source",
+      "research",
+      "research",
+      "category",
+      "blog",
+      "blog"
+    ],
+    "summary": "# [hf-blog] Hugging Face Memo Series > Source: ai-research | Category: research | 2026-12-16T18:29:43Z Hugging Face Memo Series"
+  },
+  "f0ac0217612e812d": {
+    "file": "corpus/ai-research/openai_com_business_customer-stories_deutsche-telekom-iaw_b9e09e7462.md",
+    "source": "ai-research",
+    "title": "[openai-blog] How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "keywords": [
+      "deutsche telekom turns conversation",
+      "deutsche telekom turns conversation",
+      "deutsche telekom turns conversation",
+      "breaking language barriers",
+      "time ai translation",
+      "phone calls",
+      "build real",
+      "accelerating innovation",
+      "connection discover"
+    ],
+    "summary": "# [openai-blog] How Deutsche Telekom turns conversation into connection How Deutsche Telekom turns conversation into connection Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+  },
+  "fdc9925d697e72ff": {
+    "file": "corpus/ai-research/huggingface_co_blog_tokenizers-v1-release_21f8014500.md",
+    "source": "ai-research",
+    "title": "[hf-blog] tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "keywords": [
+      "43z tokenizers v1",
+      "tokenizers v1",
+      "tokenizers v1",
+      "source",
+      "research",
+      "research",
+      "faster",
+      "faster"
+    ],
+    "summary": "# [hf-blog] tokenizers v1.0.0: Faster. > Source: ai-research | Category: research | 2026-12-16T18:29:43Z tokenizers v1.0.0: Faster."
+  },
+  "27586ad75511755e": {
+    "file": "corpus/ai-research/openai_com_business_customer-stories_brex-daybreak-security-_620dd4cd8a.md",
+    "source": "ai-research",
+    "title": "[openai-blog] How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "keywords": [
+      "security reviews brex",
+      "security reviews",
+      "security reviews",
+      "early reviews",
+      "application security",
+      "trust shares",
+      "testing daybreak",
+      "testing daybreak",
+      "testing daybreak",
+      "testing daybreak"
+    ],
+    "summary": "# [openai-blog] How Brex is testing Daybreak to speed up security reviews How Brex is testing Daybreak to speed up security reviews Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
   }
 }
