@@ -1,0 +1,20 @@
+---
+title: "[hacker-news-sec] AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment"
+url: "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+source: "security"
+category: "security"
+tags: ["security", "cybersecurity", "infosec", "hacker-news-sec"]
+date: "2026-12-17T18:25:47Z"
+metadata:
+  {}
+---
+
+# [hacker-news-sec] AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
+
+> Source: security | Category: security | 2026-12-17T18:25:47Z
+
+AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
+
+Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.
+
+At the heart of the attack lie AI agent skills,

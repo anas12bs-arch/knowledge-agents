@@ -1020083,5 +1020083,2980 @@
       "building"
     ],
     "summary": "# [sequoia] Building at Cyera Speed Yotam Segev, Tamar Bar-Ilan and Yonatan Itai started a cybersecurity company because it was their area of expertise. Now, the work feels existential."
+  },
+  "ab00c04e00197785": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_audited-zdr-is-now-live-on-ai-gateway_87a34437a7.md",
+    "source": "vercel-blog",
+    "title": "Audited ZDR is now live on AI Gateway",
+    "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+    "keywords": [
+      "01z audited zdr",
+      "audited zdr",
+      "audited zdr",
+      "ai gateway",
+      "ai gateway",
+      "ai gateway",
+      "vercel",
+      "source",
+      "news",
+      "live"
+    ],
+    "summary": "# Audited ZDR is now live on AI Gateway > Source: vercel-blog | Category: news | 2026-12-17T18:26:01Z Audited ZDR is now live on AI Gateway"
+  },
+  "8f41e7c709c3ae30": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_muse-image-2-0-and-muse-video-2-0-now-a_8acf915bdd.md",
+    "source": "vercel-blog",
+    "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway",
+    "keywords": [
+      "01z muse image 2",
+      "muse image 2",
+      "muse image 2",
+      "muse video 2",
+      "muse video 2",
+      "muse video 2",
+      "ai gateway",
+      "ai gateway",
+      "ai gateway",
+      "vercel"
+    ],
+    "summary": "# Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway > Source: vercel-blog | Category: news | 2026-12-17T18:26:01Z Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway"
+  },
+  "6a5708dbdbca7d4d": {
+    "file": "corpus/github-releases/github_com_trpc_trpc_releases_tag_v11_36_16_47f2e0704a.md",
+    "source": "github-releases",
+    "title": "trpc/trpc v11.36.16 released",
+    "url": "https://github.com/trpc/trpc/releases/tag/v11.36.16",
+    "keywords": [
+      "8301 ## new contributors",
+      "query ): run",
+      "query ### fixes",
+      "query ### fixes",
+      "next ): resolve",
+      "next ### fixes",
+      "https :// github",
+      "https :// github",
+      "https :// github",
+      "https :// github"
+    ],
+    "summary": "* fix(react-query): run the procedure lazily in RSC prefetch by @ynaamane in https://github.com/trpc/trpc/pull/8298 * fix(next): resolve the action hook's mutateAsync with the output by @yuvrajtiwary-bitmesraece in https://github.com/trpc/trpc/pull/8302 * @ynaamane made their first contribution in https://github.com/trpc/trpc/pull/8298 * @dielenol made their first contribution in https://github.com/trpc/trpc/pull/8301"
+  },
+  "02736c593ac74883": {
+    "file": "corpus/github-releases/github_com_pytorch_pytorch_releases_tag_v2_16_0_979158d07b.md",
+    "source": "github-releases",
+    "title": "pytorch/pytorch v2.16.0 released",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+    "keywords": [
+      "aotinductor models **, checked",
+      "zero dimensions (# 204391",
+      "peer endpoints (# 200689",
+      "captures whole programs :**",
+      "shared key (# 204159",
+      "** c ++ faketensor",
+      "code changes (# 203092",
+      "run_with_lazy_cuda_graphs `, plus aotinductor",
+      "tree accelerators (# 202229",
+      "bug fixes ](# bug"
+    ],
+    "summary": "For more details about these highlighted features, you can look at the release blogpost. Backwards incompatible changes, deprecations and new features link up to three of their pull requests; every pull request in the release is listed by area in the [release notes worksheets](https://github.com/meta-pytorch/torch-release-notes/tree/main/2.16.0). `torch.load` raises the `RuntimeError` below for every TorchScript archive, including those from C++ `torch::save`; tensor and `state_dict` checkpoints"
+  },
+  "df6e63fb144d38f6": {
+    "file": "corpus/github-releases/github_com_trpc_trpc_releases_tag_v11_36_17_3ea9667ae2.md",
+    "source": "github-releases",
+    "title": "trpc/trpc v11.36.17 released",
+    "url": "https://github.com/trpc/trpc/releases/tag/v11.36.17",
+    "keywords": [
+      "8297 ## new contributors",
+      "server ### fixes",
+      "client ### fixes",
+      "https :// github",
+      "https :// github",
+      "https :// github",
+      "16 ... v11",
+      "47z ## trpc",
+      "trpc — v11",
+      "8296 ##"
+    ],
+    "summary": "* fix(server): stop pending SSE connections on abort by @VIOLETee0 in https://github.com/trpc/trpc/pull/8296 * fix(client): abort HTTP requests while waiting for headers by @VIOLETee0 in https://github.com/trpc/trpc/pull/8297 * @VIOLETee0 made their first contribution in https://github.com/trpc/trpc/pull/8297"
+  },
+  "90bfd86f0f3ff556": {
+    "file": "corpus/ai-research/openai_com_index_global-post-election-report_87588e29dd.md",
+    "source": "ai-research",
+    "title": "[openai-blog] Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "keywords": [
+      "election report openai reviews",
+      "report covers efforts",
+      "protect election systems",
+      "curb ai misuse",
+      "47z global post",
+      "election report",
+      "election report",
+      "global post",
+      "global post",
+      "openai"
+    ],
+    "summary": "# [openai-blog] Global post-election report OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+  },
+  "0af68533b5264660": {
+    "file": "corpus/ai-research/huggingface_co_blog_ibm-granite_granite-switch-4-1-2_ee706ac258.md",
+    "source": "ai-research",
+    "title": "[hf-blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "keywords": [
+      "47z granite switch 4",
+      "augmenting frontier models",
+      "augmenting frontier models",
+      "augmenting frontier models",
+      "granite switch 4",
+      "granite switch 4",
+      "granite switch",
+      "granite switch",
+      "granite switch",
+      "source"
+    ],
+    "summary": "# [hf-blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch > Source: ai-research | Category: research | 2026-12-17T18:25:47Z Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+  },
+  "471527d2f9c499ff": {
+    "file": "corpus/ai-research/openai_com_business_customer-stories_perfectted_a9e79e8ade.md",
+    "source": "ai-research",
+    "title": "[openai-blog] PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "keywords": [
+      "making ai everyone ’",
+      "making ai everyone ’",
+      "making ai everyone ’",
+      "global matcha brand",
+      "perfectted uses chatgpt",
+      "unlock creativity",
+      "automate workflows",
+      "47z perfectted",
+      "openai api",
+      "advantage discover"
+    ],
+    "summary": "# [openai-blog] PerfectTed is making AI everyone’s advantage PerfectTed is making AI everyone’s advantage Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+  },
+  "3b9304802b4c64b7": {
+    "file": "corpus/ai-research/huggingface_co_blog_mapping-evaluation-ecosystem_995fb32450.md",
+    "source": "ai-research",
+    "title": "[hf-blog] Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "keywords": [
+      "ai evaluation ecosystem",
+      "ai evaluation ecosystem",
+      "ai evaluation ecosystem",
+      "47z mapping",
+      "mapping",
+      "mapping",
+      "source",
+      "research",
+      "research"
+    ],
+    "summary": "# [hf-blog] Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness > Source: ai-research | Category: research | 2026-12-17T18:25:47Z Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+  },
+  "7f719cae024a38db": {
+    "file": "corpus/ai-research/huggingface_co_blog_smolswarm_41ca1e71c1.md",
+    "source": "ai-research",
+    "title": "[hf-blog] SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "keywords": [
+      "47z smolswarm",
+      "smolswarm",
+      "smolswarm",
+      "source",
+      "self",
+      "self",
+      "self",
+      "research",
+      "research",
+      "learning"
+    ],
+    "summary": "# [hf-blog] SmolSwarm: learning to collaborate through self-distillation > Source: ai-research | Category: research | 2026-12-17T18:25:47Z SmolSwarm: learning to collaborate through self-distillation"
+  },
+  "c37cd855f96d93a1": {
+    "file": "corpus/design/www_anildash_com_2026_12_15_power-over-ai-in-your-life_125571b4f0.md",
+    "source": "design",
+    "title": "[sidebar-io] You can have power over AI’s presence in your life",
+    "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
+    "keywords": [
+      "life big ai wants",
+      "ai ’",
+      "ai ’",
+      "ai ’",
+      "feel inevitable",
+      "life",
+      "life",
+      "life",
+      "source",
+      "sidebar"
+    ],
+    "summary": "# [sidebar-io] You can have power over AI’s presence in your life You can have power over AI’s presence in your life Big AI wants its presence in your life to feel inevitable."
+  },
+  "516894fe5307c656": {
+    "file": "corpus/design/smashingmagazine_com_2026_12_accessibility-debt-vibe-coding_e23446e783.md",
+    "source": "design",
+    "title": "[smashing-magazine] The Accessibility Debt Of Vibe Coding",
+    "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+    "keywords": [
+      "vibe coding speeds",
+      "vibe coding",
+      "vibe coding",
+      "vibe coding",
+      "quickly pile",
+      "every stage",
+      "build accessibility",
+      "automated testing",
+      "accessibility debt",
+      "accessibility debt"
+    ],
+    "summary": "# [smashing-magazine] The Accessibility Debt Of Vibe Coding The Accessibility Debt Of Vibe Coding Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow."
+  },
+  "aae9f07dcd3cde4d": {
+    "file": "corpus/design/www_drawably_dev_954c989518.md",
+    "source": "design",
+    "title": "[sidebar-io] Drawably",
+    "url": "https://www.drawably.dev/",
+    "keywords": [
+      "fresh pen sketch",
+      "drawn ui controls",
+      "49z drawably hand",
+      "zero dependencies",
+      "every mount",
+      "drawably",
+      "drawably",
+      "source",
+      "sidebar",
+      "sidebar"
+    ],
+    "summary": "# [sidebar-io] Drawably Hand-drawn UI controls. Every mount a fresh pen sketch."
+  },
+  "9f8c473767893386": {
+    "file": "corpus/design/www_anthropic_com_institute_scaling-agents_0bd92d5ec1.md",
+    "source": "design",
+    "title": "[sidebar-io] Evidence from scaling agents at Anthropic",
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "keywords": [
+      "larger agent teams add",
+      "anthropic eight months",
+      "ai research",
+      "scaling agents",
+      "scaling agents",
+      "scaling agents",
+      "49z evidence",
+      "agents",
+      "anthropic",
+      "anthropic"
+    ],
+    "summary": "# [sidebar-io] Evidence from scaling agents at Anthropic Evidence from scaling agents at Anthropic Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond."
+  },
+  "8c7fbab42a776392": {
+    "file": "corpus/design/uxdesign_cc_ai-wont-tell-you-what-you-need-to-hear-your-idea_344dcbb5b5.md",
+    "source": "design",
+    "title": "[sidebar-io] AI won’t tell you what you need to hear",
+    "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
+    "keywords": [
+      "still requires",
+      "real person",
+      "hear research",
+      "49z ai",
+      "hear",
+      "hear"
+    ],
+    "summary": "# [sidebar-io] AI won’t tell you what you need to hear Research can confirm what you think, blow it up, or point you somewhere you hadn’t looked. All of that still requires a real person."
+  },
+  "45b810bf221a209e": {
+    "file": "corpus/design/michaelrbock_com_most_2454ecaf14.md",
+    "source": "design",
+    "title": "[sidebar-io] The most interesting question in the world right now",
+    "url": "https://michaelrbock.com/most/",
+    "keywords": [
+      "still hiring humans",
+      "knowledge work today",
+      "world right",
+      "world right",
+      "world right",
+      "interesting question",
+      "interesting question",
+      "interesting question",
+      "ai actually"
+    ],
+    "summary": "# [sidebar-io] The most interesting question in the world right now Why can’t AI actually just do all knowledge work today? Why are we still hiring humans and not agents?"
+  },
+  "86754d18bdcd6255": {
+    "file": "corpus/sales/www_saastr_com_what-types-of-customersclients-should-be-avoi_6b5df0f7a4.md",
+    "source": "sales",
+    "title": "[saastr] Dear SaaStr: What Types of Customers Should be Avoided and How Do I Recognize Them?",
+    "url": "https://www.saastr.com/what-types-of-customersclients-should-be-avoided-and-how-do-i-recognize-them/",
+    "keywords": [
+      "bad customer &# 8221",
+      "b2b ... continue reading",
+      "49z dear saastr",
+      "demanding b2b customers",
+      "&# 8220",
+      "dear saastr",
+      "dear saastr",
+      "dear saastr",
+      "get lots",
+      "best teachers"
+    ],
+    "summary": "Dear SaaStr: What Types of Customers Should be Avoided and How Do I Recognize Them? Dear SaaStr: What Types of Customers Should be Avoided and How Do I Recognize Them? For the most part, in B2B, I don’t agree."
+  },
+  "380fd7b3ff658884": {
+    "file": "corpus/sales/www_saastr_com_20vc-x-saastr-meta-locks-out-instinct-openai-_8493526111.md",
+    "source": "sales",
+    "title": "[saastr] 20VC x SaaStr: Meta Locks Out Instinct, OpenAI Misses by 42%, and Why I Won’t Invest in Human-Centric Software in 2027",
+    "url": "https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/",
+    "keywords": [
+      "platforms started locking agents",
+      "google set new rules",
+      "49z 20vc x saastr",
+      "20vc x saastr",
+      "20vc x saastr",
+      "... continue reading",
+      "zero growth",
+      "openai shipped",
+      "openai misses",
+      "openai misses"
+    ],
+    "summary": "# [saastr] 20VC x SaaStr: Meta Locks Out Instinct, OpenAI Misses by 42%, and Why I Won’t Invest in Human-Centric Software in 2027 20VC x SaaStr: Meta Locks Out Instinct, OpenAI Misses by 42%, and Why I Won’t Invest in Human-Centric Software in 2027 Meta threw a rival off WhatsApp, Google set new rules for Gmail, and OpenAI shipped an...   Continue Reading"
+  },
+  "8b2e6186bef2f25b": {
+    "file": "corpus/sales/www_saastr_com_criteo-is-selling-for-0-7x-revenue-and-3-7x-e_cd2511d454.md",
+    "source": "sales",
+    "title": "[saastr] Criteo Is Selling for 0.7x Revenue and 3.7x EBITDA, With 16,700 Customers. That’s the Price of Not Growing.",
+    "url": "https://www.saastr.com/criteo-is-selling-for-0-7x-revenue-and-3-7x-ebitda-with-16700-customers-thats-the-price-of-not-growing/",
+    "keywords": [
+      "little outside b2b software",
+      "revenue ... continue reading",
+      "2 billion net",
+      "trailing 12 months",
+      "7x revenue",
+      "7x revenue",
+      "7x revenue",
+      "8 billion",
+      "5 billion",
+      "solidly profitable"
+    ],
+    "summary": "# [saastr] Criteo Is Selling for 0.7x Revenue and 3.7x EBITDA, With 16,700 Customers. Criteo Is Selling for 0.7x Revenue and 3.7x EBITDA, With 16,700 Customers. Trailing 12 months, from its own filings: ~$1.8 billion in revenue...   Continue Reading"
+  },
+  "84f4d887cd1de7dc": {
+    "file": "corpus/sales/www_saastr_com_5-interesting-learnings-from-databricks-at-8-_29f4cbe6ad.md",
+    "source": "sales",
+    "title": "[saastr] 5 Interesting Learnings from Databricks at $8 Billion in Run-Rate: 70% Growth, a $236B Valuation, and Snowflake Closing the Gap",
+    "url": "https://www.saastr.com/5-interesting-learnings-from-databricks-at-8-billion-in-run-rate-70-growth-a-236b-valuation-and-snowflake-closing-the-gap/",
+    "keywords": [
+      "12 ... continue reading",
+      "49z 5 interesting learnings",
+      "5 interesting learnings",
+      "5 interesting learnings",
+      "growing 55 %+,",
+      "236 billion valuation",
+      "valuation added",
+      "236b valuation",
+      "236b valuation",
+      "236b valuation"
+    ],
+    "summary": "# [saastr] 5 Interesting Learnings from Databricks at $8 Billion in Run-Rate: 70% Growth, a $236B Valuation, and Snowflake Closing the Gap 5 Interesting Learnings from Databricks at $8 Billion in Run-Rate: 70% Growth, a $236B Valuation, and Snowflake Closing the Gap A year ago to the day, it was at $4.8 billion, growing 55%+, and worth $134 billion."
+  },
+  "c63911ebc6020ffe": {
+    "file": "corpus/devops/devops_com_ais-overlooked-security-threat-exploitable-softwa_3034bc6004.md",
+    "source": "devops",
+    "title": "[devops-com] AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+    "url": "https://devops.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on",
+    "keywords": [
+      "overlooked security threat",
+      "overlooked security threat",
+      "overlooked security threat",
+      "17th december 2026",
+      "50z ai ’",
+      "ai ’",
+      "ai ’",
+      "exploitable software",
+      "exploitable software",
+      "exploitable software"
+    ],
+    "summary": "# [devops-com] AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On Columbus, Ohio, 17th December 2026, CyberNewswire"
+  },
+  "d891bc43b30cf397": {
+    "file": "corpus/devops/devops_com_offsec-offers-free-monthly-labs-as-exploit-timeli_e074da65cf.md",
+    "source": "devops",
+    "title": "[devops-com] OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+    "url": "https://devops.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027",
+    "keywords": [
+      "exploit timelines shrink heading",
+      "exploit timelines shrink heading",
+      "exploit timelines shrink heading",
+      "17th december 2026",
+      "2027 new york",
+      "united states",
+      "2026",
+      "2027",
+      "2027",
+      "source"
+    ],
+    "summary": "# [devops-com] OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 New York, United States, 17th December 2026, CyberNewswire"
+  },
+  "d6664eebb10e6c50": {
+    "file": "corpus/devops/devops_com_ai-agents-in-database-operations-automating-known_fd400dea74.md",
+    "source": "devops",
+    "title": "[devops-com] AI Agents in Database Operations: Automating Known Fixes and Escalating New Failures",
+    "url": "https://devops.com/ai-agents-in-database-operations-automating-known-fixes-and-escalating-new-failures",
+    "keywords": [
+      "escalating new failures",
+      "escalating new failures",
+      "escalating new failures",
+      "enforce appropriate permissions",
+      "automating known fixes",
+      "automating known fixes",
+      "automating known fixes",
+      "database teams need",
+      "50z ai agents",
+      "ai agents"
+    ],
+    "summary": "# [devops-com] AI Agents in Database Operations: Automating Known Fixes and Escalating New Failures AI Agents in Database Operations: Automating Known Fixes and Escalating New Failures An AI agent that delivers a recommendation in seconds may still leave engineers with considerable work."
+  },
+  "397dd68ba3d54c7a": {
+    "file": "corpus/devops/devops_com_azul-adds-self-managed-edition-of-platform-for-as_abb4b50c19.md",
+    "source": "devops",
+    "title": "[devops-com] Azul Adds Self-Managed Edition of Platform for Assessing Java Security Risks",
+    "url": "https://devops.com/azul-adds-self-managed-edition-of-platform-for-assessing-java-security-risks",
+    "keywords": [
+      "discovering java virtual machines",
+      "assessing java security risks",
+      "assessing java security risks",
+      "50z azul adds self",
+      "azul adds self",
+      "azul adds self",
+      "runtime inventory platform",
+      "premises edition",
+      "made available",
+      "known vulnerabilities"
+    ],
+    "summary": "# [devops-com] Azul Adds Self-Managed Edition of Platform for Assessing Java Security Risks Azul Adds Self-Managed Edition of Platform for Assessing Java Security Risks Azul has made available a self-managed, on-premises edition of its Runtime Inventory platform for discovering Java virtual machines and the known vulnerabilities they carry."
+  },
+  "5990978adc5906fd": {
+    "file": "corpus/devops/devops_com_ai-agents-are-getting-production-access-who-is-wa_205911aa75.md",
+    "source": "devops",
+    "title": "[devops-com] AI Agents Are Getting Production Access. Who Is Watching Them?",
+    "url": "https://devops.com/ai-agents-are-getting-production-access-who-is-watching-them",
+    "keywords": [
+      "save engineers valuable time",
+      "much bigger outage",
+      "getting production access",
+      "getting production access",
+      "getting production access",
+      "50z ai agents",
+      "production access",
+      "ai agents",
+      "ai agents",
+      "failed deployment"
+    ],
+    "summary": "An AI agent that diagnoses a failed deployment can save engineers valuable time. An agent that changes shared infrastructure without understanding the consequences can trigger a much bigger outage. DevOps teams need clear boundaries for production access, accountability and intervention."
+  },
+  "43b4c66cc67f8a51": {
+    "file": "corpus/devops/www_cncf_io_blog_2026_12_17_instrumenting-spring-boot-4-with_495942f6b4.md",
+    "source": "devops",
+    "title": "[cncf] Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+    "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+    "keywords": [
+      "opentelemetry community &# 8217",
+      "instrumenting spring boot 4",
+      "instrumenting spring boot 4",
+      "managed observability setup",
+      "use micrometer observation",
+      "copying dependencies",
+      "choose one",
+      "application operations",
+      "opentelemetry starter",
+      "opentelemetry starter"
+    ],
+    "summary": "# [cncf] Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer Key takeaways Spring Boot&#8217;s spring-boot-starter-opentelemetry and the OpenTelemetry community&#8217;s opentelemetry-spring-boot-starter configure different instrumentation paths, so choose one before copying dependencies or properties."
+  },
+  "f457b501d43dd121": {
+    "file": "corpus/devops/devops_com_rethinking-infrastructure-security-via-zero-trust_345c45cebe.md",
+    "source": "devops",
+    "title": "[devops-com] Rethinking Infrastructure Security Via Zero-Trust Networking",
+    "url": "https://devops.com/rethinking-infrastructure-security-via-zero-trust-networking",
+    "keywords": [
+      "wider enterprise network",
+      "overlooked vendor connection",
+      "enforce least privilege",
+      "connected security camera",
+      "verify workload identities",
+      "compromised workload",
+      "trust networking",
+      "trust networking",
+      "trust networking",
+      "source"
+    ],
+    "summary": "# [devops-com] Rethinking Infrastructure Security Via Zero-Trust Networking A compromised workload, connected security camera or overlooked vendor connection can expose a wider enterprise network. Implementing zero trust across hybrid infrastructure requires DevOps teams to verify workload identities, enforce least privilege and continuously test access policies without disrupting production."
+  },
+  "d06c7a1b2dd01467": {
+    "file": "corpus/devops/devops_com_red-hat-and-ibm-remediate-more-than-1000-java-vul_0e08712f39.md",
+    "source": "devops",
+    "title": "[devops-com] Red Hat and IBM Remediate More Than 1,000 Java Vulnerabilities Through Lightwell",
+    "url": "https://devops.com/red-hat-and-ibm-remediate-more-than-1000-java-vulnerabilities-through-lightwell",
+    "keywords": [
+      "000 previously unknown vulnerabilities",
+      "000 java vulnerabilities",
+      "000 java vulnerabilities",
+      "000 java vulnerabilities",
+      "50z red hat",
+      "lightwell red hat",
+      "red hat",
+      "red hat",
+      "java applications",
+      "lightwell service"
+    ],
+    "summary": "# [devops-com] Red Hat and IBM Remediate More Than 1,000 Java Vulnerabilities Through Lightwell Red Hat and IBM Remediate More Than 1,000 Java Vulnerabilities Through Lightwell Red Hat and IBM have discovered and remediated more than 1,000 previously unknown vulnerabilities in Java applications through their Lightwell service and are extending the effort to Node.js."
+  },
+  "df6d143153459340": {
+    "file": "corpus/devops/www_docker_com_blog_docker-sandboxes-built-in-inference_c051ce36cd.md",
+    "source": "devops",
+    "title": "[docker] Docker Sandboxes Now Come with Built-in Inference",
+    "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+    "keywords": [
+      "directly access leading open",
+      "external inference accounts",
+      "48z docker sandboxes",
+      "docker sandboxes",
+      "docker sandboxes",
+      "weight models",
+      "api keys",
+      "inference developers",
+      "docker",
+      "docker"
+    ],
+    "summary": "> Source: devops | Category: infrastructure | 2026-12-17T18:25:48Z Docker Sandboxes Now Come with Built-in Inference Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage."
+  },
+  "41e66246694a2c94": {
+    "file": "corpus/legal/arstechnica_com_tech-policy_2026_12_california-cops-arrest-c_f9519bed64.md",
+    "source": "legal",
+    "title": "[ars-policy] California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+    "keywords": [
+      "stealing nvidia chips worth",
+      "stealing nvidia chips worth",
+      "stealing nvidia chips worth",
+      "200m nvidia got",
+      "chips back",
+      "200m",
+      "200m",
+      "source",
+      "policy",
+      "policy"
+    ],
+    "summary": "# [ars-policy] California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny."
+  },
+  "76a19c8648cf7b6d": {
+    "file": "corpus/legal/www_eff_org_press_releases_californias-incarcerated-youth-ne_320c8045a9.md",
+    "source": "legal",
+    "title": "[eff] California’s Incarcerated Youth Need Access to Technology as Law Requires",
+    "url": "https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires",
+    "keywords": [
+      "report raises significant questions",
+      "california juvenile justice systems",
+      "education oversee educational programs",
+      "incarcerated youth need access",
+      "incarcerated youth need access",
+      "incarcerated youth need access",
+      "successful transition home",
+      "saying county offices",
+      "international space station",
+      "electronic frontier foundation"
+    ],
+    "summary": "New Report Raises Serious Concerns About Juvenile Detention Facilities’ Compliance with AB 2448         SAN FRANCISCO — California county probation facilities appear to be falling short of their obligations under state law to provide incarcerated youth with access to computer technology and the internet for education, Electronic Frontier Foundation (EFF) and Youth Law Center (YLC) reported today. Youth in juvenile facilities have often already experienced disrupted schooling and exclusion from m"
+  },
+  "772f7b3c270e2b0e": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_17_a-trip-down-internet-memory-lane_aa960b1e42.md",
+    "source": "legal",
+    "title": "[techdirt] A Trip Down Internet Memory Lane With xkcd",
+    "url": "https://www.techdirt.com/2026/12/17/a-trip-down-internet-memory-lane-with-xkcd/",
+    "keywords": [
+      "everyone constantly hating",
+      "internet memory lane",
+      "internet memory lane",
+      "internet memory lane",
+      "reliably great",
+      "randall munroe",
+      "full swing",
+      "&# 8217",
+      "good things",
+      "comic xkcd"
+    ],
+    "summary": "# [techdirt] A Trip Down Internet Memory Lane With xkcd And one of those good things has long been the comic xkcd by Randall Munroe. xkcd is reliably great, but every so often Munroe [&#8230;]"
+  },
+  "9ef3ef86474ef187": {
+    "file": "corpus/legal/www_eff_org_deeplinks_2026_12_brazil-passes-crucial-law-step_11880d7c3a.md",
+    "source": "legal",
+    "title": "[eff] Brazil Passes Crucial Law Stepping Up Digital Competition",
+    "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition",
+    "keywords": [
+      "must meet two sets",
+      "leading two proceedings",
+      "“ gatekeepers ”",
+      "week urging approval",
+      "brl 5 billion",
+      "10 billion usd",
+      "1 billion usd",
+      "digital ecosystem formed",
+      "set special obligations",
+      "annual revenue globally"
+    ],
+    "summary": "Brazil has just passed a powerful new Digital Markets law to rein in Big Tech (   PL 4675/2025   ). For a digital platform to be considered “systemically relevant,” it must meet two sets of criteria. They were non-cumulative at first, but digital platforms’ pressure led to a stricter scope for designation, potentially limiting the group of companies that will be regulated."
+  },
+  "7c9a12194d2aca0c": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_17_trumps-elon-musk-broadband-favor_fdeb741479.md",
+    "source": "legal",
+    "title": "[techdirt] Trump’s Elon Musk Broadband Favoritism Is Pissing Rural America Off",
+    "url": "https://www.techdirt.com/2026/12/17/trumps-elon-musk-broadband-favoritism-is-pissing-rural-america-off/",
+    "keywords": [
+      "elon musk broadband favoritism",
+      "elon musk broadband favoritism",
+      "elon musk broadband favoritism",
+      "trump administration recently struck",
+      "elon musk &# 8217",
+      "local broadband cooperatives",
+      "regional telecom monopolies",
+      "deploying affordable fiber",
+      "[&# 8230 ;]",
+      "pissing rural america"
+    ],
+    "summary": "Rural communities and local broadband cooperatives aren&#8217;t responding well to a cozy deal the Trump administration recently struck with Elon Musk&#8217;s Starlink. Rural cooperatives have played a big role in deploying affordable fiber to areas of the U.S. long neglected by regional telecom monopolies. They&#8217;ve leveraged generations of experience after doing the same thing with [&#8230;]"
+  },
+  "8b2b315c0746833a": {
+    "file": "corpus/devto/dev_to_naheel0_my-job-tracker-kept-telling-me-to-reply-to-my_ee692c9896.md",
+    "source": "devto",
+    "title": "My Job Tracker Kept Telling Me to Reply to Myself",
+    "url": "https://dev.to/naheel0/my-job-tracker-kept-telling-me-to-reply-to-myself-442e",
+    "keywords": [
+      "sorts 602 job emails",
+      "job tracker kept telling",
+      "job tracker kept telling",
+      "first job tracker",
+      "syncs sent mail",
+      "never sends",
+      "local llm",
+      "local",
+      "source",
+      "reply"
+    ],
+    "summary": "# My Job Tracker Kept Telling Me to Reply to Myself > Source: devto | Category: news | 2026-12-17T18:25:57Z A local-first job tracker that sorts 602 job emails with a local LLM, syncs sent mail, and never sends your inbox to the cloud."
+  },
+  "756ace3abbca3596": {
+    "file": "corpus/devto/dev_to_ssukhpinder_my-isempty-helper-finally-dropped-its-par_9b8d6cf5e1.md",
+    "source": "devto",
+    "title": "My IsEmpty Helper Finally Dropped Its Parentheses",
+    "url": "https://dev.to/ssukhpinder/my-isempty-helper-finally-dropped-its-parentheses-165h",
+    "keywords": [
+      "isempty helper finally dropped",
+      "isempty helper finally dropped",
+      "stop using",
+      "domain type",
+      "57z c",
+      "extension properties",
+      "extension",
+      "source",
+      "reactions",
+      "property"
+    ],
+    "summary": "# My IsEmpty Helper Finally Dropped Its Parentheses C# 14's new extension block finally lets an extension be a property, not just a method. A look at extension properties on IReadOnlyList and a domain type, and where I decided to stop using them."
+  },
+  "f29f8952d2269246": {
+    "file": "corpus/devto/dev_to_dm_maslennikov_a-qwen4-quant-that-keeps-100-of-its-be_0a1394ab61.md",
+    "source": "devto",
+    "title": "A Qwen4 quant that keeps 100% of its benchmark scores obeys prompt injections 6x more often",
+    "url": "https://dev.to/dm_maslennikov/a-qwen4-quant-that-keeps-100-of-its-benchmark-scores-obeys-prompt-injections-6x-more-often-39lm",
+    "keywords": [
+      "method obeyed prompt injections",
+      "qwen4 quant",
+      "qwen4 quant",
+      "keeps 100",
+      "keeps 100",
+      "keeping 100",
+      "four qwen4",
+      "benchmark scores",
+      "a3b quants",
+      "00z one"
+    ],
+    "summary": "# A Qwen4 quant that keeps 100% of its benchmark scores obeys prompt injections 6x more often One of four Qwen4-35B-A3B quants from the same method obeyed prompt injections ~6x more often while keeping 100% of its benchmark scores. How I traced the cause."
+  },
+  "9399529978dbdd42": {
+    "file": "corpus/devto/dev_to_debashish_ghosal_the-test-was-green-production-disagr_bdeefb512f.md",
+    "source": "devto",
+    "title": "The Test Was Green. Production Disagreed.",
+    "url": "https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo",
+    "keywords": [
+      "field test broke",
+      "suite passed",
+      "production disagreed",
+      "production disagreed",
+      "production disagreed",
+      "test",
+      "test",
+      "test",
+      "source",
+      "reactions"
+    ],
+    "summary": "# The Test Was Green. > Source: devto | Category: news | 2026-12-17T18:25:58Z The Test Was Green."
+  },
+  "94527ebc86a5b58f": {
+    "file": "corpus/devto/dev_to_robinamirbahar_debugging-the-on-call-agent-how-sentry_1f4df1ec41.md",
+    "source": "devto",
+    "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
+    "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "sentry agent tracing caught",
+      "sentry agent tracing caught",
+      "silent retry loop",
+      "silent retry loop",
+      "built incidentlens ...",
+      "call agent",
+      "call agent",
+      "token explosion",
+      "token explosion"
+    ],
+    "summary": "# Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop > Source: devto | Category: news | 2026-12-17T18:25:56Z This is a submission for the Sentry Agent Tracing Challenge             What I Built   IncidentLens..."
+  },
+  "e3e92d9ae974b7f2": {
+    "file": "corpus/devto/dev_to_hynaweb_markbase-v2-the-complete-feature-list-and-the_aa51d23f6d.md",
+    "source": "devto",
+    "title": "MarkBase V2: The Complete Feature List and the Hard Engineering Choices for V2.1",
+    "url": "https://dev.to/hynaweb/markbase-v2-the-complete-feature-list-and-the-hard-engineering-choices-for-v21-372e",
+    "keywords": [
+      "hard engineering choices",
+      "hard engineering choices",
+      "complete feature list",
+      "complete feature list",
+      "launched markbase",
+      "days ago",
+      "markbase v2",
+      "markbase v2"
+    ],
+    "summary": "# MarkBase V2: The Complete Feature List and the Hard Engineering Choices for V2.1 > Source: devto | Category: news | 2026-12-17T18:25:57Z A few days ago, we launched MarkBase: a privacy-first, post-quantum Markdown editor built entirely on..."
+  },
+  "cea62a7b12cbe198": {
+    "file": "corpus/devto/dev_to_aheadkit_it-was-never-the-length-of-the-context-it-wa_7ab72206f1.md",
+    "source": "devto",
+    "title": "It Was Never the Length of the Context. It Was the Result.",
+    "url": "https://dev.to/aheadkit/it-was-never-the-length-of-the-context-it-was-the-result-55p2",
+    "keywords": [
+      "context padded back",
+      "full arm",
+      "59z eleven",
+      "context",
+      "context",
+      "twelve",
+      "source",
+      "result",
+      "result",
+      "reactions"
+    ],
+    "summary": "It Was the Result. > Source: devto | Category: news | 2026-12-17T18:25:59Z Eleven of twelve, no loops, with the context padded back up to nearly the full arm's length."
+  },
+  "b7f6eca73d34f015": {
+    "file": "corpus/devto/dev_to_jon_at_backboardio_are-you-dumb-bro-theres-a-580-bill_61f4dbb490.md",
+    "source": "devto",
+    "title": "Are You Dumb, Bro? There's a $580 Billion Queue",
+    "url": "https://dev.to/jon_at_backboardio/are-you-dumb-bro-theres-a-580-billion-queue-18ko",
+    "keywords": [
+      "580 billion queue",
+      "580 billion queue",
+      "great year",
+      "every selloff",
+      "every ...",
+      "bubble crowd",
+      "58z note",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Are You Dumb, Bro? Note from the field: are you dumb, bro? The bubble crowd has had a great year."
+  },
+  "00f1478c00bc927a": {
+    "file": "corpus/devto/dev_to_ssukhpinder_one-author-row-five-thousand-objects-1fl7_f14daefc54.md",
+    "source": "devto",
+    "title": "One Author Row, Five Thousand Objects",
+    "url": "https://dev.to/ssukhpinder/one-author-row-five-thousand-objects-1fl7",
+    "keywords": [
+      "tracking skips identity resolution",
+      "000 separate author objects",
+      "one author row",
+      "one author row",
+      "five thousand objects",
+      "five thousand objects",
+      "single database row",
+      "ef core query",
+      "asnotrackingwithidentityresolution () changes",
+      "real reason"
+    ],
+    "summary": "# One Author Row, Five Thousand Objects A read-only EF Core query with AsNoTracking() handed back 5,000 separate Author objects for a single database row. Why no-tracking skips identity resolution, what AsNoTrackingWithIdentityResolution() changes, and why the real reason to switch is correctness, not memory."
+  },
+  "7d28786b93711f43": {
+    "file": "corpus/devto/dev_to_with_mns_the-timestamp-that-ate-my-cache-sentry-trace_67a71fa69c.md",
+    "source": "devto",
+    "title": "The Timestamp That Ate My Cache: Sentry traces showed 0.6% cache hits, a one-line fix made my Gemini agent 37% cheaper",
+    "url": "https://dev.to/with_mns/the-timestamp-that-ate-my-cache-sentry-traces-showed-06-cache-hits-a-one-line-fix-made-my-3154",
+    "keywords": [
+      "sentry traces showed 0",
+      "sentry traces showed 0",
+      "sentry agent tracing challenge",
+      "gemini agent 37",
+      "gemini agent 37",
+      "line fix made",
+      "line fix made",
+      "expensive ai bugs",
+      "throw ...",
+      "cache hits"
+    ],
+    "summary": "# The Timestamp That Ate My Cache: Sentry traces showed 0.6% cache hits, a one-line fix made my Gemini agent 37% cheaper > Source: devto | Category: news | 2026-12-17T18:25:57Z This is a submission for the Sentry Agent Tracing Challenge  The most expensive AI bugs don't throw..."
+  },
+  "df6d91fcebfbe485": {
+    "file": "corpus/devto/dev_to_petarjs_i-let-ai-agents-run-my-marketing-heres-what-i_fecb40da48.md",
+    "source": "devto",
+    "title": "I let AI agents run my marketing. Here's what I had to fix.",
+    "url": "https://dev.to/petarjs/i-let-ai-agents-run-my-marketing-heres-what-i-had-to-fix-51fa",
+    "keywords": [
+      "pretty much every rule",
+      "let ai agents run",
+      "let ai agents run",
+      "ai agents",
+      "side project",
+      "source",
+      "reactions",
+      "news",
+      "marketing",
+      "marketing"
+    ],
+    "summary": "# I let AI agents run my marketing. Here's what I had to fix. Most of the marketing for my side project is done by AI agents now."
+  },
+  "06af41e343b2bcb5": {
+    "file": "corpus/devto/dev_to_dailydotdev_how-to-make-your-ai-stop-building-slop-we_5d1b80305b.md",
+    "source": "devto",
+    "title": "How to make your AI stop building slop (we tested 1,100 websites)",
+    "url": "https://dev.to/dailydotdev/how-to-make-your-ai-stop-building-slop-we-tested-1100-websites-4e59",
+    "keywords": [
+      "best setup per model",
+      "ai stop building slop",
+      "ai stop building slop",
+      "tested 18 anti",
+      "slop skills",
+      "100 ai",
+      "tested 1",
+      "tested 1",
+      "one line",
+      "md beat"
+    ],
+    "summary": "# How to make your AI stop building slop (we tested 1,100 websites) We tested 18 anti-slop skills and setups on 1,100 AI-built pages. One line in your CLAUDE.md beat most of them."
+  },
+  "8c5fdbc0308919cd": {
+    "file": "corpus/devto/dev_to_codeswithroh_i-replaced-a-motors-driver-100-times-whi_f541430e04.md",
+    "source": "devto",
+    "title": "I replaced a motor's driver 100 times while it balanced a pole. The pole never fell.",
+    "url": "https://dev.to/codeswithroh/i-replaced-a-motors-driver-100-times-while-it-balanced-a-pole-the-pole-never-fell-4nbm",
+    "keywords": [
+      "driver 100 times",
+      "driver 100 times",
+      "pole never fell",
+      "pole never fell",
+      "stop pushing",
+      "pole falls",
+      "replaced ...",
+      "pole",
+      "pole",
+      "pole"
+    ],
+    "summary": "# I replaced a motor's driver 100 times while it balanced a pole. > Source: devto | Category: news | 2026-12-17T18:25:56Z Stop pushing for a moment and the pole falls over."
+  },
+  "5d8129e1681c1e89": {
+    "file": "corpus/devto/dev_to_pierrelaurentmedori_three-models-one-coding-agent-180_f6ae5170bf.md",
+    "source": "devto",
+    "title": "Three models, one coding agent, 180 traced runs. The traces found my bugs first.",
+    "url": "https://dev.to/pierrelaurentmedori/three-models-one-coding-agent-180-traced-runs-the-traces-found-my-bugs-first-4ho3",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "built three models ...",
+      "one coding agent",
+      "one coding agent",
+      "180 traced runs",
+      "180 traced runs",
+      "three models",
+      "three models",
+      "traces found",
+      "traces found"
+    ],
+    "summary": "# Three models, one coding agent, 180 traced runs. The traces found my bugs first. This is a submission for the Sentry Agent Tracing Challenge           What I Built   Three models..."
+  },
+  "3c9994d0933344fb": {
+    "file": "corpus/devto/dev_to_dehou_46c73d5cee1854687c9_i-turned-a-materials-data-s_adba73dcc6.md",
+    "source": "devto",
+    "title": "I Turned a Materials Data Sheet into a Python Validation Script",
+    "url": "https://dev.to/dehou_46c73d5cee1854687c9/i-turned-a-materials-data-sheet-into-a-python-validation-script-4o9m",
+    "keywords": [
+      "raw material arrives",
+      "python validation script",
+      "python validation script",
+      "59z every time",
+      "materials data sheet",
+      "materials data sheet",
+      "data ...",
+      "someone compares",
+      "turned",
+      "turned"
+    ],
+    "summary": "# I Turned a Materials Data Sheet into a Python Validation Script > Source: devto | Category: news | 2026-12-17T18:25:59Z Every time a bag of raw material arrives, someone compares a certificate of analysis (COA) to a data..."
+  },
+  "338b930edcb4fc0c": {
+    "file": "corpus/devto/dev_to_enjoy_kumawat_25-of-my-schedulers-250-logged-runs-wer_d310bef746.md",
+    "source": "devto",
+    "title": "25 of My Scheduler's 250 Logged Runs Were the Same Unanswered Question",
+    "url": "https://dev.to/enjoy_kumawat/25-of-my-schedulers-250-logged-runs-were-the-same-unanswered-question-33j2",
+    "keywords": [
+      "250 logged runs",
+      "250 logged runs",
+      "unanswered question",
+      "unanswered question",
+      "scheduled agent",
+      "publishes articles",
+      "writes",
+      "twice",
+      "source",
+      "scheduler"
+    ],
+    "summary": "# 25 of My Scheduler's 250 Logged Runs Were the Same Unanswered Question > Source: devto | Category: news | 2026-12-17T18:25:57Z I run a scheduled agent that writes and publishes articles for this account, twice a day, against a..."
+  },
+  "1cba2c4f7cc29d77": {
+    "file": "corpus/devto/dev_to_hoagminh_why-letting-users-paste-a-docker-composeyml-_7c13edefc9.md",
+    "source": "devto",
+    "title": "Why Letting Users Paste a docker-compose.yml Is Root Access on Your VPS (and 7 Escapes Nitrobase Blocks)",
+    "url": "https://dev.to/hoagminh/why-letting-users-paste-a-docker-composeyml-is-root-access-on-your-vps-and-7-escapes-nitrobase-gcn",
+    "keywords": [
+      "hosted paas eventually adds",
+      "7 escapes nitrobase blocks",
+      "7 escapes nitrobase blocks",
+      "58z every self",
+      "letting users paste",
+      "letting users paste",
+      "wizard —",
+      "root access",
+      "root access",
+      "ai ..."
+    ],
+    "summary": "# Why Letting Users Paste a docker-compose.yml Is Root Access on Your VPS (and 7 Escapes Nitrobase Blocks) > Source: devto | Category: news | 2026-12-17T18:25:58Z Every self-hosted PaaS eventually adds a \"paste your own docker-compose.yml\" wizard—and with AI..."
+  },
+  "3aba028795980a73": {
+    "file": "corpus/devto/dev_to_gde_does-a-second-gemini-agent-improve-travel-disrupt_c0ff27db01.md",
+    "source": "devto",
+    "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+    "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+    "keywords": [
+      "synthetic travel policy",
+      "minute delay",
+      "minute delay",
+      "trigger",
+      "source",
+      "reactions",
+      "news",
+      "devto",
+      "category",
+      "alert"
+    ],
+    "summary": "# Does a Second Gemini Agent Improve Travel Disruption Triage? > Source: devto | Category: news | 2026-12-17T18:25:56Z A 45-minute delay should trigger an alert in my synthetic travel policy."
+  },
+  "49e8e9d727529055": {
+    "file": "corpus/devto/dev_to_salehmubashar_creating-custom-functions-in-css-using-_3555f931f9.md",
+    "source": "devto",
+    "title": "Creating Custom Functions in CSS using @function",
+    "url": "https://dev.to/salehmubashar/creating-custom-functions-in-css-using-function-3jf5",
+    "keywords": [
+      "creating custom functions",
+      "creating custom functions",
+      "56z css already",
+      "useful functions",
+      "css using",
+      "css using",
+      "clamp ().",
+      "source",
+      "reactions",
+      "plenty"
+    ],
+    "summary": "# Creating Custom Functions in CSS using @function > Source: devto | Category: news | 2026-12-17T18:25:56Z CSS already has plenty of useful functions, like calc(), min(), max(), and clamp()."
+  },
+  "c7b0e7def1f86933": {
+    "file": "corpus/devto/dev_to_techali0407_why-packages-kept-breaking-in-pycharm-and_9ff5bf954c.md",
+    "source": "devto",
+    "title": "Why Packages Kept Breaking in PyCharm (And What Finally Fixed It)",
+    "url": "https://dev.to/techali0407/why-packages-kept-breaking-in-pycharm-and-what-finally-fixed-it-2m5",
+    "keywords": [
+      "started building python scripts",
+      "small ai projects",
+      "packages kept breaking",
+      "packages kept breaking",
+      "finally fixed",
+      "finally fixed",
+      "source",
+      "reactions",
+      "pycharm",
+      "pycharm"
+    ],
+    "summary": "# Why Packages Kept Breaking in PyCharm (And What Finally Fixed It) > Source: devto | Category: news | 2026-12-17T18:25:59Z When I started building Python scripts and small AI projects in PyCharm, installing packages felt way..."
+  },
+  "c69c07e08d8d0081": {
+    "file": "corpus/devto/dev_to_alexr_ragflow-an-agent-native-database-for-grounded-r_9df227384c.md",
+    "source": "devto",
+    "title": "RAGFlow: an agent-native database for grounded retrieval",
+    "url": "https://dev.to/alexr/ragflow-an-agent-native-database-for-grounded-retrieval-1a6l",
+    "keywords": [
+      "native database",
+      "native database",
+      "hard part",
+      "grounded retrieval",
+      "grounded retrieval",
+      "accuracy stops",
+      "00z ragflow",
+      "ragflow",
+      "ragflow",
+      "source"
+    ],
+    "summary": "# RAGFlow: an agent-native database for grounded retrieval > Source: devto | Category: news | 2026-12-17T18:26:00Z RAGFlow   Once an agent can search your documents, accuracy stops being the hard part and..."
+  },
+  "1de0014133ad1902": {
+    "file": "corpus/devto/dev_to_savvasal_auditing-80-agentsmd-and-claudemd-files-10d0_60048cc915.md",
+    "source": "devto",
+    "title": "Auditing 80 AGENTS.md and CLAUDE.md Files",
+    "url": "https://dev.to/savvasal/auditing-80-agentsmd-and-claudemd-files-10d0",
+    "keywords": [
+      "getting time back",
+      "auditing 80 agents",
+      "auditing 80 agents",
+      "coding agent",
+      "biggest values",
+      "58z one",
+      "md files",
+      "md files"
+    ],
+    "summary": "# Auditing 80 AGENTS.md and CLAUDE.md Files > Source: devto | Category: news | 2026-12-17T18:25:58Z One of the biggest values I find on delegating a task to a coding agent is getting time back for..."
+  },
+  "5dceaaa97faae7d9": {
+    "file": "corpus/devto/dev_to_paullovelace_perplexity-hydra-1-flash-is-open-weight-_50d2e7b8eb.md",
+    "source": "devto",
+    "title": "Perplexity Hydra 1 Flash Is Open Weight Under MIT: 321B Research Model, Legal Bench and Self Host Math",
+    "url": "https://dev.to/paullovelace/perplexity-hydra-1-flash-is-open-weight-under-mit-321b-research-model-legal-bench-and-self-host-2f8g",
+    "keywords": [
+      "perplexity hydra 1 flash",
+      "perplexity hydra 1 flash",
+      "host math included",
+      "321b research model",
+      "321b research model",
+      "self host math",
+      "self host math",
+      "321b moe open",
+      "weight research model",
+      "1 open"
+    ],
+    "summary": "# Perplexity Hydra 1 Flash Is Open Weight Under MIT: 321B Research Model, Legal Bench and Self Host Math > Source: devto | Category: news | 2026-12-17T18:25:59Z Perplexity released Hydra 1 Flash: a 321B MoE open-weight research model under MIT, trained with multi-agent RL, #1 open-weight on Vals AI Legal Research Bench v2 at 55.77% and $0.09 a task."
+  },
+  "b753e3c19aa5a777": {
+    "file": "corpus/devto/dev_to_kate_astrid_how-i-record-my-slides-and-camera-at-the-_12a6e96926.md",
+    "source": "devto",
+    "title": "How I Record My Slides and Camera at the Same Time",
+    "url": "https://dev.to/kate_astrid/how-i-record-my-slides-and-camera-at-the-same-time-2a1h",
+    "keywords": [
+      "press r",
+      "press r",
+      "one video",
+      "browser records",
+      "voice",
+      "time",
+      "time",
+      "source",
+      "slides",
+      "slides"
+    ],
+    "summary": "# How I Record My Slides and Camera at the Same Time > Source: devto | Category: news | 2026-12-17T18:25:57Z I press R again, and..."
+  },
+  "ef6901c897079a11": {
+    "file": "corpus/devto/dev_to_nathan_tarbert_i-ran-an-ai-support-bot-on-a-local-mod_6eee0fac12.md",
+    "source": "devto",
+    "title": "I ran an AI support bot on a local model (here's what broke)",
+    "url": "https://dev.to/nathan_tarbert/i-ran-an-ai-support-bot-on-a-local-model-heres-what-broke-2j91",
+    "keywords": [
+      "ai support bot",
+      "ai support bot",
+      "run entirely",
+      "machine ?\"",
+      "local model",
+      "local model",
+      "00z answerloops",
+      "open source",
+      "source",
+      "reactions"
+    ],
+    "summary": "# I ran an AI support bot on a local model (here's what broke) > Source: devto | Category: news | 2026-12-17T18:26:00Z answerLoops is open source, which means the question \"could this run entirely on my own machine?\""
+  },
+  "512873f411d78c78": {
+    "file": "corpus/devto/dev_to_alexhesudo_my-incident-triage-agent-had-100-accuracy-_6602e053b8.md",
+    "source": "devto",
+    "title": "My Incident Triage Agent Had 100% Accuracy — Until Sentry Agent Tracing Showed It Burning 98.66% of Its Tokens",
+    "url": "https://dev.to/alexhesudo/my-incident-triage-agent-had-100-accuracy-until-sentry-agent-tracing-showed-it-burning-9866-of-am6",
+    "keywords": [
+      "sentry agent tracing showed",
+      "sentry agent tracing showed",
+      "sentry agent tracing challenge",
+      "incident triage agent",
+      "incident triage agent",
+      "burning 98",
+      "burning 98",
+      "accuracy —",
+      "accuracy —",
+      "built ..."
+    ],
+    "summary": "# My Incident Triage Agent Had 100% Accuracy — Until Sentry Agent Tracing Showed It Burning 98.66% of Its Tokens > Source: devto | Category: news | 2026-12-17T18:25:57Z This is a submission for the Sentry Agent Tracing Challenge."
+  },
+  "8a77fca5e6efcd31": {
+    "file": "corpus/devto/dev_to_michaeltruong_migrating-an-ai-prototype-without-letti_22946c6647.md",
+    "source": "devto",
+    "title": "Migrating an AI prototype without letting the architecture drift",
+    "url": "https://dev.to/michaeltruong/migrating-an-ai-prototype-without-letting-the-architecture-drift-3apo",
+    "keywords": [
+      "ai prototype without letting",
+      "ai prototype without letting",
+      "validating retrieval ...",
+      "first started building",
+      "portfolio site",
+      "architecture drift",
+      "architecture drift",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Migrating an AI prototype without letting the architecture drift > Source: devto | Category: news | 2026-12-17T18:25:56Z When I first started building an assistant for my portfolio site, I focused on validating retrieval..."
+  },
+  "dd0922a80d460f62": {
+    "file": "corpus/devto/dev_to_doan_idriz_claude-code-deletes-your-sessions-after-30_26cac8dce6.md",
+    "source": "devto",
+    "title": "Claude Code deletes your sessions after 30 days. I built a local memory so it stops forgetting",
+    "url": "https://dev.to/doan_idriz/claude-code-deletes-your-sessions-after-30-days-i-built-a-local-memory-so-it-stops-forgetting-3a33",
+    "keywords": [
+      "claude code deletes",
+      "claude code deletes",
+      "certain database setup",
+      "asked claude code",
+      "stops forgetting",
+      "stops forgetting",
+      "month ago",
+      "local memory",
+      "local memory",
+      "fair ..."
+    ],
+    "summary": "# Claude Code deletes your sessions after 30 days. I built a local memory so it stops forgetting A month ago I asked Claude Code why we had picked a certain database setup."
+  },
+  "43a71309955fcee9": {
+    "file": "corpus/devto/dev_to_masonwritescode_render-webvtt-captions-above-a-custom_17f5af49d4.md",
+    "source": "devto",
+    "title": "Render WebVTT captions above a custom video control bar and keep them in fullscreen",
+    "url": "https://dev.to/masonwritescode/render-webvtt-captions-above-a-custom-video-control-bar-and-keep-them-in-fullscreen-ohb",
+    "keywords": [
+      "custom control bar overlays",
+      "custom video control bar",
+      "custom video control bar",
+      "render webvtt captions",
+      "render webvtt captions",
+      "gt ;,",
+      "57z tl",
+      "video",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Render WebVTT captions above a custom video control bar and keep them in fullscreen > Source: devto | Category: news | 2026-12-17T18:25:57Z TL;DR   If your custom control bar overlays the bottom of the &lt;video&gt;, the browser's..."
+  },
+  "736e016ee0dc9e5d": {
+    "file": "corpus/devto/dev_to_slasht_upgrade-scout-an-agent-that-reads-release-note_c2e37138bf.md",
+    "source": "devto",
+    "title": "Upgrade Scout: an agent that reads release notes so you don't have to, and the traces that kept it honest",
+    "url": "https://dev.to/slasht/upgrade-scout-an-agent-that-reads-release-notes-so-you-dont-have-to-and-the-traces-that-kept-it-mei",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "small ai ...",
+      "reads release notes",
+      "reads release notes",
+      "upgrade scout",
+      "upgrade scout",
+      "upgrade scout",
+      "agent",
+      "agent",
+      "traces"
+    ],
+    "summary": "# Upgrade Scout: an agent that reads release notes so you don't have to, and the traces that kept it honest This is a submission for the Sentry Agent Tracing Challenge. Upgrade Scout is a small AI..."
+  },
+  "cbed34e03237b0b8": {
+    "file": "corpus/devto/dev_to_parsajiravand_you-said-yes-to-a-deadline-you-knew-was_38e48bec73.md",
+    "source": "devto",
+    "title": "You said yes to a deadline you knew was wrong",
+    "url": "https://dev.to/parsajiravand/you-said-yes-to-a-deadline-you-knew-was-wrong-20i",
+    "keywords": [
+      "true either",
+      "separate scope",
+      "said yes",
+      "said yes",
+      "estimate hold",
+      "actually makes",
+      "room knew",
+      "knew",
+      "knew",
+      "wrong"
+    ],
+    "summary": "# You said yes to a deadline you knew was wrong The number you gave in planning wasn't a lie, but it wasn't true either, and everyone in the room knew it. Here's what actually makes an estimate hold, the sentences that separate scope from schedule, and why saying it out loud isn't the same risk for everyone."
+  },
+  "00ddfa7da414d2c0": {
+    "file": "corpus/devto/dev_to_josipcodes_self-hosting-our-image-pipeline-and-signin_0577a8a5ac.md",
+    "source": "devto",
+    "title": "Self-hosting our image pipeline and signing our video URLs",
+    "url": "https://dev.to/josipcodes/self-hosting-our-image-pipeline-and-signing-our-video-urls-55fm",
+    "keywords": [
+      "paid video links",
+      "month image bill",
+      "video urls",
+      "video urls",
+      "image pipeline",
+      "image pipeline",
+      "worked forever",
+      "source",
+      "signing",
+      "signing"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-17T18:25:58Z A $700-a-month image bill and paid video links that worked forever. How we replaced both, with no downtime, including the parts that broke."
+  },
+  "3c1a6afbf4894f1f": {
+    "file": "corpus/devto/dev_to_necoz_local-kubernetes-on-your-mac-without-docker-des_fafdbaaa51.md",
+    "source": "devto",
+    "title": "Local Kubernetes on your Mac, without Docker Desktop",
+    "url": "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34",
+    "keywords": [
+      "without docker desktop",
+      "without docker desktop",
+      "local kubernetes",
+      "local kubernetes",
+      "learning ...",
+      "kubernetes cluster",
+      "developers want",
+      "source",
+      "reactions",
+      "point"
+    ],
+    "summary": "# Local Kubernetes on your Mac, without Docker Desktop At some point most developers want a Kubernetes cluster on their own computer. Maybe you are learning..."
+  },
+  "2f54ed7d51e5c8f7": {
+    "file": "corpus/devto/dev_to_francescoronel_advice-for-laid-off-engineers-persiste_9cf86df930.md",
+    "source": "devto",
+    "title": "Advice for Laid Off Engineers: Persistence, Passion and Network",
+    "url": "https://dev.to/francescoronel/advice-for-laid-off-engineers-persistence-passion-and-network-cko",
+    "keywords": [
+      "round rejections almost pushed",
+      "strong network still matter",
+      "58z five final",
+      "job market",
+      "ai changed",
+      "network",
+      "network",
+      "tech",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Advice for Laid Off Engineers: Persistence, Passion and Network Five final-round rejections almost pushed me out of tech. AI changed the job market, but persistence, passion and a strong network still matter most."
+  },
+  "220358af3f5f1888": {
+    "file": "corpus/devto/dev_to_nfrankel_my-ai-guardrails-for-jvm-projects-1p0l_eb6eb4a907.md",
+    "source": "devto",
+    "title": "My AI-guardrails for JVM projects",
+    "url": "https://dev.to/nfrankel/my-ai-guardrails-for-jvm-projects-1p0l",
+    "keywords": [
+      "readers asked",
+      "jvm projects",
+      "jvm projects",
+      "generated code",
+      "reviewing ai",
+      "source",
+      "reactions",
+      "particular"
+    ],
+    "summary": "# My AI-guardrails for JVM projects I got a lot of feedback on reviewing AI-generated code. In particular, readers asked what I meant by..."
+  },
+  "41f9895a31deb70d": {
+    "file": "corpus/devto/dev_to_emre_bayram_520e100eb3fd3_one-donor-cancelled-opencla_abe7996abb.md",
+    "source": "devto",
+    "title": "One donor cancelled. OpenClaw found four swaps that saved a wish.",
+    "url": "https://dev.to/emre_bayram_520e100eb3fd3/one-donor-cancelled-openclaw-found-four-swaps-that-saved-a-wish-ehd",
+    "keywords": [
+      "openclaw found four swaps",
+      "openclaw found four swaps",
+      "one donor cancelled",
+      "one donor cancelled",
+      "openclaw challenge",
+      "telescope ...",
+      "round 2",
+      "wish",
+      "wish",
+      "submission"
+    ],
+    "summary": "OpenClaw found four swaps that saved a wish. This is a submission for the OpenClaw Challenge: Round 2. What it does    The telescope..."
+  },
+  "c30e4c74fe3a801c": {
+    "file": "corpus/devto/dev_to_pierrelaurentmedori_every-build-was-a-dependency-upgr_be5842b9aa.md",
+    "source": "devto",
+    "title": "Every build was a dependency upgrade. We froze ours when our agent left the allowlist.",
+    "url": "https://dev.to/pierrelaurentmedori/every-build-was-a-dependency-upgrade-we-froze-ours-when-our-agent-left-the-allowlist-3oa0",
+    "keywords": [
+      "claude code session ran",
+      "october 13",
+      "every build",
+      "every build",
+      "dependency upgrade",
+      "dependency upgrade",
+      "agent left",
+      "agent left",
+      "source",
+      "read"
+    ],
+    "summary": "# Every build was a dependency upgrade. We froze ours when our agent left the allowlist. On the morning of October 13, minutes after a deploy, my Claude Code session ran a read-only check on..."
+  },
+  "ebafbf2608f0c8e3": {
+    "file": "corpus/devto/dev_to_bqzh_is-compacting-worth-it-when-opus-55-cache-reads-_d254cca345.md",
+    "source": "devto",
+    "title": "Is Compacting Worth It When Opus 5.5 Cache Reads Cost 5%? Math From 31,864 Calls",
+    "url": "https://dev.to/bqzh/is-compacting-worth-it-when-opus-55-cache-reads-cost-5-math-from-31864-calls-4clg",
+    "keywords": [
+      "normal input ($ 0",
+      "00 per million ...",
+      "claude opus 5",
+      "opus 5",
+      "opus 5",
+      "read price",
+      "compacting worth",
+      "compacting worth",
+      "864 calls",
+      "864 calls"
+    ],
+    "summary": "# Is Compacting Worth It When Opus 5.5 Cache Reads Cost 5%? > Source: devto | Category: news | 2026-12-17T18:25:59Z When Claude Opus 5.5 dropped its cache-read price to 5% of normal input ($0.20 vs. $4.00 per million..."
+  },
+  "afc275a16cb05ff7": {
+    "file": "corpus/devto/dev_to_tejallaxkar_how-should-resort-golf-cart-rental-softwa_d710871465.md",
+    "source": "devto",
+    "title": "How should resort golf cart rental software in Europe bill rentals that cross the clock change? (Python)",
+    "url": "https://dev.to/tejallaxkar/how-should-resort-golf-cart-rental-software-in-europe-bill-rentals-that-cross-the-clock-change-1ngf",
+    "keywords": [
+      "show local time ...",
+      "europe bill rentals",
+      "europe bill rentals",
+      "59z bill",
+      "guest really",
+      "clock change",
+      "clock change",
+      "time",
+      "utc",
+      "store"
+    ],
+    "summary": "# How should resort golf cart rental software in Europe bill rentals that cross the clock change? > Source: devto | Category: news | 2026-12-17T18:25:59Z Bill the time the guest really had the cart: store each start and end in UTC, and show local time..."
+  },
+  "8edd925ee108ffe2": {
+    "file": "corpus/devto/dev_to_gunjan-redu_i-built-an-ai-grader-for-my-students-home_9406fba2a8.md",
+    "source": "devto",
+    "title": "I built an AI grader for my students' homework. Here's what it taught me.",
+    "url": "https://dev.to/gunjan-redu/i-built-an-ai-grader-for-my-students-homework-heres-what-it-taught-me-5e1i",
+    "keywords": [
+      "6 years old",
+      "12th graders ,...",
+      "teach programming",
+      "coding teacher",
+      "ai grader",
+      "ai grader",
+      "taught",
+      "taught",
+      "students",
+      "students"
+    ],
+    "summary": "# I built an AI grader for my students' homework. Here's what it taught me. I teach programming to students of all ages, from 6 years old to 12th graders,..."
+  },
+  "00dff5ad92d02254": {
+    "file": "corpus/devto/dev_to_sumit0rn_the-leader-in-name-only-technical-leadership_62b441768c.md",
+    "source": "devto",
+    "title": "The Leader in Name Only: Technical Leadership Without Decision Rights",
+    "url": "https://dev.to/sumit0rn/the-leader-in-name-only-technical-leadership-without-decision-rights-1cbk",
+    "keywords": [
+      "work",
+      "title",
+      "team",
+      "still",
+      "source",
+      "roster",
+      "reactions",
+      "news",
+      "name",
+      "name"
+    ],
+    "summary": "# The Leader in Name Only: Technical Leadership Without Decision Rights > Source: devto | Category: news | 2026-12-17T18:25:58Z A team can have a leader in the roster and still have no leadership in the work."
+  },
+  "ecf20ee817e9265f": {
+    "file": "corpus/devto/dev_to_shaurya_srivastava_027f4e_i-got-tired-of-babysitting-_82cd37d503.md",
+    "source": "devto",
+    "title": "I got tired of babysitting 5 Claude Code terminals so I built a thing that runs them like a small dev team",
+    "url": "https://dev.to/shaurya_srivastava_027f4e/i-got-tired-of-babysitting-5-claude-code-terminals-so-i-built-a-thing-that-runs-them-like-a-small-50pd",
+    "keywords": [
+      "small dev team",
+      "small dev team",
+      "running claude code",
+      "sounds great",
+      "got tired",
+      "got tired",
+      "five ...",
+      "tickets",
+      "thing",
+      "thing"
+    ],
+    "summary": "# I got tired of babysitting 5 Claude Code terminals so I built a thing that runs them like a small dev team So I was running Claude Code on a few tickets at once. In practice I had five..."
+  },
+  "2acceb4c118f529a": {
+    "file": "corpus/devto/dev_to_pierrelaurentmedori_can-i-ship-two-green-builds-teste_6c69368fd6.md",
+    "source": "devto",
+    "title": "Can I Ship? Two green builds tested two different commits",
+    "url": "https://dev.to/pierrelaurentmedori/can-i-ship-two-green-builds-tested-two-different-commits-19a",
+    "keywords": [
+      "latest ios ...",
+      "round 2",
+      "openclaw challenge",
+      "submission",
+      "source",
+      "ship",
+      "ship",
+      "reactions",
+      "news",
+      "devto"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-17T18:25:57Z This is a submission for the OpenClaw Challenge: Round 2. What it does   The latest iOS..."
+  },
+  "b4c4dc5ebce72cdc": {
+    "file": "corpus/devto/dev_to_mbouraine_i-redesigned-a-9-year-old-production-app-wi_f60f507727.md",
+    "source": "devto",
+    "title": "I redesigned a 9-year-old production app with a swarm of AI agents in 2 weeks",
+    "url": "https://dev.to/mbouraine/i-redesigned-a-9-year-old-production-app-with-a-swarm-of-ai-agents-in-2-weeks-179b",
+    "keywords": [
+      "old production app",
+      "old production app",
+      "two weeks",
+      "kyc platform",
+      "dialogs ...",
+      "ai agents",
+      "ai agents",
+      "2 weeks",
+      "2 weeks",
+      "25 screens"
+    ],
+    "summary": "# I redesigned a 9-year-old production app with a swarm of AI agents in 2 weeks > Source: devto | Category: news | 2026-12-17T18:25:59Z In about two weeks of work I redesigned the front-end of a KYC platform: 25 screens and dialogs..."
+  },
+  "98c7b28d4e873e3b": {
+    "file": "corpus/devto/dev_to_yehiaalzayet_tofixed-is-not-formatting-what-intlnumbe_e1bfcd1400.md",
+    "source": "devto",
+    "title": "toFixed is not formatting: what Intl.NumberFormat gets right",
+    "url": "https://dev.to/yehiaalzayet/tofixed-is-not-formatting-what-intlnumberformat-gets-right-d8g",
+    "keywords": [
+      "numberformat gets right",
+      "numberformat gets right",
+      "numberformat (\" en",
+      "005 ). tofixed",
+      "us \",",
+      "00 \".",
+      "2 ,...",
+      "new intl",
+      "tofixed",
+      "tofixed"
+    ],
+    "summary": "# toFixed is not formatting: what Intl.NumberFormat gets right > Source: devto | Category: news | 2026-12-17T18:25:59Z new Intl.NumberFormat(\"en-US\", { minimumFractionDigits: 2,..."
+  },
+  "573761e5de886834": {
+    "file": "corpus/devto/dev_to_kenwalger_your-type-is-not-your-contract-5c4j_b95d965b14.md",
+    "source": "devto",
+    "title": "Your Type Is Not Your Contract",
+    "url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
+    "keywords": [
+      "java method ...",
+      "type systems guarantee",
+      "distinction matters",
+      "type",
+      "type",
+      "source",
+      "reactions",
+      "news",
+      "devto",
+      "contract"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-17T18:25:56Z What type systems guarantee, what they don't, and why the distinction matters. Here is a Java method..."
+  },
+  "555ef58d493d1047": {
+    "file": "corpus/devto/dev_to_inozem_openai-compatible-apis-compatibility-issues-ac_91df295659.md",
+    "source": "devto",
+    "title": "OpenAI-compatible APIs: compatibility issues across 9 LLM providers",
+    "url": "https://dev.to/inozem/openai-compatible-apis-compatibility-issues-across-9-llm-providers-2ejn",
+    "keywords": [
+      "shared api implementations",
+      "llm api adapter",
+      "compatible apis",
+      "compatible apis",
+      "source",
+      "reactions",
+      "openai",
+      "openai",
+      "news",
+      "devto"
+    ],
+    "summary": "# OpenAI-compatible APIs: compatibility issues across 9 LLM providers > Source: devto | Category: news | 2026-12-17T18:25:57Z When I started migrating nine LLM providers to shared API implementations in LLM API Adapter, my..."
+  },
+  "20a273a4d049610c": {
+    "file": "corpus/devto/dev_to_jeffreyturov_changeproof-i-taught-openclaw-to-prove-w_11fead4461.md",
+    "source": "devto",
+    "title": "ChangeProof: I taught OpenClaw to prove which dependency releases break you",
+    "url": "https://dev.to/jeffreyturov/changeproof-i-taught-openclaw-to-prove-which-dependency-releases-break-you-5aco",
+    "keywords": [
+      "preserves triage state",
+      "dependency releases break",
+      "dependency releases break",
+      "backed openclaw skill",
+      "scans releases",
+      "taught openclaw",
+      "taught openclaw",
+      "actually consume",
+      "source",
+      "reactions"
+    ],
+    "summary": "# ChangeProof: I taught OpenClaw to prove which dependency releases break you > Source: devto | Category: news | 2026-12-17T18:25:59Z An evidence-backed OpenClaw skill that scans releases, checks the contracts you actually consume, and preserves triage state."
+  },
+  "341fc18c315f9a74": {
+    "file": "corpus/devto/dev_to_xbill_naughty-list-an-openclaw-agent-that-can-only-nu_1c0c162439.md",
+    "source": "devto",
+    "title": "Naughty List: an OpenClaw Agent That Can Only Nuke What You Approve, Enforced by NVIDIA OpenShell",
+    "url": "https://dev.to/xbill/naughty-list-an-openclaw-agent-that-can-only-nuke-what-you-approve-enforced-by-nvidia-openshell-5134",
+    "keywords": [
+      "8 gb rtx 3050",
+      "google cloud project",
+      "gemma 4 e4b",
+      "openclaw agent checks",
+      "nvidia openshell enforces",
+      "openclaw agent",
+      "openclaw agent",
+      "nvidia openshell",
+      "nvidia openshell",
+      "naughty list"
+    ],
+    "summary": "# Naughty List: an OpenClaw Agent That Can Only Nuke What You Approve, Enforced by NVIDIA OpenShell An OpenClaw agent checks a Google Cloud project against plain-English rules and deletes a bucket only after a human approves it. NVIDIA OpenShell enforces that in the sandbox, with Gemma 4 E4B on an 8 GB RTX 3050."
+  },
+  "dd653be7e169c1a4": {
+    "file": "corpus/devto/dev_to_alexgeorgiev17_what-happened-when-i-pointed-a-valkey-_b65e7a2daf.md",
+    "source": "devto",
+    "title": "What happened when I pointed a Valkey replica at my Redis primary",
+    "url": "https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9",
+    "keywords": [
+      "reverse direction synced cleanly",
+      "replicaof migration actually works",
+      "restore workaround failed",
+      "live redis 8",
+      "redis primary",
+      "redis primary",
+      "valkey replica",
+      "valkey replica",
+      "valkey 9",
+      "usual dump"
+    ],
+    "summary": "# What happened when I pointed a Valkey replica at my Redis primary I pointed a Valkey 9.2 replica at a live Redis 8.4 primary to see if a REPLICAOF migration actually works. It failed in all 3 trials, the reverse direction synced cleanly in under 6 seconds, and the usual DUMP/RESTORE workaround failed both ways too."
+  },
+  "ce12591cbdd5d255": {
+    "file": "corpus/devto/dev_to_parsajiravand_i-kept-writing-catch-err-any-typescript_c474eba8b2.md",
+    "source": "devto",
+    "title": "I Kept Writing `catch (err: any)`. TypeScript's `unknown` Stopped Me.",
+    "url": "https://dev.to/parsajiravand/i-kept-writing-catch-err-any-typescripts-unknown-stopped-me-4g37",
+    "keywords": [
+      "narrowing pattern",
+      "kept writing",
+      "kept writing",
+      "error —",
+      "error handling",
+      "actually fixes",
+      "unknown",
+      "unknown",
+      "unknown",
+      "typescript"
+    ],
+    "summary": "# I Kept Writing `catch (err: any)`. > Source: devto | Category: news | 2026-12-17T18:25:56Z TypeScript types every catch variable as unknown, not Error — here's why that broke my error handling, and the narrowing pattern that actually fixes it."
+  },
+  "4318c4e87f4b2f9d": {
+    "file": "corpus/devto/dev_to_museboricua_el-coqui-avisador-an-openclaw-skill-that-_f3057a763d.md",
+    "source": "devto",
+    "title": "🐸 El Coquí Avisador: an OpenClaw skill that watches Puerto Rico's quakes and weather so I don't have to",
+    "url": "https://dev.to/museboricua/el-coqui-avisador-an-openclaw-skill-that-watches-puerto-ricos-quakes-and-weather-so-i-dont-5h01",
+    "keywords": [
+      "🐸 el coquí avisador",
+      "🐸 el coquí avisador",
+      "watches puerto rico",
+      "watches puerto rico",
+      "puerto ...",
+      "round 2",
+      "openclaw skill",
+      "openclaw skill",
+      "openclaw challenge",
+      "weather"
+    ],
+    "summary": "# 🐸 El Coquí Avisador: an OpenClaw skill that watches Puerto Rico's quakes and weather so I don't have to This is a submission for the OpenClaw Challenge: Round 2. What it does   Living in Puerto..."
+  },
+  "6cb4c18a54a9155e": {
+    "file": "corpus/devto/dev_to_alexgeorgiev17_checking-digitaloceans-new-pricing-api_9b0be37e80.md",
+    "source": "devto",
+    "title": "Checking DigitalOcean's new pricing API against a real Droplet",
+    "url": "https://dev.to/alexgeorgiev17/checking-digitaloceans-new-pricing-api-against-a-real-droplet-55fg",
+    "keywords": [
+      "deleted one real droplet",
+      "new pricing api",
+      "new pricing api",
+      "disk actually matched",
+      "real droplet",
+      "real droplet",
+      "droplet prices",
+      "sizes endpoint",
+      "see whether",
+      "listed memory"
+    ],
+    "summary": "# Checking DigitalOcean's new pricing API against a real Droplet DigitalOcean's new Product Catalog API needs no token at all. I checked its Droplet prices against the classic /v2/sizes endpoint, then built and deleted one real Droplet to see whether its listed memory and disk actually matched."
+  },
+  "446af5bba1940f59": {
+    "file": "corpus/devto/dev_to_joshua_esharive_i-made-a-free-app-that-reads-your-day_a3f4f87dbc.md",
+    "source": "devto",
+    "title": "I made a free app that reads your day back to you. 4 months in, almost nobody uses it.",
+    "url": "https://dev.to/joshua_esharive_/i-made-a-free-app-that-reads-your-day-back-to-you-4-months-in-almost-nobody-uses-it-4k6b",
+    "keywords": [
+      "almost nobody uses",
+      "almost nobody uses",
+      "ai coding tools",
+      "vibe coding",
+      "people call",
+      "free app",
+      "free app",
+      "day back",
+      "day back",
+      "build things"
+    ],
+    "summary": "# I made a free app that reads your day back to you. 4 months in, almost nobody uses it. I build things with AI coding tools."
+  },
+  "d44e62a0415a8029": {
+    "file": "corpus/devto/dev_to_remdore_running-untrusted-code-in-a-digitalocean-sand_b0eb24be87.md",
+    "source": "devto",
+    "title": "Running untrusted code in a DigitalOcean sandbox",
+    "url": "https://dev.to/remdore/running-untrusted-code-in-a-digitalocean-sandbox-35cd",
+    "keywords": [
+      "ai projects need",
+      "running untrusted code",
+      "running untrusted code",
+      "run code",
+      "model writes",
+      "digitalocean sandbox",
+      "digitalocean sandbox",
+      "58z sooner",
+      "source",
+      "script"
+    ],
+    "summary": "# Running untrusted code in a DigitalOcean sandbox > Source: devto | Category: news | 2026-12-17T18:25:58Z Sooner or later most AI projects need to run code that nobody has read."
+  },
+  "3c5783e40a12b79a": {
+    "file": "corpus/devto/dev_to_johnnylemonny_my-typecheck-got-10x-faster-my-typed-li_dcec76f864.md",
+    "source": "devto",
+    "title": "My Typecheck Got 10x Faster. My Typed Lint Stopped Working.",
+    "url": "https://dev.to/johnnylemonny/my-typecheck-got-10x-faster-my-typed-lint-stopped-working-102c",
+    "keywords": [
+      "typecheck got 10x faster",
+      "typecheck got 10x faster",
+      "tsc runs 10x faster",
+      "57z typescript 7 ships",
+      "typed lint stopped working",
+      "typed lint stopped working",
+      "volar working",
+      "native compiler",
+      "keeps eslint",
+      "javascript api"
+    ],
+    "summary": "My Typed Lint Stopped Working. TypeScript 7 ships a native compiler with no JavaScript API. Here's the two-alias setup that keeps ESLint, ts-jest, and Volar working while tsc runs 10x faster."
+  },
+  "c5d801f67d6721cd": {
+    "file": "corpus/devto/dev_to_alexcodebytes_the-most-dangerous-bug-is-the-one-that-_8d0309aea7.md",
+    "source": "devto",
+    "title": "The Most Dangerous Bug Is the One That Looks Like a Successful Operation",
+    "url": "https://dev.to/alexcodebytes/the-most-dangerous-bug-is-the-one-that-looks-like-a-successful-operation-26ba",
+    "keywords": [
+      "worker ...",
+      "successful operation",
+      "successful operation",
+      "request fails",
+      "looks like",
+      "looks like",
+      "dangerous bug",
+      "dangerous bug",
+      "bugs announce",
+      "api returns"
+    ],
+    "summary": "# The Most Dangerous Bug Is the One That Looks Like a Successful Operation > Source: devto | Category: news | 2026-12-17T18:25:56Z Some bugs announce themselves immediately."
+  },
+  "ab65168cc7ab6dc5": {
+    "file": "corpus/youtube/www_youtube_com_watch_v_oOSVfJ3PUIs_ff092879d0.md",
+    "source": "youtube",
+    "title": "[theo] My New Favorite Skill Is Effortless",
+    "url": "https://www.youtube.com/watch?v=oOSVfJ3PUIs",
+    "keywords": [
+      "new favorite skill",
+      "new favorite skill",
+      "new favorite skill",
+      "new favorite skill",
+      "https :// t3",
+      "https :// soydev",
+      "https :// soydev",
+      "awesome edit 🙏",
+      "solving thank",
+      "runs autonomously"
+    ],
+    "summary": "# [theo] My New Favorite Skill Is Effortless This time, my new favorite skill isn't just something that runs autonomously, it helps you get back into the loop so you can finish problems that you put off solving Check out my Twitch, Twitter, Discord more at https://t3.gg"
+  },
+  "9a9dbc1da741017f": {
+    "file": "corpus/youtube/www_youtube_com_watch_v_QgX6vq4cYV8_6da1862323.md",
+    "source": "youtube",
+    "title": "[kevin-powell] How to make AI-built websites actually look good",
+    "url": "https://www.youtube.com/watch?v=QgX6vq4cYV8",
+    "keywords": [
+      "newsletter 💬 come hang",
+      "built sites keep landing",
+      "high contrast dark theme",
+      "ik0avhvjojs_ujdqeyez_cmev3ujvx ✅ getting started",
+      "👉 start writing css",
+      "theme ayu dark",
+      "eujlvyggr1y ✉ keep",
+      "5uhtkee__wa ✅ looking",
+      "https :// zed",
+      "https :// youtu"
+    ],
+    "summary": "AI-built sites keep landing on the same look, but they don’t have to. ✉ Keep up to date with everything I'm up to  https://www.kevinpowell.co/newsletter 💬 Come hang out with other devs in my Discord Community https://discord.gg/nTYCvrK ⭐ Are you a beginner? 🧑‍💻 My editors: In most videos, I’m using CodePen these days: https://codepen.io/ - with High Contrast Dark theme and the font Commit Mono And if not CodePen, then I’m probably using Zed: https://zed.dev/ with the theme Ayu Dark, and the font"
+  },
+  "60c716f0dea82952": {
+    "file": "corpus/youtube/www_youtube_com_shorts_jSa7wTzZ1Pg_39ca72bb45.md",
+    "source": "youtube",
+    "title": "[theo] Neon's Performance Fixes Are Insane",
+    "url": "https://www.youtube.com/shorts/jSa7wTzZ1Pg",
+    "keywords": [
+      "https :// t3",
+      "https :// soydev",
+      "insane yes neon",
+      "still using",
+      "still good",
+      "performance fixes",
+      "performance fixes",
+      "performance fixes",
+      "01z neon",
+      "yes"
+    ],
+    "summary": "# [theo] Neon's Performance Fixes Are Insane Yes Neon is still good and yes I'm still using it all the time. Check out my Twitch, Twitter, Discord more at https://t3.gg"
+  },
+  "05a62a8925b183a8": {
+    "file": "corpus/youtube/www_youtube_com_watch_v_Q-vCfijvj2w_c761cd296d.md",
+    "source": "youtube",
+    "title": "[traversy] Are Humans Really The Bottleneck In AI Coding?",
+    "url": "https://www.youtube.com/watch?v=Q-vCfijvj2w",
+    "keywords": [
+      "let agents handle 9",
+      "50 dark factories 3",
+      "17 33 pull requests",
+      "ai blueprint workflow video",
+      "test early 10",
+      "measure productivity 11",
+      "https :// www",
+      "3v1vnbh code bradai",
+      "free apify credits",
+      "day one 5"
+    ],
+    "summary": "# [traversy] Are Humans Really The Bottleneck In AI Coding? Even if the AI had done everything I asked perfectly the first time, I still would've sent a lot of it back. Timestamps: 0:00 Intro 0:47 Sponsor: Apify AI 1:47 What is a software factory?"
+  },
+  "f585563220609797": {
+    "file": "corpus/youtube/www_youtube_com_watch_v_gDui2Yjezmo_c75cd88ae9.md",
+    "source": "youtube",
+    "title": "[fireship] Jensen's worst month just got even worse...",
+    "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+    "keywords": [
+      "got even worse ...",
+      "got even worse ...",
+      "🗞 ️ newsletter",
+      "quietly shipped v4",
+      "https :// devtoolsacademy",
+      "https :// bytes",
+      "dev 🧠 courses",
+      "https :// fireship",
+      "worst month",
+      "worst month"
+    ],
+    "summary": "# [fireship] Jensen's worst month just got even worse... Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. DeepSeek just quietly shipped V4.1 Flash, the first model it admits was trained on Huawei's Ascend chips alongside Nvidia GPUs."
+  },
+  "c06442ee51d283c4": {
+    "file": "corpus/youtube/www_youtube_com_shorts_PUXInFPKb1c_dd7f138590.md",
+    "source": "youtube",
+    "title": "[leerob] CSS Wrapped 2026: Out-of-order streaming",
+    "url": "https://www.youtube.com/shorts/PUXInFPKb1c",
+    "keywords": [
+      "order html streaming allows",
+      "05z css wrapped 2026",
+      "using processing instructions",
+      "template elements later",
+      "pattern across browsers",
+      "css wrapped 2026",
+      "css wrapped 2026",
+      "https :// chrome",
+      "order streaming",
+      "order streaming"
+    ],
+    "summary": "Out-of-order HTML streaming allows the browser to render  content that is available quicker while avoiding waiting for slower content. By using processing instructions as placeholders and matching them to template elements later in the stream, you can replace content seamlessly without client-side JavaScript. A polyfill is also available to support this pattern across browsers."
+  },
+  "8fb5912d0fa8c0e2": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_automated-rust-transcoding_utm_ca_92bd32805f.md",
+    "source": "engineering",
+    "title": "[infoq] Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+    "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "records existing application behavior",
+      "benchmarks show large speedups",
+      "slower single calls",
+      "guides coding agents",
+      "engineers criticized one",
+      "replay rust anything",
+      "one ports",
+      "server workloads",
+      "porting code",
+      "olimpiu pop"
+    ],
+    "summary": "Rust Anything is an open-source harness and MCP server that guides coding agents in porting code to Rust. It records existing application behavior and blocks deployment until the Rust version matches every recorded case. Benchmarks show large speedups for CLI and server workloads, but slower single calls because of FFI overhead."
+  },
+  "a81411e8b513e886": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_cisco-openai-shirudo_utm_campaign_146b63cca5.md",
+    "source": "engineering",
+    "title": "[infoq] Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+    "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "open source security platform",
+      "runtime vulnerability protection cisco",
+      "runtime vulnerability protection",
+      "runtime vulnerability protection",
+      "provides runtime protections",
+      "ai driven attacks",
+      "openai launch shirudo",
+      "openai launch shirudo",
+      "openai launch shirudo",
+      "launched shirudo"
+    ],
+    "summary": "# [infoq] Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems."
+  },
+  "df114a4dd3039df6": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_human-tech-teams-AI_utm_campaign__cfa8ef8a6f.md",
+    "source": "engineering",
+    "title": "[infoq] Human Advantages of Technology Teams in the Age of AI",
+    "url": "https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "collectively work better",
+      "47z human advantages",
+      "human advantages",
+      "human advantages",
+      "think together",
+      "technology teams",
+      "technology teams",
+      "technology teams",
+      "technology teams",
+      "teams contribute"
+    ],
+    "summary": "Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better. When we use AI, we should check our assumptions and be curious. Factors like the environment that we work in and psychological safety in our teams contribute to the performance of technology teams."
+  },
+  "b67786a485f1a50a": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_tanstack-start-v1-stable_utm_camp_42c7a51e5c.md",
+    "source": "engineering",
+    "title": "[infoq] TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
+    "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "5x ssr throughput gains",
+      "5x ssr throughput gains",
+      "47z tanstack start 1",
+      "tanstack start 1",
+      "tanstack start 1",
+      "requires vite 8",
+      "pitching explicit apis",
+      "pitching explicit apis",
+      "pitching explicit apis",
+      "includes breaking changes"
+    ],
+    "summary": "# [infoq] TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains It requires Vite 8 and includes breaking changes from the RC, such as the removal of useSession."
+  },
+  "f7c67a9148b3d587": {
+    "file": "corpus/engineering/blog_bytebytego_com_p_fanout-and-fanin-two-shapes-of-distrib_9a97c5b236.md",
+    "source": "engineering",
+    "title": "[bytebytego] FanOut and FanIn: Two Shapes of Distribution",
+    "url": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+    "keywords": [
+      "two shapes",
+      "two shapes",
+      "two shapes",
+      "&# 8217",
+      "48z fanout",
+      "fanout",
+      "fanout",
+      "source",
+      "patterns",
+      "look"
+    ],
+    "summary": "# [bytebytego] FanOut and FanIn: Two Shapes of Distribution FanOut and FanIn: Two Shapes of Distribution In this article, we&#8217;re going to look at these patterns in more detail."
+  },
+  "97c35a46d8dc7bbc": {
+    "file": "corpus/engineering/martinfowler_com_articles_never-send-slides_owning-the-story_08f5432b8e.md",
+    "source": "engineering",
+    "title": "[martin-fowler] Owning the story and outsourcing visuals to AI",
+    "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+    "keywords": [
+      "whole process without",
+      "generated motion graphics",
+      "discipline produces generic",
+      "script gives ai",
+      "let ai handle",
+      "camera constrains ai",
+      "ai ai",
+      "tight specification",
+      "sounding slop",
+      "&# x2014"
+    ],
+    "summary": "# [martin-fowler] Owning the story and outsourcing visuals to AI Owning the story and outsourcing visuals to AI One-shotting the whole process without that discipline produces generic, wordy slides and plausible-sounding slop."
+  },
+  "6dd53979cb4ae927": {
+    "file": "corpus/engineering/newsletter_pragmaticengineer_com_p_the-pulse-why-did-outlook_70abe34753.md",
+    "source": "engineering",
+    "title": "[pragmatic-engineer] The Pulse: Why did Outlook Email go down for 24 hours?",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+    "keywords": [
+      "inside microsoft &# 8217",
+      "ibm hashicorp &# 8217",
+      "outlook email go",
+      "outlook email go",
+      "outlook email go",
+      "security incident",
+      "open models",
+      "fueled war",
+      "ever outage",
+      "ever outage"
+    ],
+    "summary": "# [pragmatic-engineer] The Pulse: Why did Outlook Email go down for 24 hours? The Pulse: Why did Outlook Email go down for 24 hours? Inside Microsoft&#8217;s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp&#8217;s biggest-ever outage & security incident, and more"
+  },
+  "7401205b5331d11e": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48913_revolut-launches-credit-c_dda47e0d9a.md",
+    "source": "finance",
+    "title": "[finextra] Revolut launches credit cards in the UK",
+    "url": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "keywords": [
+      "traditional high street lenders",
+      "revolut launches credit cards",
+      "revolut launches credit cards",
+      "first credit cards",
+      "uk revolut",
+      "source",
+      "launched"
+    ],
+    "summary": "# [finextra] Revolut launches credit cards in the UK Revolut launches credit cards in the UK Revolut has launched its first credit cards in the UK as it continues its assault on traditional high street lenders."
+  },
+  "47e751a96203132f": {
+    "file": "corpus/finance/news_crunchbase_com_venture_navigate-ventures-ivan-nikkhoo-s_c5e7029230.md",
+    "source": "finance",
+    "title": "[crunchbase] Why This VC Plans His Exit Before He Even Invests",
+    "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+    "keywords": [
+      "navigate ventures typically invests",
+      "buy navigate ’",
+      "growth investor willing",
+      "enterprise software startups",
+      "even invests",
+      "even invests",
+      "even invests",
+      "vc plans",
+      "vc plans",
+      "vc plans"
+    ],
+    "summary": "# [crunchbase] Why This VC Plans His Exit Before He Even Invests Why This VC Plans His Exit Before He Even Invests Here's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth investor willing to buy Navigate’s shares alongside a fresh investment in the company."
+  },
+  "fc0a9ffc028b2314": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48911_robinhood-files-for-occ-n_688954f68b.md",
+    "source": "finance",
+    "title": "[finextra] Robinhood files for OCC national trust bank charter in crypto custody move",
+    "url": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "keywords": [
+      "us ​ office",
+      "national trust bank",
+      "crypto custody move",
+      "crypto custody move",
+      "47z robinhood files",
+      "robinhood files",
+      "robinhood files",
+      "‌the currency",
+      "latest fintech",
+      "source"
+    ],
+    "summary": "# [finextra] Robinhood files for OCC national trust bank charter in crypto custody move Robinhood files for OCC national trust bank charter in crypto custody move Trading app Robinhood is the latest fintech to file an application with the US ​Office of the Comptroller of ‌the Currency to establish a national trust bank."
+  },
+  "07f55fb2edcd2650": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48912_rabobank-agrees-10-year-m_01d4ceafd0.md",
+    "source": "finance",
+    "title": "[finextra] Rabobank agrees 10-year mortgage deal with Cognizant",
+    "url": "https://www.finextra.com/newsarticle/48912/rabobank-agrees-10-year-mortgage-deal-with-cognizant?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "keywords": [
+      "47z rabobank agrees 10",
+      "rabobank agrees 10",
+      "rabobank agrees 10",
+      "formed mortgage utility",
+      "year mortgage deal",
+      "year mortgage deal",
+      "year mortgage deal",
+      "year deal",
+      "cognizant rabobank",
+      "services mortgages"
+    ],
+    "summary": "# [finextra] Rabobank agrees 10-year mortgage deal with Cognizant Rabobank has inked a 10-year deal with Cognizant to overhaul how it delivers and services mortgages. In conjunction, the Dutch bank is taking a minority stake in Cognizant's newly-formed mortgage utility."
+  },
+  "31652853342efa92": {
+    "file": "corpus/psychology/fs_blog_knowledge-project-podcast_2026-year-in-review_90bf21a0e1.md",
+    "source": "psychology",
+    "title": "[farnam-street] Year In Review: The Knowledge Project",
+    "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
+    "keywords": [
+      "knowledge project appeared first",
+      "speed like elon",
+      "minute rule ”",
+      "actually stick using",
+      "maintain &# 8230",
+      "knowledge project",
+      "knowledge project",
+      "knowledge project",
+      "&# 8217",
+      "“ two"
+    ],
+    "summary": "# [farnam-street] Year In Review: The Knowledge Project We&#8217;re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow and maintain &#8230; The post  Year In Review: The Knowledge Project  appeared first on  Farnam Street ."
+  },
+  "afe7c0e493010194": {
+    "file": "corpus/hackernews/github_com_RemiFM_USB-LiDAR-VL53L9_fffab87673.md",
+    "source": "hackernews",
+    "title": "USB Lidar",
+    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+    "keywords": [
+      "usb lidar",
+      "usb lidar",
+      "50z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# USB Lidar > Source: hackernews | Category: news | 2026-12-17T18:25:50Z Score: 94 | Comments: 23"
+  },
+  "ca1740f84d07c211": {
+    "file": "corpus/hackernews/1password_com_blog_security-incident-technical-analysis-nov-_1368821cdd.md",
+    "source": "hackernews",
+    "title": "1Password incident fake interview to production in 21 minutes",
+    "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+    "keywords": [
+      "1password incident fake interview",
+      "1password incident fake interview",
+      "48z score",
+      "21 minutes",
+      "21 minutes",
+      "source",
+      "production",
+      "production",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# 1Password incident fake interview to production in 21 minutes > Source: hackernews | Category: news | 2026-12-17T18:25:48Z Score: 63 | Comments: 31"
+  },
+  "5aa4ec800446ed21": {
+    "file": "corpus/hackernews/openmedia_org_press_item_bill-c-22s-passage-is-a-generationa_de8f6d27ae.md",
+    "source": "hackernews",
+    "title": "Bill C-22's passage is a generational mistake",
+    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "keywords": [
+      "generational mistake",
+      "generational mistake",
+      "bill c",
+      "bill c",
+      "47z score",
+      "source",
+      "passage",
+      "passage",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Bill C-22's passage is a generational mistake > Source: hackernews | Category: news | 2026-12-17T18:25:47Z Score: 767 | Comments: 184"
+  },
+  "408be369fb058450": {
+    "file": "corpus/hackernews/docs_mistral_ai_models_mistral-5-flash_7f542a1bad.md",
+    "source": "hackernews",
+    "title": "Mistral 5 Flash",
+    "url": "https://docs.mistral.ai/models/mistral-5-flash",
+    "keywords": [
+      "mistral 5 flash",
+      "mistral 5 flash",
+      "48z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Mistral 5 Flash > Source: hackernews | Category: news | 2026-12-17T18:25:48Z Score: 40 | Comments: 2"
+  },
+  "8bb86fddd0b4088a": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_50939678_7692efc2c9.md",
+    "source": "hackernews",
+    "title": "Ask HN: How should I securely shred documents now?",
+    "url": "https://news.ycombinator.com/item?id=50939678",
+    "keywords": [
+      "securely shred documents",
+      "securely shred documents",
+      "destroy documents",
+      "straightforward way",
+      "ask hn",
+      "ask hn",
+      "55z score",
+      "shred",
+      "source",
+      "news"
+    ],
+    "summary": "# Ask HN: How should I securely shred documents now? > Source: hackernews | Category: news | 2026-12-17T18:25:55Z Is there a straightforward way to shred or destroy documents at home now?"
+  },
+  "64382e92e88bdfb3": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_50936177_2d5691fa80.md",
+    "source": "hackernews",
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "keywords": [
+      "recent high profile case",
+      "152 hey ,< p",
+      "cannot access multiple accounts",
+      "recovery tool .< p",
+      "gemini accounts ?< p",
+      "long time lurker",
+      "copy paste answers",
+      "broken sms loop",
+      "etc .< p",
+      "still happening even"
+    ],
+    "summary": "My company&#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. There are multiple accounts I can&#x27;t reach, with subscriptions that keep charging me, etc.<p>Does anyone have any advice? I have workspace accounts for everything else now, but kept this out of handyness"
+  },
+  "3629e47615439b19": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_50933107_3d390c18ef.md",
+    "source": "hackernews",
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "keywords": [
+      "5 safeguards trigger",
+      "5 safeguards trigger",
+      "run local models",
+      "local models",
+      "local models",
+      "use 2",
+      "huawei gpu",
+      "huawei gpu",
+      "huawei atlas300i",
+      "frontier ai"
+    ],
+    "summary": "# Opus5.5 safeguards trigger when asking about Huawei GPU and local models My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things."
+  },
+  "5c071f003f8dbd05": {
+    "file": "corpus/hackernews/devblogs_microsoft_com_oldnewthing_20261215-00_p_112952_5b83771c11.md",
+    "source": "hackernews",
+    "title": "The case of the bug that caused network cards to catch fire",
+    "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+    "keywords": [
+      "caused network cards",
+      "caused network cards",
+      "catch fire",
+      "catch fire",
+      "53z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The case of the bug that caused network cards to catch fire > Source: hackernews | Category: news | 2026-12-17T18:25:53Z Score: 86 | Comments: 45"
+  },
+  "db7e68a6831e1732": {
+    "file": "corpus/hackernews/bloatberg_com_2026_12_17_spotify-shocked-to-learn-someone-el_b8b2676589.md",
+    "source": "hackernews",
+    "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+    "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+    "keywords": [
+      "spotify shocked",
+      "spotify shocked",
+      "48z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists > Source: hackernews | Category: news | 2026-12-17T18:25:48Z Score: 205 | Comments: 87"
+  },
+  "322395716188241d": {
+    "file": "corpus/hackernews/go_dev_doc_go1_28_eb570c8874.md",
+    "source": "hackernews",
+    "title": "Go 1.28 Release Candidate is released",
+    "url": "https://go.dev/doc/go1.28",
+    "keywords": [
+      "28 release candidate",
+      "28 release candidate",
+      "go 1",
+      "go 1",
+      "49z score",
+      "source",
+      "released",
+      "released",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Go 1.28 Release Candidate is released > Source: hackernews | Category: news | 2026-12-17T18:25:49Z Score: 35 | Comments: 20"
+  },
+  "ad6fa5f224afb4aa": {
+    "file": "corpus/hackernews/www_economist_com_science-and-technology_2026_12_16_a-newly-_7f1df9e319.md",
+    "source": "hackernews",
+    "title": "A newly discovered material superconducts at a record-breaking 0°C",
+    "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+    "keywords": [
+      "newly discovered material superconducts",
+      "newly discovered material superconducts",
+      "breaking 0 ° c",
+      "breaking 0 ° c",
+      "51z score",
+      "source",
+      "record",
+      "record",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# A newly discovered material superconducts at a record-breaking 0°C > Source: hackernews | Category: news | 2026-12-17T18:25:51Z Score: 9 | Comments: 4"
+  },
+  "e9e9b12421848c39": {
+    "file": "corpus/hackernews/edwingao_com_posts_shrinking-half-life-of-an-inference-advan_73d47c99c7.md",
+    "source": "hackernews",
+    "title": "The Shrinking Half-Life of an Inference Advantage",
+    "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+    "keywords": [
+      "shrinking half",
+      "shrinking half",
+      "inference advantage",
+      "inference advantage",
+      "49z score",
+      "source",
+      "news",
+      "life",
+      "life",
+      "hackernews"
+    ],
+    "summary": "# The Shrinking Half-Life of an Inference Advantage > Source: hackernews | Category: news | 2026-12-17T18:25:49Z Score: 26 | Comments: 1"
+  },
+  "bd4a4ddb02d8f355": {
+    "file": "corpus/hackernews/www_computer_org_csdl_magazine_co_2012_02_mco2012020007_13rR_8b79ed7521.md",
+    "source": "hackernews",
+    "title": "JavaScript: Designing a Language in 10 Days",
+    "url": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+    "keywords": [
+      "54z score",
+      "10 days",
+      "10 days",
+      "source",
+      "news",
+      "language",
+      "language",
+      "javascript",
+      "javascript",
+      "hackernews"
+    ],
+    "summary": "# JavaScript: Designing a Language in 10 Days > Source: hackernews | Category: news | 2026-12-17T18:25:54Z Score: 15 | Comments: 28"
+  },
+  "f3183188289803cb": {
+    "file": "corpus/hackernews/opencode_ai_changelog_v2_6_0_a510a3146a.md",
+    "source": "hackernews",
+    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "keywords": [
+      "opencode ditches electron",
+      "opencode ditches electron",
+      "40 mb ram",
+      "40 mb ram",
+      "native rust",
+      "native rust",
+      "47z score",
+      "100x faster",
+      "100x faster",
+      "source"
+    ],
+    "summary": "# OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM > Source: hackernews | Category: news | 2026-12-17T18:25:47Z Score: 488 | Comments: 257"
+  },
+  "bbf81bf4c9d04e81": {
+    "file": "corpus/hackernews/plus_maths_org_topology-music-m-bius-strip_cd2a8b9a13.md",
+    "source": "hackernews",
+    "title": "Bach and the Musical Möbius Strip",
+    "url": "https://plus.maths.org/topology-music-m-bius-strip",
+    "keywords": [
+      "musical möbius strip",
+      "musical möbius strip",
+      "54z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "bach",
+      "bach"
+    ],
+    "summary": "# Bach and the Musical Möbius Strip > Source: hackernews | Category: news | 2026-12-17T18:25:54Z Score: 72 | Comments: 20"
+  },
+  "0b4e24a1d34808da": {
+    "file": "corpus/hackernews/www_collabora_com_news-and-blog_blog_2026_12_16_is-it-time-t_a70adf4394.md",
+    "source": "hackernews",
+    "title": "Is it time to build a new Vulkan runtime?",
+    "url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
+    "keywords": [
+      "new vulkan runtime",
+      "new vulkan runtime",
+      "52z score",
+      "time",
+      "time",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Is it time to build a new Vulkan runtime? > Source: hackernews | Category: news | 2026-12-17T18:25:52Z Score: 9 | Comments: 0"
+  },
+  "91d512dd0c73206c": {
+    "file": "corpus/hackernews/www_anthropic_com_conjectures_699859a80f.md",
+    "source": "hackernews",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "keywords": [
+      "claude conjectures",
+      "claude conjectures",
+      "48z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Claude Conjectures > Source: hackernews | Category: news | 2026-12-17T18:25:48Z Score: 137 | Comments: 52"
+  },
+  "8e6f825caf1528e2": {
+    "file": "corpus/hackernews/twitter_com_MistralAI_status_2133584867233268201_8eeafae52f.md",
+    "source": "hackernews",
+    "title": "New Mistral Model",
+    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+    "keywords": [
+      "new mistral model",
+      "new mistral model",
+      "53z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "2026"
+    ],
+    "summary": "# New Mistral Model > Source: hackernews | Category: news | 2026-12-17T18:25:53Z Score: 110 | Comments: 19"
+  },
+  "5f365e866d886d67": {
+    "file": "corpus/hackernews/www_noahpinion_blog_p_bumbition_e642895407.md",
+    "source": "hackernews",
+    "title": "Bumbition – An alternative route to success in life",
+    "url": "https://www.noahpinion.blog/p/bumbition",
+    "keywords": [
+      "bumbition –",
+      "bumbition –",
+      "alternative route",
+      "alternative route",
+      "50z score",
+      "success",
+      "success",
+      "source",
+      "news",
+      "life"
+    ],
+    "summary": "# Bumbition – An alternative route to success in life > Source: hackernews | Category: news | 2026-12-17T18:25:50Z Score: 9 | Comments: 0"
+  },
+  "2ad7f91a8ca8a680": {
+    "file": "corpus/hackernews/healeycodes_com_evolving-a-coding-font-for-astigmatism_076a31435f.md",
+    "source": "hackernews",
+    "title": "Evolving a Coding Font for Astigmatism",
+    "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+    "keywords": [
+      "coding font",
+      "coding font",
+      "50z score",
+      "source",
+      "news",
+      "hackernews",
+      "evolving",
+      "evolving",
+      "comments",
+      "category"
+    ],
+    "summary": "# Evolving a Coding Font for Astigmatism > Source: hackernews | Category: news | 2026-12-17T18:25:50Z Score: 82 | Comments: 30"
+  },
+  "6fc1fd1ee4c2725c": {
+    "file": "corpus/hackernews/www_parand_com_i-miss-my-humans_html_c88807d723.md",
+    "source": "hackernews",
+    "title": "I Miss My Humans",
+    "url": "https://www.parand.com/i-miss-my-humans.html",
+    "keywords": [
+      "55z score",
+      "source",
+      "news",
+      "miss",
+      "miss",
+      "humans",
+      "humans",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# I Miss My Humans > Source: hackernews | Category: news | 2026-12-17T18:25:55Z Score: 62 | Comments: 79"
+  },
+  "e92208f2a09d2386": {
+    "file": "corpus/hackernews/www_michaelgeist_ca_2026_12_lawful-access-vs-cyber-security-_abbbc94475.md",
+    "source": "hackernews",
+    "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+    "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+    "keywords": [
+      "threat assessment warns",
+      "threat assessment warns",
+      "data target ottawa",
+      "data target ottawa",
+      "bill c",
+      "bill c",
+      "51z score",
+      "22 creates",
+      "22 creates",
+      "source"
+    ],
+    "summary": "# Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About > Source: hackernews | Category: news | 2026-12-17T18:25:51Z Score: 162 | Comments: 18"
+  },
+  "76e72d5ee1283441": {
+    "file": "corpus/hackernews/lwn_net_Articles_1102738_7429a6a410.md",
+    "source": "hackernews",
+    "title": "The campaign to push Northstar web browser into Linux distributions",
+    "url": "https://lwn.net/Articles/1102738/",
+    "keywords": [
+      "push northstar web browser",
+      "push northstar web browser",
+      "linux distributions",
+      "linux distributions",
+      "52z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The campaign to push Northstar web browser into Linux distributions > Source: hackernews | Category: news | 2026-12-17T18:25:52Z Score: 52 | Comments: 30"
+  },
+  "9a3bf1574ab944d7": {
+    "file": "corpus/hackernews/github_com_php_php-src_security_advisories_GHSA-8w5p-3fr7-83_8cb6b6a4d1.md",
+    "source": "hackernews",
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "keywords": [
+      "49z score",
+      "source",
+      "news",
+      "hackernews",
+      "cve",
+      "cve",
+      "comments",
+      "category"
+    ],
+    "summary": "# CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection > Source: hackernews | Category: news | 2026-12-17T18:25:49Z Score: 164 | Comments: 61"
+  },
+  "bf4ea72198f72426": {
+    "file": "corpus/hackernews/canarics_com_blog_google-suspended-our-gcp-project_095028da83.md",
+    "source": "hackernews",
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "keywords": [
+      "suspected gemini terms violation",
+      "suspected gemini terms violation",
+      "whole gcp project",
+      "whole gcp project",
+      "google suspended",
+      "google suspended",
+      "48z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Google suspended our whole GCP project on a suspected Gemini terms violation > Source: hackernews | Category: news | 2026-12-17T18:25:48Z Score: 163 | Comments: 76"
+  },
+  "0b4c4ec2b08f5cbc": {
+    "file": "corpus/hackernews/fontsinuse_com_uses_28760_neon-genesis-evangelion_e6bf2837a7.md",
+    "source": "hackernews",
+    "title": "Typography of Neon Genesis Evangelion (2019)",
+    "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+    "keywords": [
+      "neon genesis evangelion",
+      "neon genesis evangelion",
+      "52z score",
+      "typography",
+      "typography",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Typography of Neon Genesis Evangelion (2019) > Source: hackernews | Category: news | 2026-12-17T18:25:52Z Score: 197 | Comments: 34"
+  },
+  "d7ad2fb8920ddff9": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_50936068_f1da3908b4.md",
+    "source": "hackernews",
+    "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+    "url": "https://news.ycombinator.com/item?id=50936068",
+    "keywords": [
+      "mysql string escaping bypass",
+      "php apache module use",
+      "shell escaping bypass",
+      "tag &# x2f",
+      "tag &# x2f",
+      "tag &# x2f",
+      "tag &# x2f",
+      "tag &# x2f",
+      "src &# x2f",
+      "src &# x2f"
+    ],
+    "summary": "# PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues) > Source: hackernews | Category: news | 2026-12-17T18:25:52Z https:&#x2F;&#x2F;github.com&#x2F;php&#x2F;php-src&#x2F;releases&#x2F;tag&#x2F;php-8.6.1<p>https:&#x2F;&#x2F;github.com&#x2F;php&#x2F;php-src&#x2F;releases&#x2F;tag&#x2F;php-8.5.14<p>https:&#x2F;&#x2F;github.com&#x2F;php&#x2F;php-src&#x2F;releases&#x2F;tag&#x2F;php-8.4.29<p>https:&#x2F;&#x2F;github.com&#x2F;php&#x2F;php-src&#x2F;releases&#x2F;tag&#x2F;php-8.3"
+  },
+  "693924e6dfc1e5b7": {
+    "file": "corpus/hackernews/www_bbc_com_news_articles_cq4gnn299rddo_38b385c5f5.md",
+    "source": "hackernews",
+    "title": "US population sees sharp decline in growth as more leave country than enter",
+    "url": "https://www.bbc.com/news/articles/cq4gnn299rddo",
+    "keywords": [
+      "leave country",
+      "leave country",
+      "51z score",
+      "source",
+      "news",
+      "hackernews",
+      "growth",
+      "growth",
+      "enter",
+      "enter"
+    ],
+    "summary": "# US population sees sharp decline in growth as more leave country than enter > Source: hackernews | Category: news | 2026-12-17T18:25:51Z Score: 96 | Comments: 58"
+  },
+  "8f6515480aa29966": {
+    "file": "corpus/hackernews/webkit_org_blog_18661_webkit-features-for-safari-27-3_9ec96bf650.md",
+    "source": "hackernews",
+    "title": "WebKit Features for Safari 27.3",
+    "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+    "keywords": [
+      "webkit features",
+      "webkit features",
+      "safari 27",
+      "safari 27",
+      "49z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# WebKit Features for Safari 27.3 > Source: hackernews | Category: news | 2026-12-17T18:25:49Z Score: 50 | Comments: 25"
+  },
+  "25cff926eb2f3c78": {
+    "file": "corpus/hackernews/huggingnews_com_ai_mistral-ai-releases-mistral-5-flash-and-n_1868313c16.md",
+    "source": "hackernews",
+    "title": "Mistral 5 Flash and Nano",
+    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+    "keywords": [
+      "mistral 5 flash",
+      "mistral 5 flash",
+      "47z score",
+      "source",
+      "news",
+      "nano",
+      "nano",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Mistral 5 Flash and Nano > Source: hackernews | Category: news | 2026-12-17T18:25:47Z Score: 274 | Comments: 86"
+  },
+  "2d98d9f7f735a8f9": {
+    "file": "corpus/hackernews/community_wolfram_com_t_2027-is-prime-year_28811_66a7447e9d.md",
+    "source": "hackernews",
+    "title": "2027 is prime year",
+    "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+    "keywords": [
+      "prime year",
+      "prime year",
+      "51z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "291"
+    ],
+    "summary": "# 2027 is prime year > Source: hackernews | Category: news | 2026-12-17T18:25:51Z Score: 291 | Comments: 80"
+  },
+  "d243bad9b85a4983": {
+    "file": "corpus/hackernews/www_terra_security_blog_1leak-1password-autofill-leak_293e9cf821.md",
+    "source": "hackernews",
+    "title": "1Password Autofill Leaked Name, Email and Card Digits",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "keywords": [
+      "1password autofill leaked name",
+      "1password autofill leaked name",
+      "card digits",
+      "card digits",
+      "49z score",
+      "source",
+      "news",
+      "hackernews",
+      "email",
+      "email"
+    ],
+    "summary": "# 1Password Autofill Leaked Name, Email and Card Digits > Source: hackernews | Category: news | 2026-12-17T18:25:49Z Score: 26 | Comments: 11"
+  },
+  "9f6df27c0ddd260b": {
+    "file": "corpus/security/www_schneier_com_blog_archives_2026_12_new-cryptanalytic-res_4885eaf4cb.md",
+    "source": "security",
+    "title": "[schneier] New Cryptanalytic Results Against ECC",
+    "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+    "keywords": [
+      "past mainstream curve strength",
+      "thomas ptacek &# 8217",
+      "48z new cryptanalytic results",
+      "new cryptanalytic results",
+      "new cryptanalytic results",
+      "new cryptanalytic result",
+      "bounds currently hide",
+      "another cryptanalytic result",
+      "dead &# 8221",
+      "zhang &# 8217"
+    ],
+    "summary": "He improved on  another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain."
+  },
+  "f8f7aa1fa3f7468f": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_germany-sends-android_3ca7782414.md",
+    "source": "security",
+    "title": "[bleeping-comp] Germany sends Android device alerts to Keenadu malware victims",
+    "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+    "keywords": [
+      "keenadu android backdoor communications",
+      "keenadu malware victims germany",
+      "keenadu malware victims",
+      "keenadu malware victims",
+      "infected devices",
+      "federal office",
+      "display pop",
+      "information security",
+      "malware",
+      "security"
+    ],
+    "summary": "# [bleeping-comp] Germany sends Android device alerts to Keenadu malware victims Germany sends Android device alerts to Keenadu malware victims Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices."
+  },
+  "f82a21d4c9972713": {
+    "file": "corpus/security/thehackernews_com_2026_12_php-patches-four-potential-rce-fla_c833047ec9.md",
+    "source": "security",
+    "title": "[hacker-news-sec] PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "keywords": [
+      "old command execution bugs",
+      "old command execution bugs",
+      "old command execution bugs",
+      "apache module since 2003",
+      "advisories published today",
+      "php development team",
+      "command execution",
+      "apache module",
+      "apache module",
+      "apache module"
+    ],
+    "summary": "# [hacker-news-sec] PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been"
+  },
+  "6beab3892d371020": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_nemesiis-exploitation_ca265c59c9.md",
+    "source": "security",
+    "title": "[bleeping-comp] NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "keywords": [
+      "returning compromised iis servers",
+      "investigate potential compromises",
+      "49z nemesiis exploitation",
+      "ransomware nemesiis attacks",
+      "nemesiis exploitation",
+      "nemesiis exploitation",
+      "verify patches",
+      "threatlocker examines",
+      "ransomware deployment",
+      "exploitation"
+    ],
+    "summary": "# [bleeping-comp] NemesIIS exploitation: From reconnaissance to ransomware NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation."
+  },
+  "f5f0dc76938f4dfa": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_hackers-now-exploit-m_c88985c255.md",
+    "source": "security",
+    "title": "[bleeping-comp] Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "keywords": [
+      "severity sap netweaver vulnerability",
+      "severity sap netweaver flaw",
+      "severity sap netweaver flaw",
+      "severity sap netweaver flaw",
+      "exploit max",
+      "exploit max",
+      "exploit max",
+      "bypass authentication",
+      "attacks attackers",
+      "49z hackers"
+    ],
+    "summary": "# [bleeping-comp] Hackers now exploit max-severity SAP NetWeaver flaw in attacks Hackers now exploit max-severity SAP NetWeaver flaw in attacks Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users."
+  },
+  "0c93201c4b791483": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_eu-fines-tiktok-recor_dacd627925.md",
+    "source": "security",
+    "title": "[bleeping-comp] TikTok fined $2 bilion in Europe over addictive design",
+    "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "keywords": [
+      "addictive design affects users",
+      "record € 1",
+      "digital services act",
+      "49z tiktok fined",
+      "addictive design",
+      "addictive design",
+      "addictive design",
+      "tiktok fined",
+      "tiktok fined",
+      "fined tiktok"
+    ],
+    "summary": "# [bleeping-comp] TikTok fined $2 bilion in Europe over addictive design TikTok fined $2 bilion in Europe over addictive design The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being."
+  },
+  "819f63a064170323": {
+    "file": "corpus/security/thehackernews_com_2026_12_candiru-linked-wechat-exploit-enab_68173a7046.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "keywords": [
+      "run code inside wechat",
+      "android via friend requests",
+      "android via friend requests",
+      "android via friend requests",
+      "click code execution",
+      "click code execution",
+      "click code execution",
+      "target later opened",
+      "say tencent fixed",
+      "recipient never accepted"
+    ],
+    "summary": "# [hacker-news-sec] Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app."
+  },
+  "d9bb841df908c9a7": {
+    "file": "corpus/security/thehackernews_com_2026_12_google-agrees-to-record-1-billion-_5e7d7df14e.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "keywords": [
+      "largest amount ever obtained",
+      "online privacy protection rule",
+      "1 billion ftc settlement",
+      "1 billion ftc settlement",
+      "1 billion ftc settlement",
+      "child privacy violations google",
+      "child privacy violations",
+      "child privacy violations",
+      "federal trade commission",
+      "47z google agrees"
+    ],
+    "summary": "# [hacker-news-sec] Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations The agency said Google violated privacy laws for children by enabling"
+  },
+  "c4256f4ad5a98342": {
+    "file": "corpus/security/thehackernews_com_2026_12_ai-agents-at-fortune-500-firms-dow_63680ff5e0.md",
+    "source": "security",
+    "title": "[hacker-news-sec] AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "keywords": [
+      "potentially deliver malicious code",
+      "supply chain experiment",
+      "supply chain experiment",
+      "requiring human interaction",
+      "modifying agent instructions",
+      "fortune 500 companies",
+      "47z ai agents",
+      "ai agents",
+      "ai agents",
+      "agents without"
+    ],
+    "summary": "# [hacker-news-sec] AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, mod"
+  },
+  "c63fd3dddabd67c8": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_ftc-seeks-1-billion-g_fa2520f70d.md",
+    "source": "security",
+    "title": "[bleeping-comp] FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+    "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "keywords": [
+      "online privacy protection rule",
+      "1 billion google settlement",
+      "1 billion google settlement",
+      "1 billion google settlement",
+      "1 billion settlement",
+      "federal trade commission",
+      "49z ftc seeks",
+      "gemini privacy",
+      "gemini privacy",
+      "gemini privacy"
+    ],
+    "summary": "# [bleeping-comp] FTC seeks $1 billion Google settlement over children’s Gemini privacy FTC seeks $1 billion Google settlement over children’s Gemini privacy The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act."
+  },
+  "3f7572570c11c04a": {
+    "file": "corpus/security/thehackernews_com_2026_12_hackers-abuse-jsdelivr-and-lowes-c_e23978a406.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "keywords": [
+      "jsdelivr content delivery network",
+      "47z hackers abuse jsdelivr",
+      "hackers abuse jsdelivr",
+      "hackers abuse jsdelivr",
+      "udp port 40000",
+      "serves malicious javascript",
+      "based skimmer malware",
+      "genuine jsdelivr cdn",
+      "webrtc data channel",
+      "cdn )."
+    ],
+    "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval."
+  },
+  "43012efafbc95ccd": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_microsoft_microsoft-flags-wind_16149837b7.md",
+    "source": "security",
+    "title": "[bleeping-comp] Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "keywords": [
+      "severity flaw recently patched",
+      "attacks microsoft warned customers",
+      "windows iis2bleed flaw",
+      "windows iis2bleed flaw",
+      "windows iis2bleed flaw",
+      "sys kernel driver",
+      "windows http",
+      "49z microsoft",
+      "microsoft",
+      "microsoft"
+    ],
+    "summary": "# [bleeping-comp] Microsoft: Windows IIS2Bleed flaw now exploited in attacks Microsoft: Windows IIS2Bleed flaw now exploited in attacks Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver."
+  },
+  "90a75f622b2da01b": {
+    "file": "corpus/security/thehackernews_com_2026_12_ai-generated-attack-on-bitcoin-and_4c187f11e1.md",
+    "source": "security",
+    "title": "[hacker-news-sec] AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "keywords": [
+      "breaking elliptic curve cryptography",
+      "ethereum cryptography goes public",
+      "ethereum cryptography goes public",
+      "ethereum cryptography goes public",
+      "real key faster",
+      "much else online",
+      "also cannot crack",
+      "went public",
+      "stays impractical",
+      "stays impractical"
+    ],
+    "summary": "# [hacker-news-sec] AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach."
+  },
+  "97c3e252d0fccb76": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_microsoft_microsoft-warns-upda_717eb19818.md",
+    "source": "security",
+    "title": "[bleeping-comp] Microsoft: Users may need to reinstall Windows to fix update failures",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "keywords": [
+      "december 2026 security update",
+      "users may need",
+      "users may need",
+      "users may need",
+      "fix update failures",
+      "fix update failures",
+      "causes failures",
+      "reinstall windows",
+      "reinstall windows",
+      "reinstall windows"
+    ],
+    "summary": "# [bleeping-comp] Microsoft: Users may need to reinstall Windows to fix update failures Microsoft: Users may need to reinstall Windows to fix update failures Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update."
+  },
+  "21348dc6c3f81bef": {
+    "file": "corpus/security/thehackernews_com_2026_12_to-me-my-php-admins-get-ready-for__13ec58c57b.md",
+    "source": "security",
+    "title": "[hacker-news-sec] To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "keywords": [
+      "php programming language issued",
+      "upcoming critical security release",
+      "security release",
+      "php foundation",
+      "php admins",
+      "php admins",
+      "php admins",
+      "wednesday announcing",
+      "gone unfixed",
+      "get ready"
+    ],
+    "summary": "Get Ready for a Critical Security Release Coming December 17 Get Ready for a Critical Security Release Coming December 17 UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years."
+  },
+  "2cd222f6e41c79f0": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_php-fixes-two-critica_53ccede513.md",
+    "source": "security",
+    "title": "[bleeping-comp] PHP fixes two critical RCE flaws in Apache mod_php",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "keywords": [
+      "including two critical flaws",
+      "could allow unauthenticated attackers",
+      "remotely execute code",
+      "php development team",
+      "apache web servers",
+      "released security updates",
+      "apache mod_php",
+      "apache mod_php",
+      "apache mod_php",
+      "multiple vulnerabilities"
+    ],
+    "summary": "# [bleeping-comp] PHP fixes two critical RCE flaws in Apache mod_php PHP fixes two critical RCE flaws in Apache mod_php The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers."
+  },
+  "57b95b42d257530b": {
+    "file": "corpus/security/thehackernews_com_2026_12_when-attackers-move-at-machine-spe_fba74147c8.md",
+    "source": "security",
+    "title": "[hacker-news-sec] When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "keywords": [
+      "cisa added six vulnerabilities",
+      "presents numerous areas",
+      "opportunities .& nbsp",
+      "exploiting software flaws",
+      "also tremendously exciting",
+      "2027 ai systems",
+      "thirty years",
+      "machine speed",
+      "machine speed",
+      "machine speed"
+    ],
+    "summary": "# [hacker-news-sec] When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027 When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027 While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp;"
   }
 }
