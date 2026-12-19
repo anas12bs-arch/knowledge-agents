@@ -1033031,5 +1033031,881 @@
       "make deriveds wait"
     ],
     "summary": "- fix: prevent deferred block updates from replaying intros or replacing content during a parent outro ([#19588](https://github.com/sveltejs/svelte/pull/19588)) - fix: avoid effect loops through unchanged deriveds and stale derived reads after writes during async batch evaluation ([#19692](https://github.com/sveltejs/svelte/pull/19692)) - fix: remove earlier classes when an object entry in a `class` array is `false` ([#19759](https://github.com/sveltejs/svelte/pull/19759))"
+  },
+  "b746e5a600f763b0": {
+    "file": "corpus/github-releases/github_com_ollama_ollama_releases_tag_v0_40_25_bbb8c41651.md",
+    "source": "github-releases",
+    "title": "ollama/ollama v0.40.25 released",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "keywords": [
+      "version bump b13494",
+      "quantized trunk import",
+      "next block behind",
+      "https :// github",
+      "https :// github",
+      "https :// github",
+      "https :// github",
+      "https :// github",
+      "https :// github",
+      "24 ... v0"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2026-12-19T22:49:24Z ## What's Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662 * mlxrunner: tokenize message text that"
+  },
+  "9c488ab6ad259782": {
+    "file": "corpus/hackernews/www_theguardian_com_science_2026_dec_18_woman-hibernation-sy_f73704486a.md",
+    "source": "hackernews",
+    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "keywords": [
+      "woman experienced",
+      "woman experienced",
+      "35z score",
+      "30 years",
+      "30 years",
+      "winter",
+      "winter",
+      "state",
+      "state",
+      "source"
+    ],
+    "summary": "# Woman experienced 'hibernation-like' state in winter for more than 30 years > Source: hackernews | Category: news | 2026-12-19T22:48:35Z Score: 90 | Comments: 39"
+  },
+  "8049dca9e2fca1f9": {
+    "file": "corpus/hackernews/mitxela_com_projects_precision_clock_xl_e5932b348d.md",
+    "source": "hackernews",
+    "title": "Precision Clock XL",
+    "url": "https://mitxela.com/projects/precision_clock_xl",
+    "keywords": [
+      "precision clock xl",
+      "precision clock xl",
+      "36z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Precision Clock XL > Source: hackernews | Category: news | 2026-12-19T22:48:36Z Score: 32 | Comments: 0"
+  },
+  "a234c17d8d60de5c": {
+    "file": "corpus/hackernews/valeman_medium_com_the-core-math-behind-transformers-was-not_3c4f4a63d5.md",
+    "source": "hackernews",
+    "title": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
+    "url": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
+    "keywords": [
+      "core math behind transformers",
+      "core math behind transformers",
+      "soviet georgia",
+      "soviet georgia",
+      "40z score",
+      "source",
+      "news",
+      "invented",
+      "invented",
+      "hackernews"
+    ],
+    "summary": "# The Core Math Behind Transformers Was Invented in Soviet Georgia > Source: hackernews | Category: news | 2026-12-19T22:48:40Z Score: 13 | Comments: 5"
+  },
+  "7fc039d1555b49e4": {
+    "file": "corpus/hackernews/www_lesswrong_com_posts_HEDCE4bbWJymkg4yv_are-alibaba-s-b300_5d5fbc9d6f.md",
+    "source": "hackernews",
+    "title": "Are Alibaba's B300s in China?",
+    "url": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
+    "keywords": [
+      "40z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "china",
+      "china",
+      "category",
+      "b300s",
+      "b300s"
+    ],
+    "summary": "# Are Alibaba's B300s in China? > Source: hackernews | Category: news | 2026-12-19T22:48:40Z Score: 13 | Comments: 0"
+  },
+  "6589602ca0a8f3a4": {
+    "file": "corpus/hackernews/en_ara_cat_sunday_mateo-florez-the-ninety-year-old-inventor-_2662a84804.md",
+    "source": "hackernews",
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "keywords": [
+      "old inventor creating paintings",
+      "old inventor creating paintings",
+      "mateo flórez",
+      "mateo flórez",
+      "35z score",
+      "year",
+      "year",
+      "source"
+    ],
+    "summary": "# Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel > Source: hackernews | Category: news | 2026-12-19T22:48:35Z Score: 32 | Comments: 0"
+  },
+  "024a3f9b8aaef3f1": {
+    "file": "corpus/hackernews/lukasschwab_me_blog_gen_dont-pay-claude-api-rates_html_c26f7d3e68.md",
+    "source": "hackernews",
+    "title": "Don't Pay Claude API Rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "keywords": [
+      "pay claude api rates",
+      "pay claude api rates",
+      "37z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Don't Pay Claude API Rates > Source: hackernews | Category: news | 2026-12-19T22:48:37Z Score: 3 | Comments: 0"
+  },
+  "3c236bb9a6b8eb1d": {
+    "file": "corpus/hackernews/artingh_com_posts_introducing-htc_index_html_8d46e34b3e.md",
+    "source": "hackernews",
+    "title": "HTC, the Haskell Typechecker",
+    "url": "https://artingh.com/posts/introducing-htc/index.html",
+    "keywords": [
+      "haskell typechecker",
+      "haskell typechecker",
+      "37z score",
+      "source",
+      "news",
+      "htc",
+      "htc",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# HTC, the Haskell Typechecker > Source: hackernews | Category: news | 2026-12-19T22:48:37Z Score: 19 | Comments: 2"
+  },
+  "6b081cd6603fe870": {
+    "file": "corpus/hackernews/github_com_marcoarment_flame_db59075173.md",
+    "source": "hackernews",
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "keywords": [
+      "modified lame mp3 encoder",
+      "modified lame mp3 encoder",
+      "36z score",
+      "117804529493248057 </",
+      "117804529493248057",
+      "source",
+      "news",
+      "mastodon",
+      "mastodon",
+      "hackernews"
+    ],
+    "summary": "# FLAME: Modified LAME MP3 encoder > Source: hackernews | Category: news | 2026-12-19T22:48:36Z <a href=\"https:&#x2F;&#x2F;mastodon.social&#x2F;@marcoarment&#x2F;117804529493248057\" rel=\"nofollow\">https:&#x2F;&#x2F;mastodon.social&#x2F;@marcoarment&#x2F;117804529493248057</a>"
+  },
+  "d59a5ed2cfae74f6": {
+    "file": "corpus/hackernews/www_call-with-current-continuation_org_articles_resurrection_583df9c72e.md",
+    "source": "hackernews",
+    "title": "The Resurrection of StaLIn",
+    "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+    "keywords": [
+      "wiki &# x2f",
+      "wiki &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "scheme_implementation )</",
+      "39z score",
+      "wikipedia",
+      "wikipedia",
+      "stalin_",
+      "stalin_"
+    ],
+    "summary": "# The Resurrection of StaLIn > Source: hackernews | Category: news | 2026-12-19T22:48:39Z <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Stalin_(Scheme_implementation)\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Stalin_(Scheme_implementation)</a>"
+  },
+  "8f5152fbb8e5160f": {
+    "file": "corpus/hackernews/dumpclaude_com_f7a20a1898.md",
+    "source": "hackernews",
+    "title": "Cancel Claude and Keep AI Research Open",
+    "url": "https://dumpclaude.com/",
+    "keywords": [
+      "keep ai research open",
+      "keep ai research open",
+      "cancel claude",
+      "cancel claude",
+      "39z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Cancel Claude and Keep AI Research Open > Source: hackernews | Category: news | 2026-12-19T22:48:39Z Score: 160 | Comments: 36"
+  },
+  "72fd1e49deeb3df2": {
+    "file": "corpus/hackernews/quin_fyi_posts_what-code-looks-like_html_652ec890b5.md",
+    "source": "hackernews",
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "keywords": [
+      "code looks like",
+      "code looks like",
+      "35z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "blind",
+      "blind"
+    ],
+    "summary": "# What code looks like when you're blind > Source: hackernews | Category: news | 2026-12-19T22:48:35Z Score: 114 | Comments: 15"
+  },
+  "3c73b2bec564ac9d": {
+    "file": "corpus/hackernews/postcards_olup_me_windward-point_dab3deb1bf.md",
+    "source": "hackernews",
+    "title": "Digital Watercolors Postcards",
+    "url": "https://postcards.olup.me/windward-point",
+    "keywords": [
+      "digital watercolors postcards",
+      "digital watercolors postcards",
+      "37z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Digital Watercolors Postcards > Source: hackernews | Category: news | 2026-12-19T22:48:37Z Score: 32 | Comments: 3"
+  },
+  "75d0b0ce6b23c839": {
+    "file": "corpus/hackernews/www_youtube_com_watch_v_YGoV73qx12c_ca8408e7a9.md",
+    "source": "hackernews",
+    "title": "Linux in the Land of LLMs [video]",
+    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+    "keywords": [
+      "38z score",
+      "video",
+      "video",
+      "source",
+      "news",
+      "llms",
+      "llms",
+      "linux",
+      "linux",
+      "land"
+    ],
+    "summary": "# Linux in the Land of LLMs [video] > Source: hackernews | Category: news | 2026-12-19T22:48:38Z Score: 39 | Comments: 4"
+  },
+  "933956ad28d92c25": {
+    "file": "corpus/hackernews/www_straitstimes_com_multimedia_graphics_2026_12_how-adhd-fe_919deebf4b.md",
+    "source": "hackernews",
+    "title": "ADHD Simulator",
+    "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+    "keywords": [
+      "adhd simulator",
+      "adhd simulator",
+      "36z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# ADHD Simulator > Source: hackernews | Category: news | 2026-12-19T22:48:36Z Score: 53 | Comments: 18"
+  },
+  "f844e6b8559f4288": {
+    "file": "corpus/hackernews/weirdgloop_org_blog_i-think-city-wikis-could-make-the-intern_e8a093997a.md",
+    "source": "hackernews",
+    "title": "City Wikis could make the internet kinda fun again",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "keywords": [
+      "city wikis could make",
+      "city wikis could make",
+      "internet kinda fun",
+      "internet kinda fun",
+      "35z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# City Wikis could make the internet kinda fun again > Source: hackernews | Category: news | 2026-12-19T22:48:35Z Score: 85 | Comments: 22"
+  },
+  "caa00bc627797b0d": {
+    "file": "corpus/hackernews/resident_ngo_lab_writeups_signals-of-contact-what-signal-des_7e9c4f897f.md",
+    "source": "hackernews",
+    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+    "keywords": [
+      "38z score",
+      "source",
+      "news",
+      "hackernews",
+      "delete",
+      "delete",
+      "comments",
+      "chat",
+      "chat",
+      "category"
+    ],
+    "summary": "# Signal Desktop Retains Contact Info After You Delete a Chat > Source: hackernews | Category: news | 2026-12-19T22:48:38Z Score: 9 | Comments: 1"
+  },
+  "3c9b23a99950d041": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_50957838_c12725e808.md",
+    "source": "hackernews",
+    "title": "Show HN: Assert – A new way to review software",
+    "url": "https://news.ycombinator.com/item?id=50957838",
+    "keywords": [
+      "writing code gets cheaper",
+      "reviewing engineering work around",
+      "move selected conversations",
+      "writing &# x2f",
+      "writing &# x2f",
+      "truth .< p",
+      "merged .< p",
+      "implementation .< p",
+      "ideas :< p",
+      "t3code &# x2f"
+    ],
+    "summary": "So we built a dedicated environment for delegating and reviewing engineering work around these ideas:<p>1. Kick off work asynchronously and treat PRs, rather than agent sessions, as the source of truth.<p>3. Drop a comment with any features you’d want to see in the product!"
+  },
+  "c3682a8c270e233f": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_kling-4-5-preview-now-available-on-ai-g_08d6160f21.md",
+    "source": "vercel-blog",
+    "title": "Kling 4.5 Preview now available on AI Gateway",
+    "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+    "keywords": [
+      "45z kling 4",
+      "kling 4",
+      "kling 4",
+      "ai gateway",
+      "ai gateway",
+      "ai gateway",
+      "5 preview",
+      "5 preview",
+      "5 preview",
+      "vercel"
+    ],
+    "summary": "# Kling 4.5 Preview now available on AI Gateway > Source: vercel-blog | Category: news | 2026-12-19T22:48:45Z Kling 4.5 Preview now available on AI Gateway"
+  },
+  "60764eab6aefdf75": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_muse-glimmer-1-5-now-available-on-ai-ga_04f19d4c56.md",
+    "source": "vercel-blog",
+    "title": "Muse Glimmer 1.5 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+    "keywords": [
+      "45z muse glimmer 1",
+      "muse glimmer 1",
+      "muse glimmer 1",
+      "ai gateway",
+      "ai gateway",
+      "ai gateway",
+      "vercel",
+      "source",
+      "news",
+      "category"
+    ],
+    "summary": "# Muse Glimmer 1.5 now available on AI Gateway > Source: vercel-blog | Category: news | 2026-12-19T22:48:45Z Muse Glimmer 1.5 now available on AI Gateway"
+  },
+  "8e4e51071a8a57de": {
+    "file": "corpus/devto/dev_to_sololedger2027_how-to-set-a-sustainable-freelance-rat_3d8ff6e52b.md",
+    "source": "devto",
+    "title": "How to Set a Sustainable Freelance Rate for 2027: Hourly, Day and Project Pricing That Covers Taxes, Admin Time and Time Off",
+    "url": "https://dev.to/sololedger2027/how-to-set-a-sustainable-freelance-rate-for-2027-hourly-day-and-project-pricing-that-covers-58j3",
+    "keywords": [
+      "sustainable freelance rate",
+      "sustainable freelance rate",
+      "43z work backwards",
+      "include 2027 ...",
+      "project pricing",
+      "project pricing",
+      "covers taxes",
+      "covers taxes",
+      "billable hours",
+      "admin time"
+    ],
+    "summary": "# How to Set a Sustainable Freelance Rate for 2027: Hourly, Day and Project Pricing That Covers Taxes, Admin Time and Time Off > Source: devto | Category: news | 2026-12-19T22:48:43Z Work backwards from the take-home you want, count only billable hours, and include 2027..."
+  },
+  "06cd225eef5b4e25": {
+    "file": "corpus/devto/dev_to_david_ab7ed45ded1b0ee08c0_prompt-injection-i-hid-a-co_cbf0c3f4c3.md",
+    "source": "devto",
+    "title": "Prompt injection: I hid a command in a web page. My coding agent read it.",
+    "url": "https://dev.to/david_ab7ed45ded1b0ee08c0/prompt-injection-i-hid-a-command-in-a-web-page-my-coding-agent-read-it-5l8",
+    "keywords": [
+      "coding agent read",
+      "coding agent read",
+      "three prices",
+      "three countries",
+      "prompt injection",
+      "prompt injection",
+      "price list",
+      "parcel carrier",
+      "nothing else",
+      "web page"
+    ],
+    "summary": "# Prompt injection: I hid a command in a web page. My coding agent read it. Nothing else on the page."
+  },
+  "c322da535bf18ec6": {
+    "file": "corpus/devto/dev_to_gde_bringing-nvidia-runai-control-plane-ideas-to-dock_881a28e79e.md",
+    "source": "devto",
+    "title": "Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP",
+    "url": "https://dev.to/gde/bringing-nvidia-runai-control-plane-ideas-to-docker-compose-node-pools-fair-share-borrowing-51d2",
+    "keywords": [
+      "ai control plane ideas",
+      "ai control plane ideas",
+      "source kubernetes control plane",
+      "studied nvidia run",
+      "sre skill patterns",
+      "bringing nvidia run",
+      "bringing nvidia run",
+      "best gpu efficiency",
+      "share quota",
+      "share borrowing"
+    ],
+    "summary": "# Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP > Source: devto | Category: news | 2026-12-19T22:48:41Z How we studied NVIDIA Run:ai's open-source Kubernetes control plane and adapted its best GPU efficiency, fair-share quota, 3-layer policy, async reporting, and read-only MCP/SRE skill patterns into Sarrera v1.16 — without needing Kubernetes."
+  },
+  "9786402e40bb9b46": {
+    "file": "corpus/devto/dev_to_bush_ccbf6c336963d71d742c_is-the-windows-ssh-server-a_44acd5a051.md",
+    "source": "devto",
+    "title": "Is the Windows SSH Server Actually Reachable? Check It in PowerShell",
+    "url": "https://dev.to/bush_ccbf6c336963d71d742c/is-the-windows-ssh-server-actually-reachable-check-it-in-powershell-ddo",
+    "keywords": [
+      "windows machine",
+      "source",
+      "reactions",
+      "powershell",
+      "powershell",
+      "news",
+      "devto",
+      "check",
+      "check",
+      "category"
+    ],
+    "summary": "# Is the Windows SSH Server Actually Reachable? Check It in PowerShell A Windows machine can have the ssh command installed without accepting incoming SSH connections."
+  },
+  "e8741a6b36ec1d2e": {
+    "file": "corpus/devto/dev_to_mohammed_touati_my-library-lives-in-indexeddb-heres-h_4f4f757f79.md",
+    "source": "devto",
+    "title": "My library lives in IndexedDB. Here's how an AI agent reaches it anyway.",
+    "url": "https://dev.to/mohammed_touati/my-library-lives-in-indexeddb-heres-how-an-ai-agent-reaches-it-anyway-2h3h",
+    "keywords": [
+      "ai agent reaches",
+      "ai agent reaches",
+      "personal library",
+      "library lives",
+      "library lives",
+      "built keepall",
+      "videos",
+      "source",
+      "reactions",
+      "notes"
+    ],
+    "summary": "# My library lives in IndexedDB. Here's how an AI agent reaches it anyway. I built Keepall, a personal library for links, notes, images, videos and documents."
+  },
+  "dd928eddccee45dc": {
+    "file": "corpus/devto/dev_to_oculus42_git-bits-merges-24m4_841ec9e904.md",
+    "source": "devto",
+    "title": "Git Bits: Merges",
+    "url": "https://dev.to/oculus42/git-bits-merges-24m4",
+    "keywords": [
+      "sized pieces",
+      "series focuses",
+      "git bits",
+      "git bits",
+      "breaking git",
+      "44z git",
+      "... complicated",
+      "...",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Git Bits: Merges > Source: devto | Category: news | 2026-12-19T22:48:44Z This series focuses on breaking git down into commit-sized pieces."
+  },
+  "34d27ae4ce2ca70e": {
+    "file": "corpus/devto/dev_to_maria_lise_c703a0ac28a32c_4-geometry-unit-conversion-_fea33e1d06.md",
+    "source": "devto",
+    "title": "4 Geometry & Unit-Conversion Pitfalls in a Browser Room Layout Planner",
+    "url": "https://dev.to/maria_lise_c703a0ac28a32c/4-geometry-unit-conversion-pitfalls-in-a-browser-room-layout-planner-2878",
+    "keywords": [
+      "browser sounds like ...",
+      "browser room layout planner",
+      "browser room layout planner",
+      "interactive room layout",
+      "floor plan tool",
+      "runs entirely",
+      "conversion pitfalls",
+      "conversion pitfalls",
+      "42z building",
+      "4 geometry"
+    ],
+    "summary": "# 4 Geometry & Unit-Conversion Pitfalls in a Browser Room Layout Planner > Source: devto | Category: news | 2026-12-19T22:48:42Z Building an interactive room layout and floor plan tool that runs entirely in the browser sounds like..."
+  },
+  "d1586b42648b9fc9": {
+    "file": "corpus/devto/dev_to_jianzhujisuan_i-rolled-my-search-test-harness-back-to_33fd17e771.md",
+    "source": "devto",
+    "title": "I rolled my search test harness back to November. 82 of 83 assertions stayed green.",
+    "url": "https://dev.to/jianzhujisuan/i-rolled-my-search-test-harness-back-to-november-82-of-83-assertions-stayed-green-2i0m",
+    "keywords": [
+      "83 assertions still passed",
+      "83 assertions stayed green",
+      "83 assertions stayed green",
+      "search test harness back",
+      "search test harness back",
+      "453 real phrases got",
+      "shipped page — 3",
+      "chinese search matcher",
+      "old rules inside",
+      "453 queries"
+    ],
+    "summary": "# I rolled my search test harness back to November. My regression suite re-implements the browser's Chinese search matcher in Python. I replayed the old rules inside it: 82 of 83 assertions still passed while 423 of 3,453 real phrases got a different answer."
+  },
+  "48fe5370e8643d67": {
+    "file": "corpus/devto/dev_to_im_ad_hugging-face-for-normal-developers-what-it-is-a_b2fedaee92.md",
+    "source": "devto",
+    "title": "Hugging Face for Normal Developers: What It Is and How I Plug It Into Projects",
+    "url": "https://dev.to/im_ad/hugging-face-for-normal-developers-what-it-is-and-how-i-plug-it-into-projects-1ohf",
+    "keywords": [
+      "funny emoji ...",
+      "another ai website",
+      "normal developers",
+      "normal developers",
+      "hugging face",
+      "hugging face",
+      "hugging face",
+      "first heard",
+      "thought",
+      "source"
+    ],
+    "summary": "# Hugging Face for Normal Developers: What It Is and How I Plug It Into Projects > Source: devto | Category: news | 2026-12-19T22:48:44Z When I first heard about Hugging Face, I thought it was just another AI website with a funny emoji..."
+  },
+  "8d0bd2edb878ef89": {
+    "file": "corpus/devto/dev_to_mrwilliam_9596_a-shakespeare-translator-with-no-langu_12fc7b0ce3.md",
+    "source": "devto",
+    "title": "A Shakespeare translator with no language model inside it",
+    "url": "https://dev.to/mrwilliam_9596/a-shakespeare-translator-with-no-language-model-inside-it-1bck",
+    "keywords": [
+      "language model inside",
+      "language model inside",
+      "shakespeare translators",
+      "shakespeare translator",
+      "shakespeare translator",
+      "get something",
+      "42z type",
+      "thou",
+      "source",
+      "reactions"
+    ],
+    "summary": "# A Shakespeare translator with no language model inside it > Source: devto | Category: news | 2026-12-19T22:48:42Z Type \"You are my friend\" into most Shakespeare translators and you get something with thou in it...."
+  },
+  "6ad6124c26f6152d": {
+    "file": "corpus/devto/dev_to_saidmounaim_specfort-a-spec-first-security-first-soft_59b64a4edf.md",
+    "source": "devto",
+    "title": "Specfort: a spec-first, security-first software factory for Claude Code and Codex",
+    "url": "https://dev.to/saidmounaim/specfort-a-spec-first-security-first-software-factory-for-claude-code-and-codex-2n80",
+    "keywords": [
+      "43z ai coding agents",
+      "first software factory",
+      "first software factory",
+      "skip specs",
+      "review ...",
+      "claude code",
+      "claude code",
+      "confidently fast",
+      "first",
+      "first"
+    ],
+    "summary": "# Specfort: a spec-first, security-first software factory for Claude Code and Codex AI coding agents are fast. The trouble is that they're confidently fast."
+  },
+  "c84e68c4fd02cf50": {
+    "file": "corpus/devto/dev_to_mobiusenginejobs_half-of-pm-job-posts-mention-ai-now-_b78fd737c7.md",
+    "source": "devto",
+    "title": "Half of PM job posts mention AI now. 18 months ago it was 28%",
+    "url": "https://dev.to/mobiusenginejobs/half-of-pm-job-posts-mention-ai-now-18-months-ago-it-was-28-18bf",
+    "keywords": [
+      "18 months ago",
+      "18 months ago",
+      "18 months ago",
+      "43z half",
+      "half",
+      "half",
+      "source",
+      "reactions",
+      "news",
+      "little"
+    ],
+    "summary": "# Half of PM job posts mention AI now. > Source: devto | Category: news | 2026-12-19T22:48:43Z Half of product manager job posts mention AI now."
+  },
+  "18fd550fdbecd256": {
+    "file": "corpus/devto/dev_to_ninefoldnotes_post-only-is-rejected-not-queued-what-g_92a0a09384.md",
+    "source": "devto",
+    "title": "Post-only is rejected, not queued: what GTX and reduceOnly actually do on 561 Binance perpetuals",
+    "url": "https://dev.to/ninefoldnotes/post-only-is-rejected-not-queued-what-gtx-and-reduceonly-actually-do-on-561-binance-perpetuals-3m15",
+    "keywords": [
+      "561 binance perpetuals",
+      "561 binance perpetuals",
+      "sounds like",
+      "reduceonly actually",
+      "reduceonly actually",
+      "maker ...",
+      "exchange keeps",
+      "44z post",
+      "post",
+      "post"
+    ],
+    "summary": "# Post-only is rejected, not queued: what GTX and reduceOnly actually do on 561 Binance perpetuals > Source: devto | Category: news | 2026-12-19T22:48:44Z Post-only sounds like a promise the exchange keeps for you: \"this order will wait and earn the maker..."
+  },
+  "be2602aa92c5472f": {
+    "file": "corpus/devto/dev_to_pushpamali_why-i-built-25-spreadsheet-pdf-tools-that-_2531eee195.md",
+    "source": "devto",
+    "title": "Why I Built 25 Spreadsheet & PDF Tools That Run 100% in the Browser (Zero Server Uploads)",
+    "url": "https://dev.to/pushpamali/why-i-built-25-spreadsheet-pdf-tools-that-run-100-in-the-browser-zero-server-uploads-4hl",
+    "keywords": [
+      "minute data chore convert",
+      "zero server uploads",
+      "zero server uploads",
+      "built 25 spreadsheet",
+      "built 25 spreadsheet",
+      "42z every developer",
+      "run 100",
+      "run 100",
+      "quick 2",
+      "pdf tools"
+    ],
+    "summary": "# Why I Built 25 Spreadsheet & PDF Tools That Run 100% in the Browser (Zero Server Uploads) > Source: devto | Category: news | 2026-12-19T22:48:42Z Every developer and analyst has been there: you have a quick 2-minute data chore convert a CSV to..."
+  },
+  "18fb68d9be1adb80": {
+    "file": "corpus/devto/dev_to_airat71_testing-prometheus-alert-rules-against-the-ca_4798fd367a.md",
+    "source": "devto",
+    "title": "Testing Prometheus alert rules against the calendar with promtool",
+    "url": "https://dev.to/airat71/testing-prometheus-alert-rules-against-the-calendar-with-promtool-1d3i",
+    "keywords": [
+      "testing prometheus alert rules",
+      "testing prometheus alert rules",
+      "went ...",
+      "part 2",
+      "green output",
+      "wrote",
+      "whether",
+      "tell",
+      "stack",
+      "source"
+    ],
+    "summary": "# Testing Prometheus alert rules against the calendar with promtool > Source: devto | Category: news | 2026-12-19T22:48:42Z In part 2 I wrote that green output does not tell you whether the stack is up."
+  },
+  "87c8054147ad91ec": {
+    "file": "corpus/devto/dev_to_arpa_6-browser-bugs-that-break-real-time-screen-share_6ac4d157b3.md",
+    "source": "devto",
+    "title": "6 Browser Bugs That Break Real-Time Screen Share For AI (and How We Fixed Them Without an Electron App)",
+    "url": "https://dev.to/arpa/6-browser-bugs-that-break-real-time-screen-share-for-ai-and-how-we-fixed-them-without-an-electron-1823",
+    "keywords": [
+      "document pip floating huds",
+      "time screen share",
+      "time screen share",
+      "6 browser bugs",
+      "6 browser bugs",
+      "second ...",
+      "gated capture",
+      "electron app",
+      "electron app",
+      "break real"
+    ],
+    "summary": "# 6 Browser Bugs That Break Real-Time Screen Share For AI (and How We Fixed Them Without an Electron App) > Source: devto | Category: news | 2026-12-19T22:48:41Z Building live desktop screen share, idle-gated capture, Document PiP floating HUDs, and 45-second..."
+  },
+  "0a291b3097fb90d1": {
+    "file": "corpus/devto/dev_to_jenniferevangelistade_my-income-agent-counted-a-clean_7ee76e2d2b.md",
+    "source": "devto",
+    "title": "My income agent counted a cleaner's Pix twice. Sentry traces showed me where, and why it then got stuck.",
+    "url": "https://dev.to/jenniferevangelistade/my-income-agent-counted-a-cleaners-pix-twice-sentry-traces-showed-me-where-and-why-it-then-got-4hkl",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "sentry traces showed",
+      "sentry traces showed",
+      "income agent counted",
+      "income agent counted",
+      "built comprova (\"",
+      "pix twice",
+      "pix twice",
+      "got stuck",
+      "got stuck"
+    ],
+    "summary": "# My income agent counted a cleaner's Pix twice. Sentry traces showed me where, and why it then got stuck. This is a submission for the Sentry Agent Tracing Challenge           What I Built   Comprova (\"it..."
+  },
+  "ba1226bf0a7f0ba7": {
+    "file": "corpus/devto/dev_to_supbrice_i-already-restarted-it-why-shut-down-restart_b578cb9df6.md",
+    "source": "devto",
+    "title": "⚡ 'I Already Restarted It!' — Why Shut Down Restart in Windows",
+    "url": "https://dev.to/supbrice/i-already-restarted-it-why-shut-down-restart-in-windows-gl5",
+    "keywords": [
+      "every single night",
+      "open ...",
+      "already restarted",
+      "already restarted",
+      "windows",
+      "windows"
+    ],
+    "summary": "# ⚡ \"I Already Restarted It!\" — Why Shut Down Restart in Windows You ask a user to reboot their laptop."
+  },
+  "99e13e3915a687c3": {
+    "file": "corpus/devto/dev_to_noppadonb_the-cheapest-ai-eval-questions-whose-answer_2ab86b4d26.md",
+    "source": "devto",
+    "title": "The cheapest AI eval: questions whose answers your repo recomputes",
+    "url": "https://dev.to/noppadonb/the-cheapest-ai-eval-questions-whose-answers-your-repo-recomputes-4mce",
+    "keywords": [
+      "coding agents — enough",
+      "questions whose answers",
+      "questions whose answers",
+      "cheapest ai eval",
+      "cheapest ai eval",
+      "repo recomputes",
+      "repo recomputes",
+      "file tickets",
+      "source",
+      "run"
+    ],
+    "summary": "# The cheapest AI eval: questions whose answers your repo recomputes > Source: devto | Category: news | 2026-12-19T22:48:43Z I run a lot of coding agents — enough of them that they file tickets to each other."
+  },
+  "002902a2f10eb4ba": {
+    "file": "corpus/design/sidebar_io_out_50253_ref_rss_504fd8e4dd.md",
+    "source": "design",
+    "title": "[sidebar-io] The most interesting question in the world right now",
+    "url": "https://sidebar.io/out/50253?ref=rss",
+    "keywords": [
+      "still hiring humans",
+      "knowledge work today",
+      "world right",
+      "world right",
+      "world right",
+      "interesting question",
+      "interesting question",
+      "interesting question",
+      "ai actually"
+    ],
+    "summary": "# [sidebar-io] The most interesting question in the world right now Why can’t AI actually just do all knowledge work today? Why are we still hiring humans and not agents?"
+  },
+  "f1a80dc6a06f5623": {
+    "file": "corpus/design/sidebar_io_out_50258_ref_rss_0c9ee5490a.md",
+    "source": "design",
+    "title": "[sidebar-io] 26 lists that explain 2026",
+    "url": "https://sidebar.io/out/50258?ref=rss",
+    "keywords": [
+      "36z 26 lists",
+      "explain 2026 nytimes",
+      "26 lists",
+      "26 lists",
+      "explain 2026",
+      "explain 2026",
+      "list form",
+      "gathered columnists",
+      "2026",
+      "year"
+    ],
+    "summary": "# [sidebar-io] 26 lists that explain 2026 26 lists that explain 2026 NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form."
+  },
+  "cc77bd34fb215340": {
+    "file": "corpus/design/sidebar_io_out_50259_ref_rss_c3550dae38.md",
+    "source": "design",
+    "title": "[sidebar-io] How to lose a streak of loyal users",
+    "url": "https://sidebar.io/out/50259?ref=rss",
+    "keywords": [
+      "seductive promise",
+      "loyal users",
+      "loyal users",
+      "loyal users",
+      "duolingo reveals",
+      "streak",
+      "streak",
+      "streak",
+      "source",
+      "sidebar"
+    ],
+    "summary": "# [sidebar-io] How to lose a streak of loyal users How to lose a streak of loyal users What Duolingo reveals about the seductive promise of doing more with AI."
+  },
+  "89807165aea3282b": {
+    "file": "corpus/design/sidebar_io_out_50257_ref_rss_afa79b60ae.md",
+    "source": "design",
+    "title": "[sidebar-io] Yesterpedia",
+    "url": "https://sidebar.io/out/50257?ref=rss",
+    "keywords": [
+      "yesterday ’",
+      "top five",
+      "read articles",
+      "english wikipedia",
+      "daily puzzle",
+      "36z yesterpedia",
+      "yesterpedia",
+      "yesterpedia",
+      "source",
+      "sidebar"
+    ],
+    "summary": "# [sidebar-io] Yesterpedia A daily puzzle: what were yesterday’s most-read articles on English Wikipedia? Pick the top five, in order."
+  },
+  "03fb880a8d4b44f1": {
+    "file": "corpus/design/sidebar_io_out_50252_ref_rss_b46df582bb.md",
+    "source": "design",
+    "title": "[sidebar-io] Evidence from scaling agents at Anthropic",
+    "url": "https://sidebar.io/out/50252?ref=rss",
+    "keywords": [
+      "larger agent teams add",
+      "anthropic eight months",
+      "ai research",
+      "scaling agents",
+      "scaling agents",
+      "scaling agents",
+      "36z evidence",
+      "agents",
+      "anthropic",
+      "anthropic"
+    ],
+    "summary": "# [sidebar-io] Evidence from scaling agents at Anthropic Evidence from scaling agents at Anthropic Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond."
+  },
+  "5edb96f1cebd97be": {
+    "file": "corpus/design/sidebar_io_out_50254_ref_rss_30d8b9d044.md",
+    "source": "design",
+    "title": "[sidebar-io] You can have power over AI’s presence in your life",
+    "url": "https://sidebar.io/out/50254?ref=rss",
+    "keywords": [
+      "life big ai wants",
+      "ai ’",
+      "ai ’",
+      "ai ’",
+      "feel inevitable",
+      "life",
+      "life",
+      "life",
+      "source",
+      "sidebar"
+    ],
+    "summary": "# [sidebar-io] You can have power over AI’s presence in your life You can have power over AI’s presence in your life Big AI wants its presence in your life to feel inevitable."
+  },
+  "860925c3478242e7": {
+    "file": "corpus/design/sidebar_io_out_50255_ref_rss_adf411f0c8.md",
+    "source": "design",
+    "title": "[sidebar-io] Does accessibility reduce the cost of AI?",
+    "url": "https://sidebar.io/out/50255?ref=rss",
+    "keywords": [
+      "ai sounds like",
+      "shakier story",
+      "numbers behind",
+      "claim tell",
+      "accessibility reduce",
+      "accessibility reduce",
+      "accessibility reduce",
+      "cost saving",
+      "accessibility"
+    ],
+    "summary": "# [sidebar-io] Does accessibility reduce the cost of AI? Does accessibility reduce the cost of AI? Accessibility as a cost saving for AI sounds like a win."
+  },
+  "73ec0aaab0b39f05": {
+    "file": "corpus/design/sidebar_io_out_50256_ref_rss_d951665d44.md",
+    "source": "design",
+    "title": "[sidebar-io] Nospeaker",
+    "url": "https://sidebar.io/out/50256?ref=rss",
+    "keywords": [
+      "trackpad talk using",
+      "36z nospeaker make",
+      "macbook ’",
+      "haptic motor",
+      "nospeaker",
+      "nospeaker",
+      "source",
+      "sidebar",
+      "sidebar"
+    ],
+    "summary": "# [sidebar-io] Nospeaker > Source: design | Category: design | 2026-12-19T22:48:36Z Make your macbook’s trackpad talk using its haptic motor."
   }
 }
