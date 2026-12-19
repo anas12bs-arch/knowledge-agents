@@ -1030249,5 +1030249,419 @@
       "20 %."
     ],
     "summary": "# [openai-blog] Qodo reviews code 1.5x as fast with 50% fewer tokens Qodo reviews code 1.5x as fast with 50% fewer tokens GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+  },
+  "b978fa7869bcf038": {
+    "file": "corpus/devto/dev_to_alokinamdar_clawback-an-openclaw-agent-that-proves-yo_bab8ea2bdf.md",
+    "source": "devto",
+    "title": "ClawBack: an OpenClaw agent that proves your backups actually come back",
+    "url": "https://dev.to/alokinamdar/clawback-an-openclaw-agent-that-proves-your-backups-actually-come-back-40ee",
+    "keywords": [
+      "backups actually come back",
+      "backups actually come back",
+      "round 2",
+      "openclaw challenge",
+      "openclaw agent",
+      "openclaw agent",
+      "every night",
+      "submission",
+      "source",
+      "reactions"
+    ],
+    "summary": "# ClawBack: an OpenClaw agent that proves your backups actually come back This is a submission for the OpenClaw Challenge: Round 2. What it does   Every night a..."
+  },
+  "f3169676cf382a4e": {
+    "file": "corpus/devto/dev_to_gabrielanhaia_trimming-chat-history-is-a-business-rul_d23f746cf7.md",
+    "source": "devto",
+    "title": "Trimming Chat History Is a Business Rule. Test It Without a Tokenizer",
+    "url": "https://dev.to/gabrielanhaia/trimming-chat-history-is-a-business-rule-test-it-without-a-tokenizer-cb1",
+    "keywords": [
+      "put token counting behind",
+      "one token per word",
+      "trimming chat history",
+      "trimming chat history",
+      "full context window",
+      "product logic",
+      "messages survive",
+      "business rule",
+      "business rule",
+      "rule"
+    ],
+    "summary": "# Trimming Chat History Is a Business Rule. Which messages survive a full context window is product logic. Put token counting behind a port and test the rule with one token per word."
+  },
+  "724458ee66627826": {
+    "file": "corpus/devto/dev_to_necoz_beyond-the-code-revisiting-problem-solving-fund_70ab48183c.md",
+    "source": "devto",
+    "title": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI",
+    "url": "https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9",
+    "keywords": [
+      "solving fundamentals",
+      "solving fundamentals",
+      "revisiting problem",
+      "revisiting problem",
+      "python concepts",
+      "previous advent",
+      "encountered ...",
+      "code post",
+      "code",
+      "code"
+    ],
+    "summary": "# Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI > Source: devto | Category: news | 2026-12-19T06:16:41Z In my previous Advent of Code post, I shared some of the Python concepts and lessons I encountered..."
+  },
+  "d7932881d6a1d099": {
+    "file": "corpus/devto/dev_to_debashish_ghosal_nobody-owns-the-token-bill-4cph_c71d879037.md",
+    "source": "devto",
+    "title": "Nobody Owns the Token Bill",
+    "url": "https://dev.to/debashish_ghosal/nobody-owns-the-token-bill-4cph",
+    "keywords": [
+      "budget line ,...",
+      "42z software used",
+      "way furniture",
+      "token bill",
+      "token bill",
+      "nobody owns",
+      "nobody owns",
+      "cost money",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Nobody Owns the Token Bill > Source: devto | Category: news | 2026-12-19T06:16:42Z Software used to cost money the way furniture does."
+  },
+  "edab94557023e4be": {
+    "file": "corpus/devto/dev_to_jsmanifest_react-children-api-is-deprecated-in-2026-w_7054624b2f.md",
+    "source": "devto",
+    "title": "React `Children` API Is Deprecated in 2026: What Replaces `React.Children.map` and Why Composition Wins",
+    "url": "https://dev.to/jsmanifest/react-children-api-is-deprecated-in-2026-what-replaces-reactchildrenmap-and-why-composition-14no",
+    "keywords": [
+      "imperative child manipulation breaks",
+      "composition patterns make",
+      "composition wins",
+      "composition wins",
+      "legacy api",
+      "41z react",
+      "replaces react",
+      "replaces",
+      "replaces",
+      "react"
+    ],
+    "summary": "# React `Children` API Is Deprecated in 2026: What Replaces `React.Children.map` and Why Composition Wins React.Children is now a legacy API. Learn what replaces React.Children.map, why imperative child manipulation breaks down at scale, and which composition patterns make it unnecessary."
+  },
+  "184f26647e26fb7b": {
+    "file": "corpus/devto/dev_to_lezli01_i-built-an-ai-skill-to-help-me-understand-a-h_cb3b8577b7.md",
+    "source": "devto",
+    "title": "I built an AI skill to help me understand a huge codebase, one step at a time",
+    "url": "https://dev.to/lezli01/i-built-an-ai-skill-to-help-me-understand-a-huge-codebase-one-step-at-a-time-56mi",
+    "keywords": [
+      "new job working",
+      "20 services written",
+      "recently started",
+      "one step",
+      "one step",
+      "mature application",
+      "huge codebase",
+      "huge codebase",
+      "ai skill",
+      "ai skill"
+    ],
+    "summary": "# I built an AI skill to help me understand a huge codebase, one step at a time > Source: devto | Category: news | 2026-12-19T06:16:43Z I recently started a new job working on a mature application with more than 20 services written in..."
+  },
+  "939d08713773f46d": {
+    "file": "corpus/devto/dev_to_userxnom_when-did-asking-for-help-earlier-save-you-da_e7ca954fdd.md",
+    "source": "devto",
+    "title": "When did asking for help earlier save you days of work?",
+    "url": "https://dev.to/userxnom/when-did-asking-for-help-earlier-save-you-days-of-work-1bn8",
+    "keywords": [
+      "problem someone else could",
+      "help earlier save",
+      "help earlier save",
+      "one sentence",
+      "83 ...",
+      "work",
+      "work",
+      "source",
+      "reactions"
+    ],
+    "summary": "# When did asking for help earlier save you days of work? > Source: devto | Category: news | 2026-12-19T06:16:43Z Most of us have lost an evening to a problem someone else could have named in one sentence."
+  },
+  "ed50a2275e82ba3a": {
+    "file": "corpus/devto/dev_to_vineetjk_i-built-an-open-source-app-store-you-can-hos_cd4b86d0a0.md",
+    "source": "devto",
+    "title": "I built an open-source app store you can host yourself",
+    "url": "https://dev.to/vineetjk/i-built-an-open-source-app-store-you-can-host-yourself-2c4",
+    "keywords": [
+      "internal tools deserve",
+      "label app store",
+      "source app store",
+      "source app store",
+      "proper store",
+      "source",
+      "white",
+      "went",
+      "self",
+      "reactions"
+    ],
+    "summary": "# I built an open-source app store you can host yourself > Source: devto | Category: news | 2026-12-19T06:16:42Z Why internal tools deserve a proper store, and what went into Kofra, a self-hosted, white-label app store."
+  },
+  "9045ffd1464542ef": {
+    "file": "corpus/devto/dev_to_vinimabreu_my-openclaw-agent-quoted-a-ticket-it-hadnt_15e0fe836f.md",
+    "source": "devto",
+    "title": "My OpenClaw agent quoted a ticket it hadn't opened yet. The gate caught it.",
+    "url": "https://dev.to/vinimabreu/my-openclaw-agent-quoted-a-ticket-it-hadnt-opened-yet-the-gate-caught-it-4j0d",
+    "keywords": [
+      "openclaw agent loaded ...",
+      "openclaw agent quoted",
+      "openclaw agent quoted",
+      "openclaw challenge",
+      "run 7",
+      "round 2",
+      "opened yet",
+      "opened yet",
+      "gate caught",
+      "gate caught"
+    ],
+    "summary": "# My OpenClaw agent quoted a ticket it hadn't opened yet. This is a submission for the OpenClaw Challenge: Round 2. In run 7 of 8, my OpenClaw agent loaded..."
+  },
+  "eef651b90e6c2352": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_run-android-in-vercel-sandbox_9fee04040c.md",
+    "source": "vercel-blog",
+    "title": "Run Android in Vercel Sandbox",
+    "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+    "keywords": [
+      "45z run android",
+      "run android",
+      "run android",
+      "vercel sandbox",
+      "vercel sandbox",
+      "vercel sandbox",
+      "vercel",
+      "source",
+      "news",
+      "category"
+    ],
+    "summary": "# Run Android in Vercel Sandbox > Source: vercel-blog | Category: news | 2026-12-19T06:16:45Z Run Android in Vercel Sandbox"
+  },
+  "6069e0709290804d": {
+    "file": "corpus/youtube/www_youtube_com_watch_v_XR8DKGE-fMM_70e4944750.md",
+    "source": "youtube",
+    "title": "[theo] /swarm is amazing (kinda)",
+    "url": "https://www.youtube.com/watch?v=XR8DKGE-fMM",
+    "keywords": [
+      "https :// t3",
+      "https :// soydev",
+      "https :// soydev",
+      "hot topic right",
+      "awesome edit 🙏",
+      "depot want",
+      "depot",
+      "youtube",
+      "video",
+      "video"
+    ],
+    "summary": "Swarms are a hot topic right now, but when should you actually be using them? Check them out at: https://soydev.link/depot Check out my Twitch, Twitter, Discord more at https://t3.gg"
+  },
+  "c3007e253b8f0837": {
+    "file": "corpus/hackernews/www_windytan_com_2024_06_ultrasonic-investigations-in-shoppi_a5aee5b6f1.md",
+    "source": "hackernews",
+    "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+    "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+    "keywords": [
+      "ultrasonic investigations",
+      "ultrasonic investigations",
+      "shopping centres",
+      "shopping centres",
+      "36z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Ultrasonic Investigations in Shopping Centres (2024) > Source: hackernews | Category: news | 2026-12-19T06:16:36Z Score: 49 | Comments: 10"
+  },
+  "1fbeae71a2a2d5dc": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_50960937_1747bbfdb2.md",
+    "source": "hackernews",
+    "title": "Ask HN: How can one help improve open models?",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "keywords": [
+      "anthropic &# x27",
+      "pretraining research",
+      "ask hn",
+      "ask hn",
+      "35z score",
+      "wake",
+      "source",
+      "restrictions",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Ask HN: How can one help improve open models? > Source: hackernews | Category: news | 2026-12-19T06:16:35Z in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?"
+  },
+  "17a42f0173317344": {
+    "file": "corpus/hackernews/statmodeling_stat_columbia_edu_2026_12_18_pomona-college-a-o_b75418f81d.md",
+    "source": "hackernews",
+    "title": "Pomona College, once a great academic institution, is now run by zombies",
+    "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+    "keywords": [
+      "great academic institution",
+      "great academic institution",
+      "pomona college",
+      "pomona college",
+      "39z score",
+      "zombies",
+      "zombies",
+      "source",
+      "run",
+      "run"
+    ],
+    "summary": "# Pomona College, once a great academic institution, is now run by zombies > Source: hackernews | Category: news | 2026-12-19T06:16:39Z Score: 5 | Comments: 0"
+  },
+  "bf3e757d287f9a3f": {
+    "file": "corpus/hackernews/github_com_leanmcp_papersolver_5f776249dd.md",
+    "source": "hackernews",
+    "title": "Paper Simulation for Robotics",
+    "url": "https://github.com/leanmcp/papersolver",
+    "keywords": [
+      "paper simulation",
+      "paper simulation",
+      "36z score",
+      "source",
+      "robotics",
+      "robotics",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Paper Simulation for Robotics > Source: hackernews | Category: news | 2026-12-19T06:16:36Z Score: 10 | Comments: 1"
+  },
+  "da683e8eadf555e7": {
+    "file": "corpus/hackernews/dev_meta_ai_models_muse-video_56acda677a.md",
+    "source": "hackernews",
+    "title": "Muse Video 2",
+    "url": "https://dev.meta.ai/models/muse-video",
+    "keywords": [
+      "muse video 2",
+      "muse video 2",
+      "38z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Muse Video 2 > Source: hackernews | Category: news | 2026-12-19T06:16:38Z Score: 84 | Comments: 67"
+  },
+  "6f915c5e8ab27e8e": {
+    "file": "corpus/hackernews/weirdware_io_aurora_cyberpunk-performance_html_6981555570.md",
+    "source": "hackernews",
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "keywords": [
+      "m5 max macbook",
+      "m5 max macbook",
+      "cyberpunk 2077 playable",
+      "cyberpunk 2077 playable",
+      "35z score",
+      "source",
+      "news",
+      "linux",
+      "linux",
+      "hackernews"
+    ],
+    "summary": "# Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook > Source: hackernews | Category: news | 2026-12-19T06:16:35Z Score: 140 | Comments: 82"
+  },
+  "0981c7c6186133ad": {
+    "file": "corpus/hackernews/www_anthropic_com_news_expanding-safeguards-ai-research_d6aa18c5f0.md",
+    "source": "hackernews",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "keywords": [
+      "ai research",
+      "ai research",
+      "33z score",
+      "source",
+      "safeguards",
+      "safeguards",
+      "news",
+      "hackernews",
+      "expanding",
+      "expanding"
+    ],
+    "summary": "# Expanding our safeguards on AI research > Source: hackernews | Category: news | 2026-12-19T06:16:33Z Score: 337 | Comments: 289"
+  },
+  "9f950707a918c404": {
+    "file": "corpus/hackernews/www_goretro_com_2015_09_its-jungle-in-there-invasion-of-1970_026381ce95.md",
+    "source": "hackernews",
+    "title": "1970s Houseplants",
+    "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+    "keywords": [
+      "35z score",
+      "1970s houseplants",
+      "1970s houseplants",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "2026"
+    ],
+    "summary": "# 1970s Houseplants > Source: hackernews | Category: news | 2026-12-19T06:16:35Z Score: 45 | Comments: 15"
+  },
+  "1bb6ec6748f82c41": {
+    "file": "corpus/hackernews/insideevs_com_news_818868_microverdi-microlino-suv-official-_1be6decf73.md",
+    "source": "hackernews",
+    "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+    "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+    "keywords": [
+      "slate truck",
+      "slate truck",
+      "36z score",
+      "tiny",
+      "tiny",
+      "source",
+      "news",
+      "microverdi",
+      "microverdi",
+      "hackernews"
+    ],
+    "summary": "# The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck > Source: hackernews | Category: news | 2026-12-19T06:16:36Z Score: 7 | Comments: 2"
+  },
+  "f241814c4aba646c": {
+    "file": "corpus/hackernews/about_gitlab_com_blog_gitlabcom-now-supports-post-quantum-ss_25ca8cc582.md",
+    "source": "hackernews",
+    "title": "Gitlab.com now supports post-quantum SSH keys",
+    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "keywords": [
+      "quantum ssh keys",
+      "quantum ssh keys",
+      "supports post",
+      "supports post",
+      "38z score",
+      "source",
+      "news",
+      "hackernews",
+      "gitlab",
+      "gitlab"
+    ],
+    "summary": "# Gitlab.com now supports post-quantum SSH keys > Source: hackernews | Category: news | 2026-12-19T06:16:38Z Score: 7 | Comments: 0"
+  },
+  "26536d766d6db115": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_18_epic-bosses-are-out-here-fightin_2ef03d673f.md",
+    "source": "legal",
+    "title": "[techdirt] Epic Bosses Are Out Here Fighting The Internet Over Its Fortnite AI Slopskins",
+    "url": "https://www.techdirt.com/2026/12/18/epic-bosses-are-out-here-fighting-the-internet-over-its-fortnite-ai-slopskins/",
+    "keywords": [
+      "ai crowd &# 8217",
+      "single gaming company",
+      "[&# 8230 ;]",
+      "fortnite ai slopskins",
+      "fortnite ai slopskins",
+      "fortnite ai slopskins",
+      "leading epic towards",
+      "34z epic bosses",
+      "&# 8217",
+      "&# 8217"
+    ],
+    "summary": "# [techdirt] Epic Bosses Are Out Here Fighting The Internet Over Its Fortnite AI Slopskins Epic Bosses Are Out Here Fighting The Internet Over Its Fortnite AI Slopskins And if ever there was an apotheosis of the never-AI crowd&#8217;s concerns in the form of a single gaming company, it certainly must be Epic."
   }
 }
