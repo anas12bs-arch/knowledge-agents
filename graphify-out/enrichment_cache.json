@@ -1035110,5 +1035110,890 @@
       "years"
     ],
     "summary": "# If AI writes the CRUD endpoints, where do junior developers learn the codebase? > Source: devto | Category: news | 2026-12-20T06:52:08Z For years the first tickets a new developer got were the small ones: add an endpoint that saves a..."
+  },
+  "2f306e108b830b5b": {
+    "file": "corpus/devto/dev_to_ssukhpinder_every-log-line-paid-for-a-time-zone-i-thr_ba90ee1689.md",
+    "source": "devto",
+    "title": "Every Log Line Paid for a Time Zone I Threw Away",
+    "url": "https://dev.to/ssukhpinder/every-log-line-paid-for-a-time-zone-i-threw-away-mj5",
+    "keywords": [
+      "every log line paid",
+      "every log line paid",
+      "hot timestamp path",
+      "gap depends entirely",
+      "every call",
+      "time zone",
+      "time zone",
+      "time zone",
+      "threw away",
+      "threw away"
+    ],
+    "summary": "# Every Log Line Paid for a Time Zone I Threw Away DateTime.Now quietly converts to local time on every call. I measured how much that costs in a hot timestamp path, and why the gap depends entirely on your time zone."
+  },
+  "1abf0fbefb3c796d": {
+    "file": "corpus/devto/dev_to_necoz_why-90-of-side-projects-die-in-localhost3000-an_5e3ac4b76a.md",
+    "source": "devto",
+    "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+    "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+    "keywords": [
+      "hard drive called projects",
+      "side projects die",
+      "side projects die",
+      "real one —",
+      "57z every developer",
+      "dev ....",
+      "actually ship",
+      "actually ship",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship) Every developer has a graveyard. Not a real one—a folder on your hard drive called projects or dev...."
+  },
+  "75321ae2aeb963f3": {
+    "file": "corpus/devto/dev_to_itssumitagarwal_i-built-a-zero-upload-product-demo-st_ff5292fff3.md",
+    "source": "devto",
+    "title": "I built a zero-upload product demo studio that renders MP4s right inside your browser",
+    "url": "https://dev.to/itssumitagarwal/i-built-a-zero-upload-product-demo-studio-that-renders-mp4s-right-inside-your-browser-51",
+    "keywords": [
+      "upload product demo studio",
+      "upload product demo studio",
+      "renders mp4s right inside",
+      "renders mp4s right inside",
+      "58z every time",
+      "ui feature",
+      "static ...",
+      "side project",
+      "annoying gap",
+      "zero"
+    ],
+    "summary": "# I built a zero-upload product demo studio that renders MP4s right inside your browser > Source: devto | Category: news | 2026-12-20T12:56:58Z Every time I finish a UI feature, a PR, or a side project, I hit the same annoying gap:   Static..."
+  },
+  "295d22c224dca454": {
+    "file": "corpus/devto/dev_to_ssukhpinder_i-threw-away-8-mb-growing-a-list-from-zer_60fbd9c6b4.md",
+    "source": "devto",
+    "title": "I Threw Away 8 MB Growing a List From Zero",
+    "url": "https://dev.to/ssukhpinder/i-threw-away-8-mb-growing-a-list-from-zero-djk",
+    "keywords": [
+      "backing array 20 times",
+      ">() still reallocated",
+      "plain new list",
+      "many items",
+      "already knew",
+      "allocated twice",
+      "list",
+      "list",
+      "zero",
+      "zero"
+    ],
+    "summary": "# I Threw Away 8 MB Growing a List From Zero > Source: devto | Category: news | 2026-12-20T12:56:58Z I already knew how many items were coming, but a plain new List<T>() still reallocated its backing array 20 times and allocated twice the memory."
+  },
+  "adc485cd2b9779ec": {
+    "file": "corpus/devto/dev_to_mmgh900_i-hold-standups-with-my-claude-code-sessions-_161c7766a5.md",
+    "source": "devto",
+    "title": "I hold standups with my Claude Code sessions",
+    "url": "https://dev.to/mmgh900/i-hold-standups-with-my-claude-code-sessions-36ag",
+    "keywords": [
+      "two claude code sessions",
+      "claude code sessions",
+      "claude code sessions",
+      "stopped working",
+      "startup ...",
+      "started running",
+      "hold standups",
+      "hold standups",
+      "16 december",
+      "source"
+    ],
+    "summary": "# I hold standups with my Claude Code sessions > Source: devto | Category: news | 2026-12-20T12:57:00Z On 16 December I stopped working with one or two Claude Code sessions and started running a startup..."
+  },
+  "6f6846b220f0dedd": {
+    "file": "corpus/devto/dev_to_rajiv_official_preparing-for-developer-interviews-aft_a81c9e6985.md",
+    "source": "devto",
+    "title": "Preparing for Developer Interviews After Unemployment: A Practical Guide",
+    "url": "https://dev.to/rajiv_official/preparing-for-developer-interviews-after-unemployment-a-practical-guide-4egd",
+    "keywords": [
+      "technical skills ...",
+      "rebuild interview confidence",
+      "explain career gaps",
+      "practical guide",
+      "practical guide",
+      "developer interviews",
+      "developer interviews",
+      "unemployment",
+      "unemployment",
+      "source"
+    ],
+    "summary": "# Preparing for Developer Interviews After Unemployment: A Practical Guide > Source: devto | Category: news | 2026-12-20T12:57:00Z How to rebuild interview confidence, explain career gaps and demonstrate your technical skills..."
+  },
+  "f682a315859afc48": {
+    "file": "corpus/devto/dev_to_interiorfieldnotes_ninety-six-views-1flm_4b3735ed74.md",
+    "source": "devto",
+    "title": "Ninety-Six Views",
+    "url": "https://dev.to/interiorfieldnotes/ninety-six-views-1flm",
+    "keywords": [
+      "twelve essays ...",
+      "six views",
+      "six views",
+      "source",
+      "rounding",
+      "round",
+      "reactions",
+      "numbers",
+      "nothing",
+      "ninety"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-20T12:57:01Z Here are my numbers. I'm not rounding them because there's nothing to round."
+  },
+  "07ea85e94791c207": {
+    "file": "corpus/devto/dev_to_mirijamarc_comment-jai-construit-deckbash-un-client-s_7d9450749e.md",
+    "source": "devto",
+    "title": "Comment j'ai construit DeckBash, un client SSH en Rust pour le desktop et le web",
+    "url": "https://dev.to/mirijamarc/comment-jai-construit-deckbash-un-client-ssh-en-rust-pour-le-desktop-et-le-web-25lp",
+    "keywords": [
+      "avec une version web",
+      "windows et linux",
+      "range ses ...",
+      "ai construit deckbash",
+      "ai construit deckbash",
+      "comment j",
+      "comment j",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Comment j'ai construit DeckBash, un client SSH en Rust pour le desktop et le web > Source: devto | Category: news | 2026-12-20T12:56:59Z DeckBash est un client SSH gratuit pour macOS, Windows et Linux, avec une version web."
+  },
+  "7869970608ed0103": {
+    "file": "corpus/devto/dev_to_alexr_aws-ai-dlc-one-approval-gated-process-for-codin_4c57880eea.md",
+    "source": "devto",
+    "title": "AWS AI-DLC: one approval-gated process for coding agents",
+    "url": "https://dev.to/alexr/aws-ai-dlc-one-approval-gated-process-for-coding-agents-4hi2",
+    "keywords": [
+      "coding agent run free",
+      "01z aws ai",
+      "coding agents",
+      "coding agents",
+      "aws ai",
+      "aws ai",
+      "aws ai",
+      "teams let",
+      "process holds",
+      "one approval"
+    ],
+    "summary": "# AWS AI-DLC: one approval-gated process for coding agents > Source: devto | Category: news | 2026-12-20T12:57:01Z AWS AI-DLC   Most teams let a coding agent run free and hope the process holds."
+  },
+  "2abf512e425ae194": {
+    "file": "corpus/devto/dev_to_kevinccbsg_detect-memory-leaks-in-your-spa-with-the-t_6f431613ef.md",
+    "source": "devto",
+    "title": "Detect Memory Leaks in Your SPA With the Tests You Already Have",
+    "url": "https://dev.to/kevinccbsg/detect-memory-leaks-in-your-spa-with-the-tests-you-already-have-108n",
+    "keywords": [
+      "react back office",
+      "hook every ...",
+      "detect memory leaks",
+      "detect memory leaks",
+      "memory leak",
+      "never removed",
+      "tests",
+      "tests",
+      "spa",
+      "spa"
+    ],
+    "summary": "# Detect Memory Leaks in Your SPA With the Tests You Already Have > Source: devto | Category: news | 2026-12-20T12:56:59Z I planted a memory leak in a React back office: a listener that is never removed, in the hook every..."
+  },
+  "1c0e4bce6e0f31b5": {
+    "file": "corpus/devto/dev_to_james_anderson_h_5-tools-that-helped-me-stop-reaching_1005e4ec42.md",
+    "source": "devto",
+    "title": "5 tools that helped me stop reaching for my phone between builds",
+    "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
+    "keywords": [
+      "build takes 40 seconds",
+      "stop reaching",
+      "stop reaching",
+      "hit run",
+      "5 tools",
+      "5 tools",
+      "phone ....",
+      "phone",
+      "phone",
+      "source"
+    ],
+    "summary": "# 5 tools that helped me stop reaching for my phone between builds > Source: devto | Category: news | 2026-12-20T12:57:00Z You hit run, the build takes 40 seconds, and your hand is already on your phone...."
+  },
+  "ae8e45a7ca05189f": {
+    "file": "corpus/devto/dev_to_alexgeorgiev17_i-fired-a-burst-of-requests-at-digital_9959092dd9.md",
+    "source": "devto",
+    "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
+    "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
+    "keywords": [
+      "three separate runs",
+      "separate listing call",
+      "limits endpoint reports",
+      "new quota endpoint",
+      "new quota endpoint",
+      "firing twenty requests",
+      "one burst left",
+      "new resource",
+      "time landed",
+      "independently confirmed"
+    ],
+    "summary": "# I fired a burst of requests at DigitalOcean's new quota endpoint DigitalOcean's new resource-limits endpoint reports a 15-domain cap for my account, and creating them one at a time landed on exactly that number in three separate runs. Firing twenty requests at once didn't always agree - one burst left all 20 standing, independently confirmed with a separate listing call."
+  },
+  "f14d7ec106bef451": {
+    "file": "corpus/devto/dev_to_manthanbhatt_who-owns-your-app-an-account-checklist-f_f5ffe9969e.md",
+    "source": "devto",
+    "title": "Who owns your app? An account checklist for founders before launch",
+    "url": "https://dev.to/manthanbhatt/who-owns-your-app-an-account-checklist-for-founders-before-launch-g12",
+    "keywords": [
+      "website builder ...",
+      "hacker news caught",
+      "writer said",
+      "december 19",
+      "account checklist",
+      "account checklist",
+      "news",
+      "source",
+      "reactions",
+      "post"
+    ],
+    "summary": "An account checklist for founders before launch On December 19, a post on Hacker News caught a lot of attention. The writer said a website builder..."
+  },
+  "3c62216330231227": {
+    "file": "corpus/devto/dev_to_maxxai_i-built-5-reskinnable-html5-game-templates-in-_f5e67d6c49.md",
+    "source": "devto",
+    "title": "I Built 5 Reskinnable HTML5 Game Templates in Vanilla JavaScript — Here's What Broke",
+    "url": "https://dev.to/maxxai/i-built-5-reskinnable-html5-game-templates-in-vanilla-javascript-heres-what-broke-361c",
+    "keywords": [
+      "vanilla javascript —",
+      "vanilla javascript —",
+      "reskinnable templates",
+      "idle tycoon",
+      "source",
+      "reactions",
+      "past",
+      "news",
+      "devto",
+      "category"
+    ],
+    "summary": "# I Built 5 Reskinnable HTML5 Game Templates in Vanilla JavaScript — Here's What Broke > Source: devto | Category: news | 2026-12-20T12:56:58Z Over the past while I built five complete browser games as reskinnable templates: an idle tycoon, a..."
+  },
+  "372dd42a182eaa44": {
+    "file": "corpus/devto/dev_to_redlex_prompts-ask-scripts-enforce-why-cloudflare-mov_c806efa5f7.md",
+    "source": "devto",
+    "title": "Prompts Ask, Scripts Enforce: Why Cloudflare Moved the Harness Into Its Security Skill",
+    "url": "https://dev.to/redlex/prompts-ask-scripts-enforce-why-cloudflare-moved-the-harness-into-its-security-skill-3gld",
+    "keywords": [
+      "scripts make sure",
+      "scripts enforce",
+      "scripts enforce",
+      "security skill",
+      "security skill",
+      "coding agent",
+      "cloudflare moved",
+      "cloudflare moved",
+      "9 ...",
+      "59z prompts"
+    ],
+    "summary": "# Prompts Ask, Scripts Enforce: Why Cloudflare Moved the Harness Into Its Security Skill Prompts can ask a coding agent to be thorough. Scripts make sure it actually is."
+  },
+  "2b3ee15ca753dbc8": {
+    "file": "corpus/devto/dev_to_craftdesk_zero-server-instagram-and-chat-analytics-wi_7d830f4107.md",
+    "source": "devto",
+    "title": "Zero-server Instagram and chat analytics with CSP connect-src 'none",
+    "url": "https://dev.to/craftdesk/zero-server-instagram-and-chat-analytics-with-csp-connect-src-none-15ci",
+    "keywords": [
+      "phone services hand",
+      "server instagram",
+      "server instagram",
+      "plain files",
+      "instagram ,...",
+      "data exports",
+      "csp connect",
+      "csp connect",
+      "chat analytics",
+      "chat analytics"
+    ],
+    "summary": "# Zero-server Instagram and chat analytics with CSP connect-src 'none' > Source: devto | Category: news | 2026-12-20T12:56:59Z Seven of the data exports your phone services hand you are plain files: a ZIP of JSON from Instagram,..."
+  },
+  "cc490df1f86fca3d": {
+    "file": "corpus/devto/dev_to_necoz_welcome-to-our-new-necoz-secret-home-52f1_468e090a9a.md",
+    "source": "devto",
+    "title": "Welcome to Our New Necoz Secret Home!! 🏠🐈🎉",
+    "url": "https://dev.to/necoz/welcome-to-our-new-necoz-secret-home-52f1",
+    "keywords": [
+      "little housing problem",
+      "crowded ufo ...",
+      "01z hoi hoi",
+      "😸 remember",
+      "many cats",
+      "enough space",
+      "🏠🐈🎉",
+      "🏠🐈🎉",
+      "welcome",
+      "welcome"
+    ],
+    "summary": "# Welcome to Our New Necoz Secret Home!! > Source: devto | Category: news | 2026-12-20T12:57:01Z 😸  Remember our little housing problem?"
+  },
+  "6211e002026a4236": {
+    "file": "corpus/devto/dev_to_maximeshr_two-weeks-391-pull-requests-and-the-bot-fac_70bc930b62.md",
+    "source": "devto",
+    "title": "Two weeks, 391 pull requests, and the bot factory I shut down",
+    "url": "https://dev.to/maximeshr/two-weeks-391-pull-requests-and-the-bot-factory-i-shut-down-3fg",
+    "keywords": [
+      "391 pull requests",
+      "391 pull requests",
+      "went back",
+      "two weeks",
+      "two weeks",
+      "two weeks",
+      "seven lessons",
+      "rowing app",
+      "merge trains",
+      "loaded mac"
+    ],
+    "summary": "# Two weeks, 391 pull requests, and the bot factory I shut down Seven AI agents built my rowing app for eight days, then I switched them off. Two weeks of Ergy told as seven lessons: CI bills, tokens, merge trains, a loaded Mac, and why I went back to AIDD."
+  },
+  "440f377bfabdd914": {
+    "file": "corpus/devto/dev_to_moamenmostafa_four-revisions-to-share-one-keyboard-an_e87d4f37ee.md",
+    "source": "devto",
+    "title": "Four revisions to share one keyboard and mouse between two computers",
+    "url": "https://dev.to/moamenmostafa/four-revisions-to-share-one-keyboard-and-mouse-between-two-computers-kpm",
+    "keywords": [
+      "wired rp2040 board turned",
+      "share one keyboard",
+      "share one keyboard",
+      "two radios",
+      "two computers",
+      "two computers",
+      "four revisions",
+      "four revisions",
+      "bluetooth box",
+      "source"
+    ],
+    "summary": "# Four revisions to share one keyboard and mouse between two computers > Source: devto | Category: news | 2026-12-20T12:57:00Z How a wired RP2040 board turned into a Bluetooth box with two radios, and what broke on the..."
+  },
+  "3095126912a52570": {
+    "file": "corpus/devto/dev_to_certsimlab_comptia-security-sy0-801-pbqs-a-practical-_f46893c047.md",
+    "source": "devto",
+    "title": "CompTIA Security+ SY0-801 PBQs: A Practical Playbook for Firewall ACLs, Log Triage, and Exam Pacing",
+    "url": "https://dev.to/certsimlab/comptia-security-sy0-801-pbqs-a-practical-playbook-for-firewall-acls-log-triage-and-exam-pacing-3c0e",
+    "keywords": [
+      "710 – 740 score",
+      "00z ask anyone",
+      "failed comptia security",
+      "comptia security",
+      "comptia security",
+      "practical playbook",
+      "practical playbook",
+      "log triage",
+      "log triage",
+      "firewall acls"
+    ],
+    "summary": "# CompTIA Security+ SY0-801 PBQs: A Practical Playbook for Firewall ACLs, Log Triage, and Exam Pacing > Source: devto | Category: news | 2026-12-20T12:57:00Z Ask anyone who failed CompTIA Security+ with a 710–740 score what cost them the exam, and the answer..."
+  },
+  "4262b82cfff488dd": {
+    "file": "corpus/devto/dev_to_paullovelace_deepseek-3fs-vnext-is-live-100-trillion-_68fe67b407.md",
+    "source": "devto",
+    "title": "DeepSeek 3FS vnext Is Live: 100 Trillion Tokens a Day, 100 PiB KV Cache and 14.7ms Reads",
+    "url": "https://dev.to/paullovelace/deepseek-3fs-vnext-is-live-100-trillion-tokens-a-day-100-pib-kv-cache-and-147ms-reads-49nk",
+    "keywords": [
+      "100 pib kv cache",
+      "100 pib kv cache",
+      "ssd kv cache",
+      "100 trillion tokens",
+      "100 trillion tokens",
+      "100 trillion tokens",
+      "sourced 3fs vnext",
+      "deepseek 3fs vnext",
+      "deepseek 3fs vnext",
+      "57z deepseek open"
+    ],
+    "summary": "# DeepSeek 3FS vnext Is Live: 100 Trillion Tokens a Day, 100 PiB KV Cache and 14.7ms Reads > Source: devto | Category: news | 2026-12-20T12:56:57Z DeepSeek open-sourced 3FS vnext under MIT: over 100 trillion tokens a day, about 100 PiB of SSD KV cache, 10+2 erasure coding, 6.3 TiB/s average reads and"
+  },
+  "7aa5ab70bd90e1fe": {
+    "file": "corpus/devto/dev_to_namu_tree_kim_quiet-lectern-my-ais-answers-wait-on-a-_82f50b60c5.md",
+    "source": "devto",
+    "title": "Quiet Lectern: my AI's answers wait on a bookshelf until my lips pull them in",
+    "url": "https://dev.to/namu_tree_kim/quiet-lectern-my-ais-answers-wait-on-a-bookshelf-until-my-lips-pull-them-in-1n0k",
+    "keywords": [
+      "presage smartspectra sdk challenge",
+      "round two",
+      "quiet lectern",
+      "quiet lectern",
+      "lips pull",
+      "lips pull",
+      "answers wait",
+      "answers wait",
+      "submission",
+      "source"
+    ],
+    "summary": "# Quiet Lectern: my AI's answers wait on a bookshelf until my lips pull them in > Source: devto | Category: news | 2026-12-20T12:57:00Z This is a submission for the Presage SmartSpectra SDK Challenge: Round Two."
+  },
+  "75d30e240c2109d1": {
+    "file": "corpus/devto/dev_to_akhourianmolkumar_whats-the-biggest-project-youve-eve_e53b3c2931.md",
+    "source": "devto",
+    "title": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
+    "url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
+    "keywords": [
+      "another basic crud ...",
+      "ever built based",
+      "ever built based",
+      "loc )?",
+      "loc )?",
+      "biggest project",
+      "biggest project",
+      "api wrapper",
+      "57z mine",
+      "004 lines"
+    ],
+    "summary": "# What's the biggest project you've ever built based on Lines of Code (LOC)? Mine is sitting at 16,004 lines. 👀  And it's not a website, an API wrapper, or another basic CRUD..."
+  },
+  "28a7ab6493b68318": {
+    "file": "corpus/devto/dev_to_yehiaalzayet_new-date2026-12-20-is-not-midnight-where_6938b45603.md",
+    "source": "devto",
+    "title": "new Date('2026-12-20') is not midnight where you live",
+    "url": "https://dev.to/yehiaalzayet/new-date2026-12-20-is-not-midnight-where-you-live-3o9j",
+    "keywords": [
+      "new date (' 2026",
+      "new date (\" 2026",
+      "means midnight utc",
+      "20 ')",
+      "20 \")",
+      "20 \")",
+      "mean midnight",
+      "2026",
+      "midnight",
+      "midnight"
+    ],
+    "summary": "# new Date(\"2026-12-20\") is not midnight where you live new Date(\"2026-12-20\") does not mean midnight on the 20th where you live. It means midnight UTC, and..."
+  },
+  "4440d39666693579": {
+    "file": "corpus/devto/dev_to_sinyeongpark_how-i-turned-koreas-8-bracket-income-tax_4d9eaf4e00.md",
+    "source": "devto",
+    "title": "How I Turned Korea's 8-Bracket Income Tax and 3 VAT Types Into a Free Calculator in One Evening",
+    "url": "https://dev.to/sinyeongpark/how-i-turned-koreas-8-bracket-income-tax-and-3-vat-types-into-a-free-calculator-in-one-evening-4ni0",
+    "keywords": [
+      "bracket income tax",
+      "bracket income tax",
+      "3 vat types",
+      "3 vat types",
+      "free browser calculator",
+      "free calculator",
+      "free calculator",
+      "turned korea",
+      "turned korea",
+      "sunday evening"
+    ],
+    "summary": "# How I Turned Korea's 8-Bracket Income Tax and 3 VAT Types Into a Free Calculator in One Evening > Source: devto | Category: news | 2026-12-20T12:57:00Z On a Sunday evening I shipped a free browser calculator that tells a Korean one-person business what..."
+  },
+  "b84890cdfcee5efd": {
+    "file": "corpus/devto/dev_to_alexcodebytes_your-automation-worked-so-why-did-someo_d3072e739b.md",
+    "source": "devto",
+    "title": "Your Automation Worked. So Why Did Someone Have to Check Everything Again?",
+    "url": "https://dev.to/alexcodebytes/your-automation-worked-so-why-did-someone-have-to-check-everything-again-4o59",
+    "keywords": [
+      "strange thing",
+      "manual ...",
+      "check everything",
+      "check everything",
+      "automation worked",
+      "automation worked",
+      "automation",
+      "successfully",
+      "source",
+      "sometimes"
+    ],
+    "summary": "So Why Did Someone Have to Check Everything Again? > Source: devto | Category: news | 2026-12-20T12:56:57Z There's a strange thing about automation."
+  },
+  "ac3c4edbfac92467": {
+    "file": "corpus/devto/dev_to_lengxuehx_printing-a-daily-puzzle-without-leaking-tom_b1c7977ab0.md",
+    "source": "devto",
+    "title": "Printing a daily puzzle without leaking tomorrow's answers",
+    "url": "https://dev.to/lengxuehx/printing-a-daily-puzzle-without-leaking-tomorrows-answers-2f51",
+    "keywords": [
+      "free daily word puzzle",
+      "built word chain daily",
+      "seven words",
+      "last ...",
+      "chain",
+      "source",
+      "reactions",
+      "printing",
+      "printing",
+      "news"
+    ],
+    "summary": "# Printing a daily puzzle without leaking tomorrow's answers I built Word Chain Daily, a free daily word puzzle. Each chain has seven words."
+  },
+  "8a4bcf3d348a4cfd": {
+    "file": "corpus/devto/dev_to_enjoy_kumawat_between-a-commit-message-and-an-error-s_42c1bafdbd.md",
+    "source": "devto",
+    "title": "Between a Commit Message and an Error String, My MCP Tool's Return Type Draws No Line",
+    "url": "https://dev.to/enjoy_kumawat/between-a-commit-message-and-an-error-string-my-mcp-tools-return-type-draws-no-line-3jdl",
+    "keywords": [
+      "return type draws",
+      "return type draws",
+      "told ...",
+      "mcp tool",
+      "mcp tool",
+      "error string",
+      "error string",
+      "commit message",
+      "commit message",
+      "ai barista"
+    ],
+    "summary": "# Between a Commit Message and an Error String, My MCP Tool's Return Type Draws No Line > Source: devto | Category: news | 2026-12-20T12:56:59Z There's a trending post going around right now about an AI barista that did exactly what it was told..."
+  },
+  "511cae1449d133c3": {
+    "file": "corpus/devto/dev_to_asynchronope_i-checked-whether-a-qr-code-really-flips_b208c6b64a.md",
+    "source": "devto",
+    "title": "I checked whether a QR code really flips a 422B model",
+    "url": "https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb",
+    "keywords": [
+      "qr code really flips",
+      "qr code really flips",
+      "three hours chasing",
+      "qr code",
+      "checked whether",
+      "checked whether",
+      "422b model",
+      "422b model",
+      "01z okay",
+      "tell"
+    ],
+    "summary": "# I checked whether a QR code really flips a 422B model > Source: devto | Category: news | 2026-12-20T12:57:01Z Okay, I need to tell you about this QR code, because I spent about three hours chasing it and the..."
+  },
+  "4a3834f6f04a72a1": {
+    "file": "corpus/devto/dev_to_startupcafe_reddit-experts-please-help-me-130i_e4d592a2fd.md",
+    "source": "devto",
+    "title": "Reddit experts please help me!",
+    "url": "https://dev.to/startupcafe/reddit-experts-please-help-me-130i",
+    "keywords": [
+      "reddit experts please help",
+      "reddit experts please help",
+      "software developer",
+      "source",
+      "reactions",
+      "practically",
+      "news",
+      "devto",
+      "decades",
+      "comes"
+    ],
+    "summary": "# Reddit experts please help me! > Source: devto | Category: news | 2026-12-20T12:57:01Z I've been a software developer for decades, but I'm practically a beginner when it comes to..."
+  },
+  "400ba70f5f97d0e1": {
+    "file": "corpus/devto/dev_to_masheng_my-agent-scored-40-out-of-40-then-i-asked-it-_89b732456f.md",
+    "source": "devto",
+    "title": "My agent scored 40 out of 40. Then I asked it, 'Are you sure?",
+    "url": "https://dev.to/masheng/my-agent-scored-40-out-of-40-then-i-asked-it-are-you-sure-3jce",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "agent scored 40",
+      "agent scored 40",
+      "lottery ...",
+      "every receipt",
+      "sure ?\"",
+      "sure",
+      "taiwan"
+    ],
+    "summary": "# My agent scored 40 out of 40. Then I asked it, \"Are you sure?\" This is a submission for the Sentry Agent Tracing Challenge  In Taiwan, every receipt is a lottery..."
+  },
+  "24fb3362f30c1e5e": {
+    "file": "corpus/devto/dev_to_aws-builders_iam-settings-on-aws-you-might-have-misse_f440ca446f.md",
+    "source": "devto",
+    "title": "IAM Settings on AWS You Might Have Missed",
+    "url": "https://dev.to/aws-builders/iam-settings-on-aws-you-might-have-missed-4m3a",
+    "keywords": [
+      "security settings",
+      "iam settings",
+      "iam settings",
+      "continued ...",
+      "00z background",
+      "writing",
+      "source",
+      "recently",
+      "reactions",
+      "news"
+    ],
+    "summary": "# IAM Settings on AWS You Might Have Missed > Source: devto | Category: news | 2026-12-20T12:57:00Z Background   After writing about security settings I didn't know until recently, I continued..."
+  },
+  "975f6ce22046b790": {
+    "file": "corpus/devto/dev_to_coolsan929_your-developer-resume-should-match-the-rol_7d6e735d7a.md",
+    "source": "devto",
+    "title": "Your Developer Resume Should Match the Role, Not Just List Technologies",
+    "url": "https://dev.to/coolsan929/your-developer-resume-should-match-the-role-not-just-list-technologies-1nmo",
+    "keywords": [
+      "list technologies",
+      "list technologies",
+      "developer resume",
+      "developer resume",
+      "developer resume",
+      "contain react",
+      "typescript",
+      "source",
+      "role",
+      "role"
+    ],
+    "summary": "# Your Developer Resume Should Match the Role, Not Just List Technologies > Source: devto | Category: news | 2026-12-20T12:57:00Z A developer resume can contain React, Node.js, MongoDB, Docker, TypeScript, Git and a dozen other..."
+  },
+  "c64d5b2ad698e5d9": {
+    "file": "corpus/sales/www_saastr_com_what-is-the-best-move-for-a-startup-founder-t_fff8a77f4a.md",
+    "source": "sales",
+    "title": "[saastr] Dear SaaStr: What’s The Best Move When You Talk to a Rude and Arrogant VC?",
+    "url": "https://www.saastr.com/what-is-the-best-move-for-a-startup-founder-to-make-when-he-talks-to-a-completely-rude-and-arrogant-potential-investor-2/",
+    "keywords": [
+      "... continue reading",
+      "arrogant potential investor",
+      "53z dear saastr",
+      "arrogant vc",
+      "arrogant vc",
+      "arrogant vc",
+      "dear saastr",
+      "dear saastr",
+      "dear saastr",
+      "startup founder"
+    ],
+    "summary": "Dear SaaStr: What’s The Best Move When You Talk to a Rude and Arrogant VC? Dear SaaStr: What is the best move for a startup founder to make when he talks to a completely rude and arrogant potential investor? VCs: Are a pretty ego-driven bunch, in part because...   Continue Reading"
+  },
+  "8425c3afd03af143": {
+    "file": "corpus/hackernews/en_wikipedia_org_wiki_Great_Stalacpipe_Organ_8c1f3026f9.md",
+    "source": "hackernews",
+    "title": "Great Stalacpipe Organ",
+    "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+    "keywords": [
+      "great stalacpipe organ",
+      "great stalacpipe organ",
+      "51z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Great Stalacpipe Organ > Source: hackernews | Category: news | 2026-12-20T12:56:51Z Score: 8 | Comments: 1"
+  },
+  "7e9973d3695ae8a0": {
+    "file": "corpus/hackernews/github_com_jordanful_supergif_751ffd4355.md",
+    "source": "hackernews",
+    "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+    "url": "https://github.com/jordanful/supergif",
+    "keywords": [
+      "show hn",
+      "show hn",
+      "51z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Show HN: Supergif – Rethinking GIF compression 38 years later > Source: hackernews | Category: news | 2026-12-20T12:56:51Z Score: 74 | Comments: 19"
+  },
+  "38eec4dea299eddf": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_50929628_b066535fcf.md",
+    "source": "hackernews",
+    "title": "The reconstructed Simula 1986 standard is now available",
+    "url": "https://news.ycombinator.com/item?id=50929628",
+    "keywords": [
+      "1986 simula standard could",
+      "reconstructed simula 1986 standard",
+      "reconstructed simula 1986 standard",
+      "simula standards group",
+      "simula &# x2f",
+      "language .< p",
+      "language .< p",
+      "tree &# x2f",
+      "master &# x2f",
+      "documentation &# x2f"
+    ],
+    "summary": "# The reconstructed Simula 1986 standard is now available Only a fraction of those show up in the so far &quot;official&quot; document, thus my conclusion that it must be a draft.<p>With the 1986 minutes at hand, a complete version of the 1986 Simula standard could be reconstructed. This is interesting for compiler writers and people interested in the language.<p>Here is a PDF of this new edition: http:&#x2F;&#x2F;software.rochus-keller.ch&#x2F;simula-86-standard-critical-edition.pdf.<p>The Lean"
+  },
+  "b59110abcaed209b": {
+    "file": "corpus/hackernews/colinhacks_com_essays_typescript-content-mappers_49611ffbc6.md",
+    "source": "hackernews",
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "keywords": [
+      "new content mapper api",
+      "new content mapper api",
+      "big deal",
+      "big deal",
+      "50z score",
+      "typescript",
+      "typescript",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# TypeScript's new Content Mapper API is a big deal > Source: hackernews | Category: news | 2026-12-20T12:56:50Z Score: 244 | Comments: 63"
+  },
+  "8442fac0fbaabd6e": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_50975131_e0ff945363.md",
+    "source": "hackernews",
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "keywords": [
+      "new page opens next",
+      "first place .< p",
+      "browse normally .< p",
+      "still suuuper early",
+      "move pages around",
+      "internet ?< p",
+      "changed since 2014",
+      "apple silicon ).",
+      "entire rabbit hole",
+      "canvas like uis"
+    ],
+    "summary": "I&#x27;m John, the solo dev behind Canvas Browser.<p>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I&#x27;m sharing my little experiment: <a href=\"https:&#x2F;&#x2F;canvasbrowser.io\" rel=\"nofollow\">https:&#x2F;&#x2F;canvasbrowser.io</a><p>Instead of opening tabs, you open webpages on an infinite canvas. You can move pages around, resize them, zoom out to see your entire rabb"
+  },
+  "8a32abe868491a1a": {
+    "file": "corpus/hackernews/github_com_LEXUGE_robotic_964a644768.md",
+    "source": "hackernews",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "keywords": [
+      "block anthropic traffic",
+      "block anthropic traffic",
+      "50z score",
+      "websites",
+      "websites",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Block Anthropic traffic from your websites > Source: hackernews | Category: news | 2026-12-20T12:56:50Z Score: 44 | Comments: 6"
+  },
+  "b28813c73a4ebfa1": {
+    "file": "corpus/hackernews/www_androidauthority_com_google-search-account-comment-37476_1585b10455.md",
+    "source": "hackernews",
+    "title": "Google confirms sign-in requirement for extensive search results",
+    "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+    "keywords": [
+      "google confirms sign",
+      "google confirms sign",
+      "extensive search results",
+      "extensive search results",
+      "53z score",
+      "source",
+      "requirement",
+      "requirement",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Google confirms sign-in requirement for extensive search results > Source: hackernews | Category: news | 2026-12-20T12:56:53Z Score: 47 | Comments: 14"
+  },
+  "6ee8caf4e957ce5e": {
+    "file": "corpus/hackernews/philipychen_com_writing_replicate-vs-shard_2a36315b32.md",
+    "source": "hackernews",
+    "title": "Replicas halved p99 for my vector search; shards didn't",
+    "url": "https://philipychen.com/writing/replicate-vs-shard/",
+    "keywords": [
+      "replicas halved p99",
+      "replicas halved p99",
+      "vector search",
+      "vector search",
+      "53z score",
+      "source",
+      "shards",
+      "shards",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Replicas halved p99 for my vector search; shards didn't > Source: hackernews | Category: news | 2026-12-20T12:56:53Z Score: 33 | Comments: 5"
+  },
+  "f44ca7650f054acc": {
+    "file": "corpus/hackernews/apnews_com_article_forever-chemicals-investigation-4645c8ca5_45c01e8250.md",
+    "source": "hackernews",
+    "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+    "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+    "keywords": [
+      "us found forever chemicals",
+      "us found forever chemicals",
+      "sewage sludge",
+      "sewage sludge",
+      "downplayed risk",
+      "downplayed risk",
+      "52z score",
+      "source",
+      "news",
+      "milk"
+    ],
+    "summary": "# US found forever chemicals, sewage sludge in milk, beef; downplayed risk > Source: hackernews | Category: news | 2026-12-20T12:56:52Z Score: 53 | Comments: 11"
+  },
+  "fcd95fbb64ce6f63": {
+    "file": "corpus/hackernews/mightycamera_com_pro_15077c69a8.md",
+    "source": "hackernews",
+    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "url": "https://mightycamera.com/pro",
+    "keywords": [
+      "tiny camera",
+      "tiny camera",
+      "show hn",
+      "show hn",
+      "51z score",
+      "source",
+      "slam",
+      "slam",
+      "robots",
+      "robots"
+    ],
+    "summary": "# Show HN: Tiny Camera with Lidar and SLAM for drones and robots > Source: hackernews | Category: news | 2026-12-20T12:56:51Z Score: 35 | Comments: 7"
+  },
+  "d86b934ad218ab51": {
+    "file": "corpus/hackernews/publicseminar_org_2026_12_archives-in-the-age-of-ai_a4348eae4e.md",
+    "source": "hackernews",
+    "title": "Can Archives Remain Open in the Age of AI?",
+    "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+    "keywords": [
+      "archives remain open",
+      "archives remain open",
+      "53z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Can Archives Remain Open in the Age of AI? > Source: hackernews | Category: news | 2026-12-20T12:56:53Z Score: 14 | Comments: 3"
+  },
+  "566b4e1587e73526": {
+    "file": "corpus/hackernews/lemmy_ml_pictrs_image_62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f_j_881f2e4eec.md",
+    "source": "hackernews",
+    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "keywords": [
+      "cloudflare blocks users",
+      "cloudflare blocks users",
+      "51z score",
+      "try",
+      "try",
+      "source",
+      "news",
+      "hackernews",
+      "fingerprinted",
+      "fingerprinted"
+    ],
+    "summary": "# Cloudflare blocks users who try to avoid being fingerprinted > Source: hackernews | Category: news | 2026-12-20T12:56:51Z Score: 101 | Comments: 51"
+  },
+  "3cb20df8759d331e": {
+    "file": "corpus/hackernews/www_dcaulfield_com_memorisation-chatgpt_f7835f65d9.md",
+    "source": "hackernews",
+    "title": "We Still Need to Memorise",
+    "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "keywords": [
+      "still need",
+      "still need",
+      "51z score",
+      "source",
+      "news",
+      "memorise",
+      "memorise",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# We Still Need to Memorise > Source: hackernews | Category: news | 2026-12-20T12:56:51Z Score: 70 | Comments: 37"
   }
 }
