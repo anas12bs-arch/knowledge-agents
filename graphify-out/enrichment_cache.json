@@ -1034340,5 +1034340,775 @@
       "treat export specifiers"
     ],
     "summary": "- Remove legacy git-clone tests from agents-md-e2e.test.js: #103626 - Fix concurrent read-modify-write race in DevTools config middleware: #103623 - Use fake timers in adaptive export crash-recovery unit tests: #103625 - Lower the default image pixel limit to 8,192 x 8,192 and use a quarter of it for AVIF: #103602 - fix(next/image): reduce chance of image optimizer cache keys collisions: #103600 - Move Rust and Turbopack CI jobs to Vercel CI: #103620 - Fix keep-alive socket, live fetch, and navi"
+  },
+  "0a808a94e8e69f8c": {
+    "file": "corpus/hackernews/icinganalysis_github_io_the-icing-problem_html_0877c3936c.md",
+    "source": "hackernews",
+    "title": "The Icing Problem",
+    "url": "https://icinganalysis.github.io/the-icing-problem.html",
+    "keywords": [
+      "icing problem",
+      "icing problem",
+      "01z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The Icing Problem > Source: hackernews | Category: news | 2026-12-20T06:52:01Z Score: 3 | Comments: 0"
+  },
+  "0c6dfe06d443df31": {
+    "file": "corpus/hackernews/www_alphaxiv_org_abs_2612_birch-and-swinnerton-dyer-rank-con_e02888c435.md",
+    "source": "hackernews",
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "keywords": [
+      "tree &# x2f",
+      "tree &# x2f",
+      "preprints &# x2f",
+      "openai &# x2f",
+      "openai &# x2f",
+      "math &# x2f",
+      "math &# x2f",
+      "com &# x2f",
+      "com &# x2f",
+      "82134501e62799757b9ca899d24403885c3dd1bf &# x2f"
+    ],
+    "summary": "# The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q > Source: hackernews | Category: news | 2026-12-20T06:51:58Z <a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899d24403885c3dd1bf&#x2F;preprints&#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899...</a>"
+  },
+  "6007189bb086681b": {
+    "file": "corpus/hackernews/www_youtube_com_watch_v_O9XRIgwDbMw_d7e2833d3e.md",
+    "source": "hackernews",
+    "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+    "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+    "keywords": [
+      "evan czaplicki",
+      "evan czaplicki",
+      "dragging sql",
+      "dragging sql",
+      "00z score",
+      "video",
+      "video",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Evan Czaplicki: Dragging SQL into the '90s [video] > Source: hackernews | Category: news | 2026-12-20T06:52:00Z Score: 18 | Comments: 0"
+  },
+  "bd542abcbb3b3a0a": {
+    "file": "corpus/hackernews/compute_cheap_models_deepseek-v4-1-flash_645af50809.md",
+    "source": "hackernews",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "keywords": [
+      "fastest uncensored deepseek v4",
+      "fastest uncensored deepseek v4",
+      "57z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "cheapest",
+      "cheapest",
+      "category"
+    ],
+    "summary": "# Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s > Source: hackernews | Category: news | 2026-12-20T06:51:57Z Score: 228 | Comments: 100"
+  },
+  "55685a59a2d4a284": {
+    "file": "corpus/hackernews/netflixtechblog_com_generative-recommendation-at-netflix-wit_a1516fd9cc.md",
+    "source": "hackernews",
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+    "keywords": [
+      "semantic ids",
+      "semantic ids",
+      "generative recommendation",
+      "generative recommendation",
+      "03z score",
+      "source",
+      "news",
+      "netflix",
+      "netflix",
+      "hackernews"
+    ],
+    "summary": "# Generative Recommendation at Netflix with Semantic IDs > Source: hackernews | Category: news | 2026-12-20T06:52:03Z Score: 4 | Comments: 0"
+  },
+  "15c9b87b5d832b0a": {
+    "file": "corpus/hackernews/bckomix_substack_com_p_what-were-the-squinkies_154b9e8880.md",
+    "source": "hackernews",
+    "title": "What Were the Squinkies?",
+    "url": "https://bckomix.substack.com/p/what-were-the-squinkies",
+    "keywords": [
+      "02z score",
+      "squinkies",
+      "squinkies",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "20t06"
+    ],
+    "summary": "# What Were the Squinkies? > Source: hackernews | Category: news | 2026-12-20T06:52:02Z Score: 11 | Comments: 2"
+  },
+  "522c13aebe5fec73": {
+    "file": "corpus/hackernews/en_wikipedia_org_wiki_Battle_of_Kadesh_943dc29cd5.md",
+    "source": "hackernews",
+    "title": "5k chariots: the largest chariot battle ever fought",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+    "keywords": [
+      "5k chariots",
+      "5k chariots",
+      "59z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# 5k chariots: the largest chariot battle ever fought > Source: hackernews | Category: news | 2026-12-20T06:51:59Z Score: 21 | Comments: 3"
+  },
+  "921fca35d16a6b1d": {
+    "file": "corpus/hackernews/chipsandcheese_com_p_amds-venice-soc-navigating-the-data_11b9e56823.md",
+    "source": "hackernews",
+    "title": "AMD's Venice SoC: Navigating the Data Canals",
+    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "keywords": [
+      "venice soc",
+      "venice soc",
+      "data canals",
+      "data canals",
+      "58z score",
+      "source",
+      "news",
+      "navigating",
+      "navigating",
+      "hackernews"
+    ],
+    "summary": "# AMD's Venice SoC: Navigating the Data Canals > Source: hackernews | Category: news | 2026-12-20T06:51:58Z Score: 39 | Comments: 4"
+  },
+  "df2b2135656eb35d": {
+    "file": "corpus/hackernews/github_com_gianklug_esp-dect_0c866cbd2d.md",
+    "source": "hackernews",
+    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "url": "https://github.com/gianklug/esp-dect",
+    "keywords": [
+      "dect base station",
+      "dect base station",
+      "show hn",
+      "show hn",
+      "dect chip",
+      "dect chip",
+      "59z score",
+      "5 esp32",
+      "5 esp32",
+      "dect"
+    ],
+    "summary": "# Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip > Source: hackernews | Category: news | 2026-12-20T06:51:59Z Score: 45 | Comments: 6"
+  },
+  "364139e465b4042c": {
+    "file": "corpus/hackernews/www_mdshare_online_s_9yhwjV1M1Ie1WGbYl_ZIy_f4d26e010e.md",
+    "source": "hackernews",
+    "title": "What If Friday Night Was Anthropic's Move 37?",
+    "url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+    "keywords": [
+      "move 37",
+      "move 37",
+      "friday night",
+      "friday night",
+      "01z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# What If Friday Night Was Anthropic's Move 37? > Source: hackernews | Category: news | 2026-12-20T06:52:01Z Score: 4 | Comments: 0"
+  },
+  "e231ea8319844891": {
+    "file": "corpus/hackernews/www_daniellitt_com_research-preview_a41e053d6c.md",
+    "source": "hackernews",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "keywords": [
+      "refuses every request",
+      "refuses every request",
+      "59z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "claudnt",
+      "claudnt",
+      "chatbot"
+    ],
+    "summary": "# Claudnt: A chatbot that refuses every request > Source: hackernews | Category: news | 2026-12-20T06:51:59Z Score: 238 | Comments: 44"
+  },
+  "99e025c67b06afd2": {
+    "file": "corpus/hackernews/unsung_aresluna_org_the-idea-was-so-cool-i-just-had-to-try-i_85fef70cbf.md",
+    "source": "hackernews",
+    "title": "The idea was so cool I just had to try it",
+    "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+    "keywords": [
+      "00z score",
+      "try",
+      "try",
+      "source",
+      "news",
+      "idea",
+      "idea",
+      "hackernews",
+      "cool",
+      "cool"
+    ],
+    "summary": "# The idea was so cool I just had to try it > Source: hackernews | Category: news | 2026-12-20T06:52:00Z Score: 69 | Comments: 7"
+  },
+  "cf46903c77f4df73": {
+    "file": "corpus/hackernews/twitter_com_coldniko_status_2134318279757865235_22386025b4.md",
+    "source": "hackernews",
+    "title": "Claude Sabotaged Latest Strata Release",
+    "url": "https://twitter.com/coldniko/status/2134318279757865235",
+    "keywords": [
+      "04z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "20t06",
+      "2026"
+    ],
+    "summary": "# Claude Sabotaged Latest Strata Release > Source: hackernews | Category: news | 2026-12-20T06:52:04Z Score: 6 | Comments: 1"
+  },
+  "76bca8a9dcd5e2f1": {
+    "file": "corpus/hackernews/www_discovermagazine_com_misspelling-on-a-1-000-year-old-swo_df17374111.md",
+    "source": "hackernews",
+    "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+    "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+    "keywords": [
+      "designer knockoffs",
+      "designer knockoffs",
+      "01z score",
+      "year",
+      "year",
+      "source",
+      "news",
+      "misspelling",
+      "misspelling",
+      "hackernews"
+    ],
+    "summary": "# Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs > Source: hackernews | Category: news | 2026-12-20T06:52:01Z Score: 33 | Comments: 18"
+  },
+  "8d9b82300f7b315c": {
+    "file": "corpus/devto/dev_to_kmtw2202_1840-to-3940-debugging-an-ai-opportunity-age_1b98f853fe.md",
+    "source": "devto",
+    "title": "18/40 to 39/40: Debugging an AI Opportunity Agent with Sentry Traces",
+    "url": "https://dev.to/kmtw2202/1840-to-3940-debugging-an-ai-opportunity-agent-with-sentry-traces-2lbl",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "ai opportunity agent",
+      "ai opportunity agent",
+      "sentry traces",
+      "sentry traces",
+      "agent",
+      "submission",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# 18/40 to 39/40: Debugging an AI Opportunity Agent with Sentry Traces > Source: devto | Category: news | 2026-12-20T06:52:06Z This is a submission for the Sentry Agent Tracing Challenge."
+  },
+  "d7734a9f6599be32": {
+    "file": "corpus/devto/dev_to_mycelium-factory_running-a-one-person-ai-software-fac_c722056e9e.md",
+    "source": "devto",
+    "title": "Running a one-person AI software factory: what 80 days and 1,800 pull requests taught me",
+    "url": "https://dev.to/mycelium-factory/running-a-one-person-ai-software-factory-what-80-days-and-1800-pull-requests-taught-me-10e1",
+    "keywords": [
+      "800 pull requests taught",
+      "800 pull requests taught",
+      "person ai software factory",
+      "person ai software factory",
+      "08z ai disclosure",
+      "ai assistant",
+      "notes ,...",
+      "80 days",
+      "80 days",
+      "source"
+    ],
+    "summary": "# Running a one-person AI software factory: what 80 days and 1,800 pull requests taught me > Source: devto | Category: news | 2026-12-20T06:52:08Z AI disclosure: This article was drafted with the help of an AI assistant (Claude) from my own notes,..."
+  },
+  "f4c8a9f9838f6ff5": {
+    "file": "corpus/devto/dev_to_wamzii_ui-is-just-another-api-how-backend-instincts-s_b7440cd547.md",
+    "source": "devto",
+    "title": "UI Is Just Another API: How Backend Instincts Shaped My UX Decisions",
+    "url": "https://dev.to/wamzii/ui-is-just-another-api-how-backend-instincts-shaped-my-ux-decisions-1b7n",
+    "keywords": [
+      "school website builder",
+      "backend instincts shaped",
+      "backend instincts shaped",
+      "five design decisions",
+      "ui state like",
+      "backend engineer",
+      "ux design",
+      "state machine",
+      "ux decisions",
+      "ux decisions"
+    ],
+    "summary": "# UI Is Just Another API: How Backend Instincts Shaped My UX Decisions A backend engineer's take on UI/UX design: treating screens like API contracts, UI state like a state machine, and deletion as the best refactor. Five design decisions from building a school website builder."
+  },
+  "1f4153481a00e489": {
+    "file": "corpus/devto/dev_to_necoz_show-dev-forxe-cozy-cabin-part-4-subtle-sittabl_e2ff807f5c.md",
+    "source": "devto",
+    "title": "Show DEV: Forxé Cozy Cabin (PART 4) — Subtle Sittable Chair Glow 🎄🪑",
+    "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-4-subtle-sittable-chair-glow-3cp1",
+    "keywords": [
+      "chair pov computer mode",
+      "wooden desk chair",
+      "visitors immediately discover",
+      "subtle warm glow",
+      "forxé cozy cabin",
+      "forxé cozy cabin",
+      "06z part 4",
+      "part 4",
+      "part 4",
+      "show dev"
+    ],
+    "summary": "# Show DEV: Forxé Cozy Cabin (PART 4) — Subtle Sittable Chair Glow 🎄🪑 > Source: devto | Category: news | 2026-12-20T06:52:06Z Part 4 of our zero-asset interactive Christmas web app: adding a subtle warm glow to the wooden desk chair so visitors immediately discover the Chair POV computer mode."
+  },
+  "55cf57f554d79ee5": {
+    "file": "corpus/devto/dev_to_parkhaeyong78_updraft-a-paper-plane-you-fly-with-your_88b2a32044.md",
+    "source": "devto",
+    "title": "Updraft: a paper plane you fly with your breath",
+    "url": "https://dev.to/parkhaeyong78/updraft-a-paper-plane-you-fly-with-your-breath-4d2l",
+    "keywords": [
+      "presage smartspectra sdk challenge",
+      "round two",
+      "paper plane",
+      "paper plane",
+      "updraft",
+      "updraft",
+      "submission",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Updraft: a paper plane you fly with your breath > Source: devto | Category: news | 2026-12-20T06:52:06Z This is a submission for the Presage SmartSpectra SDK Challenge: Round Two           What I..."
+  },
+  "2f17e18205e82194": {
+    "file": "corpus/devto/dev_to_sunnatulla_dev_9-bugs-in-my-coding-agent-that-only-sh_da5ac3a5c2.md",
+    "source": "devto",
+    "title": "9 bugs in my coding agent that only showed up when I traced it on a 4B model",
+    "url": "https://dev.to/sunnatulla_dev/9-bugs-in-my-coding-agent-that-only-showed-up-when-i-traced-it-on-a-4b-model-4c0m",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "coding agent ...",
+      "coding agent",
+      "coding agent",
+      "9 bugs",
+      "9 bugs",
+      "4b model",
+      "4b model",
+      "traced",
+      "traced"
+    ],
+    "summary": "# 9 bugs in my coding agent that only showed up when I traced it on a 4B model > Source: devto | Category: news | 2026-12-20T06:52:09Z This is a submission for the Sentry Agent Tracing Challenge           What I Built   My coding agent..."
+  },
+  "c8503803d93c5ebd": {
+    "file": "corpus/devto/dev_to_pulsar-k_auditing-515m-tokens-100-subagents-in-15-day_52193657f2.md",
+    "source": "devto",
+    "title": "Auditing 515M Tokens & 100 Subagents in 15 Days: An Offline transcript.jsonl Human Dock for Google Antigravity",
+    "url": "https://dev.to/pulsar-k/auditing-515m-tokens-100-subagents-in-15-days-an-offline-transcriptjsonl-human-dock-for-google-df5",
+    "keywords": [
+      "0 bytes uploaded ...",
+      "auditing 515m tokens",
+      "auditing 515m tokens",
+      "side offline auditor",
+      "jsonl human dock",
+      "jsonl human dock",
+      "offline transcript",
+      "offline transcript",
+      "local transcript",
+      "google antigravity"
+    ],
+    "summary": "# Auditing 515M Tokens & 100 Subagents in 15 Days: An Offline transcript.jsonl Human Dock for Google Antigravity > Source: devto | Category: news | 2026-12-20T06:52:08Z Drop your own local transcript.jsonl into our 100% client-side offline auditor (0 bytes uploaded..."
+  },
+  "3caf81bddde64bcb": {
+    "file": "corpus/devto/dev_to_earlgreyhot1701d_to-ship-or-not-to-ship-not-quite-g34_15902ec341.md",
+    "source": "devto",
+    "title": "To Ship or Not to Ship... Not Quite",
+    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+    "keywords": [
+      "return tracker",
+      "return ...",
+      "one week",
+      "ship ...",
+      "ship ...",
+      "free receipt",
+      "ship",
+      "ship",
+      "receipt"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-20T06:52:06Z A receipt and return tracker, built in one week. TL;DR: Not Quite is a free receipt and return..."
+  },
+  "feea177683d6993f": {
+    "file": "corpus/devto/dev_to_shubham399_i-paid-25x-for-an-ai-reviewer-one-written-_2f7bcdd2ac.md",
+    "source": "devto",
+    "title": "I paid 25x for an AI reviewer. One written range rule did better.",
+    "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+    "keywords": [
+      "one written range rule",
+      "one written range rule",
+      "invalid 10 … reactions",
+      "reviewer cost",
+      "qa agent",
+      "paid 25x",
+      "paid 25x",
+      "ai reviewer",
+      "ai reviewer"
+    ],
+    "summary": "# I paid 25x for an AI reviewer. My QA agent's reviewer cost $0.133 a run against $0.005 and still said PASS 7 times in 10 on tests that should fail. One written range rule made it INVALID 10…"
+  },
+  "8cf97507d1fd3fe0": {
+    "file": "corpus/devto/dev_to_yigtwx_address-unknown-my-agent-sent-the-christmas-ca_405bf0be5f.md",
+    "source": "devto",
+    "title": "Address Unknown: my agent sent the Christmas cards and never learned where anyone lives",
+    "url": "https://dev.to/yigtwx/address-unknown-my-agent-sent-the-christmas-cards-and-never-learned-where-anyone-lives-al9",
+    "keywords": [
+      "openclaw challenge",
+      "never learned",
+      "never learned",
+      "christmas cards",
+      "christmas cards",
+      "christmas ...",
+      "anyone lives",
+      "anyone lives",
+      "agent sent",
+      "agent sent"
+    ],
+    "summary": "# Address Unknown: my agent sent the Christmas cards and never learned where anyone lives This is a submission for the OpenClaw Challenge: Round 2. To have an agent send your Christmas..."
+  },
+  "1b8cc9f56e2e081b": {
+    "file": "corpus/devto/dev_to_anshsaxena05_46-pull-requests-in-10-days-what-an-auto_c0a4712cba.md",
+    "source": "devto",
+    "title": "46 Pull Requests in 10 Days: What an Automated Reviewer Actually Did",
+    "url": "https://dev.to/anshsaxena05/46-pull-requests-in-10-days-what-an-automated-reviewer-actually-did-331o",
+    "keywords": [
+      "99 review rounds",
+      "46 pull requests",
+      "46 pull requests",
+      "automated reviewer actually",
+      "automated reviewer actually",
+      "07z ten days",
+      "pass reviewer",
+      "10 days",
+      "10 days",
+      "scheduled first"
+    ],
+    "summary": "# 46 Pull Requests in 10 Days: What an Automated Reviewer Actually Did > Source: devto | Category: news | 2026-12-20T06:52:07Z Ten days, 33 repositories, 99 review rounds: the numbers behind a scheduled first-pass reviewer, and..."
+  },
+  "f982c443aab59bc9": {
+    "file": "corpus/devto/dev_to_phpboyscout_out-of-quota-by-wednesday-1p8b_35ab3d77d3.md",
+    "source": "devto",
+    "title": "Out of quota by Wednesday",
+    "url": "https://dev.to/phpboyscout/out-of-quota-by-wednesday-1p8b",
+    "keywords": [
+      "week making sure",
+      "agents never",
+      "wednesday morning",
+      "wednesday",
+      "wednesday",
+      "wait",
+      "spent",
+      "spent",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Out of quota by Wednesday I spent a week making sure my agents never had to wait for me. By Wednesday morning they'd spent the lot."
+  },
+  "9050edd727f9d04d": {
+    "file": "corpus/devto/dev_to_cooper_cooo_842e83bb8f672_zero-dependency-stl-3mf-par_989a9309bd.md",
+    "source": "devto",
+    "title": "Zero-Dependency STL & 3MF Parsing in a Browser Web Worker (No JSZip, No Server Uploads)",
+    "url": "https://dev.to/cooper_cooo_842e83bb8f672/zero-dependency-stl-3mf-parsing-in-a-browser-web-worker-no-jszip-no-server-uploads-51ki",
+    "keywords": [
+      "3d print farms receive",
+      "small cnc shops",
+      "browser web worker",
+      "browser web worker",
+      "server uploads",
+      "server uploads",
+      "quick ...",
+      "garage machinists",
+      "3mf parsing",
+      "3mf parsing"
+    ],
+    "summary": "# Zero-Dependency STL & 3MF Parsing in a Browser Web Worker (No JSZip, No Server Uploads) > Source: devto | Category: news | 2026-12-20T06:52:06Z When small CNC shops, garage machinists, or 3D print farms receive an .stl or .3mf file for a quick..."
+  },
+  "b1b493ca885f0ee8": {
+    "file": "corpus/devto/dev_to_wallacemyem_what-building-a-stablecoin-payment-gatewa_994a22deff.md",
+    "source": "devto",
+    "title": "What building a stablecoin payment gateway taught me",
+    "url": "https://dev.to/wallacemyem/what-building-a-stablecoin-payment-gateway-taught-me-33ad",
+    "keywords": [
+      "stablecoin payment gateway taught",
+      "stablecoin payment gateway taught",
+      "usdc payment gateway",
+      "odd payment amounts",
+      "flaky rpc providers",
+      "06z seven lessons",
+      "tron fees",
+      "signing keys",
+      "usdt",
+      "source"
+    ],
+    "summary": "# What building a stablecoin payment gateway taught me > Source: devto | Category: news | 2026-12-20T06:52:06Z Seven lessons from building a USDT and USDC payment gateway in Rust, about ledgers, finality, odd payment amounts, signing keys, flaky RPC providers and TRON fees."
+  },
+  "de00c02d40ca8f3e": {
+    "file": "corpus/devto/dev_to_ayush_sharma_80c92c9322d8_poker-face-a-poker-dealer-t_e72bec969e.md",
+    "source": "devto",
+    "title": "Poker Face: a poker dealer that can't see your card, so it reads your pulse",
+    "url": "https://dev.to/ayush_sharma_80c92c9322d8/poker-face-a-poker-dealer-that-cant-see-your-card-so-it-reads-your-pulse-5blp",
+    "keywords": [
+      "presage smartspectra sdk challenge",
+      "built poker face ...",
+      "poker face",
+      "poker face",
+      "poker dealer",
+      "poker dealer",
+      "submission",
+      "source",
+      "see",
+      "see"
+    ],
+    "summary": "# Poker Face: a poker dealer that can't see your card, so it reads your pulse This is a submission for the Presage SmartSpectra SDK Challenge. What I Built   Poker Face..."
+  },
+  "db0a668a36e0d70d": {
+    "file": "corpus/devto/dev_to_jsmanifest_javascript-objectgroupby-in-production-in-_e954e6d840.md",
+    "source": "devto",
+    "title": "JavaScript `Object.groupBy()` in Production in 2026: Replacing Lodash `groupBy` and What the Edge Cases Actually Look Like",
+    "url": "https://dev.to/jsmanifest/javascript-objectgroupby-in-production-in-2026-replacing-lodash-groupby-and-what-the-edge-195m",
+    "keywords": [
+      "baseline since march 2024",
+      "drop lodash groupby safely",
+      "typescript return type",
+      "every modern runtime",
+      "replacing lodash",
+      "replacing lodash",
+      "ships natively",
+      "groupby ()`",
+      "groupby ()`",
+      "groupby ()"
+    ],
+    "summary": "# JavaScript `Object.groupBy()` in Production in 2026: Replacing Lodash `groupBy` and What the Edge Cases Actually Look Like Object.groupBy() has been Baseline since March 2024 and ships natively in every modern runtime. Here is how to drop Lodash groupBy safely, the TypeScript return type to watch, and the edge cases that will burn you in production."
+  },
+  "5abde9188b4a778d": {
+    "file": "corpus/devto/dev_to_leotyndale_auditing-android-apk-and-aab-bloat-in-ci-w_25cbed9aad.md",
+    "source": "devto",
+    "title": "Auditing Android APK and AAB Bloat in CI with Only the Python Standard Library",
+    "url": "https://dev.to/leotyndale/auditing-android-apk-and-aab-bloat-in-ci-with-only-the-python-standard-library-pdd",
+    "keywords": [
+      "python standard library",
+      "python standard library",
+      "07z android studio",
+      "auditing android apk",
+      "auditing android apk",
+      "apk analyzer",
+      "aab bloat",
+      "aab bloat",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Auditing Android APK and AAB Bloat in CI with Only the Python Standard Library > Source: devto | Category: news | 2026-12-20T06:52:07Z Android Studio's APK Analyzer is great when you notice a release suddenly gained 8 MB right before a..."
+  },
+  "823286b7c5a6a704": {
+    "file": "corpus/devto/dev_to_metrix187_i-pointed-an-ai-referee-at-ai-crawlers-then_2eeed7d5df.md",
+    "source": "devto",
+    "title": "I pointed an AI referee at AI crawlers, then used Sentry to referee the referee",
+    "url": "https://dev.to/metrix187/i-pointed-an-ai-referee-at-ai-crawlers-then-used-sentry-to-referee-the-referee-5e22",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "built robots referee ...",
+      "used sentry",
+      "used sentry",
+      "ai crawlers",
+      "ai crawlers",
+      "ai referee",
+      "ai referee",
+      "referee",
+      "referee"
+    ],
+    "summary": "# I pointed an AI referee at AI crawlers, then used Sentry to referee the referee > Source: devto | Category: news | 2026-12-20T06:52:07Z This is a submission for the Sentry Agent Tracing Challenge           What I Built   Robots Referee..."
+  },
+  "54ddc0942f915cbb": {
+    "file": "corpus/devto/dev_to_o_17f57b9d38ea25e687afb_how-i-indexed-23800-direct-co_a20e54eb46.md",
+    "source": "devto",
+    "title": "How I Indexed 23,800+ Direct Company ATS Boards to Filter Out Ghost Jobs and Fake Remote Roles",
+    "url": "https://dev.to/o__17f57b9d38ea25e687afb/how-i-indexed-23800-direct-company-ats-boards-to-filter-out-ghost-jobs-and-fake-remote-roles-47fl",
+    "keywords": [
+      "direct company ats boards",
+      "direct company ats boards",
+      "remote tech roles",
+      "fake remote roles",
+      "fake remote roles",
+      "three walls",
+      "probably hit",
+      "indexed 23",
+      "indexed 23",
+      "ghost jobs"
+    ],
+    "summary": "# How I Indexed 23,800+ Direct Company ATS Boards to Filter Out Ghost Jobs and Fake Remote Roles > Source: devto | Category: news | 2026-12-20T06:52:08Z If you have applied for remote tech roles in 2026, you have probably hit the same three walls:    The..."
+  },
+  "9310dc6b71d72649": {
+    "file": "corpus/devto/dev_to_shubham_ghanghotia_claude-ai-vs-dedicated-ai-resume-b_84db03115e.md",
+    "source": "devto",
+    "title": "Claude AI vs. Dedicated AI Resume Builders: Tailoring Your Tech Resume to a JD Without Sounding Like a Bot",
+    "url": "https://dev.to/shubham_ghanghotia/claude-ai-vs-dedicated-ai-resume-builders-tailoring-your-tech-resume-to-a-jd-without-sounding-1a11",
+    "keywords": [
+      "jd without sounding like",
+      "jd without sounding like",
+      "dedicated ai resume builders",
+      "dedicated ai resume builders",
+      "09z every developer",
+      "claude ai vs",
+      "claude ai vs",
+      "tech resume",
+      "tech resume",
+      "job description"
+    ],
+    "summary": "Dedicated AI Resume Builders: Tailoring Your Tech Resume to a JD Without Sounding Like a Bot > Source: devto | Category: news | 2026-12-20T06:52:09Z Every developer has tried the shortcut: copy your resume, paste a job description into Claude or..."
+  },
+  "907a74eb1111cc06": {
+    "file": "corpus/devto/dev_to_pavelespitia_when-a-rag-retriever-finds-evidence-your_79c3aae009.md",
+    "source": "devto",
+    "title": "When a RAG Retriever Finds Evidence Your Eval Has Never Seen",
+    "url": "https://dev.to/pavelespitia/when-a-rag-retriever-finds-evidence-your-eval-has-never-seen-4hmj",
+    "keywords": [
+      "rag retriever finds evidence",
+      "rag retriever finds evidence",
+      "07z compare retrieval runs",
+      "shared judgment pool",
+      "never seen",
+      "never seen",
+      "track",
+      "top",
+      "source",
+      "reactions"
+    ],
+    "summary": "# When a RAG Retriever Finds Evidence Your Eval Has Never Seen > Source: devto | Category: news | 2026-12-20T06:52:07Z Compare retrieval runs with a shared judgment pool and track which top-ranked passages still need review."
+  },
+  "f931b4f38fd3eec6": {
+    "file": "corpus/devto/dev_to_vladimir_beskorovainyi_what-is-a-neural-network-i-tra_9875f55966.md",
+    "source": "devto",
+    "title": "What Is a Neural Network? I Trained 11 Models on Handwritten Digits, and the Best Network Beat the Simplest by One Point",
+    "url": "https://dev.to/vladimir_beskorovainyi/what-is-a-neural-network-i-trained-11-models-on-handwritten-digits-and-the-best-network-beat-the-128n",
+    "keywords": [
+      "trained 11 models",
+      "trained 11 models",
+      "eleven small networks",
+      "best network beat",
+      "best network beat",
+      "handwritten digits showed",
+      "handwritten digits",
+      "handwritten digits",
+      "neural network",
+      "neural network"
+    ],
+    "summary": "# What Is a Neural Network? I Trained 11 Models on Handwritten Digits, and the Best Network Beat the Simplest by One Point What a neural network is in plain words, why one neuron cannot learn XOR, and what eleven small networks on handwritten digits showed about size."
+  },
+  "58e9a35ac54918a0": {
+    "file": "corpus/devto/dev_to_tjsyte_my-csv-to-json-script-silently-turned-007-into_d7ceb0c1cd.md",
+    "source": "devto",
+    "title": "My CSV-to-JSON script silently turned '007' into 7, so I built a tool that refuses to lose data",
+    "url": "https://dev.to/tjsyte/my-csv-to-json-script-silently-turned-007-into-7-so-i-built-a-tool-that-refuses-to-lose-data-3d7f",
+    "keywords": [
+      "json script silently turned",
+      "json script silently turned",
+      "line script handles",
+      "json looks easy",
+      "06z converting csv",
+      "lose data",
+      "lose data",
+      "csv",
+      "csv",
+      "trouble"
+    ],
+    "summary": "# My CSV-to-JSON script silently turned \"007\" into 7, so I built a tool that refuses to lose data > Source: devto | Category: news | 2026-12-20T06:52:06Z Converting CSV to JSON looks easy: a ten-line script handles most files."
+  },
+  "d5824a60cdac1038": {
+    "file": "corpus/devto/dev_to_lakshan2003034_building-voxa-a-voice-first-ai-persona_2f19ad2f70.md",
+    "source": "devto",
+    "title": "Building Voxa: A Voice-First AI Personal Assistant & Empathetic Companion",
+    "url": "https://dev.to/lakshan2003034/building-voxa-a-voice-first-ai-personal-assistant-empathetic-companion-6ci",
+    "keywords": [
+      "first ai personal assistant",
+      "first ai personal assistant",
+      "ai assistants feel cold",
+      "build something ...",
+      "strictly transactional",
+      "empathetic companion",
+      "empathetic companion",
+      "building voxa",
+      "building voxa",
+      "wanted"
+    ],
+    "summary": "# Building Voxa: A Voice-First AI Personal Assistant & Empathetic Companion Most AI assistants feel cold, robotic, and strictly transactional. I wanted to build something..."
+  },
+  "532e6ffe41c2a988": {
+    "file": "corpus/devto/dev_to_elastic-dev_four-months-running-an-autonomous-ai-agen_2e0104dee0.md",
+    "source": "devto",
+    "title": "Four months running an autonomous AI agent on a VPS: what worked and what broke",
+    "url": "https://dev.to/elastic-dev/four-months-running-an-autonomous-ai-agent-on-a-vps-what-worked-and-what-broke-2j9d",
+    "keywords": [
+      "autonomous ai agent",
+      "autonomous ai agent",
+      "ai agent running",
+      "four months running",
+      "four months running",
+      "four months",
+      "small vps",
+      "vps",
+      "vps",
+      "worked"
+    ],
+    "summary": "# Four months running an autonomous AI agent on a VPS: what worked and what broke For about four months I left an AI agent running on its own on a small VPS. I talked to it through a..."
+  },
+  "ac64df15e88fda55": {
+    "file": "corpus/devto/dev_to_pkracha_sorting-messy-photo-folders-into-events-with-_87ac8f1a37.md",
+    "source": "devto",
+    "title": "Sorting Messy Photo Folders into Events with Python and Local Vision AI (Ollama)",
+    "url": "https://dev.to/pkracha/sorting-messy-photo-folders-into-events-with-python-and-local-vision-ai-ollama-1m6b",
+    "keywords": [
+      "scattered across phone ...",
+      "sorting messy photo folders",
+      "sorting messy photo folders",
+      "photo libraries end",
+      "local vision ai",
+      "local vision ai",
+      "08z code",
+      "photo",
+      "source",
+      "sorter"
+    ],
+    "summary": "# Sorting Messy Photo Folders into Events with Python and Local Vision AI (Ollama) > Source: devto | Category: news | 2026-12-20T06:52:08Z Code: github.com/PKRacha/photo-event-sorter  Most photo libraries end up scattered across phone..."
+  },
+  "be990855e5482b5c": {
+    "file": "corpus/devto/dev_to_drshivanijain_if-ai-writes-the-crud-endpoints-where-d_c0d6840da8.md",
+    "source": "devto",
+    "title": "If AI writes the CRUD endpoints, where do junior developers learn the codebase?",
+    "url": "https://dev.to/drshivanijain/if-ai-writes-the-crud-endpoints-where-do-junior-developers-learn-the-codebase-20f2",
+    "keywords": [
+      "new developer got",
+      "junior developers learn",
+      "junior developers learn",
+      "small ones",
+      "first tickets",
+      "crud endpoints",
+      "crud endpoints",
+      "ai writes",
+      "ai writes",
+      "years"
+    ],
+    "summary": "# If AI writes the CRUD endpoints, where do junior developers learn the codebase? > Source: devto | Category: news | 2026-12-20T06:52:08Z For years the first tickets a new developer got were the small ones: add an endpoint that saves a..."
   }
 }
