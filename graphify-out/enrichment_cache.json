@@ -1033907,5 +1033907,438 @@
       "sidebar"
     ],
     "summary": "# [sidebar-io] Nospeaker > Source: design | Category: design | 2026-12-19T22:48:36Z Make your macbook’s trackpad talk using its haptic motor."
+  },
+  "a7f92004b4f81c57": {
+    "file": "corpus/devto/dev_to_moshiurrahmandeap_a-3-hour-bug-taught-me-why-i-built-_90b753e618.md",
+    "source": "devto",
+    "title": "A 3-Hour Bug Taught Me Why I Built WhyBase (How to Map Which File Holds Which Logic)",
+    "url": "https://dev.to/moshiurrahmandeap/a-3-hour-bug-taught-me-why-i-built-whybase-how-to-map-which-file-holds-which-logic-1kn3",
+    "keywords": [
+      "hour bug taught",
+      "hour bug taught",
+      "48z originally published",
+      "real bottleneck",
+      "quick answer",
+      "file holds",
+      "file holds",
+      "built whybase",
+      "built whybase"
+    ],
+    "summary": "# A 3-Hour Bug Taught Me Why I Built WhyBase (How to Map Which File Holds Which Logic) > Source: devto | Category: news | 2026-12-20T01:31:48Z Quick Answer / TL;DR    The real bottleneck in..."
+  },
+  "04cb7e0001146d52": {
+    "file": "corpus/devto/dev_to_wilxondosm_typing-errors-are-a-data-problem-what-buil_957341a551.md",
+    "source": "devto",
+    "title": "Typing Errors Are a Data Problem: What Building a Nepali Typing Tutor Taught Me",
+    "url": "https://dev.to/wilxondosm/typing-errors-are-a-data-problem-what-building-a-nepali-typing-tutor-taught-me-3lm1",
+    "keywords": [
+      "nepali typing tutor taught",
+      "nepali typing tutor taught",
+      "typing errors",
+      "typing errors",
+      "type slowly",
+      "small set",
+      "slow fingers",
+      "repeating errors",
+      "eyes ...",
+      "data problem"
+    ],
+    "summary": "# Typing Errors Are a Data Problem: What Building a Nepali Typing Tutor Taught Me Most people who type slowly do not have slow fingers. They have a small set of repeating errors: eyes..."
+  },
+  "5d92b67bd4cf391d": {
+    "file": "corpus/devto/dev_to_gabrielanhaia_your-llm-port-returns-str-so-a-maxtoken_f5e5bcbf1a.md",
+    "source": "devto",
+    "title": "Your LLM Port Returns str, So a max_tokens Cutoff Looks Like a Finished Answer",
+    "url": "https://dev.to/gabrielanhaia/your-llm-port-returns-str-so-a-maxtokens-cutoff-looks-like-a-finished-answer-46ab",
+    "keywords": [
+      "llm port returns str",
+      "llm port returns str",
+      "-> str drops stop_reason",
+      "max_tokens cutoff looks like",
+      "max_tokens cutoff looks like",
+      "completion value instead",
+      "max_tokens reaches",
+      "reply cut",
+      "finished answer",
+      "finished answer"
+    ],
+    "summary": "# Your LLM Port Returns str, So a max_tokens Cutoff Looks Like a Finished Answer complete(prompt) -> str drops stop_reason, so a reply cut at max_tokens reaches your domain as a finished answer. Return a Completion value instead."
+  },
+  "2fab050e822ca59d": {
+    "file": "corpus/devto/dev_to_weichen31490_do-junior-developers-still-need-mentors-_f533eca3c7.md",
+    "source": "devto",
+    "title": "Do Junior Developers Still Need Mentors in the AI Era?",
+    "url": "https://dev.to/weichen31490/do-junior-developers-still-need-mentors-in-the-ai-era-jg",
+    "keywords": [
+      "years ago",
+      "encountered ...",
+      "ai era",
+      "ai era",
+      "source",
+      "reactions",
+      "news",
+      "help",
+      "devto",
+      "category"
+    ],
+    "summary": "# Do Junior Developers Still Need Mentors in the AI Era? > Source: devto | Category: news | 2026-12-20T01:31:47Z A few years ago, junior developers would often ask senior colleagues for help when they encountered..."
+  },
+  "0b48a3012206f41d": {
+    "file": "corpus/devto/dev_to_mzee04_which-solana-dex-pool-actually-moves-the-price_d6548532e6.md",
+    "source": "devto",
+    "title": "Which Solana DEX Pool Actually Moves the Price?",
+    "url": "https://dev.to/mzee04/which-solana-dex-pool-actually-moves-the-price-2l7a",
+    "keywords": [
+      "long tail hackathon",
+      "live app",
+      "app ·...",
+      "46z built",
+      "vercel",
+      "source",
+      "reactions",
+      "price",
+      "price",
+      "pool"
+    ],
+    "summary": "# Which Solana DEX Pool Actually Moves the Price? > Source: devto | Category: news | 2026-12-20T01:31:46Z Built for the Long Tail hackathon (CoinGecko API × Superteam)."
+  },
+  "1465d75cd00dd096": {
+    "file": "corpus/devto/dev_to_manthanbhatt_a-practical-checklist-for-reviewing-ai-g_a683964c21.md",
+    "source": "devto",
+    "title": "A practical checklist for reviewing AI-generated code",
+    "url": "https://dev.to/manthanbhatt/a-practical-checklist-for-reviewing-ai-generated-code-409l",
+    "keywords": [
+      "written code gets merged",
+      "48z ai tools",
+      "generated code",
+      "generated code",
+      "reviewing ai",
+      "reviewing ai",
+      "practical checklist",
+      "practical checklist",
+      "looks right",
+      "first version"
+    ],
+    "summary": "# A practical checklist for reviewing AI-generated code AI tools are great at a first version and very good at code that looks right but is not. The eight checks I run before AI-written code gets merged."
+  },
+  "eb7864dfdd098db1": {
+    "file": "corpus/devto/dev_to_dm_maslennikov_only-3-of-my-coding-agents-75-standing_55bda83414.md",
+    "source": "devto",
+    "title": "Only 3 of my coding agents' 75 standing rules tell them how to work",
+    "url": "https://dev.to/dm_maslennikov/only-3-of-my-coding-agents-75-standing-rules-tell-them-how-to-work-3oni",
+    "keywords": [
+      "best agent harness decides",
+      "75 standing rules tell",
+      "75 standing rules tell",
+      "production coding agents carry",
+      "sorted every rule",
+      "47z freehand says",
+      "coding agents",
+      "coding agents",
+      "owner decisions",
+      "work"
+    ],
+    "summary": "# Only 3 of my coding agents' 75 standing rules tell them how to work > Source: devto | Category: news | 2026-12-20T01:31:47Z I sorted every rule my production coding agents carry: 4% how-to, 23% facts, 13% boundaries, 60% owner decisions."
+  },
+  "3f3d60c47bb344be": {
+    "file": "corpus/devto/dev_to_sturmfrei-i_how-i-built-3-zero-backend-interactive-we_514b7963fe.md",
+    "source": "devto",
+    "title": "How I Built 3 Zero-Backend Interactive Web Micro-Apps in One Day on Cloudflare Workers (URL-Hash State, Multi-Lang SSR & Build-Time OG PNGs)",
+    "url": "https://dev.to/sturmfrei-i/how-i-built-3-zero-backend-interactive-web-micro-apps-in-one-day-on-cloudflare-workers-url-hash-1jf2",
+    "keywords": [
+      "backend interactive web micro",
+      "backend interactive web micro",
+      "time og pngs",
+      "time og pngs",
+      "built 3 zero",
+      "built 3 zero",
+      "quiz accepts",
+      "one day",
+      "one day",
+      "lang ssr"
+    ],
+    "summary": "# How I Built 3 Zero-Backend Interactive Web Micro-Apps in One Day on Cloudflare Workers (URL-Hash State, Multi-Lang SSR & Build-Time OG PNGs) > Source: devto | Category: news | 2026-12-20T01:31:46Z My quiz accepts only the first string."
+  },
+  "34f4e0b4bce3ea9e": {
+    "file": "corpus/devto/dev_to_gde_dont-copy-my-claudemd-install-the-synthetic-scars_c719788881.md",
+    "source": "devto",
+    "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+    "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+    "keywords": [
+      "declarative makefile dag",
+      "copying someone else",
+      "md — install",
+      "md — install",
+      "second install",
+      "onboarding interview",
+      "gemini cli",
+      "domain scars",
+      "claude code",
+      "claude"
+    ],
+    "summary": "# Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead > Source: devto | Category: news | 2026-12-20T01:31:45Z Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars."
+  },
+  "0197b38e3608cba1": {
+    "file": "corpus/devto/dev_to_sunsky1001_html-email-in-2026-is-still-tables-and-inl_1e5ec6812d.md",
+    "source": "devto",
+    "title": "HTML email in 2026 is still tables and inline CSS — a build log of 48 templates that survive Outlook",
+    "url": "https://dev.to/sunsky1001/html-email-in-2026-is-still-tables-and-inline-css-a-build-log-of-48-templates-that-survive-outlook-1en",
+    "keywords": [
+      "months someone announces",
+      "inline css —",
+      "inline css —",
+      "survive outlook",
+      "survive outlook",
+      "still tables",
+      "still tables",
+      "html email",
+      "html email",
+      "finally caught"
+    ],
+    "summary": "# HTML email in 2026 is still tables and inline CSS — a build log of 48 templates that survive Outlook > Source: devto | Category: news | 2026-12-20T01:31:46Z Every few months someone announces that email HTML has finally caught up with the web."
+  },
+  "ff31993aa90608a8": {
+    "file": "corpus/devto/dev_to_devrajraisal_i-turned-my-resume-into-code-and-rebuilt_66d6fac9d9.md",
+    "source": "devto",
+    "title": "I Turned My Resume Into Code, and Rebuilt My GitHub Profile Around It",
+    "url": "https://dev.to/devrajraisal/i-turned-my-resume-into-code-and-rebuilt-my-github-profile-around-it-1n16",
+    "keywords": [
+      "year software engineering student",
+      "pakistan building software",
+      "github profile around",
+      "github profile around",
+      "small shops",
+      "turned",
+      "turned",
+      "source",
+      "resume",
+      "resume"
+    ],
+    "summary": "# I Turned My Resume Into Code, and Rebuilt My GitHub Profile Around It > Source: devto | Category: news | 2026-12-20T01:31:47Z I'm a final-year software engineering student in Pakistan building software for small shops that..."
+  },
+  "764c387b07e12d9d": {
+    "file": "corpus/devto/dev_to_biyikgokhan_no-sgp4-on-purpose-a-hand-written-kepler-_c8cc02ed0f.md",
+    "source": "devto",
+    "title": "No SGP4 on purpose: a hand-written Kepler + J2 solver for satellites that are physics bodies, not tracking dots",
+    "url": "https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b",
+    "keywords": [
+      "world becomes material",
+      "live open data",
+      "written kepler",
+      "written kepler",
+      "tracking dots",
+      "tracking dots",
+      "pick ...",
+      "physics bodies",
+      "physics bodies",
+      "j2 solver"
+    ],
+    "summary": "# No SGP4 on purpose: a hand-written Kepler + J2 solver for satellites that are physics bodies, not tracking dots > Source: devto | Category: news | 2026-12-20T01:31:46Z I built DÜNYA, a browser canvas where live open data about the world becomes material you can pick..."
+  },
+  "2ec090732eeae992": {
+    "file": "corpus/devto/dev_to_alexcodebytes_your-ai-agent-says-done-your-system-say_2394e76ce4.md",
+    "source": "devto",
+    "title": "Your AI Agent Says 'Done.' Your System Says 'I Don't Know.",
+    "url": "https://dev.to/alexcodebytes/your-ai-agent-says-done-your-system-says-i-dont-know-1eme",
+    "keywords": [
+      "ai agent says",
+      "ai agent says",
+      "autonomous workflow might",
+      "system says",
+      "system says",
+      "successful ...",
+      "done .'",
+      "done .\"",
+      "dangerous failure",
+      "know .\""
+    ],
+    "summary": "Your System Says \"I Don't Know.\" The most dangerous failure in an autonomous workflow might not be an error. It might be a successful..."
+  },
+  "698de673304924b2": {
+    "file": "corpus/devto/dev_to_richardgrowth_3-production-failure-modes-in-self-host_bec43c62d2.md",
+    "source": "devto",
+    "title": "3 Production Failure Modes in Self-Hosted n8n — And How to Fix Them Without Community Nodes",
+    "url": "https://dev.to/richardgrowth/3-production-failure-modes-in-self-hosted-n8n-and-how-to-fix-them-without-community-nodes-2kjf",
+    "keywords": [
+      "moment real systems talk",
+      "3 production failure modes",
+      "3 production failure modes",
+      "n8n workflows work perfectly",
+      "hosted n8n —",
+      "hosted n8n —",
+      "without community nodes",
+      "without community nodes",
+      "start misbehaving",
+      "source"
+    ],
+    "summary": "# 3 Production Failure Modes in Self-Hosted n8n — And How to Fix Them Without Community Nodes > Source: devto | Category: news | 2026-12-20T01:31:47Z Most n8n workflows work perfectly in the editor and start misbehaving the moment real systems talk to..."
+  },
+  "122c0b8c3a72276b": {
+    "file": "corpus/devto/dev_to_kate8382_aura-v030-shipping-a-deterministic-guard-for_f9a2e6a704.md",
+    "source": "devto",
+    "title": "AURA v0.3.0: Shipping a Deterministic Guard for AI Agents as an npm Package",
+    "url": "https://dev.to/kate8382/aura-v030-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-o2d",
+    "keywords": [
+      "engine repo",
+      "deterministic guard",
+      "deterministic guard",
+      "ai agents",
+      "ai agents",
+      "48z install",
+      "npm package",
+      "npm package",
+      "aura v0",
+      "aura v0"
+    ],
+    "summary": "# AURA v0.3.0: Shipping a Deterministic Guard for AI Agents as an npm Package > Source: devto | Category: news | 2026-12-20T01:31:48Z Install: npm i @kate8382/aura-engine  Repo: github.com/kate8382/AURA  Most agent safety wrappers take..."
+  },
+  "b6befb8bdb135c80": {
+    "file": "corpus/hackernews/github_com_openai_math_tree_82134501e62799757b9ca899d2440388_f72147a67e.md",
+    "source": "hackernews",
+    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "keywords": [
+      "rank conjecture",
+      "rank conjecture",
+      "44z score",
+      "swinnerton",
+      "swinnerton",
+      "source",
+      "proof",
+      "proof"
+    ],
+    "summary": "# OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ > Source: hackernews | Category: news | 2026-12-20T01:31:44Z Score: 4 | Comments: 1"
+  },
+  "af27a3bef4379e3b": {
+    "file": "corpus/hackernews/pointersgonewild_com_2026-12-15-fast-software-rendered-3d-gr_65cf672956.md",
+    "source": "hackernews",
+    "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+    "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+    "keywords": [
+      "interpreted language",
+      "interpreted language",
+      "41z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "20t01"
+    ],
+    "summary": "# Fast Software Rendered 3D Graphics in an Interpreted Language > Source: hackernews | Category: news | 2026-12-20T01:31:41Z Score: 17 | Comments: 0"
+  },
+  "c04f6784d3e3969e": {
+    "file": "corpus/hackernews/sshu_sh_edbf63b3fd.md",
+    "source": "hackernews",
+    "title": "SSHush – a policy-aware SSH agent",
+    "url": "https://sshu.sh/",
+    "keywords": [
+      "aware ssh agent",
+      "aware ssh agent",
+      "sshush –",
+      "sshush –",
+      "41z score",
+      "source",
+      "policy",
+      "policy",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# SSHush – a policy-aware SSH agent > Source: hackernews | Category: news | 2026-12-20T01:31:41Z Score: 23 | Comments: 8"
+  },
+  "29112c32492604db": {
+    "file": "corpus/hackernews/orazioscicolone_it_posts_2026-12-14-sony-remote-refit_663f2d918d.md",
+    "source": "hackernews",
+    "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+    "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+    "keywords": [
+      "tv remote",
+      "tv remote",
+      "rgb lamp",
+      "rgb lamp",
+      "40z score",
+      "source",
+      "reverse",
+      "reverse",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp > Source: hackernews | Category: news | 2026-12-20T01:31:40Z Score: 9 | Comments: 2"
+  },
+  "35a1e84cc7dbea4b": {
+    "file": "corpus/hackernews/tomverbeure_github_io_2026_11_28_TDS3000-Rotary-Encoder-Repa_5a537e674b.md",
+    "source": "hackernews",
+    "title": "Tektronix TDS3000(B) Rotary Encoder Repair",
+    "url": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
+    "keywords": [
+      "rotary encoder repair",
+      "rotary encoder repair",
+      "tektronix tds3000",
+      "tektronix tds3000",
+      "42z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Tektronix TDS3000(B) Rotary Encoder Repair > Source: hackernews | Category: news | 2026-12-20T01:31:42Z Score: 10 | Comments: 1"
+  },
+  "dbffe61369709446": {
+    "file": "corpus/hackernews/mrbruh_com_zoom_exploitation_06893d7260.md",
+    "source": "hackernews",
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/#exploitation",
+    "keywords": [
+      "custom video codec",
+      "custom video codec",
+      "day rce",
+      "day rce",
+      "41z score",
+      "zoom",
+      "zoom",
+      "zero",
+      "zero",
+      "source"
+    ],
+    "summary": "# Finding a zero-day RCE in Zoom's custom video codec > Source: hackernews | Category: news | 2026-12-20T01:31:41Z Score: 10 | Comments: 1"
+  },
+  "ecefda2990481472": {
+    "file": "corpus/hackernews/antoinemopa_github_io_tree-2026_m_eyJ0IjoiTWVycnkgQ2hyaXN0bW_bd6ccf9263.md",
+    "source": "hackernews",
+    "title": "Show HN: Infinite Christmas Tree Zoom",
+    "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
+    "keywords": [
+      "infinite christmas tree zoom",
+      "infinite christmas tree zoom",
+      "show hn",
+      "show hn",
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Show HN: Infinite Christmas Tree Zoom > Source: hackernews | Category: news | 2026-12-20T01:31:44Z Score: 10 | Comments: 3"
+  },
+  "4eed67453fed5f4a": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_27_dd4d5dbbd2.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.27 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
+    "keywords": [
+      "image ): reduce chance",
+      "default image pixel limit",
+      "103600 ### misc changes",
+      "attribute local bindings read",
+      "27 ### core changes",
+      "unused import removal",
+      "unused import removal",
+      "unused import removal",
+      "unused import removal",
+      "treat export specifiers"
+    ],
+    "summary": "- Remove legacy git-clone tests from agents-md-e2e.test.js: #103626 - Fix concurrent read-modify-write race in DevTools config middleware: #103623 - Use fake timers in adaptive export crash-recovery unit tests: #103625 - Lower the default image pixel limit to 8,192 x 8,192 and use a quarter of it for AVIF: #103602 - fix(next/image): reduce chance of image optimizer cache keys collisions: #103600 - Move Rust and Turbopack CI jobs to Vercel CI: #103620 - Fix keep-alive socket, live fetch, and navi"
   }
 }
