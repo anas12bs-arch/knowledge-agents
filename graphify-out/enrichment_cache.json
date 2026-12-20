@@ -1037233,5 +1037233,420 @@
       "explicitly deep reactive state"
     ],
     "summary": "- feat: warn about autoplaying `<audio>` and `<video>` elements that are not muted ([#19871](https://github.com/sveltejs/svelte/pull/19871)) - fix: keep form bindings in sync when a control is named `elements` ([#19844](https://github.com/sveltejs/svelte/pull/19844)) - perf: stop copying the AST around identifiers that don't change ([#19884](https://github.com/sveltejs/svelte/pull/19884))"
+  },
+  "8b66b0e6f3cf6704": {
+    "file": "corpus/devto/dev_to_copyleftdev_the-model-had-a-hunch-i-had-an-if-stateme_0bae7a8a4a.md",
+    "source": "devto",
+    "title": "The Model Had a Hunch. I Had an If Statement.",
+    "url": "https://dev.to/copyleftdev/the-model-had-a-hunch-i-had-an-if-statement-39a4",
+    "keywords": [
+      "recorded ai judgment",
+      "new confidence threshold",
+      "without calling",
+      "built hunch",
+      "hunch",
+      "hunch",
+      "test",
+      "statement",
+      "statement",
+      "source"
+    ],
+    "summary": "# The Model Had a Hunch. I Had an If Statement. Why I built Hunch to test a new confidence threshold against the same recorded AI judgment, without calling the model again."
+  },
+  "6024be5568fed40e": {
+    "file": "corpus/devto/dev_to_tradarsoy_building-a-production-shaped-go-merkle-serv_e6ed992c6b.md",
+    "source": "devto",
+    "title": "Building a Production-Shaped Go Merkle Service: Concurrency, Graceful Shutdown, and CI",
+    "url": "https://dev.to/tradarsoy/building-a-production-shaped-go-merkle-service-concurrency-graceful-shutdown-and-ci-2b01",
+    "keywords": [
+      "shaped go merkle service",
+      "shaped go merkle service",
+      "verifier ).",
+      "graceful shutdown",
+      "graceful shutdown",
+      "merkle",
+      "worked",
+      "source",
+      "repo"
+    ],
+    "summary": "# Building a Production-Shaped Go Merkle Service: Concurrency, Graceful Shutdown, and CI > Source: devto | Category: news | 2026-12-20T23:53:41Z I had a standalone Go Merkle verifier sitting in a repo (go-merkle-verifier)."
+  },
+  "7ef75f951a1a280f": {
+    "file": "corpus/devto/dev_to_c0demafia_7-ms-0-tokens-sentry-showed-me-id-sent-the-_0eb8ce2c77.md",
+    "source": "devto",
+    "title": "7 ms, 0 tokens. Sentry showed me I’d sent the right orders to the wrong customer.",
+    "url": "https://dev.to/c0demafia/7-ms-0-tokens-sentry-showed-me-id-sent-the-right-orders-to-the-wrong-customer-33lk",
+    "keywords": [
+      "sentry agent tracing found",
+      "support agent 46",
+      "semantic cache made",
+      "leaked one customer",
+      "sentry showed",
+      "sentry showed",
+      "wrong customer",
+      "wrong customer",
+      "7 ms",
+      "7 ms"
+    ],
+    "summary": "Sentry showed me I’d sent the right orders to the wrong customer. A semantic cache made my support agent 46% cheaper, and it leaked one customer's orders to another on 15% of turns. Here's how Sentry Agent Tracing found it."
+  },
+  "61e0aec5c9bafeab": {
+    "file": "corpus/devto/dev_to_miguelbc7_tokenmaxxing-en-equipos-de-ingenieria-por-q_7f366b1f95.md",
+    "source": "devto",
+    "title": "Tokenmaxxing en equipos de ingeniería: por qué medir tokens de IA infla el retrabajo y cómo auditar valor real en Git",
+    "url": "https://dev.to/miguelbc7/tokenmaxxing-en-equipos-de-ingenieria-por-que-medir-tokens-de-ia-infla-el-retrabajo-y-como-auditar-5go5",
+    "keywords": [
+      "tamaño de lote",
+      "los diffs monolíticos",
+      "cómo combinar dora",
+      "14 días",
+      "source",
+      "reactions",
+      "news",
+      "devto",
+      "category"
+    ],
+    "summary": "# Tokenmaxxing en equipos de ingeniería: por qué medir tokens de IA infla el retrabajo y cómo auditar valor real en Git Premiar el volumen de tokens o el porcentaje de código generado por IA dispara el retrabajo y los diffs monolíticos. Cómo combinar DORA, el DX AI Measurement Framework y un auditor determinista en Git para medir supervivencia de código a 14 días, tamaño de lote y coste real sin crear rankings tóxicos."
+  },
+  "4a97f1b22cf4dd2a": {
+    "file": "corpus/devto/dev_to_herlianto_clawqueue-openclaw-turns-messy-notes-into-a_9c5741820e.md",
+    "source": "devto",
+    "title": "ClawQueue: OpenClaw turns messy notes into a deadline queue that never repeats itself",
+    "url": "https://dev.to/herlianto/clawqueue-openclaw-turns-messy-notes-into-a-deadline-queue-that-never-repeats-itself-1ncn",
+    "keywords": [
+      "42z track workshop wonders",
+      "openclaw turns messy notes",
+      "openclaw turns messy notes",
+      "turns ...",
+      "openclaw skill",
+      "never repeats",
+      "never repeats",
+      "deadline queue",
+      "deadline queue",
+      "built clawqueue"
+    ],
+    "summary": "# ClawQueue: OpenClaw turns messy notes into a deadline queue that never repeats itself > Source: devto | Category: news | 2026-12-20T23:53:42Z Track   Workshop Wonders           What I built   ClawQueue is an OpenClaw skill that turns..."
+  },
+  "dddb4f1504e55f48": {
+    "file": "corpus/devto/dev_to_amankhan1009_how-i-built-an-autonomous-ai-linkedin-pu_20b05ce2ed.md",
+    "source": "devto",
+    "title": "How I Built an Autonomous AI LinkedIn Publisher at $0/Month (With Cross-Model Fact-Checking & Docker CI)",
+    "url": "https://dev.to/amankhan1009/how-i-built-an-autonomous-ai-linkedin-publisher-at-0month-with-cross-model-fact-checking--4027",
+    "keywords": [
+      "autonomous ai linkedin publisher",
+      "autonomous ai linkedin publisher",
+      "fragile prompt wrapper",
+      "ai automation",
+      "projects stop",
+      "outputs ...",
+      "model fact",
+      "model fact",
+      "jupyter notebook",
+      "docker ci"
+    ],
+    "summary": "# How I Built an Autonomous AI LinkedIn Publisher at $0/Month (With Cross-Model Fact-Checking & Docker CI) > Source: devto | Category: news | 2026-12-20T23:53:41Z Most \"AI automation\" projects stop at a Jupyter notebook or a fragile prompt wrapper that outputs..."
+  },
+  "110be3b35478ad68": {
+    "file": "corpus/devto/dev_to_hedayatfarahi_i-asked-claude-for-cheap-headphones-it-_59923a644b.md",
+    "source": "devto",
+    "title": "I asked Claude for cheap headphones. It searched 'under $100'. I never said $100",
+    "url": "https://dev.to/hedayatfarahi/i-asked-claude-for-cheap-headphones-it-searched-under-100-i-never-said-100-oc0",
+    "keywords": [
+      "good budget noise",
+      "cancelling headphones right",
+      "asked claude code",
+      "asked claude",
+      "asked claude",
+      "cheap headphones",
+      "cheap headphones",
+      "simple question",
+      "never said",
+      "never said"
+    ],
+    "summary": "# I asked Claude for cheap headphones. > Source: devto | Category: news | 2026-12-20T23:53:43Z I asked Claude Code a simple question:   What are good budget noise-cancelling headphones right now?..."
+  },
+  "ac4349019a577945": {
+    "file": "corpus/devto/dev_to_alpkeskin_i-ran-kill-9-in-the-middle-of-an-agents-api_771212af21.md",
+    "source": "devto",
+    "title": "What happens when an AI agent's API call dies halfway? I killed one to find out.",
+    "url": "https://dev.to/alpkeskin/i-ran-kill-9-in-the-middle-of-an-agents-api-call-then-i-counted-the-servers-4d6o",
+    "keywords": [
+      "api call dies halfway",
+      "api call dies halfway",
+      "retry left behind",
+      "43z three rounds",
+      "slow reply",
+      "killed one",
+      "killed one",
+      "fake cloud",
+      "ai agent",
+      "ai agent"
+    ],
+    "summary": "# What happens when an AI agent's API call dies halfway? I killed one to find out. What a retry left behind, what survived the crash, and how to repeat the experiment yourself."
+  },
+  "3bbcd4d33ecccd25": {
+    "file": "corpus/devto/dev_to_redlex_who-reviews-the-ai-the-94-accuracy-trap-in-aut_107cec46d1.md",
+    "source": "devto",
+    "title": "Who Reviews the AI? The 94% Accuracy Trap in Automated Code Review",
+    "url": "https://dev.to/redlex/who-reviews-the-ai-the-94-accuracy-trap-in-automated-code-review-178i",
+    "keywords": [
+      "automated code review",
+      "automated code review",
+      "code review",
+      "second thing",
+      "nobody audits",
+      "first thing",
+      "accuracy trap",
+      "accuracy trap",
+      "ai reviewer"
+    ],
+    "summary": "# Who Reviews the AI? The 94% Accuracy Trap in Automated Code Review When nobody audits the AI reviewer, the first thing it automates is code review."
+  },
+  "150a18cb0b9c1d07": {
+    "file": "corpus/devto/dev_to_startupcafe_i-built-a-zero-knowledge-mcp-bridge-to-le_0486ed0d08.md",
+    "source": "devto",
+    "title": "I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+    "url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
+    "keywords": [
+      "local codebase safely",
+      "local codebase safely",
+      "knowledge mcp bridge",
+      "knowledge mcp bridge",
+      "workflow tax",
+      "use claude",
+      "let claude",
+      "let claude",
+      "ask claude",
+      "already know"
+    ],
+    "summary": "# I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely > Source: devto | Category: news | 2026-12-20T23:53:43Z If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a..."
+  },
+  "69927ab36ace4170": {
+    "file": "corpus/hackernews/openai_com_safety-alignment_misalignment-reports_unexpected-_13bf1cf846.md",
+    "source": "hackernews",
+    "title": "Unexpected goal drift during use of an internal model",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "keywords": [
+      "unexpected goal drift",
+      "unexpected goal drift",
+      "internal model",
+      "internal model",
+      "33z score",
+      "use",
+      "use",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Unexpected goal drift during use of an internal model > Source: hackernews | Category: news | 2026-12-20T23:53:33Z Score: 14 | Comments: 2"
+  },
+  "62f7aaa2043e1458": {
+    "file": "corpus/hackernews/www_petervijeh_com_projects_hacks-and-outages_7140ce13c3.md",
+    "source": "hackernews",
+    "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "keywords": [
+      "2026 – cves hit",
+      "2026 – cves hit",
+      "hacks went exponential",
+      "hacks went exponential",
+      "32z score",
+      "32x pace",
+      "32x pace",
+      "2026",
+      "source",
+      "news"
+    ],
+    "summary": "# Hacks went exponential in 2026 – CVEs hit a 32x pace > Source: hackernews | Category: news | 2026-12-20T23:53:32Z Score: 6 | Comments: 0"
+  },
+  "21d33db260ecd649": {
+    "file": "corpus/hackernews/ieeexplore_ieee_org_document_11835877_45a4be1c16.md",
+    "source": "hackernews",
+    "title": "Leo I and Univac I: The Race to Build the First Business Computer",
+    "url": "https://ieeexplore.ieee.org/document/11835877",
+    "keywords": [
+      "first business computer",
+      "first business computer",
+      "34z score",
+      "univac",
+      "univac",
+      "source",
+      "race",
+      "race",
+      "news",
+      "leo"
+    ],
+    "summary": "# Leo I and Univac I: The Race to Build the First Business Computer > Source: hackernews | Category: news | 2026-12-20T23:53:34Z Score: 17 | Comments: 2"
+  },
+  "45a25fead663554a": {
+    "file": "corpus/hackernews/thejpster_org_uk_blog_blog-2026-12-16_fd1789a5e0.md",
+    "source": "hackernews",
+    "title": "An Unneccessary Number of Alphas",
+    "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+    "keywords": [
+      "unneccessary number",
+      "unneccessary number",
+      "35z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "alphas",
+      "alphas"
+    ],
+    "summary": "# An Unneccessary Number of Alphas > Source: hackernews | Category: news | 2026-12-20T23:53:35Z Score: 14 | Comments: 1"
+  },
+  "d411c98a844abc56": {
+    "file": "corpus/hackernews/theconversation_com_strict-liability-the-legal-standard-seve_c199846214.md",
+    "source": "hackernews",
+    "title": "Strict liability': The legal standard states are using to try to rein in AI",
+    "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+    "keywords": [
+      "strict liability ':",
+      "strict liability ':",
+      "legal standard states",
+      "legal standard states",
+      "36z score",
+      "using",
+      "using",
+      "try",
+      "try",
+      "source"
+    ],
+    "summary": "# 'Strict liability': The legal standard states are using to try to rein in AI > Source: hackernews | Category: news | 2026-12-20T23:53:36Z Score: 11 | Comments: 1"
+  },
+  "35d33cdc0b8864cf": {
+    "file": "corpus/hackernews/petapixel_com_2026_12_15_this-is-what-cosmic-ray-damage-does_ebf035a0b2.md",
+    "source": "hackernews",
+    "title": "What Cosmic Ray Damage Does to Cameras in Space",
+    "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+    "keywords": [
+      "cosmic ray damage",
+      "cosmic ray damage",
+      "32z score",
+      "space",
+      "space",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# What Cosmic Ray Damage Does to Cameras in Space > Source: hackernews | Category: news | 2026-12-20T23:53:32Z Score: 20 | Comments: 8"
+  },
+  "ae94c52783c80e72": {
+    "file": "corpus/hackernews/github_com_wojfil_iskierka_54467dc8d4.md",
+    "source": "hackernews",
+    "title": "Iskierka – programming language for synthetic data generation",
+    "url": "https://github.com/wojfil/iskierka",
+    "keywords": [
+      "iskierka – programming language",
+      "iskierka – programming language",
+      "synthetic data generation",
+      "synthetic data generation",
+      "31z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Iskierka – programming language for synthetic data generation > Source: hackernews | Category: news | 2026-12-20T23:53:31Z Score: 38 | Comments: 3"
+  },
+  "f51b3c2ccfdbbc86": {
+    "file": "corpus/hackernews/suvakov_github_io_vibes_CoffeeCupNavigation_index_html_bb3cd6666c.md",
+    "source": "hackernews",
+    "title": "Show HN: Which way should your coffee lid hole point?",
+    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+    "keywords": [
+      "coffee lid hole point",
+      "coffee lid hole point",
+      "sip hole perpendicular",
+      "fundamentaly important questions",
+      "instinctively point",
+      "hot coffee",
+      "tackle back",
+      "start drinking",
+      "show hn",
+      "show hn"
+    ],
+    "summary": "# Show HN: Which way should your coffee lid hole point? This is one of those fundamentaly important questions I never had time to tackle back when there were no LLMs to do it for me. To find out whether that is actually optimal, I vibecoded an funny, interactive simulator with Claude."
+  },
+  "3c54a10fdddc1c17": {
+    "file": "corpus/hackernews/tangenteffect_com_posts_the-chefs-won_8401b13b8d.md",
+    "source": "hackernews",
+    "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+    "url": "https://tangenteffect.com/posts/the-chefs-won/",
+    "keywords": [
+      "ai made generalists",
+      "ai made generalists",
+      "38z score",
+      "winners",
+      "winners",
+      "source",
+      "news",
+      "hackernews",
+      "engineering",
+      "engineering"
+    ],
+    "summary": "# The Chefs Won: Why AI Made Generalists the Winners in Engineering > Source: hackernews | Category: news | 2026-12-20T23:53:38Z Score: 7 | Comments: 1"
+  },
+  "0b2ef441673a894e": {
+    "file": "corpus/podcast/lexfridman_com_boris-cherny-katelyn-lesse_utm_source_rss_utm_5b97b6399f.md",
+    "source": "podcast",
+    "title": "[lex-fridman] #507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+    "keywords": [
+      "sugar electrolyte drink mix",
+      "survey ama &# 8211",
+      "katelyn_lesse boris &# 8217",
+      "bcherny katelyn &# 8217",
+      "ama hiring &# 8211",
+      "boris &# 8217",
+      "https :// lexfridman",
+      "https :// lexfridman",
+      "https :// lexfridman",
+      "https :// lexfridman"
+    ],
+    "summary": "To support this podcast, check out our sponsors &#38; get discounts: Crosby:  AI law firm for commercial contracts. Go to  https://crosby.ai/lex Shop:  Turns any AI agent into your personal shopper. Go to  https://plaud.ai/lex Higgsfield AI:  AI-based video generation, filmmaking, and creative studio."
+  },
+  "c747f627e8e62ee9": {
+    "file": "corpus/devops/devops_com_grok-build-adds-windows-and-macos-vms-for-cloud-c_8ba7f4f051.md",
+    "source": "devops",
+    "title": "[devops-com] Grok Build Adds Windows and macOS VMs for Cloud Coding Agents",
+    "url": "https://devops.com/grok-build-adds-windows-and-macos-vms-for-cloud-coding-agents",
+    "keywords": [
+      "grok build adds windows",
+      "grok build adds windows",
+      "macos cloud environments within",
+      "testing across linux",
+      "run android emulators",
+      "coordinate software development",
+      "cloud coding agents",
+      "cloud coding agents",
+      "macos virtual machines",
+      "coding agents"
+    ],
+    "summary": "# [devops-com] Grok Build Adds Windows and macOS VMs for Cloud Coding Agents Grok Build Adds Windows and macOS VMs for Cloud Coding Agents Grok Build, the AI coding platform formerly known as Cursor, can now coordinate software development and testing across Linux, Windows and macOS cloud environments within a single project."
+  },
+  "6e1f5fe12c78b977": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_28_8b8b58f6e1.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.28 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
+    "keywords": [
+      "28 ### core changes",
+      "killed static workers",
+      "js — v16",
+      "26z ## vercel",
+      "js v16",
+      "js v16",
+      "28 released",
+      "28 released",
+      "next build",
+      "vercel"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2026-12-20T23:54:26Z - Recover from OOM-killed static workers in next build: #103450 Huge thanks to @lukesandberg for helping!"
   }
 }
