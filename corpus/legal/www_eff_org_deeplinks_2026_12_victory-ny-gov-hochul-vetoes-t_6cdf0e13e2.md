@@ -1,0 +1,20 @@
+---
+title: "[eff] Victory! New York Governor Vetoes Threat to the Open Web"
+url: "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+source: "legal"
+category: "legal"
+tags: ["legal", "privacy", "compliance", "gdpr", "regulation", "eff"]
+date: "2026-12-21T19:29:48Z"
+metadata:
+  {}
+---
+
+# [eff] Victory! New York Governor Vetoes Threat to the Open Web
+
+> Source: legal | Category: legal | 2026-12-21T19:29:48Z
+
+Victory! New York Governor Vetoes Threat to the Open Web
+
+New York’s    Stealth Crawler Protection Act   , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web.     
+  As EFF and 17 other civil rights organizations wrote in a    letter    to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy advocates like EFF all depend on anonymous crawlers for work that serves the public. So do many, many others. This bill would have put all of that important work at risk. Bills like New York’s    sweep far beyond AI   , and do not meaningfully address the technological or potential harms of AI-related web scraping. These policies would chill beneficial crawling by allowing publishers to veto lawful public access, giving them the power to block not just bad actors, but also security professionals, researchers, dissidents, or anyone who has not paid for a license to view public text. This needlessly undermines the free and open internet.     
+  We thank Governor Hochul for recognizing these harms and acting to protect a free and functional internet. EFF will continue to fight for solutions that narrowly target the harms caused by AI-related crawling—without undermining free expression and the open web.
