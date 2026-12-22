@@ -1043311,5 +1043311,1031 @@
       "fewer steps"
     ],
     "summary": "# [openai-blog] Hebbia gets the right answer in 40% fewer steps with GPT-6.3 Hebbia gets the right answer in 40% fewer steps with GPT-6.3 With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
+  },
+  "2f9dacfb9dceb55b": {
+    "file": "corpus/security/thehackernews_com_2026_12_clickdimensions-takes-platform-off_54b25a0b61.md",
+    "source": "security",
+    "title": "[hacker-news-sec] ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "keywords": [
+      "service offline amid reports",
+      "clickdimensions takes platform offline",
+      "clickdimensions takes platform offline",
+      "technical teams investigate",
+      "customer application secrets",
+      "platform offline",
+      "formerly clickdimensions",
+      "unauthorized abuse",
+      "precautionary measure",
+      "high priority"
+    ],
+    "summary": "# [hacker-news-sec] ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert."
+  },
+  "2af33b49bb04eebb": {
+    "file": "corpus/security/thehackernews_com_2026_12_us-unseals-shinyhunters-indictment_01f3694520.md",
+    "source": "security",
+    "title": "[hacker-news-sec] U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "keywords": [
+      "yurosh ), 23",
+      "trihash ), 27",
+      "notorious shinyhunters hacking",
+      "unseals shinyhunters indictment",
+      "unseals shinyhunters indictment",
+      "unseals shinyhunters indictment",
+      "indictment revealing",
+      "rafael lenoir",
+      "originally returned",
+      "monday unsealed"
+    ],
+    "summary": "# [hacker-news-sec] U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two"
+  },
+  "e754f33e26948668": {
+    "file": "corpus/security/thehackernews_com_2026_12_microsoft-links-ivanti-credential-_03e08597ed.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "keywords": [
+      "activity involved unauthorized access",
+      "ai )- assisted campaign",
+      "monday disclosed details",
+      "application integrations created",
+      "application credentials used",
+      "3429 campaign microsoft",
+      "suspected ai",
+      "suspected ai",
+      "suspected ai",
+      "assisted storm"
+    ],
+    "summary": "# [hacker-news-sec] Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026."
+  },
+  "27b580c928c8cea8": {
+    "file": "corpus/security/thehackernews_com_2026_12_apple-patches-iphone-zero-day_html_1275d9a358.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "keywords": [
+      "maliciously crafted sqlite database",
+      "0 ), impacts mobilebackup",
+      "apple patches iphone zero",
+      "apple patches iphone zero",
+      "iphone maker said",
+      "day vulnerability suspected",
+      "day vulnerability suspected",
+      "day vulnerability suspected",
+      "targeted attacks apple",
+      "targeted attacks"
+    ],
+    "summary": "# [hacker-news-sec] Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database."
+  },
+  "83da2ba6ba63af69": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51000903_e7c82686d6.md",
+    "source": "hackernews",
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "keywords": [
+      "6 safeguards block researching",
+      "6 safeguards block researching",
+      "6 &# x27",
+      "steveruizok &# x2f",
+      "com &# x2f",
+      "p >& quot",
+      "safeguards stopped",
+      "opus 5",
+      "opus 5",
+      "opus 5"
+    ],
+    "summary": "# Anthropic and Opus 5.6 safeguards block researching your own family tree > Source: hackernews | Category: news | 2026-12-22T07:59:56Z Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914<p>&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;"
+  },
+  "d36345301b3a1102": {
+    "file": "corpus/hackernews/www_kimi_ai_blog_kimi-k3-2-flash_4ac5b262c4.md",
+    "source": "hackernews",
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "keywords": [
+      "kimi k3",
+      "kimi k3",
+      "55z score",
+      "2 flash",
+      "2 flash",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Kimi K3.2 Flash > Source: hackernews | Category: news | 2026-12-22T07:59:55Z Score: 496 | Comments: 101"
+  },
+  "743ea6c244e2783d": {
+    "file": "corpus/hackernews/bikenyc_netlify_app_09c6e20da3.md",
+    "source": "hackernews",
+    "title": "Bike Around NYC",
+    "url": "https://bikenyc.netlify.app/",
+    "keywords": [
+      "bike around nyc",
+      "bike around nyc",
+      "01z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Bike Around NYC > Source: hackernews | Category: news | 2026-12-22T08:00:01Z Score: 26 | Comments: 9"
+  },
+  "b51db18f79ca1b0f": {
+    "file": "corpus/hackernews/github_com_day50-dev_unrefuse_f89f85bb9b.md",
+    "source": "hackernews",
+    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "keywords": [
+      "show hn",
+      "show hn",
+      "opencode plugin",
+      "opencode plugin",
+      "hit refusals",
+      "hit refusals",
+      "claude code",
+      "claude code",
+      "56z score",
+      "switches"
+    ],
+    "summary": "# Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals > Source: hackernews | Category: news | 2026-12-22T07:59:56Z Score: 55 | Comments: 7"
+  },
+  "e01c1b0b44a5a96f": {
+    "file": "corpus/hackernews/www_colorado_edu_today_2026_04_06_simple-shot-shows-promise-_7548b5b02b.md",
+    "source": "hackernews",
+    "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+    "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+    "keywords": [
+      "simple shot shows promise",
+      "simple shot shows promise",
+      "reverse osteoarthritis within weeks",
+      "reverse osteoarthritis within weeks",
+      "58z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# A simple shot shows promise to reverse osteoarthritis within weeks > Source: hackernews | Category: news | 2026-12-22T07:59:58Z Score: 11 | Comments: 0"
+  },
+  "40e6876e68a8206c": {
+    "file": "corpus/hackernews/sparcero_com_apis_eu-uk-exchanges_7bc2d862df.md",
+    "source": "hackernews",
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "keywords": [
+      "enable easier stock price",
+      "json files .< p",
+      "september 2025 .< p",
+      "uk stock market data",
+      "two business days",
+      "indirect commercial benefit",
+      "com &# x2f",
+      "trade stock data",
+      "dmd &# x2f",
+      "mid 2025"
+    ],
+    "summary": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. One example here: dmd.lseg.com&#x2F;dmd&#x2F;TurquoiseUKPost-TradeDocuments<p>The catch is that the data is typically available only for two business days (the minimum required) and is distributed as unstandardised CSV or JSON files.<p>This API is intended to enable easier stock price and transaction recovery, including for d"
+  },
+  "bf37307acdccfab4": {
+    "file": "corpus/hackernews/quanta_moonlabs_one_3b6a6f0538.md",
+    "source": "hackernews",
+    "title": "Quanta: Interactive platform for exploring quantum physics, math and science",
+    "url": "https://quanta.moonlabs.one/",
+    "keywords": [
+      "exploring quantum physics",
+      "exploring quantum physics",
+      "interactive platform",
+      "interactive platform",
+      "00z score",
+      "source",
+      "science",
+      "science",
+      "quanta",
+      "quanta"
+    ],
+    "summary": "# Quanta: Interactive platform for exploring quantum physics, math and science > Source: hackernews | Category: news | 2026-12-22T08:00:00Z Score: 24 | Comments: 3"
+  },
+  "cc68dac86824dcc3": {
+    "file": "corpus/hackernews/github_com_vjeux_slean_f573426eab.md",
+    "source": "hackernews",
+    "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+    "url": "https://github.com/vjeux/slean",
+    "keywords": [
+      "lean 4 toolchain",
+      "lean 4 toolchain",
+      "57z score",
+      "works",
+      "works",
+      "source",
+      "slean",
+      "slean",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# slean: A faster, drop-in Lean 4 toolchain that just works > Source: hackernews | Category: news | 2026-12-22T07:59:57Z Score: 56 | Comments: 19"
+  },
+  "ccd33f959de2afdd": {
+    "file": "corpus/hackernews/www_comentr_com_aiml_01MAE52ZVHW781P059B8JC3B27_c29f4b23a5.md",
+    "source": "hackernews",
+    "title": "Claude won't finish an XSS audit on my own website without 'Defense Access",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "keywords": [
+      "xss audit",
+      "xss audit",
+      "website without",
+      "website without",
+      "defense access",
+      "defense access",
+      "54z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Claude won't finish an XSS audit on my own website without \"Defense Access\" > Source: hackernews | Category: news | 2026-12-22T07:59:54Z Score: 290 | Comments: 86"
+  },
+  "e2800ee23d659751": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51002896_7b8f6bed15.md",
+    "source": "hackernews",
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "keywords": [
+      "use ?< p",
+      "results .< p",
+      "recent guardrails changes",
+      "per token",
+      "paying anthropic",
+      "pay subscription",
+      "past year",
+      "max subscription",
+      "longer trust",
+      "claude code"
+    ],
+    "summary": "# Ask HN: Where did you move to from Claude Code For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? What harness do you use?<p>Thanks!"
+  },
+  "a9a7450a1a25ad0d": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51002983_d883ed7472.md",
+    "source": "hackernews",
+    "title": "I'm canceling my Anthropic Max subscription",
+    "url": "https://news.ycombinator.com/item?id=51002983",
+    "keywords": [
+      "anthropic max subscription",
+      "anthropic max subscription",
+      "anthropic ’",
+      "recent restrictions",
+      "longer contribute",
+      "57z score",
+      "source",
+      "security",
+      "revenue"
+    ],
+    "summary": "# I'm canceling my Anthropic Max subscription > Source: hackernews | Category: news | 2026-12-22T07:59:57Z In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue."
+  },
+  "7dd2ed66548dc86e": {
+    "file": "corpus/hackernews/jason_today_radiance-sweeping-post_b3e3618022.md",
+    "source": "hackernews",
+    "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+    "url": "https://jason.today/radiance-sweeping-post",
+    "keywords": [
+      "time global illumination",
+      "time global illumination",
+      "58z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Radiance Sweeping – Building Real-Time Global Illumination > Source: hackernews | Category: news | 2026-12-22T07:59:58Z Score: 24 | Comments: 3"
+  },
+  "d827e38e9fe895e6": {
+    "file": "corpus/hackernews/platform_claude_com_docs_en_build-with-claude_structured-out_ee274b1e9e.md",
+    "source": "hackernews",
+    "title": "With models later than Claude 5.5, structured outputs might never match schema",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+    "keywords": [
+      "models later",
+      "models later",
+      "00z score",
+      "claude 5",
+      "claude 5",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# With models later than Claude 5.5, structured outputs might never match schema > Source: hackernews | Category: news | 2026-12-22T08:00:00Z Score: 30 | Comments: 6"
+  },
+  "d911410543e51068": {
+    "file": "corpus/hackernews/developer_android_com_blog_posts_time-based-garbage-collecti_43d4cb9de9.md",
+    "source": "hackernews",
+    "title": "How it works: time-based garbage collection triggering",
+    "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+    "keywords": [
+      "based garbage collection triggering",
+      "based garbage collection triggering",
+      "01z score",
+      "works",
+      "works",
+      "time",
+      "time",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# How it works: time-based garbage collection triggering > Source: hackernews | Category: news | 2026-12-22T08:00:01Z Score: 19 | Comments: 0"
+  },
+  "f3fb13dc7d379619": {
+    "file": "corpus/hackernews/www_rtl-sdr_com_detecting-the-geminids-meteor-shower-with-an_34d770431e.md",
+    "source": "hackernews",
+    "title": "Detecting the Geminids Meteor Shower with RTL-SDR",
+    "url": "https://www.rtl-sdr.com/detecting-the-geminids-meteor-shower-with-an-indoor-dipole-rtl-sdr-and-the-graves-radar/",
+    "keywords": [
+      "geminids meteor shower",
+      "geminids meteor shower",
+      "01z score",
+      "source",
+      "sdr",
+      "sdr",
+      "rtl",
+      "rtl",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Detecting the Geminids Meteor Shower with RTL-SDR > Source: hackernews | Category: news | 2026-12-22T08:00:01Z Score: 8 | Comments: 0"
+  },
+  "032138ad39f481e1": {
+    "file": "corpus/hackernews/mutable_cc_blog_deepseek-is-crushing-anthropic_fa68a83edd.md",
+    "source": "hackernews",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "keywords": [
+      "influence government regulations",
+      "influence government regulations",
+      "deepseek prices may",
+      "deepseek prices may",
+      "causing anthropic",
+      "causing anthropic",
+      "55z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# DeepSeek prices may be causing Anthropic to influence government regulations > Source: hackernews | Category: news | 2026-12-22T07:59:55Z Score: 523 | Comments: 198"
+  },
+  "f2edc7e456616944": {
+    "file": "corpus/hackernews/watchdog_io_blog_replay_b224e4d356.md",
+    "source": "hackernews",
+    "title": "I recorded 28 seconds in 138,583 bytes",
+    "url": "https://watchdog.io/blog/replay",
+    "keywords": [
+      "recorded 28 seconds",
+      "recorded 28 seconds",
+      "583 bytes",
+      "583 bytes",
+      "57z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# I recorded 28 seconds in 138,583 bytes > Source: hackernews | Category: news | 2026-12-22T07:59:57Z Score: 11 | Comments: 1"
+  },
+  "df938b5d6da11381": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_vercel-schedules-now-supports-the-conta_a4ee74e23d.md",
+    "source": "vercel-blog",
+    "title": "Vercel Schedules now supports the Container Runtime",
+    "url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+    "keywords": [
+      "07z vercel schedules",
+      "vercel schedules",
+      "vercel schedules",
+      "container runtime",
+      "container runtime",
+      "container runtime",
+      "vercel",
+      "supports",
+      "supports",
+      "supports"
+    ],
+    "summary": "# Vercel Schedules now supports the Container Runtime > Source: vercel-blog | Category: news | 2026-12-22T08:00:07Z Vercel Schedules now supports the Container Runtime"
+  },
+  "8f4c5dba5210c2a3": {
+    "file": "corpus/devto/dev_to_divyesh5981_a-new-programming-language-just-dropped-m_efd779a911.md",
+    "source": "devto",
+    "title": "A New Programming Language Just Dropped. Meet Rattle!",
+    "url": "https://dev.to/divyesh5981/a-new-programming-language-just-dropped-meet-rattle-3nj2",
+    "keywords": [
+      "new programming language",
+      "new programming language",
+      "programming language",
+      "wants proof",
+      "meet rattle",
+      "meet rattle",
+      "06z anthropic",
+      "trust",
+      "tests",
+      "source"
+    ],
+    "summary": "# A New Programming Language Just Dropped. > Source: devto | Category: news | 2026-12-22T08:00:06Z Anthropic just dropped a programming language, and it doesn't trust your tests."
+  },
+  "f7e80b1380e837db": {
+    "file": "corpus/devto/dev_to_numbpill3d_stop-giving-your-ai-agent-things-to-do-giv_29ee9dd7eb.md",
+    "source": "devto",
+    "title": "Stop Giving Your AI Agent Things to Do. Give It Things It Must Never Do.",
+    "url": "https://dev.to/numbpill3d/stop-giving-your-ai-agent-things-to-do-give-it-things-it-must-never-do-1aa6",
+    "keywords": [
+      "increasingly valuable ...",
+      "ai agent things",
+      "ai agent things",
+      "stop giving",
+      "stop giving",
+      "must never",
+      "must never",
+      "computational restraint",
+      "artificial intelligence",
+      "things"
+    ],
+    "summary": "# Stop Giving Your AI Agent Things to Do. > Source: devto | Category: news | 2026-12-22T08:00:02Z An experiment in artificial intelligence, computational restraint and the increasingly valuable..."
+  },
+  "76060e758e198446": {
+    "file": "corpus/devto/dev_to_jsmanifest_typescript-using-with-asyncdisposable-in-t_a851ec6cc0.md",
+    "source": "devto",
+    "title": "TypeScript `using` With `AsyncDisposable` in Test Suites: Teardown Without `afterEach` Boilerplate",
+    "url": "https://dev.to/jsmanifest/typescript-using-with-asyncdisposable-in-test-suites-teardown-without-aftereach-boilerplate-22hl",
+    "keywords": [
+      "asyncdisposable eliminate aftereach boilerplate",
+      "test runner hooks",
+      "tying resource teardown",
+      "vitest test suites",
+      "test suites",
+      "test suites",
+      "teardown without",
+      "teardown without",
+      "scope rather",
+      "02z learn"
+    ],
+    "summary": "# TypeScript `using` With `AsyncDisposable` in Test Suites: Teardown Without `afterEach` Boilerplate > Source: devto | Category: news | 2026-12-22T08:00:02Z Learn how TypeScript's await using and AsyncDisposable eliminate afterEach boilerplate in Vitest test suites by tying resource teardown to scope rather than test runner hooks."
+  },
+  "adb8f1f0d80aa781": {
+    "file": "corpus/devto/dev_to_sunwukhan_the-same-request-rewrote-to-two-different-p_1c38165b4a.md",
+    "source": "devto",
+    "title": "The same request rewrote to two different places. Go maps were the reason",
+    "url": "https://dev.to/sunwukhan/the-same-request-rewrote-to-two-different-places-go-maps-were-the-reason-enn",
+    "keywords": [
+      "two different places",
+      "two different places",
+      "two different places",
+      "two ...",
+      "request rewrote",
+      "request rewrote",
+      "request rewrote",
+      "go maps",
+      "go maps",
+      "go maps"
+    ],
+    "summary": "# The same request rewrote to two different places. The same request rewrote to two different places. Go maps were the reason   On Dec 18, two..."
+  },
+  "2070cfe24e20a7b7": {
+    "file": "corpus/devto/dev_to_etxcfnkyhvum_3-copy-paste-late-invoice-email-template_36b21721d3.md",
+    "source": "devto",
+    "title": "3 Copy-Paste Late Invoice Email Templates (Plus How to Stop Late Payments for Good)",
+    "url": "https://dev.to/etxcfnkyhvum/3-copy-paste-late-invoice-email-templates-plus-how-to-stop-late-payments-for-good-4jd5",
+    "keywords": [
+      "stop late payments",
+      "stop late payments",
+      "missing due date",
+      "late invoice",
+      "missing boundary",
+      "money problem",
+      "3 copy",
+      "3 copy",
+      "usually",
+      "source"
+    ],
+    "summary": "# 3 Copy-Paste Late Invoice Email Templates (Plus How to Stop Late Payments for Good) > Source: devto | Category: news | 2026-12-22T08:00:05Z A late invoice is rarely a money problem."
+  },
+  "f47ce137f2db63bd": {
+    "file": "corpus/devto/dev_to_leo-lem_where-my-direction-came-from-2ke4_1fbebaf606.md",
+    "source": "devto",
+    "title": "Where My Direction Came From",
+    "url": "https://dev.to/leo-lem/where-my-direction-came-from-2ke4",
+    "keywords": [
+      "05z three early projects",
+      "settled one part",
+      "direction came",
+      "direction came",
+      "work",
+      "want",
+      "source",
+      "reactions",
+      "news",
+      "learn"
+    ],
+    "summary": "# Where My Direction Came From > Source: devto | Category: news | 2026-12-22T08:00:05Z Three early projects each settled one part of how I work."
+  },
+  "ba69c6549896eb61": {
+    "file": "corpus/devto/dev_to_esproc_spl_ai-style-text-programming-in-sql-how-far-c_41c0f46a0e.md",
+    "source": "devto",
+    "title": "AI-Style Text Programming in SQL: How Far Can You Get Without an LLM?",
+    "url": "https://dev.to/esproc_spl/ai-style-text-programming-in-sql-how-far-can-you-get-without-an-llm-1fij",
+    "keywords": [
+      "style text programming",
+      "style text programming",
+      "text programming",
+      "get without",
+      "get without",
+      "sql",
+      "sql",
+      "source",
+      "reactions",
+      "orders"
+    ],
+    "summary": "# AI-Style Text Programming in SQL: How Far Can You Get Without an LLM? Simple SQL already looks like English, a kind of text programming. For example, find the orders over..."
+  },
+  "73d4435896dbefc1": {
+    "file": "corpus/devto/dev_to_utsav_shrestha_9d774e9499_databricks-data-engineer-pr_50f0ca28d6.md",
+    "source": "devto",
+    "title": "Databricks Data Engineer Professional exam (Oct 2026 outline): what's on it, how to study, and 3 worked questions",
+    "url": "https://dev.to/utsav_shrestha_9d774e9499/databricks-data-engineer-professional-exam-oct-2026-outline-whats-on-it-how-to-study-and-3-1328",
+    "keywords": [
+      "data engineer professional certification",
+      "oct 2026 outline ):",
+      "oct 2026 outline ):",
+      "new exam guide",
+      "9 october ...",
+      "3 worked questions",
+      "3 worked questions",
+      "05z databricks published",
+      "2026",
+      "study"
+    ],
+    "summary": "# Databricks Data Engineer Professional exam (Oct 2026 outline): what's on it, how to study, and 3 worked questions > Source: devto | Category: news | 2026-12-22T08:00:05Z Databricks published a new exam guide for the Data Engineer Professional certification on 9 October..."
+  },
+  "3a60c44394f5ab3a": {
+    "file": "corpus/devto/dev_to_godwin_oluowho_1029677c27_how-i-went-from-936-failed-_ea6143e452.md",
+    "source": "devto",
+    "title": "How I Went From 93.6% Failed Requests to Zero in FastJobs",
+    "url": "https://dev.to/godwin_oluowho_1029677c27/how-i-went-from-936-failed-requests-to-zero-in-fastjobs-b4",
+    "keywords": [
+      "source background job library",
+      "sql ...",
+      "failed requests",
+      "failed requests",
+      "06z fastjobs",
+      "source",
+      "fastjobs",
+      "fastjobs",
+      "zero",
+      "zero"
+    ],
+    "summary": "# How I Went From 93.6% Failed Requests to Zero in FastJobs FastJobs is my open-source background job library for .NET. I load-tested it with NBomber and the SQL..."
+  },
+  "d91a4ccf0bc94487": {
+    "file": "corpus/devto/dev_to_mmvergara_i-built-a-site-that-animates-how-llms-work-_f050ad6d1f.md",
+    "source": "devto",
+    "title": "I built a site that animates how LLMs work",
+    "url": "https://dev.to/mmvergara/i-built-a-site-that-animates-how-llms-work-3ij",
+    "keywords": [
+      "04z 26 animated",
+      "llms work",
+      "llms work",
+      "kv cache",
+      "step lessons",
+      "step",
+      "tokens",
+      "source",
+      "site",
+      "site"
+    ],
+    "summary": "# I built a site that animates how LLMs work > Source: devto | Category: news | 2026-12-22T08:00:04Z 26 animated, step-by-step lessons on tokens, embeddings, attention, sampling and the KV cache, with short Python beside every step."
+  },
+  "58d3666434b38b05": {
+    "file": "corpus/devto/dev_to_sylwia-lask_how-much-ai-does-a-toaster-actually-need-_82fe9222ad.md",
+    "source": "devto",
+    "title": "How Much AI Does a Toaster Actually Need?",
+    "url": "https://dev.to/sylwia-lask/how-much-ai-does-a-toaster-actually-need-4h5m",
+    "keywords": [
+      "toaster actually need",
+      "toaster actually need",
+      "pretty big deal",
+      "means buying presents",
+      "much ai",
+      "much ai",
+      "everyone ....",
+      "source",
+      "reactions",
+      "poland"
+    ],
+    "summary": "# How Much AI Does a Toaster Actually Need? > Source: devto | Category: news | 2026-12-22T08:00:03Z In Poland, Christmas is a pretty big deal, and naturally, that means buying presents for everyone...."
+  },
+  "bd2bec9b0598a95c": {
+    "file": "corpus/devto/dev_to_afreenorbit_breath-map-your-webcam-can-see-when-a-sin_e6a02f0dc3.md",
+    "source": "devto",
+    "title": "Breath Map: your webcam can see when a singer runs out of air",
+    "url": "https://dev.to/afreenorbit/breath-map-your-webcam-can-see-when-a-singer-runs-out-of-air-1c1e",
+    "keywords": [
+      "presage smartspectra sdk challenge",
+      "singer runs",
+      "singer runs",
+      "round two",
+      "breath map",
+      "breath map",
+      "webcam",
+      "webcam",
+      "submission",
+      "source"
+    ],
+    "summary": "# Breath Map: your webcam can see when a singer runs out of air > Source: devto | Category: news | 2026-12-22T08:00:03Z This is a submission for the Presage SmartSpectra SDK Challenge: Round Two           What I Built   A..."
+  },
+  "56c6d3247a2cc7a1": {
+    "file": "corpus/devto/dev_to_yashksaini_my-first-core-dump-caused-by-one-word-2mpo_eae91d9831.md",
+    "source": "devto",
+    "title": "My first core dump, caused by one word",
+    "url": "https://dev.to/yashksaini/my-first-core-dump-caused-by-one-word-2mpo",
+    "keywords": [
+      "easy leetcode problem gave",
+      "first core dump",
+      "first core dump",
+      "one word",
+      "one word",
+      "one word",
+      "source",
+      "sizeof",
+      "reactions",
+      "news"
+    ],
+    "summary": "# My first core dump, caused by one word > Source: devto | Category: news | 2026-12-22T08:00:02Z An Easy LeetCode problem gave me my first C++ core dump."
+  },
+  "dd8ff6bc9d64457c": {
+    "file": "corpus/devto/dev_to_bluepanda_what-actually-makes-an-ai-system-an-agent-w_a3aa3bcb29.md",
+    "source": "devto",
+    "title": "What Actually Makes an AI System an “Agent”? (Without the Marketing Hype)",
+    "url": "https://dev.to/bluepanda/what-actually-makes-an-ai-system-an-agent-without-the-marketing-hype-2oha",
+    "keywords": [
+      "“ agent ”?",
+      "“ agent ”?",
+      "tool use",
+      "reasoning loops",
+      "mars rover",
+      "marketing hype",
+      "marketing hype",
+      "ai system",
+      "ai system",
+      "actually makes"
+    ],
+    "summary": "(Without the Marketing Hype) > Source: devto | Category: news | 2026-12-22T08:00:06Z The difference between a train on tracks and a Mars rover: how reasoning loops, tool use, and..."
+  },
+  "864f5a51af83a5be": {
+    "file": "corpus/devto/dev_to_itsblimbo_a-usdc-worth-5931-with-9-behind-it-building_a36856e653.md",
+    "source": "devto",
+    "title": "A USDC worth $5,931 with $9 behind it: building a pay-with-any-token checkout on Solana",
+    "url": "https://dev.to/itsblimbo/a-usdc-worth-5931-with-9-behind-it-building-a-pay-with-any-token-checkout-on-solana-46h",
+    "keywords": [
+      "balance times price says",
+      "token called usdc",
+      "usdc worth",
+      "usdc worth",
+      "token checkout",
+      "token checkout",
+      "worth ...",
+      "9 behind",
+      "9 behind",
+      "04z one"
+    ],
+    "summary": "# A USDC worth $5,931 with $9 behind it: building a pay-with-any-token checkout on Solana One of the wallets I test with holds a token called USDC. Balance times price says it's worth..."
+  },
+  "01d15f3c09ce7c17": {
+    "file": "corpus/devto/dev_to_narasimma_aci-automation-chennai-interview-experience_9f009bb5f4.md",
+    "source": "devto",
+    "title": "ACI Automation Chennai Interview Experience | Java Coding Round Questions for Freshers",
+    "url": "https://dev.to/narasimma/aci-automation-chennai-interview-experience-java-coding-round-questions-for-freshers-23p5",
+    "keywords": [
+      "java coding round questions",
+      "java coding round questions",
+      "java coding round questions",
+      "freshers ...",
+      "freshers",
+      "freshers",
+      "source",
+      "reactions",
+      "news",
+      "devto"
+    ],
+    "summary": "# ACI Automation Chennai Interview Experience | Java Coding Round Questions for Freshers > Source: devto | Category: news | 2026-12-22T08:00:05Z ACI Automation Chennai Interview Experience | Java Coding Round Questions for Freshers     ..."
+  },
+  "05213f33c3ba0b86": {
+    "file": "corpus/devto/dev_to_edhere_design-a-url-shortener-two-servers-pick-the-sa_535a65c07b.md",
+    "source": "devto",
+    "title": "Design a URL Shortener: Two Servers Pick the Same Short Code. Which One Wins?",
+    "url": "https://dev.to/edhere/design-a-url-shortener-two-servers-pick-the-same-short-code-which-one-wins-369p",
+    "keywords": [
+      "two servers pick",
+      "two servers pick",
+      "system design interview",
+      "url shortener",
+      "url shortener",
+      "short code",
+      "short code",
+      "one wins",
+      "one wins",
+      "going well"
+    ],
+    "summary": "# Design a URL Shortener: Two Servers Pick the Same Short Code. You're 25 minutes into a system design interview and it's going well. You've drawn the boxes for a..."
+  },
+  "98280ff158dfdf88": {
+    "file": "corpus/devto/dev_to_grumpy_walt_what-are-we-being-paid-for-exactly-2p0_c7dd9544f1.md",
+    "source": "devto",
+    "title": "What are we being paid for, exactly?",
+    "url": "https://dev.to/grumpy_walt/what-are-we-being-paid-for-exactly-2p0",
+    "keywords": [
+      "tool makes everybody",
+      "fairly steady opinion",
+      "work faster",
+      "somebody ends",
+      "source",
+      "reactions",
+      "paid",
+      "paid",
+      "news",
+      "history"
+    ],
+    "summary": "# What are we being paid for, exactly? When a tool makes everybody at work faster, somebody ends up with the gain. History has a fairly steady opinion about who."
+  },
+  "ee814b8429099a6e": {
+    "file": "corpus/devto/dev_to_yash_sonawane25_one-project-eight-books-and-a-devops-_5096e942c6.md",
+    "source": "devto",
+    "title": "One Project, Eight Books, and a DevOps Learning Plan for a Tight Budget",
+    "url": "https://dev.to/yash_sonawane25/one-project-eight-books-and-a-devops-learning-plan-for-a-tight-budget-oci",
+    "keywords": [
+      "devops learning plan",
+      "devops learning plan",
+      "tight budget",
+      "tight budget",
+      "poor ”",
+      "one project",
+      "one project",
+      "month ”",
+      "feel like",
+      "eight books"
+    ],
+    "summary": "# One Project, Eight Books, and a DevOps Learning Plan for a Tight Budget > Source: devto | Category: news | 2026-12-22T08:00:04Z “I'm poor” and “I'm running out of money this month” can feel like the same thought when you're..."
+  },
+  "5592afe1c8b86081": {
+    "file": "corpus/devto/dev_to_heinrichneb_unpopular-opinion-adding-more-memory-to-y_20ad5901f8.md",
+    "source": "devto",
+    "title": "Unpopular opinion: Adding more memory to your AI coding agent makes it worse",
+    "url": "https://dev.to/heinrichneb/unpopular-opinion-adding-more-memory-to-your-ai-coding-agent-makes-it-worse-1o6",
+    "keywords": [
+      "ai coding agent makes",
+      "ai coding agent makes",
+      "vector databases",
+      "unpopular opinion",
+      "unpopular opinion",
+      "celebrating ...",
+      "05z everyone",
+      "cursor rules",
+      "rules",
+      "worse"
+    ],
+    "summary": "# Unpopular opinion: Adding more memory to your AI coding agent makes it worse > Source: devto | Category: news | 2026-12-22T08:00:05Z Everyone is stuffing more rules into CLAUDE.md, Cursor rules, or vector databases and celebrating..."
+  },
+  "5f3f354750f92f74": {
+    "file": "corpus/devto/dev_to_therealmrmumba_why-ai-makes-solo-devs-faster-but-team_1f0e93ba14.md",
+    "source": "devto",
+    "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+    "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+    "keywords": [
+      "teams slower",
+      "teams slower",
+      "probably changed",
+      "build alone",
+      "agent writes",
+      "source",
+      "reactions",
+      "news",
+      "life",
+      "feature"
+    ],
+    "summary": "# Why AI Makes Solo Devs Faster but Teams Slower If you build alone, AI has probably changed your life. You describe a feature, an agent writes most..."
+  },
+  "b233419e8e5e5af8": {
+    "file": "corpus/devto/dev_to_eresko_hardening-our-20mb-go-docker-agent-after-commu_9f59f592d8.md",
+    "source": "devto",
+    "title": "Hardening Our 20MB Go Docker Agent After Community Security Feedback",
+    "url": "https://dev.to/eresko/hardening-our-20mb-go-docker-agent-after-community-security-feedback-22fc",
+    "keywords": [
+      "20mb go docker agent",
+      "20mb go docker agent",
+      "20mb go ...",
+      "community security feedback",
+      "community security feedback",
+      "replaced prometheus",
+      "early write",
+      "days ago",
+      "source",
+      "shared"
+    ],
+    "summary": "# Hardening Our 20MB Go Docker Agent After Community Security Feedback > Source: devto | Category: news | 2026-12-22T08:00:04Z A few days ago, I shared an early write-up on how we replaced Prometheus and Grafana with a 20MB Go..."
+  },
+  "98301315c3dba238": {
+    "file": "corpus/devto/dev_to_vidakhoshpey22_i-built-a-3d-christmas-tree-you-can-co_72fd97b49d.md",
+    "source": "devto",
+    "title": "🎄 I Built a 3D Christmas Tree You Can Control With Your Hands",
+    "url": "https://dev.to/vidakhoshpey22/i-built-a-3d-christmas-tree-you-can-control-with-your-hands-2pdk",
+    "keywords": [
+      "3d christmas tree",
+      "3d christmas tree",
+      "could interact",
+      "source",
+      "reactions",
+      "news",
+      "mouse",
+      "keyboard"
+    ],
+    "summary": "# 🎄 I Built a 3D Christmas Tree You Can Control With Your Hands > Source: devto | Category: news | 2026-12-22T08:00:03Z What if you could interact with a 3D Christmas tree without touching your keyboard or mouse?"
+  },
+  "50471853e4fc557d": {
+    "file": "corpus/devto/dev_to_mariabk003ms_how-a-text-diff-works-i-built-word-level_3c22862fae.md",
+    "source": "devto",
+    "title": "How a Text Diff Works - I Built Word-Level Highlighting in About 150 Lines of JavaScript",
+    "url": "https://dev.to/mariabk003ms/how-a-text-diff-works-i-built-word-level-highlighting-in-about-150-lines-of-javascript-fd",
+    "keywords": [
+      "text diff works",
+      "text diff works",
+      "text compare tool",
+      "level highlighting",
+      "level highlighting",
+      "changed inside",
+      "150 lines",
+      "150 lines",
+      "built word",
+      "built word"
+    ],
+    "summary": "# How a Text Diff Works - I Built Word-Level Highlighting in About 150 Lines of JavaScript > Source: devto | Category: news | 2026-12-22T08:00:06Z I wanted the text compare tool on my site to highlight the word that changed inside a line, not just..."
+  },
+  "3e1fec88fcb13240": {
+    "file": "corpus/devto/dev_to_nesimrazon_jsonparse-silently-changes-big-numbers-a-s_9b88432413.md",
+    "source": "devto",
+    "title": "JSON.parse Silently Changes Big Numbers: A Strict Parser",
+    "url": "https://dev.to/nesimrazon/jsonparse-silently-changes-big-numbers-a-strict-parser-6oe",
+    "keywords": [
+      "parse turns 12345678901234567890",
+      "strict parser",
+      "strict parser",
+      "reports line",
+      "another number",
+      "source",
+      "reactions",
+      "news",
+      "json",
+      "json"
+    ],
+    "summary": "# JSON.parse Silently Changes Big Numbers: A Strict Parser > Source: devto | Category: news | 2026-12-22T08:00:04Z Why JSON.parse turns 12345678901234567890 into another number, and how a small strict RFC 8259 parser keeps digits and reports line and column."
+  },
+  "eb691e8ff614c7a3": {
+    "file": "corpus/devto/dev_to_ionutanin_a-hash-only-csp-header-on-a-static-astro-7-_8e7b34cf2b.md",
+    "source": "devto",
+    "title": "A hash-only CSP header on a static Astro 7 site, without unsafe-inline",
+    "url": "https://dev.to/ionutanin/a-hash-only-csp-header-on-a-static-astro-7-site-without-unsafe-inline-3pe6",
+    "keywords": [
+      "static astro 7 site",
+      "static astro 7 site",
+      "small node server",
+      "without unsafe",
+      "without unsafe",
+      "csp header",
+      "csp header",
+      "static",
+      "source",
+      "rules"
+    ],
+    "summary": "# A hash-only CSP header on a static Astro 7 site, without unsafe-inline My portfolio is a static-first Astro 7 site served by a small Node server. One of my rules for it was..."
+  },
+  "6a3d00ff3041ab23": {
+    "file": "corpus/design/sidebar_io_out_50269_ref_rss_e96b6c6cf3.md",
+    "source": "design",
+    "title": "[sidebar-io] Compressing the world",
+    "url": "https://sidebar.io/out/50269?ref=rss",
+    "keywords": [
+      "training moves",
+      "scientific data",
+      "3d structure",
+      "56z compressing",
+      "compressing",
+      "compressing",
+      "world",
+      "world",
+      "world",
+      "source"
+    ],
+    "summary": "# [sidebar-io] Compressing the world Compressing the world How pre-training moves from language to code and scientific data, with Claude models learning protein sequences and 3D structure."
+  },
+  "84c187a153190aab": {
+    "file": "corpus/design/sidebar_io_out_50268_ref_rss_eef43f249c.md",
+    "source": "design",
+    "title": "[sidebar-io] The collapse of insects",
+    "url": "https://sidebar.io/out/50268?ref=rss",
+    "keywords": [
+      "diverse group",
+      "consequences could",
+      "trouble",
+      "source",
+      "sidebar",
+      "sidebar",
+      "planet",
+      "organisms"
+    ],
+    "summary": "# [sidebar-io] The collapse of insects The collapse of insects The most diverse group of organisms on the planet are in trouble and the consequences could be dire."
+  },
+  "5e33a61e1dd2b135": {
+    "file": "corpus/design/sidebar_io_out_50266_ref_rss_9f5f40b10b.md",
+    "source": "design",
+    "title": "[sidebar-io] Microinteraction examples in CSS & JS",
+    "url": "https://sidebar.io/out/50266?ref=rss",
+    "keywords": [
+      "56z microinteraction examples",
+      "microinteraction examples",
+      "microinteraction examples",
+      "timing notes",
+      "live demos",
+      "copyable html",
+      "accessibility considerations",
+      "source",
+      "sidebar",
+      "sidebar"
+    ],
+    "summary": "# [sidebar-io] Microinteraction examples in CSS & JS Microinteraction examples in CSS & JS Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript."
+  },
+  "00b673c991615c3a": {
+    "file": "corpus/design/sidebar_io_out_50265_ref_rss_4f312d1a62.md",
+    "source": "design",
+    "title": "[sidebar-io] How to innovate?",
+    "url": "https://sidebar.io/out/50265?ref=rss",
+    "keywords": [
+      "thoughts",
+      "source",
+      "sidebar",
+      "sidebar",
+      "innovation",
+      "innovate",
+      "innovate",
+      "innovate"
+    ],
+    "summary": "# [sidebar-io] How to innovate? How to innovate? Thoughts on innovation and how to do it."
+  },
+  "21b9d83346b25ed3": {
+    "file": "corpus/design/sidebar_io_out_50267_ref_rss_2d5161b6cd.md",
+    "source": "design",
+    "title": "[sidebar-io] AI can’t see (yet)",
+    "url": "https://sidebar.io/out/50267?ref=rss",
+    "keywords": [
+      "solve advanced math problems",
+      "difference explains",
+      "actually seeing",
+      "56z ai"
+    ],
+    "summary": "# [sidebar-io] AI can’t see (yet) LLMs can describe an image, but that’s not the same as actually seeing it. The difference explains why AI can solve advanced math problems, but still can’t design."
+  },
+  "2e8aad0c08854b05": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_21_gta-6-achievement-xbox-bans-demo_f63b04817b.md",
+    "source": "legal",
+    "title": "[techdirt] GTA 6 Achievement Xbox Bans Demonstrate Masnick’s Impossibility Theorem Yet Again",
+    "url": "https://www.techdirt.com/2026/12/21/gta-6-achievement-xbox-bans-demonstrate-masnicks-impossibility-theorem-yet-again/",
+    "keywords": [
+      "use case iterations",
+      "heavily populated platform",
+      "[&# 8230 ;]",
+      "impossibility theorem yet",
+      "impossibility theorem yet",
+      "impossibility theorem yet",
+      "masnick &# 8217",
+      "legitimate content moderation",
+      "impossibility theorem",
+      "&# 8217"
+    ],
+    "summary": "# [techdirt] GTA 6 Achievement Xbox Bans Demonstrate Masnick’s Impossibility Theorem Yet Again GTA 6 Achievement Xbox Bans Demonstrate Masnick’s Impossibility Theorem Yet Again That&#8217;s principally because any kind of moderation over a heavily populated platform is going to piss off some of the moderated, have [&#8230;]"
+  },
+  "dfa792d7688502d2": {
+    "file": "corpus/youtube/www_youtube_com_watch_v_ezKv7ToxU60_bfd5802356.md",
+    "source": "youtube",
+    "title": "[theo] Opus is back on top?",
+    "url": "https://www.youtube.com/watch?v=ezKv7ToxU60",
+    "keywords": [
+      "https :// t3",
+      "https :// soydev",
+      "https :// soydev",
+      "https :// games",
+      "got early access",
+      "awesome edit 🙏",
+      "gg slopwater",
+      "6 today",
+      "coderabbit want",
+      "08z opus"
+    ],
+    "summary": "# [theo] Opus is back on top? Anthropic released Claude Opus 5.6 today, and I got early access to use it, let's see what it can do Check out my Twitch, Twitter, Discord more at https://t3.gg"
   }
 }
