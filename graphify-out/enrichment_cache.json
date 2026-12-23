@@ -1047261,5 +1047261,985 @@
       "source"
     ],
     "summary": "# [smashing-magazine] Designing AI Recommendations Users Can Own AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales."
+  },
+  "5aeb9958f9023410": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_insurance-giant-sompo_f3449fcf07.md",
+    "source": "security",
+    "title": "[bleeping-comp] Insurance giant Sompo warns of breach exposing 27.6 million records",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+    "keywords": [
+      "insurance giant sompo warns",
+      "insurance giant sompo warns",
+      "cybersecurity incident disclosed earlier",
+      "6 million records",
+      "6 million records",
+      "breach exposing 27",
+      "breach exposing 27",
+      "breach exposing 27",
+      "month may"
+    ],
+    "summary": "# [bleeping-comp] Insurance giant Sompo warns of breach exposing 27.6 million records Insurance giant Sompo warns of breach exposing 27.6 million records Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records."
+  },
+  "880c3884823f4d11": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_hackers-breach-micros_f3f81b378d.md",
+    "source": "security",
+    "title": "[bleeping-comp] Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "keywords": [
+      "microsoft cloud solution provider",
+      "dicker data dicker data",
+      "largest technology distributors",
+      "accessed several tenancies",
+      "dicker data",
+      "dicker data",
+      "management environments",
+      "hackers breached",
+      "source",
+      "security"
+    ],
+    "summary": "# [bleeping-comp] Hackers breach Microsoft Cloud Partner environments at Dicker Data Hackers breach Microsoft Cloud Partner environments at Dicker Data Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies."
+  },
+  "4e0a181d64937fb7": {
+    "file": "corpus/security/www_darkreading_com_cyberattacks-data-breaches_alleged-shiny_a9e7537bd0.md",
+    "source": "security",
+    "title": "[dark-reading] Alleged ShinyHunters Members, BreachForums Founders Indicted",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+    "keywords": [
+      "allegedly playing key roles",
+      "58z alleged shinyhunters members",
+      "alleged shinyhunters members",
+      "alleged shinyhunters members",
+      "breachforums founders indicted",
+      "breachforums founders indicted",
+      "breachforums cybercrime marketplace",
+      "face trial",
+      "extortion schemes",
+      "shinyhunters"
+    ],
+    "summary": "# [dark-reading] Alleged ShinyHunters Members, BreachForums Founders Indicted Alleged ShinyHunters Members, BreachForums Founders Indicted Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace."
+  },
+  "b6d10f303073ce3b": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_31_c2245966fb.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.31 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.31",
+    "keywords": [
+      "record opentelemetry sdk spans",
+      "clarify prerender debug hints",
+      "adapter deploy tests opt",
+      "103638 ### misc changes",
+      "31 ### core changes",
+      "preserve dev validation traces",
+      "trace dev compilation",
+      "repeat every route",
+      "query param normalization",
+      "prevent auth redirects"
+    ],
+    "summary": "- Clarify prerender debug hints for intercepted routes: #103751 - perf(server): optimize dynamic route matching, path decoding, and query param normalization: #103709 - Trace dev compilation in both bundlers and flush traces while running: #103455 - Record OpenTelemetry SDK spans in Request Insights and preserve dev validation traces: #102424 - Share a sink-neutral Span with Request Insights: #102322 - Document fixes for reads that suspend inside a Suspense fallback: #103736 - Turbopack: don't r"
+  },
+  "d5e2106f0f50be13": {
+    "file": "corpus/github-releases/github_com_openai_openai-python_releases_tag_v3_76_0_bdfdd89e7a.md",
+    "source": "github-releases",
+    "title": "openai/openai-python v3.76.0 released",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+    "keywords": [
+      "** api :** show",
+      "0 ... v3",
+      "python — v3",
+      "53z ## openai",
+      "0 ##",
+      "11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7 ))",
+      "0 released",
+      "0 released",
+      "### features",
+      "python v3"
+    ],
+    "summary": "# openai/openai-python v3.76.0 released > Source: github-releases | Category: changelog | 2026-12-23T00:58:53Z * **api:** show which project rate limits inherit organization defaults ([#4547](https://github.com/openai/openai-python/issues/4547)) ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))"
+  },
+  "cd650dcdde2f3a80": {
+    "file": "corpus/hackernews/jcgt_org_published_0015_02_05_d037d7e59c.md",
+    "source": "hackernews",
+    "title": "Curved-space VR rendering using flat-space game engines",
+    "url": "https://jcgt.org/published/0015/02/05/",
+    "keywords": [
+      "space game engines",
+      "space game engines",
+      "00z score",
+      "source",
+      "news",
+      "hackernews",
+      "curved",
+      "curved",
+      "comments",
+      "category"
+    ],
+    "summary": "# Curved-space VR rendering using flat-space game engines > Source: hackernews | Category: news | 2026-12-23T00:58:00Z Score: 9 | Comments: 1"
+  },
+  "c4d2152889a695d5": {
+    "file": "corpus/hackernews/johnaugust_com_2026_web-images-quietly-leak-private-informat_2ddce9acaf.md",
+    "source": "hackernews",
+    "title": "Web images leak private information",
+    "url": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
+    "keywords": [
+      "59z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "23t00"
+    ],
+    "summary": "# Web images leak private information > Source: hackernews | Category: news | 2026-12-23T00:57:59Z Score: 26 | Comments: 7"
+  },
+  "b52c7243cf24872a": {
+    "file": "corpus/hackernews/arxiv_org_abs_2612_32595_b27d7dc2f2.md",
+    "source": "hackernews",
+    "title": "Making AI represent knowledge more accurately using less space",
+    "url": "https://arxiv.org/abs/2612.32595",
+    "keywords": [
+      "making ai represent knowledge",
+      "making ai represent knowledge",
+      "accurately using less space",
+      "accurately using less space",
+      "00z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Making AI represent knowledge more accurately using less space > Source: hackernews | Category: news | 2026-12-23T00:58:00Z Score: 52 | Comments: 9"
+  },
+  "b7e04924e88ce018": {
+    "file": "corpus/hackernews/humanparadox_org_i-do-not-consent-to-be-governed-by-ai-corpo_2a49824d27.md",
+    "source": "hackernews",
+    "title": "I do not consent to be governed by AI corporations",
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "keywords": [
+      "ai corporations",
+      "ai corporations",
+      "00z score",
+      "source",
+      "news",
+      "hackernews",
+      "governed",
+      "governed",
+      "consent",
+      "consent"
+    ],
+    "summary": "# I do not consent to be governed by AI corporations > Source: hackernews | Category: news | 2026-12-23T00:58:00Z Score: 369 | Comments: 160"
+  },
+  "fba72259e6d7cddc": {
+    "file": "corpus/hackernews/arxiv_org_abs_1808_00659_730864a0b7.md",
+    "source": "hackernews",
+    "title": "Chaff Bugs: Deterring Attackers by Making Software Buggier",
+    "url": "https://arxiv.org/abs/1808.00659",
+    "keywords": [
+      "making software buggier",
+      "making software buggier",
+      "deterring attackers",
+      "deterring attackers",
+      "chaff bugs",
+      "chaff bugs",
+      "02z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Chaff Bugs: Deterring Attackers by Making Software Buggier > Source: hackernews | Category: news | 2026-12-23T00:58:02Z Score: 4 | Comments: 1"
+  },
+  "50d8044390a9a341": {
+    "file": "corpus/hackernews/teddyaryono_dev_melbourne-one-tram-stop-at-a-time_b94f6dd41d.md",
+    "source": "hackernews",
+    "title": "Melbourne, One Tram Stop at a Time",
+    "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
+    "keywords": [
+      "one tram stop",
+      "one tram stop",
+      "59z score",
+      "time",
+      "time",
+      "source",
+      "news",
+      "melbourne",
+      "melbourne",
+      "hackernews"
+    ],
+    "summary": "# Melbourne, One Tram Stop at a Time > Source: hackernews | Category: news | 2026-12-23T00:57:59Z Score: 42 | Comments: 6"
+  },
+  "7f5e726caa793326": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51016411_4a827bcadd.md",
+    "source": "hackernews",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "keywords": [
+      "train large language models",
+      "train llms .< p",
+      "removed .< p",
+      "sets us apart",
+      "org snapshot ),",
+      "customers never need",
+      "org &# x2f",
+      "org &# x2f",
+      "hub &# x2f",
+      "hub &# x2f"
+    ],
+    "summary": "# Cloudflare's Responsible AI page stops saying they don't train LLMs on your data > Source: hackernews | Category: news | 2026-12-23T00:57:58Z On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p>https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.com&#x2F;trust-hub&#x2F;responsible-ai&#x2F;<p>By December 15 (the"
+  },
+  "c658833ee9044d24": {
+    "file": "corpus/hackernews/arxiv_org_abs_2612_03914_8e1df32a54.md",
+    "source": "hackernews",
+    "title": "I Know Better Than You': Evaluating Silent Instruction Overrides Across 15 LLMs",
+    "url": "https://arxiv.org/abs/2612.03914",
+    "keywords": [
+      "know better",
+      "know better",
+      "03z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "23t00"
+    ],
+    "summary": "# \"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs > Source: hackernews | Category: news | 2026-12-23T00:58:03Z Score: 13 | Comments: 1"
+  },
+  "2d856ee916855407": {
+    "file": "corpus/hackernews/theconsensus_dev_p_2026_12_20_the-job-market-in-software-inf_345550a232.md",
+    "source": "hackernews",
+    "title": "The job market in software infrastructure, 2026",
+    "url": "https://theconsensus.dev/p/2026/12/20/the-job-market-in-software-infrastructure.html",
+    "keywords": [
+      "software infrastructure",
+      "software infrastructure",
+      "job market",
+      "job market",
+      "01z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The job market in software infrastructure, 2026 > Source: hackernews | Category: news | 2026-12-23T00:58:01Z Score: 8 | Comments: 0"
+  },
+  "23180a127b314c3e": {
+    "file": "corpus/hackernews/mistral_ai_pricing_19e67a7be9.md",
+    "source": "hackernews",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "keywords": [
+      "mistral launching new max",
+      "mistral launching new max",
+      "vibe usage",
+      "vibe usage",
+      "57z score",
+      "tier",
+      "tier",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Mistral launching new Max-Tier: $1.8k in Vibe usage > Source: hackernews | Category: news | 2026-12-23T00:57:57Z Score: 122 | Comments: 30"
+  },
+  "18af5187e50a5f1b": {
+    "file": "corpus/hackernews/sites_stat_columbia_edu_gelman_research_published_bell_pdf_c7dd4ddd54.md",
+    "source": "hackernews",
+    "title": "What made Bell Labs special? (2012) [pdf]",
+    "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+    "keywords": [
+      "made bell labs special",
+      "made bell labs special",
+      "58z score",
+      "source",
+      "pdf",
+      "pdf",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# What made Bell Labs special? > Source: hackernews | Category: news | 2026-12-23T00:57:58Z Score: 12 | Comments: 5"
+  },
+  "4a59840c8b066d3d": {
+    "file": "corpus/hackernews/shop_boox_com_products_picco_987c36a05f.md",
+    "source": "hackernews",
+    "title": "BOOX Picco",
+    "url": "https://shop.boox.com/products/picco",
+    "keywords": [
+      "boox picco",
+      "boox picco",
+      "58z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# BOOX Picco > Source: hackernews | Category: news | 2026-12-23T00:57:58Z Score: 55 | Comments: 42"
+  },
+  "a99a1f94a3b1f919": {
+    "file": "corpus/hackernews/jaronpate_com_writing_2026_letting-go_b817562b5e.md",
+    "source": "hackernews",
+    "title": "letting go of an identity",
+    "url": "https://jaronpate.com/writing/2026/letting-go",
+    "keywords": [
+      "letting go",
+      "letting go",
+      "57z score",
+      "source",
+      "news",
+      "identity",
+      "identity",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# letting go of an identity > Source: hackernews | Category: news | 2026-12-23T00:57:57Z Score: 14 | Comments: 4"
+  },
+  "992a9e411a49787f": {
+    "file": "corpus/hackernews/www_themarginalian_org_2026_12_20_annabel-olson-usgs_f44b85b2e3.md",
+    "source": "hackernews",
+    "title": "A woman who mapped the moon",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "keywords": [
+      "56z score",
+      "woman",
+      "woman",
+      "source",
+      "news",
+      "moon",
+      "moon",
+      "mapped",
+      "mapped",
+      "hackernews"
+    ],
+    "summary": "# A woman who mapped the moon > Source: hackernews | Category: news | 2026-12-23T00:57:56Z Score: 32 | Comments: 0"
+  },
+  "f3c3d824c39833d3": {
+    "file": "corpus/hackernews/libraries_ink_2bdaeab98c.md",
+    "source": "hackernews",
+    "title": "Show HN: Libraries.ink – a home for the books you own",
+    "url": "https://libraries.ink",
+    "keywords": [
+      "show hn",
+      "show hn",
+      "ink –",
+      "ink –",
+      "02z score",
+      "source",
+      "news",
+      "libraries",
+      "libraries",
+      "home"
+    ],
+    "summary": "# Show HN: Libraries.ink – a home for the books you own > Source: hackernews | Category: news | 2026-12-23T00:58:02Z Score: 5 | Comments: 1"
+  },
+  "6006af7ad7273b05": {
+    "file": "corpus/hackernews/github_com_Prestical_BreadPilot_ac422c03a8.md",
+    "source": "hackernews",
+    "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
+    "url": "https://github.com/Prestical/BreadPilot",
+    "keywords": [
+      "breadpilot update v0",
+      "breadpilot update v0",
+      "show hn",
+      "show hn",
+      "arduino uno",
+      "arduino uno",
+      "02z score",
+      "source",
+      "pico",
+      "pico"
+    ],
+    "summary": "# Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno > Source: hackernews | Category: news | 2026-12-23T00:58:02Z Score: 12 | Comments: 0"
+  },
+  "70c641dce7f32e80": {
+    "file": "corpus/hackernews/social_anoxinon_de_Codeberg_117831508891479730_45e4a3969f.md",
+    "source": "hackernews",
+    "title": "Forgejo source repository compromised by disgruntled contributor",
+    "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+    "keywords": [
+      "forgejo source repository compromised",
+      "forgejo source repository compromised",
+      "disgruntled contributor",
+      "disgruntled contributor",
+      "59z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Forgejo source repository compromised by disgruntled contributor > Source: hackernews | Category: news | 2026-12-23T00:57:59Z Score: 30 | Comments: 2"
+  },
+  "0842d8f2aeb375e7": {
+    "file": "corpus/hackernews/silkcompute_com_f00a674ed4.md",
+    "source": "hackernews",
+    "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+    "url": "https://silkcompute.com/",
+    "keywords": [
+      "deepseek v4",
+      "deepseek v4",
+      "1 pro",
+      "1 pro",
+      "1 flash",
+      "1 flash",
+      "01z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3 > Source: hackernews | Category: news | 2026-12-23T00:58:01Z Score: 19 | Comments: 0"
+  },
+  "b7e5ff3c7e89124d": {
+    "file": "corpus/hackernews/www_deadlanguagesociety_com_p_i-love-you-william-morris_2f003fd780.md",
+    "source": "hackernews",
+    "title": "I love you, William Morris",
+    "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+    "keywords": [
+      "william morris",
+      "william morris",
+      "57z score",
+      "source",
+      "news",
+      "love",
+      "love",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# I love you, William Morris > Source: hackernews | Category: news | 2026-12-23T00:57:57Z Score: 15 | Comments: 1"
+  },
+  "39de2c93ee5c7eee": {
+    "file": "corpus/hackernews/tellviolet_com_17f9cbb0bb.md",
+    "source": "hackernews",
+    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "url": "https://tellviolet.com/",
+    "keywords": [
+      "smartphone operating system built",
+      "smartphone operating system built",
+      "sel4 microkernel",
+      "sel4 microkernel",
+      "57z score",
+      "violetos",
+      "violetos",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# VioletOS: Smartphone operating system built on the seL4 microkernel > Source: hackernews | Category: news | 2026-12-23T00:57:57Z Score: 62 | Comments: 15"
+  },
+  "a3c8fa323cd1cfaa": {
+    "file": "corpus/hackernews/johncarlosbaez_wordpress_com_2026_12_21_post-millennium-prob_2646fb6383.md",
+    "source": "hackernews",
+    "title": "Post-Millennium Problems",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+    "keywords": [
+      "millennium problems",
+      "millennium problems",
+      "01z score",
+      "source",
+      "post",
+      "post",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Post-Millennium Problems > Source: hackernews | Category: news | 2026-12-23T00:58:01Z Score: 39 | Comments: 21"
+  },
+  "8f6e4a87aaa37fde": {
+    "file": "corpus/hackernews/openai_com_index_openai-safety-cases-update_05a303217c.md",
+    "source": "hackernews",
+    "title": "An update on OpenAI's approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update/",
+    "keywords": [
+      "safety cases",
+      "safety cases",
+      "58z score",
+      "update",
+      "update",
+      "source",
+      "openai",
+      "openai",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# An update on OpenAI's approach to safety cases > Source: hackernews | Category: news | 2026-12-23T00:57:58Z Score: 40 | Comments: 5"
+  },
+  "72e4dec6b6e7ea8a": {
+    "file": "corpus/hackernews/www_cia_gov_legacy_museum_artifact_insectothopter_54fb7ed26c.md",
+    "source": "hackernews",
+    "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+    "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+    "keywords": [
+      "tiny robot",
+      "tiny robot",
+      "00z score",
+      "source",
+      "news",
+      "insectothopter",
+      "insectothopter",
+      "hackernews",
+      "comments",
+      "cia"
+    ],
+    "summary": "# Insectothopter, a tiny robot from the 70s by the CIA > Source: hackernews | Category: news | 2026-12-23T00:58:00Z Score: 22 | Comments: 8"
+  },
+  "1c3b4472fd6fb85a": {
+    "file": "corpus/hackernews/bookedos_dev_535de14d8d.md",
+    "source": "hackernews",
+    "title": "BookedOS: Community Driven Android E-Ink Experience",
+    "url": "https://bookedos.dev/",
+    "keywords": [
+      "community driven android e",
+      "community driven android e",
+      "ink experience",
+      "ink experience",
+      "02z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# BookedOS: Community Driven Android E-Ink Experience > Source: hackernews | Category: news | 2026-12-23T00:58:02Z Score: 43 | Comments: 12"
+  },
+  "7ded6a7d451e0260": {
+    "file": "corpus/devops/kubernetes_io_blog_2026_12_22_kubernetes-v1-38-seccomp-profi_17a66de050.md",
+    "source": "devops",
+    "title": "[kubernetes] Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+    "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+    "keywords": [
+      "api server rejects tags",
+      "ref field must name",
+      "registries already solve",
+      "security profiles operator",
+      "container cannot start",
+      "sha256 :& lt",
+      "profile lives apart",
+      "container runtime merges",
+      "feature needs support",
+      "seccomp profile restricts"
+    ],
+    "summary": "Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. How it works    A Pod or a container references the profile like this: securityContext  : seccompProfile  : type  :     OCI oci  : ref  :     registry.example.com/profiles/app@sha256:&lt;digest&gt; The  oci.ref  field must name the registry and be pinned by a  sha256 , sha384  or  sha512  digest. The API server rejects tags and references without a registry."
+  },
+  "b719993e6f62367d": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_batch-processing-now-available-on-ai-ga_f415254ba0.md",
+    "source": "vercel-blog",
+    "title": "Batch processing now available in beta on AI Gateway",
+    "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+    "keywords": [
+      "08z batch processing",
+      "batch processing",
+      "batch processing",
+      "ai gateway",
+      "ai gateway",
+      "ai gateway",
+      "vercel",
+      "source",
+      "news",
+      "category"
+    ],
+    "summary": "# Batch processing now available in beta on AI Gateway > Source: vercel-blog | Category: news | 2026-12-23T00:58:08Z Batch processing now available in beta on AI Gateway"
+  },
+  "22352b5c7cd5e9ce": {
+    "file": "corpus/devto/dev_to_luke_9fc4c3c67a3ee14_building-a-plant-quantity-calcul_0578ba2d55.md",
+    "source": "devto",
+    "title": "Building a plant quantity calculator for planted shrimp tanks in vanilla JS",
+    "url": "https://dev.to/luke_9fc4c3c67a3ee14/building-a-plant-quantity-calculator-for-planted-shrimp-tanks-in-vanilla-js-2mjm",
+    "keywords": [
+      "plant quantity calculator",
+      "plant quantity calculator",
+      "planted shrimp tanks",
+      "planted shrimp tanks",
+      "planted tank",
+      "vanilla js",
+      "vanilla js",
+      "shopping step",
+      "rotala ...",
+      "people guess"
+    ],
+    "summary": "# Building a plant quantity calculator for planted shrimp tanks in vanilla JS > Source: devto | Category: news | 2026-12-23T00:58:07Z When you set up a planted tank, the shopping step is where people guess."
+  },
+  "f24a34a328a3112c": {
+    "file": "corpus/devto/dev_to_ricowardana_drillo-20-is-out-100k-logssec-025s-search_fef4f9ebb2.md",
+    "source": "devto",
+    "title": "Drillo 2.0 is out: 100k logs/sec, 0.25s search delay, and zero lost logs on crash (vs VictoriaLogs & Loki)",
+    "url": "https://dev.to/ricowardana/drillo-20-is-out-100k-logssec-025s-search-delay-and-zero-lost-logs-on-crash-vs-victorialogs-352",
+    "keywords": [
+      "25s search delay",
+      "25s search delay",
+      "zero lost logs",
+      "zero lost logs",
+      "host logs",
+      "100k logs",
+      "100k logs",
+      "vs victorialogs",
+      "vs victorialogs",
+      "uncomfortable ..."
+    ],
+    "summary": "# Drillo 2.0 is out: 100k logs/sec, 0.25s search delay, and zero lost logs on crash (vs VictoriaLogs & Loki) > Source: devto | Category: news | 2026-12-23T00:58:06Z When you self-host logs on a modest server, you usually have to make an uncomfortable..."
+  },
+  "75facdd7b602c96d": {
+    "file": "corpus/devto/dev_to_blackgirlbytes_how-i-made-my-voice-agent-respond-fast_e8c9408c58.md",
+    "source": "devto",
+    "title": "How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra",
+    "url": "https://dev.to/blackgirlbytes/how-i-made-my-voice-agent-respond-faster-with-jev-and-gpt-63-astra-iki",
+    "keywords": [
+      "voice agent respond faster",
+      "voice agent respond faster",
+      "linkedin · december 18",
+      "06z originally published",
+      "2026 linkedin animation",
+      "remember ...",
+      "3 astra",
+      "3 astra",
+      "2026",
+      "source"
+    ],
+    "summary": "# How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra > Source: devto | Category: news | 2026-12-23T00:58:06Z Originally published on LinkedIn · December 18, 2026  LinkedIn animation  How many of you remember..."
+  },
+  "8a1ce8273b0998e7": {
+    "file": "corpus/devto/dev_to_ssudeepgowda55_14-day-money-back-guarantee-unless-you_2f26c63f6d.md",
+    "source": "devto",
+    "title": "14-day money-back guarantee, unless you pay in crypto: an OpenClaw agent that reads both pages first",
+    "url": "https://dev.to/ssudeepgowda55/14-day-money-back-guarantee-unless-you-pay-in-crypto-an-openclaw-agent-that-reads-both-pages-first-1k8d",
+    "keywords": [
+      "round 2",
+      "pricing ...",
+      "pages first",
+      "pages first",
+      "openclaw challenge",
+      "openclaw agent",
+      "openclaw agent",
+      "day money",
+      "day money",
+      "back guarantee"
+    ],
+    "summary": "# 14-day money-back guarantee, unless you pay in crypto: an OpenClaw agent that reads both pages first This is a submission for the OpenClaw Challenge: Round 2. What it does   Mullvad's pricing..."
+  },
+  "f60928d9e8a9abf5": {
+    "file": "corpus/devto/dev_to_startupcafe_software-forged-in-fire-3cdl_311ee68ed1.md",
+    "source": "devto",
+    "title": "Software Forged in Fire",
+    "url": "https://dev.to/startupcafe/software-forged-in-fire-3cdl",
+    "keywords": [
+      "software forged",
+      "software forged",
+      "software",
+      "throwing",
+      "think",
+      "source",
+      "reactions",
+      "news",
+      "fire",
+      "fire"
+    ],
+    "summary": "# Software Forged in Fire > Source: devto | Category: news | 2026-12-23T00:58:07Z I think there are very few developers as crazy as I am, developing their software by throwing it from..."
+  },
+  "d3bf192508677c07": {
+    "file": "corpus/devto/dev_to_exastro_comm_how-to-stop-a-running-ansible-playbook-f_de6d1a04cc.md",
+    "source": "devto",
+    "title": "How to Stop a Running Ansible Playbook from the AI Assistant in Exastro",
+    "url": "https://dev.to/exastro_comm/how-to-stop-a-running-ansible-playbook-from-the-ai-assistant-in-exastro-52cc",
+    "keywords": [
+      "running ansible playbook",
+      "running ansible playbook",
+      "want ai agents",
+      "ai assistant",
+      "ai assistant",
+      "readers like",
+      "stop",
+      "stop",
+      "source",
+      "reactions"
+    ],
+    "summary": "# How to Stop a Running Ansible Playbook from the AI Assistant in Exastro > Source: devto | Category: news | 2026-12-23T00:58:04Z About this article   This article is for readers like these:   You want AI agents to do your..."
+  },
+  "ea30ee22a20bd27e": {
+    "file": "corpus/devto/dev_to_khriztianmoreno_evidence-first-review-how-i-review-th_a8ee97526e.md",
+    "source": "devto",
+    "title": "Evidence-First Review: How I Review the Code AI Hands Me",
+    "url": "https://dev.to/khriztianmoreno/evidence-first-review-how-i-review-the-code-ai-hands-me-gl",
+    "keywords": [
+      "code ai hands",
+      "code ai hands",
+      "06z picture daniela",
+      "third round",
+      "backend developer",
+      "first review",
+      "first review",
+      "review",
+      "review",
+      "tuesday"
+    ],
+    "summary": "# Evidence-First Review: How I Review the Code AI Hands Me > Source: devto | Category: news | 2026-12-23T00:58:06Z Picture Daniela, a backend developer in Medellín, on a Tuesday at 10 a.m. She's in the third round of..."
+  },
+  "1d8877c8ce5c62d9": {
+    "file": "corpus/devto/dev_to_paullovelace_arc-browser-is-dead-accounts-deactivated_0664402082.md",
+    "source": "devto",
+    "title": "Arc Browser Is Dead: Accounts Deactivated, Data Deleted in 30 Days and Dia Takes Over",
+    "url": "https://dev.to/paullovelace/arc-browser-is-dead-accounts-deactivated-data-deleted-in-30-days-and-dia-takes-over-2cab",
+    "keywords": [
+      "deleted within 30 days",
+      "windows stopped working",
+      "every arc account",
+      "30 days",
+      "30 days",
+      "data deleted",
+      "data deleted",
+      "account data",
+      "arc browser",
+      "arc browser"
+    ],
+    "summary": "# Arc Browser Is Dead: Accounts Deactivated, Data Deleted in 30 Days and Dia Takes Over Arc for Mac and Windows stopped working on December 22, 2026, every Arc account was deactivated, and account data is deleted within 30 days. What still works, what Dia imports, what is lost for good, and the Dia pricing math checked December 23, 2026."
+  },
+  "76794da6dca85b6b": {
+    "file": "corpus/devto/dev_to_juristechsolutions_how-to-build-a-zero-bloat-agentsmd_cf8ed2a37e.md",
+    "source": "devto",
+    "title": "How to Build a Zero-Bloat AGENTS.md, CLAUDE.md, MCP & n8n Stack (Without $400 Courses)",
+    "url": "https://dev.to/juristechsolutions/how-to-build-a-zero-bloat-agentsmd-claudemd-mcp-n8n-stack-without-400-courses-1ign",
+    "keywords": [
+      "07z working effectively",
+      "ai coding agents",
+      "bloat agents",
+      "bloat agents",
+      "repeatable ...",
+      "n8n stack",
+      "n8n stack",
+      "400 courses",
+      "400 courses",
+      "claude code"
+    ],
+    "summary": "# How to Build a Zero-Bloat AGENTS.md, CLAUDE.md, MCP & n8n Stack (Without $400 Courses) > Source: devto | Category: news | 2026-12-23T00:58:07Z Working effectively with AI coding agents (Claude Code, Cursor, Antigravity) comes down to repeatable..."
+  },
+  "3baf228b3aaba191": {
+    "file": "corpus/devto/dev_to_blackgirlbytes_building-a-baby-registry-with-my-voice_acb5265b6d.md",
+    "source": "devto",
+    "title": "Building a Baby Registry with My Voice",
+    "url": "https://dev.to/blackgirlbytes/building-a-baby-registry-with-my-voice-1d8g",
+    "keywords": [
+      "linkedin · october 8",
+      "best years ...",
+      "05z originally published",
+      "travel back",
+      "baby registry",
+      "baby registry",
+      "2026 take",
+      "2026",
+      "voice",
+      "voice"
+    ],
+    "summary": "# Building a Baby Registry with My Voice > Source: devto | Category: news | 2026-12-23T00:58:05Z Originally published on LinkedIn · October 8, 2026    Take a moment to travel back to the best years..."
+  },
+  "ef2288f0740a3732": {
+    "file": "corpus/devto/dev_to_ssudeepgowda55_my-agent-wrote-we-need-to-break-out-of_368eda2da1.md",
+    "source": "devto",
+    "title": "My agent wrote 'we need to break out' of its loop. Then it made the same call again.",
+    "url": "https://dev.to/ssudeepgowda55/my-agent-wrote-we-need-to-break-out-of-its-loop-then-it-made-the-same-call-again-3pda",
+    "keywords": [
+      "built footnought reads ...",
+      "sentry agent tracing challenge",
+      "agent wrote",
+      "agent wrote",
+      "submission",
+      "source",
+      "reactions",
+      "news",
+      "need",
+      "need"
+    ],
+    "summary": "# My agent wrote \"we need to break out\" of its loop. Then it made the same call again. This is a submission for the Sentry Agent Tracing Challenge           What I Built   footnought reads..."
+  },
+  "f7c5db9f547c309e": {
+    "file": "corpus/devto/dev_to_kingsleyijomah_how-to-become-a-forward-deployed-engin_5001370dae.md",
+    "source": "devto",
+    "title": "How to become a forward deployed engineer: 7 steps from someone doing the job",
+    "url": "https://dev.to/kingsleyijomah/how-to-become-a-forward-deployed-engineer-7-steps-from-someone-doing-the-job-1o0d",
+    "keywords": [
+      "forward deployed engineer",
+      "forward deployed engineer",
+      "forward deployed engineer",
+      "engineer embedded inside",
+      "7 steps",
+      "7 steps",
+      "source",
+      "someone",
+      "someone",
+      "reactions"
+    ],
+    "summary": "# How to become a forward deployed engineer: 7 steps from someone doing the job > Source: devto | Category: news | 2026-12-23T00:58:06Z A forward deployed engineer (FDE) is an engineer embedded inside a customer's company."
+  },
+  "d0fea18185bec233": {
+    "file": "corpus/devto/dev_to_blackgirlbytes_jev-might-save-your-relationship-2idl_76823da5f9.md",
+    "source": "devto",
+    "title": "Jev Might Save Your Relationship 😉",
+    "url": "https://dev.to/blackgirlbytes/jev-might-save-your-relationship-2idl",
+    "keywords": [
+      "linkedin · september 18",
+      "jev might save",
+      "jev might save",
+      "05z originally published",
+      "relationship 😉",
+      "relationship 😉",
+      "past newsletters",
+      "wrote",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Jev Might Save Your Relationship 😉 > Source: devto | Category: news | 2026-12-23T00:58:05Z Originally published on LinkedIn · September 18, 2026  In one of my past newsletters, I wrote about..."
+  },
+  "0e356a8b75cd93c0": {
+    "file": "corpus/devto/dev_to_trixsec_i-built-a-zero-dependency-python-agent-harnes_d94c0b85bc.md",
+    "source": "devto",
+    "title": "I Built a Zero-Dependency Python Agent Harness That Runs in ~20 MB RAM",
+    "url": "https://dev.to/trixsec/i-built-a-zero-dependency-python-agent-harness-that-runs-in-20-mb-ram-2olm",
+    "keywords": [
+      "ai agent frameworks ship",
+      "dependency python agent harness",
+      "dependency python agent harness",
+      "heavy dependency tree",
+      "first tool ...",
+      "20 mb ram",
+      "20 mb ram",
+      "agent makes",
+      "zero",
+      "zero"
+    ],
+    "summary": "# I Built a Zero-Dependency Python Agent Harness That Runs in ~20 MB RAM > Source: devto | Category: news | 2026-12-23T00:58:06Z Most AI agent frameworks ship with a heavy dependency tree before your agent makes its first tool..."
+  },
+  "d5c2f027ba95a88a": {
+    "file": "corpus/devto/dev_to_rfoel_i-trained-a-goalkeeper-to-fail-like-the-ones-at_5371de8af8.md",
+    "source": "devto",
+    "title": "I trained a goalkeeper to fail like the ones at the World Cup",
+    "url": "https://dev.to/rfoel/i-trained-a-goalkeeper-to-fail-like-the-ones-at-the-world-cup-2phf",
+    "keywords": [
+      "2022 world cup data",
+      "saved almost everything",
+      "world cup",
+      "world cup",
+      "world cup",
+      "neural network",
+      "makes mistakes",
+      "goal line",
+      "fail like",
+      "fail like"
+    ],
+    "summary": "The keeper in my browser football game never left the goal line and saved almost everything. With 2022 World Cup data and a neural network of 10.7k numbers, he now comes out, makes mistakes and concedes 33% of shots on target. At the World Cup, it was 35%."
+  },
+  "fa2f578a6a21cd54": {
+    "file": "corpus/devto/dev_to_lahd_lull-same-breath-same-bow-only-the-timing-change_f42dff6716.md",
+    "source": "devto",
+    "title": "Lull: same breath, same bow — only the timing changed",
+    "url": "https://dev.to/lahd/lull-same-breath-same-bow-only-the-timing-changed-50l5",
+    "keywords": [
+      "presage smartspectra sdk challenge",
+      "api key :...",
+      "timing changed",
+      "timing changed",
+      "round two",
+      "bow —",
+      "bow —",
+      "submission",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Lull: same breath, same bow — only the timing changed > Source: devto | Category: news | 2026-12-23T00:58:05Z This is a submission for the Presage SmartSpectra SDK Challenge: Round Two."
+  },
+  "cefe820f8a48e1b9": {
+    "file": "corpus/devto/dev_to_blackgirlbytes_welcome-to-glass-town-building-a-softw_a22ea8bdee.md",
+    "source": "devto",
+    "title": "Welcome to Glass Town: Building a Software Factory With a Paper Trail",
+    "url": "https://dev.to/blackgirlbytes/welcome-to-glass-town-building-a-software-factory-with-a-paper-trail-1oh9",
+    "keywords": [
+      "linkedin · september 30",
+      "feels like everyone ...",
+      "07z originally published",
+      "software factory",
+      "software factory",
+      "paper trail",
+      "paper trail",
+      "glass town",
+      "glass town"
+    ],
+    "summary": "# Welcome to Glass Town: Building a Software Factory With a Paper Trail > Source: devto | Category: news | 2026-12-23T00:58:07Z Originally published on LinkedIn · September 30, 2026    If you’re on Twitter, it feels like everyone..."
+  },
+  "e5435c6ad1773fd3": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_22_dem-bill-would-pause-spacex-subs_677cbec707.md",
+    "source": "legal",
+    "title": "[techdirt] Dem Bill Would Pause SpaceX Subsidies Until Musk’s Ukraine Treason Is Investigated",
+    "url": "https://www.techdirt.com/2026/12/22/dem-bill-would-pause-spacex-subsidies-until-musks-ukraine-treason-is-investigated/",
+    "keywords": [
+      "independent [&# 8230 ;]",
+      "made available yet",
+      "administration paused dozens",
+      "trump administration",
+      "unsurprisingly profitable",
+      "ukraine treason",
+      "ukraine treason",
+      "ukraine treason",
+      "musk ’",
+      "musk ’"
+    ],
+    "summary": "# [techdirt] Dem Bill Would Pause SpaceX Subsidies Until Musk’s Ukraine Treason Is Investigated Dem Bill Would Pause SpaceX Subsidies Until Musk’s Ukraine Treason Is Investigated Not only has the administration paused dozens of environmental, labor, SEC, and other investigations into his companies, but he&#8217;s been absolutely showered with subsidies and favors."
+  },
+  "c6ad16fc87a2c61d": {
+    "file": "corpus/legal/www_eff_org_deeplinks_2026_12_eff-8th-circuit-south-dakota-l_abfe562777.md",
+    "source": "legal",
+    "title": "[eff] EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
+    "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
+    "keywords": [
+      "last places many people",
+      "including information shared online",
+      "websites like mayday ’",
+      "“ advertising ” information",
+      "advertise ” anything",
+      "digital defense fund",
+      "criminalize protected speech",
+      "communications decency act",
+      "shares information offline",
+      "online speech rights"
+    ],
+    "summary": "This month, EFF joined the    Digital Defense Fund (DDF)    in filing a    friend-of-the-court brief    to protect that information lifeline. Mayday is a non-profit that provides education about medication abortions and how to access them in the United States. Mayday does not sell, dispense, or distribute any medication itself—it simply provides information and links to external healthcare providers."
+  },
+  "d9f0332f42246efb": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_22_the-copyright-office-belongs-in-_5e7d5aa94a.md",
+    "source": "legal",
+    "title": "[techdirt] The Copyright Office Belongs In A Library, Not In The President’s Hands",
+    "url": "https://www.techdirt.com/2026/12/22/the-copyright-office-belongs-in-a-library-not-in-the-presidents-hands/",
+    "keywords": [
+      "[&# 8230 ;]",
+      "copyright office belongs",
+      "copyright office belongs",
+      "copyright office belongs",
+      "copyright office",
+      "publishing companies",
+      "president ’",
+      "president ’",
+      "president ’",
+      "president trump"
+    ],
+    "summary": "# [techdirt] The Copyright Office Belongs In A Library, Not In The President’s Hands Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long. The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12."
+  },
+  "267538f8123d7051": {
+    "file": "corpus/legal/www_eff_org_deeplinks_2026_12_section-702-reauthorized-still_233ca645f3.md",
+    "source": "legal",
+    "title": "[eff] Section 702: Reauthorized But Still Needs a Warrant Requirement",
+    "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+    "keywords": [
+      "whether domestic law enforcement",
+      "house leadership repeatedly failed",
+      "failed – several times",
+      "foreign intelligence surveillance court",
+      "foreign intelligence surveillance act",
+      "extension allows mass collection",
+      "long overdue transparency report",
+      "warrantless mass surveillance",
+      "blocked serious consideration",
+      "new congress begins"
+    ],
+    "summary": "The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. EFF has argued against 702    in Congress and in the courts for more than three decades, and any extension without a warrant requirement puts Americans’ civil liberties at risk. It is disappointing that House leadership repeatedly failed to listen to the demands of their"
   }
 }
