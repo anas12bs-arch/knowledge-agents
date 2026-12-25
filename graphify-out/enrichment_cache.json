@@ -1057519,5 +1057519,345 @@
       "isolated cli changes"
     ],
     "summary": "> Source: github-releases | Category: changelog | 2026-12-24T22:55:01Z ## What's Changed * mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in https://github.com/ollama/ollama/pull/20734 * openai: buffer streamed Responses API text and reasoning by item by @jmorganca in https://github.com/ollama/ollama/pull/20733 * parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in https://github.com/ollama/ollama/pull/20728 * openai: accept bla"
+  },
+  "1f2c6c14040d2d5d": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_35_c922d602c8.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.35 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
+    "keywords": [
+      "make state mutations atomic",
+      "deduplicate lazy response helpers",
+      "103794 ### misc changes",
+      "server ): unify sendresponse",
+      "35 ### core changes",
+      "skip module federation webpack",
+      "index immutable app page",
+      "react hooks lint rules",
+      "server ): fix edge",
+      "fix webpack default react"
+    ],
+    "summary": "- refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811 - Run Switchyard under Go's race detector in CI: #101792 - Lint Switchyard's Go code in CI: #102266 - Fix golangci-lint findings in Switchyard's Go code: #103528 - switchyard: separate picking a handler from forwarding to route.go workers: #103806 - switchyard: give each part of the Go code its own folder: #103805 - switchyard: send route.go requests with a body directly: #102115 - "
+  },
+  "f654fbd6c99254fe": {
+    "file": "corpus/hackernews/www_manton_org_2026_12_24_the-app-store-and-the_html_a8c731c29d.md",
+    "source": "hackernews",
+    "title": "The App Store and the end of software scarcity",
+    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+    "keywords": [
+      "software scarcity",
+      "software scarcity",
+      "app store",
+      "app store",
+      "36z score",
+      "source",
+      "news",
+      "hackernews",
+      "end",
+      "end"
+    ],
+    "summary": "# The App Store and the end of software scarcity > Source: hackernews | Category: news | 2026-12-25T02:51:36Z Score: 93 | Comments: 75"
+  },
+  "d2fcae3b827313a7": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51044577_2daaa1e319.md",
+    "source": "hackernews",
+    "title": "Tell HN: Merry Christmas",
+    "url": "https://news.ycombinator.com/item?id=51044577",
+    "keywords": [
+      "word “ lurker ”)",
+      "wholesome day today whether",
+      "13 years running !)",
+      "“ opinion ” point",
+      "year round !< p",
+      "happens !< p",
+      "greatest internet community",
+      "start posting consistently",
+      ".< p",
+      "technology knowledge"
+    ],
+    "summary": "Dear the greatest internet community I’ve ever been a part of (and most consistently so, 13 years running!) A couple of my posts reached the front page and I’m very grateful to have experienced that support. If you’re thinking of putting yourself out there next year, my advice is to do it (consistently) and see what happens!<p>Thanks again everyone!"
+  },
+  "2ebae4021edec87e": {
+    "file": "corpus/hackernews/github_com_ombrine_ombrine_9e68152a2a.md",
+    "source": "hackernews",
+    "title": "Ombrine – a web browser written from scratch in Go",
+    "url": "https://github.com/ombrine/ombrine",
+    "keywords": [
+      "web browser written",
+      "web browser written",
+      "ombrine –",
+      "ombrine –",
+      "36z score",
+      "source",
+      "scratch",
+      "scratch",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Ombrine – a web browser written from scratch in Go > Source: hackernews | Category: news | 2026-12-25T02:51:36Z Score: 61 | Comments: 44"
+  },
+  "791132db8f696d96": {
+    "file": "corpus/hackernews/www_xda-developers_com_spent-three-months-investigating-pang_862fca16a1.md",
+    "source": "hackernews",
+    "title": "I spent three months investigating Pangram's false positives",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "keywords": [
+      "false positives",
+      "false positives",
+      "34z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# I spent three months investigating Pangram's false positives > Source: hackernews | Category: news | 2026-12-25T02:51:34Z Score: 97 | Comments: 48"
+  },
+  "6afce8a3129a7e1d": {
+    "file": "corpus/hackernews/blog_ericgoldman_org_archives_2026_12_metas-legal-exposure-f_93c3140a51.md",
+    "source": "hackernews",
+    "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+    "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+    "keywords": [
+      "going away quickly",
+      "going away quickly",
+      "spammy ads",
+      "spammy ads",
+      "legal exposure",
+      "legal exposure",
+      "35z score",
+      "source",
+      "news",
+      "meta"
+    ],
+    "summary": "# Meta's legal exposure for spammy ads isn't going away quickly > Source: hackernews | Category: news | 2026-12-25T02:51:35Z Score: 18 | Comments: 2"
+  },
+  "d0421c4a20ae0ad7": {
+    "file": "corpus/devto/dev_to_pavelespitia_reject-llm-inference-overload-before-it-_07daa6a1c2.md",
+    "source": "devto",
+    "title": "Reject LLM Inference Overload Before It Becomes a Queue",
+    "url": "https://dev.to/pavelespitia/reject-llm-inference-overload-before-it-becomes-a-queue-1l76",
+    "keywords": [
+      "reject llm inference overload",
+      "reject llm inference overload",
+      "flight model calls",
+      "cancellation preserve capacity",
+      "asyncio admission gate",
+      "43z use",
+      "test",
+      "source",
+      "saturation",
+      "reactions"
+    ],
+    "summary": "# Reject LLM Inference Overload Before It Becomes a Queue > Source: devto | Category: news | 2026-12-25T02:51:43Z Use an asyncio admission gate to cap in-flight model calls and test that saturation and cancellation preserve capacity."
+  },
+  "90cdce379968a9e3": {
+    "file": "corpus/devto/dev_to_foneme_a-crawler-that-ignored-robotstxt-ran-14000-pai_1c101ef334.md",
+    "source": "devto",
+    "title": "A crawler that ignored robots.txt ran 14,000 paid searches in a day. Here's how we found it, and the five fixes",
+    "url": "https://dev.to/foneme/a-crawler-that-ignored-robotstxt-ran-14000-paid-searches-in-a-day-heres-how-we-found-it-and-3clp",
+    "keywords": [
+      "paid google search api",
+      "000 paid searches",
+      "000 paid searches",
+      "txt ran 14",
+      "txt ran 14",
+      "used ...",
+      "ignored robots",
+      "ignored robots",
+      "five fixes",
+      "five fixes"
+    ],
+    "summary": "# A crawler that ignored robots.txt ran 14,000 paid searches in a day. Here's how we found it, and the five fixes On a normal day, fone.me uses about 1,500 credits of a paid Google search API."
+  },
+  "af976b0f00cf094c": {
+    "file": "corpus/devto/dev_to_josaphatstar_fast-food-exists-we-still-learn-to-cook-_74d699bd3b.md",
+    "source": "devto",
+    "title": "Fast Food Exists. We Still Learn to Cook. So Why Does AI Make Us Afraid to Learn Anything?",
+    "url": "https://dev.to/josaphatstar/fast-food-exists-we-still-learn-to-cook-so-why-does-ai-make-us-afraid-to-learn-anything-12e8",
+    "keywords": [
+      "ai make us afraid",
+      "ai make us afraid",
+      "fast food exists",
+      "fast food exists",
+      "learning anything new",
+      "ai automate",
+      "learn anything",
+      "learn anything",
+      "still learn",
+      "still learn"
+    ],
+    "summary": "So Why Does AI Make Us Afraid to Learn Anything? Before learning anything new, I now find myself asking: will AI automate this in 5 years? That question is quietly killing the joy of learning for its own sake."
+  },
+  "36487948b584203e": {
+    "file": "corpus/devto/dev_to_gde_were-using-storestring-on-the-wire-here-1051_79167d77c7.md",
+    "source": "devto",
+    "title": "We're Using StoreString on the Wire Here",
+    "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+    "keywords": [
+      "safe agent checkpoints",
+      "safe smalltalk",
+      "using storestring",
+      "using storestring",
+      "storestring subset",
+      "wire logs",
+      "wire",
+      "wire",
+      "source",
+      "sandbox"
+    ],
+    "summary": "# We're Using StoreString on the Wire Here > Source: devto | Category: news | 2026-12-25T02:51:41Z Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-safe agent checkpoints and wire logs."
+  },
+  "c466add75e5dcc3f": {
+    "file": "corpus/devto/dev_to_sebyx07_fastrspec-10-your-whole-ruby-test-stack-in-on_d4f6a8d201.md",
+    "source": "devto",
+    "title": "fast_rspec 1.0: your whole Ruby test stack in one gem, on every core",
+    "url": "https://dev.to/sebyx07/fastrspec-10-your-whole-ruby-test-stack-in-one-gem-on-every-core-56jd",
+    "keywords": [
+      "whole ruby test stack",
+      "whole ruby test stack",
+      "database per worker",
+      "one gem",
+      "one gem",
+      "gems around",
+      "fast_rspec 1",
+      "fast_rspec 1",
+      "every core",
+      "every core"
+    ],
+    "summary": "# fast_rspec 1.0: your whole Ruby test stack in one gem, on every core A drop-in replacement for RSpec, Minitest and the gems around them. Parallel by default, with a database per worker."
+  },
+  "a75ac147901ce3d3": {
+    "file": "corpus/devto/dev_to_beginnerdeveloper_app-is-damaged-and-cant-be-opened-w_418f587181.md",
+    "source": "devto",
+    "title": "App is damaged and can't be opened' on macOS: what fixed it for my Tauri app",
+    "url": "https://dev.to/beginnerdeveloper/app-is-damaged-and-cant-be-opened-what-fixed-it-for-my-tauri-app-15bn",
+    "keywords": [
+      "50 built without errors",
+      "github actions ....",
+      "desktop app made",
+      "build alter",
+      "version 0",
+      "tauri app",
+      "tauri app",
+      "app",
+      "app",
+      "tauri"
+    ],
+    "summary": "# \"App is damaged and can't be opened\" on macOS: what fixed it for my Tauri app I build Alter, a desktop app made with Tauri. Version 0.2.50 built without errors on GitHub Actions...."
+  },
+  "3bc5fce38c3e0c7e": {
+    "file": "corpus/devto/dev_to_32bitengineer_an-llm-shouldnt-grade-your-code-just-by_9de43eb51d.md",
+    "source": "devto",
+    "title": "An LLM shouldn't grade your code just by reading it",
+    "url": "https://dev.to/32bitengineer/an-llm-shouldnt-grade-your-code-just-by-reading-it-3i14",
+    "keywords": [
+      "system design rounds",
+      "source mock interviewer",
+      "write code",
+      "source",
+      "code",
+      "code",
+      "reading",
+      "reading",
+      "reactions",
+      "open"
+    ],
+    "summary": "# An LLM shouldn't grade your code just by reading it I'm building an open-source mock interviewer for coding and system design rounds. You write code in..."
+  },
+  "8e49b8428de698ca": {
+    "file": "corpus/devto/dev_to_antonioprosperi2svg_beeladybug-discovered-by-an-ai-2i_6e69e35492.md",
+    "source": "devto",
+    "title": "BeeLadybug, Discovered by an AI 🐞",
+    "url": "https://dev.to/antonioprosperi2svg/beeladybug-discovered-by-an-ai-2iaa",
+    "keywords": [
+      "cursor started using",
+      "testing billy debug",
+      "debug tool",
+      "ai 🐞",
+      "ai 🐞",
+      "without",
+      "source",
+      "reactions",
+      "news",
+      "found"
+    ],
+    "summary": "# BeeLadybug, Discovered by an AI 🐞 While I was testing Billy Debug, Cursor started using my own debug tool, BeeLadybug, without me asking. Here's how it found and fixed the bug."
+  },
+  "8c972ed0f3aa980e": {
+    "file": "corpus/devto/dev_to_nadinev_turning-my-nieces-favorite-magnetic-blocks-in_0e91b9ba97.md",
+    "source": "devto",
+    "title": "Turning My Nieces' Favorite Magnetic Blocks into an iPad-Friendly 3D Web Game (Plain HTML, CSS & JS)",
+    "url": "https://dev.to/nadinev/turning-my-nieces-favorite-magnetic-blocks-into-an-ipad-friendly-3d-web-game-plain-html-css-js-35en",
+    "keywords": [
+      "friendly 3d web game",
+      "friendly 3d web game",
+      "colorful magnetic building blocks",
+      "favorite magnetic blocks",
+      "favorite magnetic blocks",
+      "plain html",
+      "plain html",
+      "old ...",
+      "year",
+      "turning"
+    ],
+    "summary": "# Turning My Nieces' Favorite Magnetic Blocks into an iPad-Friendly 3D Web Game (Plain HTML, CSS & JS) > Source: devto | Category: news | 2026-12-25T02:51:42Z A little while ago, I bought a set of colorful magnetic building blocks for my 2- and 4-year-old..."
+  },
+  "07f0961576492a86": {
+    "file": "corpus/devto/dev_to_debashish_ghosal_the-model-worked-the-shell-pretendin_bde659dcd7.md",
+    "source": "devto",
+    "title": "The Model Worked. The Shell Pretending to Be a Human Didn't.",
+    "url": "https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g",
+    "keywords": [
+      "shell pretending",
+      "shell pretending",
+      "shell pretending",
+      "model worked",
+      "model worked",
+      "model worked",
+      "agentinbox v0",
+      "0 ...",
+      "source",
+      "reactions"
+    ],
+    "summary": "The Shell Pretending to Be a Human Didn't. > Source: devto | Category: news | 2026-12-25T02:51:42Z The Shell Pretending to Be a Human Didn't."
+  },
+  "74a393225c4316c7": {
+    "file": "corpus/devto/dev_to_parvez1521_a-follow-up-dm-is-a-promise-you-make-to-th_faebfcba91.md",
+    "source": "devto",
+    "title": "A follow-up DM is a promise you make to the future: exactly-once scheduling inside Meta's 24-hour window",
+    "url": "https://dev.to/parvez1521/a-follow-up-dm-is-a-promise-you-make-to-the-future-exactly-once-scheduling-inside-metas-24-hour-58im",
+    "keywords": [
+      "scheduling inside meta",
+      "scheduling inside meta",
+      "sounds like",
+      "hour window",
+      "hour window",
+      "hour later",
+      "button .\"",
+      "tapped",
+      "source",
+      "settimeout"
+    ],
+    "summary": "# A follow-up DM is a promise you make to the future: exactly-once scheduling inside Meta's 24-hour window \"Send them a check-in an hour later if they tapped the button.\" It sounds like a setTimeout."
+  },
+  "b361fe1433af599f": {
+    "file": "corpus/devto/dev_to_sneha_kumari_why-your-python-application-keeps-consum_540e5c9fdf.md",
+    "source": "devto",
+    "title": "Why Your Python Application Keeps Consuming More Memory",
+    "url": "https://dev.to/sneha_kumari/why-your-python-application-keeps-consuming-more-memory-4hnh",
+    "keywords": [
+      "python application keeps consuming",
+      "python application keeps consuming",
+      "tests pass ....",
+      "api responds correctly",
+      "python application",
+      "running perfectly",
+      "43z imagine",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Why Your Python Application Keeps Consuming More Memory > Source: devto | Category: news | 2026-12-25T02:51:43Z Imagine your Python application is running perfectly."
   }
 }
