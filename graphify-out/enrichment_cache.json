@@ -1062363,5 +1062363,1266 @@
       "based ebs storage"
     ],
     "summary": "# [infoq] AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes."
+  },
+  "44d9eaac59b1a44d": {
+    "file": "corpus/devto/dev_to_headzoo_how-i-ended-up-building-splat-labs-41jd_c049595c10.md",
+    "source": "devto",
+    "title": "How I Ended Up Building Splat Labs",
+    "url": "https://dev.to/headzoo/how-i-ended-up-building-splat-labs-41jd",
+    "keywords": [
+      "parent would post something",
+      "x building games",
+      "kids using ai",
+      "kept seeing people",
+      "building splat labs",
+      "building splat labs",
+      "source",
+      "reactions",
+      "news",
+      "ended"
+    ],
+    "summary": "# How I Ended Up Building Splat Labs I kept seeing people on X building games with their kids using AI. A parent would post something they..."
+  },
+  "87b361eeeddee301": {
+    "file": "corpus/devto/dev_to_ujja_one-sentry-four-architectures-what-traces-reveal_700d52b8f7.md",
+    "source": "devto",
+    "title": "One Sentry, Four Architectures: What Traces Revealed About Agents, Extensions, and Hidden Failures",
+    "url": "https://dev.to/ujja/one-sentry-four-architectures-what-traces-revealed-about-agents-extensions-and-hidden-failures-10n0",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "one sentry",
+      "one sentry",
+      "traces revealed",
+      "traces revealed",
+      "hidden failures",
+      "hidden failures",
+      "four architectures",
+      "four architectures",
+      "submission"
+    ],
+    "summary": "# One Sentry, Four Architectures: What Traces Revealed About Agents, Extensions, and Hidden Failures > Source: devto | Category: news | 2026-12-26T14:32:36Z This is a submission for the Sentry Agent Tracing Challenge."
+  },
+  "50b0d11034ce6e06": {
+    "file": "corpus/devto/dev_to_chanadev_what-actually-changed-in-ai-in-2026-beyond-t_4855f3e980.md",
+    "source": "devto",
+    "title": "What Actually Changed in AI in 2026 (Beyond the 'Agents Are Here' Hype)",
+    "url": "https://dev.to/chanadev/what-actually-changed-in-ai-in-2026-beyond-the-agents-are-here-hype-mib",
+    "keywords": [
+      "review post says",
+      "okay cool ,...",
+      "35z every year",
+      "actually changed",
+      "actually changed",
+      "ai moved",
+      "agents .\"",
+      "agents"
+    ],
+    "summary": "# What Actually Changed in AI in 2026 (Beyond the \"Agents Are Here\" Hype) > Source: devto | Category: news | 2026-12-26T14:32:35Z Every year-in-review post says the exact same thing: \"AI moved from chatbots to agents.\""
+  },
+  "395c9fa1a814b20a": {
+    "file": "corpus/devto/dev_to_ssukhpinder_46-gb-of-scratch-buffers-i-could-have-ren_18f1a407e3.md",
+    "source": "devto",
+    "title": "4.6 GB of Scratch Buffers I Could Have Rented",
+    "url": "https://dev.to/ssukhpinder/46-gb-of-scratch-buffers-i-could-have-rented-24ci",
+    "keywords": [
+      "throwaway scratch buffers",
+      "scratch buffers",
+      "scratch buffers",
+      "quiet endpoint",
+      "measured honestly",
+      "6 gb",
+      "6 gb",
+      "6 gb",
+      "churning 4"
+    ],
+    "summary": "# 4.6 GB of Scratch Buffers I Could Have Rented A quiet endpoint was churning 4.6 GB of throwaway scratch buffers under load. Here's what ArrayPool<byte> did about it, measured honestly, and when I'd leave new byte[] alone."
+  },
+  "f50caf39e924e6db": {
+    "file": "corpus/devto/dev_to_cx858888prog_checking-every-par-with-bfs-what-645120-_d93fed619c.md",
+    "source": "devto",
+    "title": "Checking every par with BFS: what 645,120 positions taught me about a flag-flipping puzzle",
+    "url": "https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941",
+    "keywords": [
+      "target pattern ....",
+      "lettered pennants sits",
+      "checking every par",
+      "checking every par",
+      "36z kite comb",
+      "120 positions taught",
+      "120 positions taught",
+      "small flag puzzle",
+      "flipping puzzle",
+      "flipping puzzle"
+    ],
+    "summary": "# Checking every par with BFS: what 645,120 positions taught me about a flag-flipping puzzle Kite Comb is a small flag puzzle on JumpBud. A row of lettered pennants sits under a target pattern...."
+  },
+  "af12103d8f1ac19f": {
+    "file": "corpus/devto/dev_to_mario_making-ai-seo-audits-reproducible-evidence-file_a164f56376.md",
+    "source": "devto",
+    "title": "Making AI SEO audits reproducible: evidence files, a scripted score and a CI gate",
+    "url": "https://dev.to/mario/making-ai-seo-audits-reproducible-evidence-files-a-scripted-score-and-a-ci-gate-3el5",
+    "keywords": [
+      "small business websites",
+      "scripted score",
+      "scripted score",
+      "happens inside",
+      "evidence files",
+      "evidence files",
+      "coding agent",
+      "ci gate",
+      "ci gate",
+      "work"
+    ],
+    "summary": "# Making AI SEO audits reproducible: evidence files, a scripted score and a CI gate > Source: devto | Category: news | 2026-12-26T14:32:40Z I do SEO for small business websites, and most of that work now happens inside a coding agent."
+  },
+  "7540afb24b8a8eb9": {
+    "file": "corpus/devto/dev_to_numbpill3d_my-local-agent-scored-0-out-of-24-and-sent_948fe999ee.md",
+    "source": "devto",
+    "title": "My local agent scored 0 out of 24 and Sentry showed no errors",
+    "url": "https://dev.to/numbpill3d/my-local-agent-scored-0-out-of-24-and-sentry-showed-no-errors-1445",
+    "keywords": [
+      "local agent scored 0",
+      "local agent scored 0",
+      "3b local model ...",
+      "sentry agent tracing challenge",
+      "sentry showed",
+      "sentry showed",
+      "short version",
+      "submission",
+      "source",
+      "reactions"
+    ],
+    "summary": "# My local agent scored 0 out of 24 and Sentry showed no errors > Source: devto | Category: news | 2026-12-26T14:32:36Z This is a submission for the Sentry Agent Tracing Challenge  The short version: a 3B local model..."
+  },
+  "491bf50f35bf1c84": {
+    "file": "corpus/devto/dev_to_ricv_which-lock-does-your-alter-table-take-measured-o_501c68d2a5.md",
+    "source": "devto",
+    "title": "Which lock does your ALTER TABLE take? Measured on PostgreSQL 15 to 19",
+    "url": "https://dev.to/ricv/which-lock-does-your-alter-table-take-measured-on-postgresql-15-to-19-2220",
+    "keywords": [
+      "schema changes finish",
+      "alter table take",
+      "alter table take",
+      "postgresql 15",
+      "postgresql 15",
+      "work",
+      "source",
+      "reactions",
+      "rarely",
+      "news"
+    ],
+    "summary": "# Which lock does your ALTER TABLE take? Measured on PostgreSQL 15 to 19 Most schema changes finish in milliseconds."
+  },
+  "fef28ef606cb23e6": {
+    "file": "corpus/devto/dev_to_mohakbajaj_your-coding-agent-turned-ci-green-check-wh_f0665d0c92.md",
+    "source": "devto",
+    "title": "Your coding agent turned CI green. Check what it turned off.",
+    "url": "https://dev.to/mohakbajaj/your-coding-agent-turned-ci-green-check-what-it-turned-off-2kia",
+    "keywords": [
+      "pipeline without fixing",
+      "review loop",
+      "turned",
+      "turned",
+      "source",
+      "reactions",
+      "pass",
+      "news",
+      "devto",
+      "check"
+    ],
+    "summary": "# Your coding agent turned CI green. Check what it turned off. Six shortcuts coding agents use to pass a pipeline without fixing the bug, and the review loop that..."
+  },
+  "1f62df4be7097e0f": {
+    "file": "corpus/devto/dev_to_abhisekroy169_i-built-a-camera-based-vitals-monitor-t_d34434efd2.md",
+    "source": "devto",
+    "title": "I Built a Camera-Based Vitals Monitor That Reads Your Heart Rate and Breathing in Real Time",
+    "url": "https://dev.to/abhisekroy169/i-built-a-camera-based-vitals-monitor-that-reads-your-heart-rate-and-breathing-in-real-time-3hno",
+    "keywords": [
+      "presage smartspectra sdk challenge",
+      "based vitals monitor",
+      "based vitals monitor",
+      "round two",
+      "real time",
+      "real time",
+      "heart rate",
+      "heart rate",
+      "submission",
+      "source"
+    ],
+    "summary": "# I Built a Camera-Based Vitals Monitor That Reads Your Heart Rate and Breathing in Real Time > Source: devto | Category: news | 2026-12-26T14:32:40Z This is a submission for the Presage SmartSpectra SDK Challenge: Round Two           What I..."
+  },
+  "6d0902d8b7347c39": {
+    "file": "corpus/devto/dev_to_necoz_i-built-a-government-department-for-doing-absol_1ce82b3c9c.md",
+    "source": "devto",
+    "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+    "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+    "keywords": [
+      "needed official permission",
+      "government department",
+      "government department",
+      "absolutely nothing",
+      "absolutely nothing",
+      "yes",
+      "yes",
+      "source",
+      "seriously",
+      "seriously"
+    ],
+    "summary": "# I Built a Government Department for Doing Absolutely Nothing. What if you needed official permission to procrastinate? What if eating snacks outside scheduled..."
+  },
+  "64c0a9f5c554b6fd": {
+    "file": "corpus/devto/dev_to_adioof_ai-killed-the-github-portfolio-referrals-are-w_c5d006d04c.md",
+    "source": "devto",
+    "title": "AI killed the GitHub portfolio. Referrals are what's left.",
+    "url": "https://dev.to/adioof/ai-killed-the-github-portfolio-referrals-are-whats-left-18ld",
+    "keywords": [
+      "build things .\"",
+      "github portfolio used",
+      "github portfolio",
+      "github portfolio",
+      "mostly says",
+      "free weekend",
+      "ai killed",
+      "ai killed",
+      "source",
+      "say"
+    ],
+    "summary": "# AI killed the GitHub portfolio. Your GitHub portfolio used to say \"I can build things.\" Now it mostly says you had a free weekend and..."
+  },
+  "b1951d3cb025f171": {
+    "file": "corpus/devto/dev_to_wiseai_did-google-delete-a-post-because-of-my-comment_ee5bba11de.md",
+    "source": "devto",
+    "title": "Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!",
+    "url": "https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj",
+    "keywords": [
+      "still falls",
+      "little different",
+      "kinda lame",
+      "kinda lame",
+      "google delete",
+      "google delete",
+      "tho",
+      "tho",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho! Hey everyone 👋,  Today's post is a little different, but it still falls into the category of my..."
+  },
+  "4635ec8094911573": {
+    "file": "corpus/devto/dev_to_vinay_v9i_debugging-dawncad-agent-with-sentry-agent-t_c3f0907e16.md",
+    "source": "devto",
+    "title": "My 3D CAD Agent Matched Target Volume to 0.0001% — While Cutting the Wrong Part (Caught with Sentry Agent Tracing)",
+    "url": "https://dev.to/vinay_v9i/debugging-dawncad-agent-with-sentry-agent-tracing-a-silent-hexagonal-pocket-bug-and-real-731",
+    "keywords": [
+      "built dawncad cad ...",
+      "sentry agent tracing challenge",
+      "sentry agent tracing",
+      "sentry agent tracing",
+      "wrong part",
+      "wrong part",
+      "submission",
+      "source"
+    ],
+    "summary": "# My 3D CAD Agent Matched Target Volume to 0.0001% — While Cutting the Wrong Part (Caught with Sentry Agent Tracing) > Source: devto | Category: news | 2026-12-26T14:32:37Z This is a submission for the Sentry Agent Tracing Challenge           What I Built   DawnCAD CAD..."
+  },
+  "bcc6ffeea8a2033d": {
+    "file": "corpus/devto/dev_to_tomhundley_learning-robotics-from-zero-a-one-joint-ar_0c204ff96d.md",
+    "source": "devto",
+    "title": "Learning robotics from zero: a one-joint arm in MuJoCo, and why it missed its target",
+    "url": "https://dev.to/tomhundley/learning-robotics-from-zero-a-one-joint-arm-in-mujoco-and-why-it-missed-its-target-2pii",
+    "keywords": [
+      "software engineer",
+      "learning robotics",
+      "learning robotics",
+      "joint arm",
+      "joint arm",
+      "zero",
+      "zero",
+      "want",
+      "target",
+      "target"
+    ],
+    "summary": "# Learning robotics from zero: a one-joint arm in MuJoCo, and why it missed its target > Source: devto | Category: news | 2026-12-26T14:32:40Z I want to get into robots, and I'm a beginner."
+  },
+  "28acc13926d1906f": {
+    "file": "corpus/devto/dev_to_aarti-panchal01_5-semesters-a-cgpa-under-7-and-220-me_10733fbd50.md",
+    "source": "devto",
+    "title": "5 semesters, a CGPA under 7, and 220 merged pull requests",
+    "url": "https://dev.to/aarti-panchal01/5-semesters-a-cgpa-under-7-and-220-merged-pull-requests-4e7e",
+    "keywords": [
+      "220 merged pull requests",
+      "220 merged pull requests",
+      "level 1 problems \".",
+      "semester 1",
+      "github ...",
+      "folder called",
+      "code lived",
+      "5 semesters",
+      "5 semesters",
+      "source"
+    ],
+    "summary": "# 5 semesters, a CGPA under 7, and 220 merged pull requests In Semester 1, my code lived in a folder called \"level 1 problems\". I didn't have a GitHub..."
+  },
+  "aca73a21969269cc": {
+    "file": "corpus/devto/dev_to_alexr_ontosmith-a-governed-knowledge-graph-builder-ga_bd9c2b1e03.md",
+    "source": "devto",
+    "title": "OntoSmith: a governed knowledge graph builder gated by your ontology",
+    "url": "https://dev.to/alexr/ontosmith-a-governed-knowledge-graph-builder-gated-by-your-ontology-g18",
+    "keywords": [
+      "extraction pipelines ask",
+      "write ...",
+      "pull facts",
+      "37z ontosmith",
+      "ontosmith",
+      "ontosmith",
+      "source",
+      "reactions",
+      "ontology",
+      "ontology"
+    ],
+    "summary": "# OntoSmith: a governed knowledge graph builder gated by your ontology > Source: devto | Category: news | 2026-12-26T14:32:37Z OntoSmith   Most extraction pipelines ask a model to pull facts from documents and write..."
+  },
+  "255ac147763ed589": {
+    "file": "corpus/devto/dev_to_dundunup_how-i-built-an-unlimited-graph-drawing-puzzl_f6ceb857a7.md",
+    "source": "devto",
+    "title": "How I Built an Unlimited Graph-Drawing Puzzle Game with Next.js",
+    "url": "https://dev.to/dundunup/how-i-built-an-unlimited-graph-drawing-puzzle-game-with-nextjs-14e",
+    "keywords": [
+      "keep load times near",
+      "drawing puzzle game",
+      "drawing puzzle game",
+      "avoided heavy ...",
+      "unlimited graph",
+      "unlimited graph",
+      "tech stack",
+      "hosting costs",
+      "zero",
+      "source"
+    ],
+    "summary": "# How I Built an Unlimited Graph-Drawing Puzzle Game with Next.js > Source: devto | Category: news | 2026-12-26T14:32:36Z The Tech Stack   To keep load times near-instant and hosting costs at zero, I avoided heavy..."
+  },
+  "a1b4d12f376230d2": {
+    "file": "corpus/devto/dev_to_pulkitgovrani_catastrophic-backtracking-redos-why-som_bb08b56a6c.md",
+    "source": "devto",
+    "title": "Catastrophic Backtracking (ReDoS): Why Some Regexes Freeze and How to Fix Them",
+    "url": "https://dev.to/pulkitgovrani/catastrophic-backtracking-redos-why-some-regexes-freeze-and-how-to-fix-them-k0l",
+    "keywords": [
+      "slightly different string",
+      "validates input",
+      "take minutes",
+      "regexes freeze",
+      "regexes freeze",
+      "redos ):",
+      "redos ):",
+      "catastrophic backtracking",
+      "catastrophic backtracking",
+      "source"
+    ],
+    "summary": "# Catastrophic Backtracking (ReDoS): Why Some Regexes Freeze and How to Fix Them > Source: devto | Category: news | 2026-12-26T14:32:36Z A regex that validates input in a microsecond can take minutes on a slightly different string."
+  },
+  "06be63b69121a6bf": {
+    "file": "corpus/devto/dev_to_krish_verma_77e28d3fd63ca_zero-claimable-credits-and-_2361bcf54a.md",
+    "source": "devto",
+    "title": "Zero claimable credits and one workspace at 85%: a student builder's real bottleneck isn't code",
+    "url": "https://dev.to/krish_verma_77e28d3fd63ca/zero-claimable-credits-and-one-workspace-at-85-a-student-builders-real-bottleneck-isnt-code-3kj9",
+    "keywords": [
+      "sentence sounds simple ....",
+      "zero claimable credits",
+      "zero claimable credits",
+      "class 11 student",
+      "student builder",
+      "student builder",
+      "real bottleneck",
+      "real bottleneck",
+      "one workspace",
+      "one workspace"
+    ],
+    "summary": "# Zero claimable credits and one workspace at 85%: a student builder's real bottleneck isn't code > Source: devto | Category: news | 2026-12-26T14:32:39Z I am a Class 11 student in Ghaziabad, and I build software after school."
+  },
+  "16ee4c3123bda80f": {
+    "file": "corpus/devto/dev_to_abeera_lodhi_i-broke-my-ai-agent-12-ways-then-asked-w_767a41ea8b.md",
+    "source": "devto",
+    "title": "I broke my AI agent 12 ways, then asked who noticed. It said 'no' 28 times out of 35.",
+    "url": "https://dev.to/abeera_lodhi/i-broke-my-ai-agent-12-ways-then-asked-who-noticed-it-said-no-28-times-out-of-35-47go",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "ai agent 12 ways",
+      "ai agent 12 ways",
+      "check two ...",
+      "small job",
+      "28 times",
+      "28 times",
+      "agent",
+      "submission"
+    ],
+    "summary": "# I broke my AI agent 12 ways, then asked who noticed. This is a submission for the Sentry Agent Tracing Challenge. I gave an agent a small job: check two..."
+  },
+  "17910545f975c276": {
+    "file": "corpus/devto/dev_to_kami_butt_69b922ade8de012_when-do-multi-agent-systems_ffb2c119ee.md",
+    "source": "devto",
+    "title": "When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?",
+    "url": "https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd",
+    "keywords": [
+      "agent systems suffer",
+      "agent systems suffer",
+      "35z adding agents",
+      "system slower",
+      "look sophisticated",
+      "easiest way",
+      "coordination failure",
+      "coordination failure",
+      "communication overhead",
+      "communication overhead"
+    ],
+    "summary": "# When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure? > Source: devto | Category: news | 2026-12-26T14:32:35Z Adding agents is the easiest way to look sophisticated while making your system slower, pricier, and..."
+  },
+  "31093529c2d27a94": {
+    "file": "corpus/devto/dev_to_hyphie97_how-to-calculate-your-real-2027-freelance-ho_cadd94b813.md",
+    "source": "devto",
+    "title": "How to Calculate Your Real 2027 Freelance Hourly Rate (With the Updated 2027 IRS Brackets & $192,300 Social Security Cap)",
+    "url": "https://dev.to/hyphie97/how-to-calculate-your-real-2027-freelance-hourly-rate-with-the-updated-2027-irs-brackets--4308",
+    "keywords": [
+      "updated 2027 irs brackets",
+      "updated 2027 irs brackets",
+      "consultant setting 2027 rates",
+      "300 social security cap",
+      "300 social security cap",
+      "tempting shortcut",
+      "target ...",
+      "freelance developer",
+      "source",
+      "reactions"
+    ],
+    "summary": "# How to Calculate Your Real 2027 Freelance Hourly Rate (With the Updated 2027 IRS Brackets & $192,300 Social Security Cap) > Source: devto | Category: news | 2026-12-26T14:32:39Z If you are a freelance developer or consultant setting 2027 rates, the tempting shortcut is:   target..."
+  },
+  "836306ae7e70aa0f": {
+    "file": "corpus/devto/dev_to_kakeroth_i-counted-every-loading-screen-in-a-2009-ps2_b1d2cfb19c.md",
+    "source": "devto",
+    "title": "I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours",
+    "url": "https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0",
+    "keywords": [
+      "counted every loading screen",
+      "counted every loading screen",
+      "ps2 game sony released",
+      "37z seven minutes",
+      "2009 ps2 game",
+      "2009 ps2 game",
+      "boy warrior",
+      "5 hours",
+      "5 hours",
+      "124 loads"
+    ],
+    "summary": "# I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours > Source: devto | Category: news | 2026-12-26T14:32:37Z Seven minutes into Hanuman: Boy Warrior, a PS2 game Sony released in India in 2009, I said this into..."
+  },
+  "48820fc7e7d34455": {
+    "file": "corpus/devto/dev_to_alexgeorgiev17_i-made-valkeys-old-save-method-crash-a_d5a13bb1ff.md",
+    "source": "devto",
+    "title": "I made Valkey's old save method crash a container on purpose",
+    "url": "https://dev.to/alexgeorgiev17/i-made-valkeys-old-save-method-crash-a-container-on-purpose-1pb5",
+    "keywords": [
+      "old save method crash",
+      "old save method crash",
+      "heavy write load",
+      "new forkless one",
+      "old fork",
+      "based save",
+      "one got",
+      "valkey 9",
+      "made valkey",
+      "made valkey"
+    ],
+    "summary": "# I made Valkey's old save method crash a container on purpose > Source: devto | Category: news | 2026-12-26T14:32:38Z I ran the same heavy write load against Valkey 9.2's old fork-based save and its new forkless one."
+  },
+  "53c45be52ca0a5c3": {
+    "file": "corpus/devto/dev_to_puritanic_reviewing-an-agent-skills-instructions-as-c_3c59354e72.md",
+    "source": "devto",
+    "title": "Reviewing an agent skill's instructions as code",
+    "url": "https://dev.to/puritanic/reviewing-an-agent-skills-instructions-as-code-6oe",
+    "keywords": [
+      "markdown procedure",
+      "coding agent",
+      "agent loads",
+      "agent skill",
+      "agent skill",
+      "skill",
+      "source",
+      "reviewing",
+      "reviewing",
+      "reactions"
+    ],
+    "summary": "# Reviewing an agent skill's instructions as code > Source: devto | Category: news | 2026-12-26T14:32:39Z A skill for a coding agent is a Markdown procedure the agent loads and follows, and because it's..."
+  },
+  "418dea0f9b92d80d": {
+    "file": "corpus/devto/dev_to_jackhole_i-told-25-mcp-makers-their-registry-entry-wa_e0a460c525.md",
+    "source": "devto",
+    "title": "I told 25 MCP makers their registry entry was out of date. 8 fixed it. Whose fix survived the next release?",
+    "url": "https://dev.to/jackhole/i-told-25-mcp-makers-their-registry-entry-was-out-of-date-8-fixed-it-whose-fix-survived-the-next-2ka2",
+    "keywords": [
+      "told 25 mcp makers",
+      "told 25 mcp makers",
+      "whose fix survived",
+      "whose fix survived",
+      "40z last week",
+      "newest release ....",
+      "next release",
+      "next release",
+      "registry entry",
+      "registry entry"
+    ],
+    "summary": "# I told 25 MCP makers their registry entry was out of date. Whose fix survived the next release? Last week I wrote that 1 in 5 MCP Registry entries installs an older version than the newest release...."
+  },
+  "5bd2aa4f1c834a94": {
+    "file": "corpus/devto/dev_to_booyaka101_sentry-caught-a-silent-limit100-bug-behind_bf7afb4e57.md",
+    "source": "devto",
+    "title": "Sentry caught a silent limit=100 bug behind a 6.6x speedup",
+    "url": "https://dev.to/booyaka101/sentry-caught-a-silent-limit100-bug-behind-a-66x-speedup-gcf",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "100 bug behind",
+      "100 bug behind",
+      "sentry caught",
+      "sentry caught",
+      "silent limit",
+      "silent limit",
+      "local ...",
+      "6x speedup",
+      "6x speedup"
+    ],
+    "summary": "# Sentry caught a silent limit=100 bug behind a 6.6x speedup > Source: devto | Category: news | 2026-12-26T14:32:36Z This is a submission for the Sentry Agent Tracing Challenge."
+  },
+  "e7edea0bb585f32b": {
+    "file": "corpus/devto/dev_to_deepboda_nodejs-oomkilled-in-kubernetes-exit-137-the-_006eb0bfed.md",
+    "source": "devto",
+    "title": "Node.js OOMKilled in Kubernetes, exit 137: the heap fix",
+    "url": "https://dev.to/deepboda/nodejs-oomkilled-in-kubernetes-exit-137-the-heap-fix-3g4i",
+    "keywords": [
+      "six 256mi pods",
+      "readable error",
+      "limit turned",
+      "heap less",
+      "heap fix",
+      "heap fix",
+      "exit 137",
+      "exit 137",
+      "js oomkilled",
+      "js oomkilled"
+    ],
+    "summary": "# Node.js OOMKilled in Kubernetes, exit 137: the heap fix I ran one Node 24 app in six 256Mi pods. Three were OOMKilled with nothing in the logs."
+  },
+  "0e7eefe4b888e000": {
+    "file": "corpus/devto/dev_to_numbpill3d_hacker-mode-jail-your-new-smart-gadget-on-_e532617dcd.md",
+    "source": "devto",
+    "title": "Hacker Mode: Jail Your New Smart Gadget on a Laptop Hotspot and Watch Who It Calls",
+    "url": "https://dev.to/numbpill3d/hacker-mode-jail-your-new-smart-gadget-on-a-laptop-hotspot-and-watch-who-it-calls-4h70",
+    "keywords": [
+      "39z one nmcli command",
+      "new smart gadget",
+      "new smart gadget",
+      "know every server",
+      "one tcpdump",
+      "one 67",
+      "ten minutes",
+      "phones ...",
+      "line script",
+      "laptop hotspot"
+    ],
+    "summary": "# Hacker Mode: Jail Your New Smart Gadget on a Laptop Hotspot and Watch Who It Calls > Source: devto | Category: news | 2026-12-26T14:32:39Z In ten minutes you'll know every server it phones..."
+  },
+  "2dd9bf80fb293e22": {
+    "file": "corpus/devto/dev_to_anmshpndy_i-built-the-same-error-framework-twice-4819_7a7444ef48.md",
+    "source": "devto",
+    "title": "I built the same error framework twice",
+    "url": "https://dev.to/anmshpndy/i-built-the-same-error-framework-twice-4819",
+    "keywords": [
+      "send every ...",
+      "error framework twice",
+      "error framework twice",
+      "separate thing",
+      "source",
+      "short",
+      "reactions",
+      "put",
+      "news",
+      "devto"
+    ],
+    "summary": "# I built the same error framework twice > Source: devto | Category: news | 2026-12-26T14:32:36Z In short: Put an error boundary around everything people see as a separate thing, and send every..."
+  },
+  "372ccfb47b9192c7": {
+    "file": "corpus/devto/dev_to_shazmoghaddam_i-drew-diagrams-of-my-repos-and-found-a_b8f14f4c3b.md",
+    "source": "devto",
+    "title": "I drew diagrams of my repos and found a bug my tests had missed",
+    "url": "https://dev.to/shazmoghaddam/i-drew-diagrams-of-my-repos-and-found-a-bug-my-tests-had-missed-4a99",
+    "keywords": [
+      "wanted diagrams",
+      "read code",
+      "drew diagrams",
+      "drew diagrams",
+      "tests",
+      "tests",
+      "source",
+      "repos",
+      "repos",
+      "reactions"
+    ],
+    "summary": "# I drew diagrams of my repos and found a bug my tests had missed Not everyone can read code, but most people can follow a picture. That's why I wanted diagrams in my..."
+  },
+  "ad2f06723730c5f4": {
+    "file": "corpus/devto/dev_to_yehiaalzayet_arrays-with-holes-are-not-arrays-of-unde_a30ae92b2a.md",
+    "source": "devto",
+    "title": "Arrays with holes are not arrays of undefined",
+    "url": "https://dev.to/yehiaalzayet/arrays-with-holes-are-not-arrays-of-undefined-2cnc",
+    "keywords": [
+      "40z new array",
+      "three undefined values",
+      "three ...",
+      "length 3",
+      "array",
+      "undefined",
+      "undefined",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Arrays with holes are not arrays of undefined > Source: devto | Category: news | 2026-12-26T14:32:40Z new Array(3) gives you an array of length 3 with no elements in it."
+  },
+  "3f9a3d79daafc846": {
+    "file": "corpus/devto/dev_to_arcaenux_i-made-a-desktop-companion-who-sits-on-my-wi_b4cc20c007.md",
+    "source": "devto",
+    "title": "I made a desktop companion who sits on my windows and remembers my exams",
+    "url": "https://dev.to/arcaenux/i-made-a-desktop-companion-who-sits-on-my-windows-and-remembers-my-exams-3ae6",
+    "keywords": [
+      "walks along",
+      "someone living",
+      "desktop companion",
+      "desktop companion",
+      "code editor",
+      "windows",
+      "windows",
+      "top",
+      "steps",
+      "source"
+    ],
+    "summary": "# I made a desktop companion who sits on my windows and remembers my exams There's someone living on my laptop. She walks along the top of my code editor."
+  },
+  "c455f5034120dbfc": {
+    "file": "corpus/devto/dev_to_dsfx3d_think-like-an-executive-how-i-run-coding-agent_884144b489.md",
+    "source": "devto",
+    "title": "Think like an executive: how I run coding agents unsupervised",
+    "url": "https://dev.to/dsfx3d/think-like-an-executive-how-i-run-coding-agents-unsupervised-4ehd",
+    "keywords": [
+      "run coding agents unsupervised",
+      "run coding agents unsupervised",
+      "work without",
+      "think like",
+      "think like",
+      "set guardrails",
+      "made well",
+      "agents",
+      "watching",
+      "spec"
+    ],
+    "summary": "# Think like an executive: how I run coding agents unsupervised > Source: devto | Category: news | 2026-12-26T14:32:39Z Few decisions, made well: how I get a spec into shape and set guardrails, so agents can do the work without me watching."
+  },
+  "138d9faf5e68667a": {
+    "file": "corpus/devto/dev_to_usama_aamir_certificateverifyfailed-on-a-customers-ne_a04b4a8607.md",
+    "source": "devto",
+    "title": "CERTIFICATE_VERIFY_FAILED on a customer's network: why your AI agent works on your laptop",
+    "url": "https://dev.to/usama_aamir/certificateverifyfailed-on-a-customers-network-why-your-ai-agent-works-on-your-laptop-pmm",
+    "keywords": [
+      "code says one",
+      "ai agent works",
+      "ai agent works",
+      "agent works",
+      "source",
+      "reactions",
+      "news",
+      "network",
+      "network",
+      "network"
+    ],
+    "summary": "# CERTIFICATE_VERIFY_FAILED on a customer's network: why your AI agent works on your laptop > Source: devto | Category: news | 2026-12-26T14:32:39Z On the customer's network, the same code says one of..."
+  },
+  "d19142cc88b8bb2a": {
+    "file": "corpus/devto/dev_to_akhourianmolkumar_designing-a-streaming-folder-vault-_cdcb8bfdd4.md",
+    "source": "devto",
+    "title": "Designing a Streaming Folder Vault in Python: Key Commitment, AAD, and AFA1",
+    "url": "https://dev.to/akhourianmolkumar/designing-a-streaming-folder-vault-in-python-key-commitment-aad-and-afa1-4fij",
+    "keywords": [
+      "streaming folder vault",
+      "streaming folder vault",
+      "three steps",
+      "key commitment",
+      "key commitment",
+      "easy way",
+      "folder",
+      "zip",
+      "write",
+      "source"
+    ],
+    "summary": "# Designing a Streaming Folder Vault in Python: Key Commitment, AAD, and AFA1 > Source: devto | Category: news | 2026-12-26T14:32:37Z The easy way to encrypt a folder is three steps: zip it into a BytesIO, encrypt the bytes, write them..."
+  },
+  "a3e1d59198a61966": {
+    "file": "corpus/devto/dev_to_mariosfong_i-translated-seven-reports-into-seven-plai_3637b4cfdc.md",
+    "source": "devto",
+    "title": "I translated seven reports into seven plain sentences",
+    "url": "https://dev.to/mariosfong/i-translated-seven-reports-into-seven-plain-sentences-j2l",
+    "keywords": [
+      "dealer dashboard went live",
+      "translated seven reports",
+      "translated seven reports",
+      "seven plain sentences",
+      "seven plain sentences",
+      "seven sections",
+      "december 17",
+      "wrote",
+      "source",
+      "reactions"
+    ],
+    "summary": "# I translated seven reports into seven plain sentences > Source: devto | Category: news | 2026-12-26T14:32:39Z The dealer dashboard went live on December 17 with seven sections, and the descriptions I wrote for..."
+  },
+  "1f32884961c554e4": {
+    "file": "corpus/devto/dev_to_aleksandrastafev_why-new-date-dropped-flights-from-ou_11d4b94301.md",
+    "source": "devto",
+    "title": "Why new Date() Dropped Flights From Our Next.js Search: Zero-Dependency Timezone Filtering in TypeScript",
+    "url": "https://dev.to/aleksandrastafev/why-new-date-dropped-flights-from-our-nextjs-search-zero-dependency-timezone-filtering-in-4fpm",
+    "keywords": [
+      "depart paris le bourget",
+      "phenom 300e empty",
+      "dependency timezone filtering",
+      "dependency timezone filtering",
+      "leg flight",
+      "js search",
+      "js search",
+      "december 28",
+      "30 ...",
+      "zero"
+    ],
+    "summary": "# Why new Date() Dropped Flights From Our Next.js Search: Zero-Dependency Timezone Filtering in TypeScript > Source: devto | Category: news | 2026-12-26T14:32:36Z A Phenom 300E empty-leg flight is scheduled to depart Paris Le Bourget (LFPB) on December 28 at 07:30..."
+  },
+  "a13c24ecc712443f": {
+    "file": "corpus/devto/dev_to_digitalproved_test-your-clinical-ai-with-planted-erro_2731c0faa7.md",
+    "source": "devto",
+    "title": "Test your clinical AI with planted errors, not clean cases",
+    "url": "https://dev.to/digitalproved/test-your-clinical-ai-with-planted-errors-not-clean-cases-571g",
+    "keywords": [
+      "patient speaks clearly",
+      "planted errors",
+      "planted errors",
+      "obvious ....",
+      "clinical ai",
+      "clinical ai",
+      "clean cases",
+      "clean cases",
+      "clean cases",
+      "test"
+    ],
+    "summary": "# Test your clinical AI with planted errors, not clean cases > Source: devto | Category: news | 2026-12-26T14:32:40Z Most clinical AI demos look great on clean cases."
+  },
+  "76ff6424a7e2b9c2": {
+    "file": "corpus/devto/dev_to_sdtslmn_3-kubernetes-outages-worth-reading-chatgpt-re_ae9a67d34a.md",
+    "source": "devto",
+    "title": "3 Kubernetes Outages Worth Reading: ChatGPT, Reddit and Tesla",
+    "url": "https://dev.to/sdtslmn/3-kubernetes-outages-worth-reading-chatgpt-reddit-and-tesla-926",
+    "keywords": [
+      "38z three companies",
+      "chatgpt went dark",
+      "four hours",
+      "different outages",
+      "three",
+      "chatgpt",
+      "chatgpt",
+      "tesla",
+      "tesla",
+      "source"
+    ],
+    "summary": "# 3 Kubernetes Outages Worth Reading: ChatGPT, Reddit and Tesla > Source: devto | Category: news | 2026-12-26T14:32:38Z ChatGPT went dark for four hours because of a..."
+  },
+  "4cfd29182f867d14": {
+    "file": "corpus/devto/dev_to_daniel_ng_my-coding-agent-knew-its-code-was-wrong-it-_f54baea4f1.md",
+    "source": "devto",
+    "title": "My coding agent knew its code was wrong. It just didn't tell me ;)",
+    "url": "https://dev.to/daniel_ng/my-coding-agent-knew-its-code-was-wrong-it-just-didnt-tell-me--2j7d",
+    "keywords": [
+      "sentry agent tracing challenge",
+      "coding agent knew",
+      "coding agent knew",
+      "wrong",
+      "wrong",
+      "tell",
+      "tell",
+      "submission",
+      "source",
+      "reactions"
+    ],
+    "summary": "# My coding agent knew its code was wrong. It just didn't tell me ;) This is a submission for the Sentry Agent Tracing Challenge           What I Built   You know that..."
+  },
+  "0e9268ad7e4ee0f1": {
+    "file": "corpus/devto/dev_to_burakboduroglu_how-to-test-whether-your-claudemd-is-t_3ad1b31561.md",
+    "source": "devto",
+    "title": "How to Test Whether Your CLAUDE.md Is Too Long",
+    "url": "https://dev.to/burakboduroglu/how-to-test-whether-your-claudemd-is-too-long-4knh",
+    "keywords": [
+      "test whether",
+      "test whether",
+      "tasks without",
+      "short one",
+      "full one",
+      "39z run",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# How to Test Whether Your CLAUDE.md Is Too Long > Source: devto | Category: news | 2026-12-26T14:32:39Z Run the same tasks without a CLAUDE.md, with a short one and with your full one."
+  },
+  "3bfcb98492485f0a": {
+    "file": "corpus/devto/dev_to_wilddog64_ai-moved-my-bottleneck-twice-5964_c1402ded96.md",
+    "source": "devto",
+    "title": "AI Moved My Bottleneck Twice",
+    "url": "https://dev.to/wilddog64/ai-moved-my-bottleneck-twice-5964",
+    "keywords": [
+      "38z ai agents sped",
+      "week deserve fixing",
+      "time gates fixed",
+      "ai moved",
+      "ai moved",
+      "writing code",
+      "queue moved",
+      "queue moved",
+      "bottleneck twice",
+      "bottleneck twice"
+    ],
+    "summary": "# AI Moved My Bottleneck Twice AI agents sped up writing code, so the queue moved to review. Commit-time gates fixed that, and the queue moved again: to deciding which of 80 bugs a week deserve fixing at all."
+  },
+  "a2f30548b5adb7cb": {
+    "file": "corpus/sales/www_saastr_com_saastr-ai-app-of-the-week-clarify-the-ai-crm-_992b16d2ec.md",
+    "source": "sales",
+    "title": "[saastr] SaaStr AI App of the Week: Clarify. The AI CRM With Unlimited Seats That Took One Sales Team From 10 Hours of Data Entry a Week to 5 Minutes",
+    "url": "https://www.saastr.com/saastr-ai-app-of-the-week-clarify-the-ai-crm-with-unlimited-seats-that-took-one-sales-team-from-10-hours-of-data-entry-a-week-to-5-minutes/",
+    "keywords": [
+      "including ... continue reading",
+      "took one sales team",
+      "took one sales team",
+      "took one sales team",
+      "32z saastr ai app",
+      "saastr ai app",
+      "saastr ai app",
+      "5 minutes clarify",
+      "5 minutes",
+      "5 minutes"
+    ],
+    "summary": "The AI CRM With Unlimited Seats That Took One Sales Team From 10 Hours of Data Entry a Week to 5 Minutes The AI CRM With Unlimited Seats That Took One Sales Team From 10 Hours of Data Entry a Week to 5 Minutes Clarify is an AI-native CRM that builds itself from your inbox, calendar, and calls."
+  },
+  "dd09b4d80656a9b9": {
+    "file": "corpus/sales/www_saastr_com_10-tips-avoid-saas-burnout-2_a8c08e7486.md",
+    "source": "sales",
+    "title": "[saastr] 10 Tips To Avoid B2B Burnout (Updated)",
+    "url": "https://www.saastr.com/10-tips-avoid-saas-burnout-2/",
+    "keywords": [
+      "... continue reading",
+      "32z 10 tips",
+      "avoid b2b burnout",
+      "avoid b2b burnout",
+      "avoid b2b burnout",
+      "avoid burn",
+      "10 tips",
+      "10 tips",
+      "ways back",
+      "real risk"
+    ],
+    "summary": "# [saastr] 10 Tips To Avoid B2B Burnout (Updated) Not usually in the early days. But as time marches on...   Continue Reading"
+  },
+  "ef418033949a1cd3": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51060903_2c3eb373dd.md",
+    "source": "hackernews",
+    "title": "Ask HN: When was last time AI answered you honestly 'I Don't know",
+    "url": "https://news.ycombinator.com/item?id=51060903",
+    "keywords": [
+      "last time ai answered",
+      "last time ai answered",
+      "reality ?< p",
+      "?< p",
+      "still hope",
+      "make things",
+      "ask hn",
+      "ask hn",
+      "already used",
+      "31z score"
+    ],
+    "summary": "# Ask HN: When was last time AI answered you honestly \"I Don't know\" > Source: hackernews | Category: news | 2026-12-26T14:32:31Z And how critical is it in reality?<p>Are we already used to the fact that AI can make things up?<p>Or there is still hope that it will be fixed?"
+  },
+  "cf367dbdb83739e9": {
+    "file": "corpus/hackernews/www_bbc_com_news_articles_cqdrrd642v36o_6f7b5324a0.md",
+    "source": "hackernews",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+    "keywords": [
+      "meta smart glasses banned",
+      "meta smart glasses banned",
+      "31z score",
+      "source",
+      "sale",
+      "sale",
+      "news",
+      "netherlands",
+      "netherlands",
+      "hackernews"
+    ],
+    "summary": "# Sale of Meta smart glasses banned in Netherlands > Source: hackernews | Category: news | 2026-12-26T14:32:31Z Score: 16 | Comments: 0"
+  },
+  "e1d6ad1a0f81057c": {
+    "file": "corpus/hackernews/www_bbc_com_news_articles_c3rrr5gdreveo_5c4cfd982c.md",
+    "source": "hackernews",
+    "title": "German voice actors who fear being dubbed out of existence by AI",
+    "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+    "keywords": [
+      "german voice actors",
+      "german voice actors",
+      "31z score",
+      "source",
+      "news",
+      "hackernews",
+      "fear",
+      "fear",
+      "existence",
+      "existence"
+    ],
+    "summary": "# German voice actors who fear being dubbed out of existence by AI > Source: hackernews | Category: news | 2026-12-26T14:32:31Z Score: 18 | Comments: 10"
+  },
+  "cc7b9b6b24c1eb81": {
+    "file": "corpus/hackernews/twitter_com_Ansleysgarden_status_2135831753877016946_fa0b2b6077.md",
+    "source": "hackernews",
+    "title": "Lost our home in Georgia to eminent domain for a data center",
+    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "keywords": [
+      "eminent domain",
+      "eminent domain",
+      "data center",
+      "data center",
+      "30z score",
+      "source",
+      "news",
+      "lost",
+      "lost",
+      "home"
+    ],
+    "summary": "# Lost our home in Georgia to eminent domain for a data center > Source: hackernews | Category: news | 2026-12-26T14:32:30Z Score: 75 | Comments: 26"
+  },
+  "26cc7a5cfcf967f6": {
+    "file": "corpus/hackernews/github_com_resarytrew_bookworm_794f4ee0a2.md",
+    "source": "hackernews",
+    "title": "Bookworm is a 3D PDF reader",
+    "url": "https://github.com/resarytrew/bookworm",
+    "keywords": [
+      "3d pdf reader",
+      "3d pdf reader",
+      "33z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "bookworm",
+      "bookworm"
+    ],
+    "summary": "# Bookworm is a 3D PDF reader > Source: hackernews | Category: news | 2026-12-26T14:32:33Z Score: 55 | Comments: 20"
+  },
+  "49d0ac6b2f0acf05": {
+    "file": "corpus/hackernews/www_cnn_com_2026_12_24_europe_london-facial-recognition-came_9f720383a5.md",
+    "source": "hackernews",
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "keywords": [
+      "facial recognition cameras blur",
+      "facial recognition cameras blur",
+      "35z score",
+      "source",
+      "security",
+      "security",
+      "privacy",
+      "privacy",
+      "news",
+      "london"
+    ],
+    "summary": "# London's facial recognition cameras blur the lines between security and privacy > Source: hackernews | Category: news | 2026-12-26T14:32:35Z Score: 73 | Comments: 91"
+  },
+  "1494ec6bbdf788a7": {
+    "file": "corpus/hackernews/github_com_MaxGramser_homeassistant_espscreen_ee52b32892.md",
+    "source": "hackernews",
+    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "keywords": [
+      "home assistant – esphome",
+      "home assistant – esphome",
+      "beautiful !< p",
+      "27 best solution",
+      "configuring touch screens",
+      "home assistant",
+      "touch screens",
+      "touch screens",
+      "show hn",
+      "show hn"
+    ],
+    "summary": "# Show HN: Touch screens for Home Assistant – esphome / lvgl > Source: hackernews | Category: news | 2026-12-26T14:32:30Z Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!<p>Would anyone recommend another solution?"
+  },
+  "62a2b071f6379683": {
+    "file": "corpus/hackernews/nick-black_com_dankwiki_index_php_Glibc_cbrt_is_not_monotoni_4166e72dd9.md",
+    "source": "hackernews",
+    "title": "Glibc cbrt is not monotonic",
+    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "keywords": [
+      "glibc cbrt",
+      "glibc cbrt",
+      "31z score",
+      "source",
+      "news",
+      "monotonic",
+      "monotonic",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Glibc cbrt is not monotonic > Source: hackernews | Category: news | 2026-12-26T14:32:31Z Score: 38 | Comments: 6"
+  },
+  "ca0a415a076a594c": {
+    "file": "corpus/hackernews/github_com_openpol-world_openpol_d2d6bb943d.md",
+    "source": "hackernews",
+    "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+    "url": "https://github.com/openpol-world/openpol",
+    "keywords": [
+      "open project",
+      "open project",
+      "34z score",
+      "source",
+      "openpol",
+      "openpol",
+      "news",
+      "hackernews",
+      "everyone",
+      "everyone"
+    ],
+    "summary": "# OpenPOL: An open project to build an AI that belongs to everyone > Source: hackernews | Category: news | 2026-12-26T14:32:34Z Score: 11 | Comments: 1"
+  },
+  "44e1a1b149fb9e96": {
+    "file": "corpus/hackernews/namios_dev_699c3c38be.md",
+    "source": "hackernews",
+    "title": "Simpler, Faster, Alternative to Nix",
+    "url": "https://namios.dev/#",
+    "keywords": [
+      "30z score",
+      "source",
+      "simpler",
+      "simpler",
+      "nix",
+      "nix",
+      "news",
+      "hackernews",
+      "faster",
+      "faster"
+    ],
+    "summary": "# Simpler, Faster, Alternative to Nix > Source: hackernews | Category: news | 2026-12-26T14:32:30Z Score: 85 | Comments: 34"
+  },
+  "c9f5184e9d55abf4": {
+    "file": "corpus/hackernews/100toolkit_com_blog_kh101-finland_d4fe7112a6.md",
+    "source": "hackernews",
+    "title": "One Flipped Bit Sent Russian Missile into Finland",
+    "url": "https://100toolkit.com/blog/kh101-finland/",
+    "keywords": [
+      "32z score",
+      "source",
+      "news",
+      "hackernews",
+      "finland",
+      "finland",
+      "comments",
+      "category"
+    ],
+    "summary": "# One Flipped Bit Sent Russian Missile into Finland > Source: hackernews | Category: news | 2026-12-26T14:32:32Z Score: 13 | Comments: 3"
+  },
+  "b24db5e6c148e385": {
+    "file": "corpus/hackernews/www_science_org_doi_10_1126_science_ael6556_referrer_https_3_9b74696003.md",
+    "source": "hackernews",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "keywords": [
+      "safe medical advice",
+      "safe medical advice",
+      "patient resistance",
+      "patient resistance",
+      "32z score",
+      "source",
+      "news",
+      "llms",
+      "llms",
+      "hackernews"
+    ],
+    "summary": "# Abandonment of safe medical advice by LLMs under patient resistance > Source: hackernews | Category: news | 2026-12-26T14:32:32Z Score: 117 | Comments: 133"
+  },
+  "2482383a20993615": {
+    "file": "corpus/hackernews/hardenedvault_com_articles_sonicboom-v0-2-0_87f472c103.md",
+    "source": "hackernews",
+    "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+    "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+    "keywords": [
+      "compacted sbom",
+      "compacted sbom",
+      "33z score",
+      "vulkan",
+      "vulkan",
+      "source",
+      "sonicboom",
+      "sonicboom"
+    ],
+    "summary": "# SonicBoom-v0.2.0, Vulkan and compacted SBoM > Source: hackernews | Category: news | 2026-12-26T14:32:33Z Score: 38 | Comments: 0"
+  },
+  "21c06ac5021fef6d": {
+    "file": "corpus/hackernews/datatracker_ietf_org_meeting_125_materials_slides-125-happy-_66eb8a9575.md",
+    "source": "hackernews",
+    "title": "Happy Eyeballs v3 in Firefox",
+    "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "keywords": [
+      "happy eyeballs v3",
+      "happy eyeballs v3",
+      "30z score",
+      "source",
+      "news",
+      "hackernews",
+      "firefox",
+      "firefox",
+      "comments",
+      "category"
+    ],
+    "summary": "# Happy Eyeballs v3 in Firefox > Source: hackernews | Category: news | 2026-12-26T14:32:30Z Score: 110 | Comments: 66"
+  },
+  "cd552d490820fef6": {
+    "file": "corpus/hackernews/www_bbc_com_future_article_20261210-how-lab-made-lightning-i_ccfe276f1e.md",
+    "source": "hackernews",
+    "title": "How lab-made lightning is creating cleaner fertiliser",
+    "url": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
+    "keywords": [
+      "creating cleaner fertiliser",
+      "creating cleaner fertiliser",
+      "made lightning",
+      "made lightning",
+      "31z score",
+      "source",
+      "news",
+      "lab",
+      "lab",
+      "hackernews"
+    ],
+    "summary": "# How lab-made lightning is creating cleaner fertiliser > Source: hackernews | Category: news | 2026-12-26T14:32:31Z Score: 9 | Comments: 0"
+  },
+  "69c4c1a297bfe041": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51061126_c3f8e54ccf.md",
+    "source": "hackernews",
+    "title": "Ask HN: Why are phone networks not compromised yet?",
+    "url": "https://news.ycombinator.com/item?id=51061126",
+    "keywords": [
+      "apparently getting hacked",
+      "major incidents yet",
+      "compromised yet",
+      "compromised yet",
+      "since everyone",
+      "phone networks",
+      "phone networks",
+      "naive question",
+      "ask hn",
+      "ask hn"
+    ],
+    "summary": "# Ask HN: Why are phone networks not compromised yet? > Source: hackernews | Category: news | 2026-12-26T14:32:30Z Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe &#x2F; how haven&#x27;t we heard of any major incidents yet?"
+  },
+  "1752ee30de5da037": {
+    "file": "corpus/hackernews/us_forums_blizzard_com_en_sc2_t_map-publishing-disabled_3330_5cbbb58745.md",
+    "source": "hackernews",
+    "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+    "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+    "keywords": [
+      "starcraft 2 wannacry malware",
+      "starcraft 2 wannacry malware",
+      "map publishing disabled",
+      "map publishing disabled",
+      "30z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# StarCraft 2 WannaCry Malware: Map Publishing Disabled > Source: hackernews | Category: news | 2026-12-26T14:32:30Z Score: 28 | Comments: 6"
+  },
+  "8900ec2e5ab21ecb": {
+    "file": "corpus/hackernews/mossward_li_articles_a-year-of-grapheneos_da7d7f7bd0.md",
+    "source": "hackernews",
+    "title": "A Year of GrapheneOS",
+    "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+    "keywords": [
+      "32z score",
+      "year",
+      "year",
+      "source",
+      "news",
+      "hackernews",
+      "grapheneos",
+      "grapheneos",
+      "comments",
+      "category"
+    ],
+    "summary": "# A Year of GrapheneOS > Source: hackernews | Category: news | 2026-12-26T14:32:32Z Score: 26 | Comments: 11"
+  },
+  "cf1484d9fbcbe078": {
+    "file": "corpus/security/thehackernews_com_2026_12_nexi-breach-exposes-card-data-from_e2f7fc1710.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "keywords": [
+      "breach also led",
+      "detected unauthorized access",
+      "allowed unknown attackers",
+      "including card details",
+      "small number",
+      "limited number",
+      "december 10",
+      "000 transactions",
+      "000 transactions",
+      "000 transactions"
+    ],
+    "summary": "# [hacker-news-sec] Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details."
+  },
+  "139376c7ed689280": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_cloudflare-infire-rust-inference__ff1770fa84.md",
+    "source": "engineering",
+    "title": "[infoq] Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+    "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "rust inference engine designed",
+      "rust inference engine designed",
+      "rust inference engine designed",
+      "reduce inference costs",
+      "sergio de simone",
+      "latest llm architectures",
+      "improve gpu utilization",
+      "efficient gpu utilization",
+      "efficient gpu utilization",
+      "30z cloudflare infire"
+    ],
+    "summary": "# [infoq] Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation."
+  },
+  "5a7fc71618251896": {
+    "file": "corpus/devops/devops_com_best-of-2026-microsoft-confirms-copilot-super-app_572b6e11b6.md",
+    "source": "devops",
+    "title": "[devops-com] Best of 2026: Microsoft Confirms Copilot ‘Super App’ Is Coming This Year — and It’s About More Than Convenience",
+    "url": "https://devops.com/best-of-2026-microsoft-confirms-copilot-super-app-is-coming-this-year-and-its-about-more-than-convenience",
+    "keywords": [
+      "raising new questions",
+      "one super app",
+      "combining copilot chat",
+      "year —",
+      "year —",
+      "year —",
+      "agent governance",
+      "convenience microsoft",
+      "31z best",
+      "convenience"
+    ],
+    "summary": "# [devops-com] Best of 2026: Microsoft Confirms Copilot ‘Super App’ Is Coming This Year — and It’s About More Than Convenience Best of 2026: Microsoft Confirms Copilot ‘Super App’ Is Coming This Year — and It’s About More Than Convenience Microsoft is combining Copilot Chat, Code, Cowork and Autopilots into one super app, raising new questions about agent governance, identity, licensing and security."
   }
 }
