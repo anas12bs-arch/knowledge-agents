@@ -1061669,5 +1061669,699 @@
       "03z ## vercel"
     ],
     "summary": "- docs: explain file-based social image origins: #103881 - Fix route announcements after browser translation: #103053 - Stabilize the agentFeedback config option: #102960 - refactor(server): fold prepareAppRouteFast into prepareImplBody and unify app-route execution: #103812 - docs: say when connection() and no-store aren't needed with Cache Components: #103900 - docs: say that a returned failure is cached in `use cache`: #103880 - docs: show how to select the Pages Router in create-next-app: #1"
+  },
+  "2f319194a81b1448": {
+    "file": "corpus/devto/dev_to_musebyforest465_my-agents-confidence-score-was-lying-_ed1f602215.md",
+    "source": "devto",
+    "title": "My agent's confidence score was lying. Sentry traces proved it.",
+    "url": "https://dev.to/musebyforest465/my-agents-confidence-score-was-lying-sentry-traces-proved-it-2e33",
+    "keywords": [
+      "used ai tools",
+      "sentry traces proved",
+      "sentry traces proved",
+      "help ...",
+      "confidence score",
+      "confidence score",
+      "submission",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# My agent's confidence score was lying. Sentry traces proved it. This is a submission for the Sentry Agent Tracing Challenge   AI disclosure: I used AI tools to help..."
+  },
+  "31bc5af3bce6ae6e": {
+    "file": "corpus/devto/dev_to_taqui_if-one-api-request-takes-120ms-how-can-a-server_21adf85144.md",
+    "source": "devto",
+    "title": "If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?",
+    "url": "https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl",
+    "keywords": [
+      "000 requests per second",
+      "000 requests per second",
+      "server handle 1",
+      "server handle 1",
+      "system design",
+      "learning ...",
+      "bit deeper",
+      "backend engineering",
+      "source",
+      "reactions"
+    ],
+    "summary": "# If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second? > Source: devto | Category: news | 2026-12-26T07:52:53Z So these days, I'm going a bit deeper into backend engineering and system design."
+  },
+  "f853b3f85125141f": {
+    "file": "corpus/devto/dev_to_seanjhkwon_five-test-retries-replayed-76924-bytes-int_10de99889b.md",
+    "source": "devto",
+    "title": "Five Test Retries Replayed 76,924 Bytes Into One Agent Loop. What Shrunk It 10.8x",
+    "url": "https://dev.to/seanjhkwon/five-test-retries-replayed-76924-bytes-into-one-agent-loop-what-shrunk-it-108x-490n",
+    "keywords": [
+      "turn local pytest 9",
+      "one agent loop",
+      "one agent loop",
+      "naive tail slicing",
+      "compact flags",
+      "924 bytes",
+      "924 bytes",
+      "source",
+      "shrunk",
+      "shrunk"
+    ],
+    "summary": "# Five Test Retries Replayed 76,924 Bytes Into One Agent Loop. > Source: devto | Category: news | 2026-12-26T07:52:51Z A 5-turn local pytest 9.0.2 benchmark comparing verbose logs, naive tail slicing, compact flags, and a structured failure digest saved alongside full disk logs."
+  },
+  "9a63716145316169": {
+    "file": "corpus/devto/dev_to_glsolaria_proving-your-c-state-machine-cant-break-wit_3e8564bf2f.md",
+    "source": "devto",
+    "title": "Proving Your C# State Machine Can’t Break Without a PhD",
+    "url": "https://dev.to/glsolaria/proving-your-c-state-machine-cant-break-without-a-phd-n9g",
+    "keywords": [
+      "usually starts simple",
+      "55z every c",
+      "state machine",
+      "state machine",
+      "state machine",
+      "checks ,...",
+      "break without",
+      "break without"
+    ],
+    "summary": "# Proving Your C# State Machine Can’t Break Without a PhD Every C# developer has written a state machine. It usually starts simple: an enum, a few if checks,..."
+  },
+  "1666921c83b4e0ac": {
+    "file": "corpus/devto/dev_to_necoz_show-dev-forxe-cozy-cabin-part-6-sleeping-cabin_83424b1489.md",
+    "source": "devto",
+    "title": "Show DEV: Forxé Cozy Cabin (PART 6) — Sleeping Cabin Kitten & Secret 15-Pet Easter Egg 🎄🐱",
+    "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-6-sleeping-cabin-kitten-secret-15-pet-easter-egg-4oop",
+    "keywords": [
+      "web audio meow synthesis",
+      "— sleeping cabin kitten",
+      "— sleeping cabin kitten",
+      "pet easter egg 🎄🐱",
+      "pet easter egg 🎄🐱",
+      "carpet easter egg",
+      "pet 10x hyper",
+      "forxé cozy cabin",
+      "forxé cozy cabin",
+      "open emerald eyes"
+    ],
+    "summary": "# Show DEV: Forxé Cozy Cabin (PART 6) — Sleeping Cabin Kitten & Secret 15-Pet Easter Egg 🎄🐱 > Source: devto | Category: news | 2026-12-26T07:52:52Z Part 6 of our zero-asset interactive Christmas web app: adding a cozy sleeping ginger tabby kitten on the rug with Web Audio meow synthesis, open emerald eyes, heart SVG, and a 15-pet 10x hyper-realistic desk & carpet Easter egg."
+  },
+  "0de2df8abf994a01": {
+    "file": "corpus/devto/dev_to_leo_wong_12555ba8c901c8ce_shipping-a-no-backend-png-c_cd8196fa8c.md",
+    "source": "devto",
+    "title": "Shipping a no-backend PNG card maker: fonts, canvas limits, and what you give up",
+    "url": "https://dev.to/leo_wong_12555ba8c901c8ce/shipping-a-no-backend-png-card-maker-fonts-canvas-limits-and-what-you-give-up-2dea",
+    "keywords": [
+      "backend png card maker",
+      "backend png card maker",
+      "canvas limits",
+      "canvas limits",
+      "static",
+      "source",
+      "side",
+      "shipping",
+      "shipping",
+      "reactions"
+    ],
+    "summary": "# Shipping a no-backend PNG card maker: fonts, canvas limits, and what you give up > Source: devto | Category: news | 2026-12-26T07:52:53Z Most of what I build is static and client-side, but this one had a constraint that changed the..."
+  },
+  "b56ae2b7502e6079": {
+    "file": "corpus/devto/dev_to_dannwaneri_my-seo-agent-got-23-out-of-24-title-counts_cc49f08a18.md",
+    "source": "devto",
+    "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
+    "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
+    "keywords": [
+      "seo agent got 23",
+      "seo agent got 23",
+      "24 title counts wrong",
+      "24 title counts wrong",
+      "sentry agent tracing challenge",
+      "sentry revealed",
+      "sentry revealed",
+      "code fixed",
+      "code fixed",
+      "submission"
+    ],
+    "summary": "# My SEO agent got 23 out of 24 title counts wrong. > Source: devto | Category: news | 2026-12-26T07:52:52Z This is a submission for the Sentry Agent Tracing Challenge."
+  },
+  "420d442253c893aa": {
+    "file": "corpus/devto/dev_to_mvplab_stop-dropping-requests-on-every-rollout-gracef_49b4f7a150.md",
+    "source": "devto",
+    "title": "Stop Dropping Requests on Every Rollout: Graceful Shutdown for vLLM on Kubernetes",
+    "url": "https://dev.to/mvplab/stop-dropping-requests-on-every-rollout-graceful-shutdown-for-vllm-on-kubernetes-8pc",
+    "keywords": [
+      "stop dropping requests",
+      "stop dropping requests",
+      "broken stream halfway",
+      "54z every time",
+      "new vllm pod",
+      "every rollout",
+      "every rollout",
+      "users get",
+      "graceful shutdown",
+      "graceful shutdown"
+    ],
+    "summary": "# Stop Dropping Requests on Every Rollout: Graceful Shutdown for vLLM on Kubernetes > Source: devto | Category: news | 2026-12-26T07:52:54Z Every time you roll out a new vLLM pod, some users get a broken stream halfway through an answer."
+  },
+  "82a17902b128d31d": {
+    "file": "corpus/devto/dev_to_skills101india_cert-ins-crafty-falcon-warning-how-ai-_5562da3232.md",
+    "source": "devto",
+    "title": "CERT-In's 'Crafty Falcon' Warning — How AI-Driven Fintech Attacks Work",
+    "url": "https://dev.to/skills101india/cert-ins-crafty-falcon-warning-how-ai-driven-fintech-attacks-work-50ib",
+    "keywords": [
+      "driven fintech attacks work",
+      "driven fintech attacks work",
+      "attacks — api security",
+      "using ai tools",
+      "warning —",
+      "warning —",
+      "payment apis",
+      "move money",
+      "indian nbfcs",
+      "crypto exchanges"
+    ],
+    "summary": "# CERT-In's \"Crafty Falcon\" Warning — How AI-Driven Fintech Attacks Work In November 2026, CERT-In warned that a group it calls \"Crafty Falcon\" was using AI tools to break into Indian NBFCs, fintechs and crypto exchanges and move money through their own payment APIs. The concepts behind these attacks — API security, acces"
+  },
+  "2a90fe60d36e7131": {
+    "file": "corpus/devto/dev_to_ssukhpinder_getoradd-ran-my-factory-32-times-for-one-_6a2beca96a.md",
+    "source": "devto",
+    "title": "GetOrAdd Ran My Factory 32 Times for One Key",
+    "url": "https://dev.to/ssukhpinder/getoradd-ran-my-factory-32-times-for-one-key-3df4",
+    "keywords": [
+      "factory 32 times",
+      "factory 32 times",
+      "value factory",
+      "side effects",
+      "one key",
+      "one key",
+      "lazy fix",
+      "every thread",
+      "concurrent misses",
+      "cold key"
+    ],
+    "summary": "# GetOrAdd Ran My Factory 32 Times for One Key ConcurrentDictionary.GetOrAdd doesn't lock your value factory. Under concurrent misses on a cold key it runs on every thread, and if the factory has side effects you pay for all of them."
+  },
+  "fff8f37a37e23959": {
+    "file": "corpus/devto/dev_to_pulkitgovrani_yaml-gotchas-the-norway-problem-implici_b3b0aca67f.md",
+    "source": "devto",
+    "title": "YAML Gotchas: The Norway Problem, Implicit Types, Indentation and Anchors",
+    "url": "https://dev.to/pulkitgovrani/yaml-gotchas-the-norway-problem-implicit-types-indentation-and-anchors-2e18",
+    "keywords": [
+      "51z yaml looks like",
+      "friendliest config format",
+      "yaml gotchas",
+      "yaml gotchas",
+      "values ....",
+      "norway problem",
+      "norway problem",
+      "implicit types",
+      "implicit types",
+      "source"
+    ],
+    "summary": "# YAML Gotchas: The Norway Problem, Implicit Types, Indentation and Anchors > Source: devto | Category: news | 2026-12-26T07:52:51Z YAML looks like the friendliest config format there is: no braces, no quotes, just keys and values...."
+  },
+  "70565415f6f5f6b0": {
+    "file": "corpus/devto/dev_to_0xaje_all-other-sunday-calls-remain-in-your-calendar-_5624e700e9.md",
+    "source": "devto",
+    "title": "All other Sunday calls remain in your calendar, the AI said. All 8 were gone.",
+    "url": "https://dev.to/0xaje/all-other-sunday-calls-remain-in-your-calendar-the-ai-said-all-8-were-gone-78o",
+    "keywords": [
+      "sunday calls remain",
+      "sunday calls remain",
+      "one ...",
+      "ai said",
+      "ai said",
+      "submission",
+      "source",
+      "reactions",
+      "news",
+      "gone"
+    ],
+    "summary": "# All other Sunday calls remain in your calendar, the AI said. > Source: devto | Category: news | 2026-12-26T07:52:53Z This is a submission for the Sentry Agent Tracing Challenge  Tolu calls Mama every Sunday at 4."
+  },
+  "c1fd7d22d1a950c8": {
+    "file": "corpus/devto/dev_to_knight9lin_building-a-120fps-hybrid-hd-2d-browser-gam_be8cd544b6.md",
+    "source": "devto",
+    "title": "Building a 120fps Hybrid HD-2D Browser Game in Vanilla Three.js (With an Offline UCB1 AI Director)",
+    "url": "https://dev.to/knight9lin/building-a-120fps-hybrid-hd-2d-browser-game-in-vanilla-threejs-with-an-offline-ucb1-ai-director-b1b",
+    "keywords": [
+      "pure 3d character meshes",
+      "offline ucb1 ai director",
+      "offline ucb1 ai director",
+      "120fps hybrid hd",
+      "120fps hybrid hd",
+      "2d browser game",
+      "2d browser game",
+      "browser game",
+      "vanilla three",
+      "vanilla three"
+    ],
+    "summary": "# Building a 120fps Hybrid HD-2D Browser Game in Vanilla Three.js (With an Offline UCB1 AI Director) > Source: devto | Category: news | 2026-12-26T07:52:53Z When you build a browser game in a six-hour sprint, pure 3D character meshes are almost always a..."
+  },
+  "e079d20c0d74b487": {
+    "file": "corpus/devto/dev_to_manthanbhatt_a-coding-agent-did-fine-with-one-tool-he_0554055f6c.md",
+    "source": "devto",
+    "title": "A coding agent did fine with one tool. Here's how I pick tools for a product's AI feature.",
+    "url": "https://dev.to/manthanbhatt/a-coding-agent-did-fine-with-one-tool-heres-how-i-pick-tools-for-a-products-ai-feature-28ak",
+    "keywords": [
+      "pick tools",
+      "pick tools",
+      "one tool",
+      "one tool",
+      "one ...",
+      "nothing broke",
+      "file tools",
+      "customers use",
+      "coding agent",
+      "coding agent"
+    ],
+    "summary": "# A coding agent did fine with one tool. Here's how I pick tools for a product's AI feature. What I copy from that for an AI feature your customers use, and the one..."
+  },
+  "29f1129a842bd66d": {
+    "file": "corpus/devto/dev_to_oieduardorabelo_debugging-rag-with-umap-why-the-right_d94d365956.md",
+    "source": "devto",
+    "title": "Debugging RAG with UMAP: Why the Right Passage Fell from 2nd to 16th",
+    "url": "https://dev.to/oieduardorabelo/debugging-rag-with-umap-why-the-right-passage-fell-from-2nd-to-16th-1ef2",
+    "keywords": [
+      "right passage fell",
+      "right passage fell",
+      "physical assets ...",
+      "2026 annual report",
+      "simple question",
+      "microsoft ’",
+      "debugging rag",
+      "debugging rag",
+      "2026",
+      "umap"
+    ],
+    "summary": "# Debugging RAG with UMAP: Why the Right Passage Fell from 2nd to 16th We asked a simple question about Microsoft’s 2026 annual report. How is the cost of physical assets..."
+  },
+  "22441af004ef8899": {
+    "file": "corpus/devto/dev_to_reliability-eng_crashloopbackoff-what-to-check-in-ord_e2c18b094b.md",
+    "source": "devto",
+    "title": "CrashLoopBackOff: What to Check, in Order",
+    "url": "https://dev.to/reliability-eng/crashloopbackoff-what-to-check-in-order-4hji",
+    "keywords": [
+      "four kubectl commands",
+      "check exit codes",
+      "54z troubleshoot crashloopbackoff",
+      "verify recovery",
+      "root cause",
+      "previous logs",
+      "crashloopbackoff",
+      "crashloopbackoff",
+      "check",
+      "check"
+    ],
+    "summary": "# CrashLoopBackOff: What to Check, in Order Troubleshoot CrashLoopBackOff in Kubernetes with four kubectl commands. Check exit codes, previous logs, and events to find the root cause and verify recovery."
+  },
+  "8c547b45a99f8da0": {
+    "file": "corpus/devto/dev_to_phpboyscout_the-glory-isnt-actually-that-valuable-395_19f4aaee69.md",
+    "source": "devto",
+    "title": "The glory isn't actually that valuable",
+    "url": "https://dev.to/phpboyscout/the-glory-isnt-actually-that-valuable-395c",
+    "keywords": [
+      "pretty poor swap",
+      "valuable",
+      "valuable",
+      "time",
+      "tell",
+      "source",
+      "reactions",
+      "news",
+      "like",
+      "glory"
+    ],
+    "summary": "# The glory isn't actually that valuable Open source maintainers get paid in glory, or so we like to tell ourselves. It's a pretty poor swap for the time they give up to earn it."
+  },
+  "2ce4f51c8e446836": {
+    "file": "corpus/devto/dev_to_vignesh_one_groq-said-wait-20-seconds-the-agent-waite_90134d2694.md",
+    "source": "devto",
+    "title": "Groq said wait 20 seconds. The agent waited 0.3 seconds. Sentry showed why.",
+    "url": "https://dev.to/vignesh_one/groq-said-wait-20-seconds-the-agent-waited-03-seconds-sentry-showed-why-7ii",
+    "keywords": [
+      "agent waited 0",
+      "agent waited 0",
+      "sentry showed",
+      "sentry showed",
+      "3 seconds",
+      "3 seconds",
+      "agent",
+      "submission",
+      "source",
+      "request"
+    ],
+    "summary": "# Groq said wait 20 seconds. The agent waited 0.3 seconds. This is a submission for the Sentry Agent Tracing Challenge  Groq answered my agent's request with..."
+  },
+  "87a4b3cfcda58f19": {
+    "file": "corpus/devto/dev_to_sabbir_zz_how-to-build-a-react-data-table-with-tansta_0f888dc68e.md",
+    "source": "devto",
+    "title": "How to Build a React Data Table with React Table Pro",
+    "url": "https://dev.to/sabbir_zz/how-to-build-a-react-data-table-with-tanstack-table-v9-and-shadcnui-live-demo-2do1",
+    "keywords": [
+      "55z almost every dashboard",
+      "react table pro",
+      "react table pro",
+      "react data table",
+      "react data table",
+      "data table",
+      "users",
+      "source",
+      "reactions",
+      "products"
+    ],
+    "summary": "# How to Build a React Data Table with React Table Pro Almost every dashboard has a data table. Orders, users, invoices, products, it's always there."
+  },
+  "f0b8c0cc25a0b477": {
+    "file": "corpus/devto/dev_to_thethirdcup_free-coffee-for-anyone-who-doesnt-ask-2d1_f175573440.md",
+    "source": "devto",
+    "title": "Free Coffee for Anyone Who Doesn't Ask",
+    "url": "https://dev.to/thethirdcup/free-coffee-for-anyone-who-doesnt-ask-2d1e",
+    "keywords": [
+      "window seat",
+      "total confidence",
+      "confidence ...",
+      "christmas eve",
+      "9 pm",
+      "free coffee",
+      "free coffee",
+      "coffee",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Free Coffee for Anyone Who Doesn't Ask > Source: devto | Category: news | 2026-12-26T07:52:52Z At 9 PM on Christmas Eve, Dennis had a window seat, total confidence and no coffee."
+  },
+  "22a4822244e6eac1": {
+    "file": "corpus/devto/dev_to_adamthedeveloper_the-underrated-luxury-of-having-time_053cc223b7.md",
+    "source": "devto",
+    "title": "The Underrated Luxury of Having Time to Think.",
+    "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
+    "keywords": [
+      "underrated luxury",
+      "underrated luxury",
+      "startup environments",
+      "six years",
+      "moving ...",
+      "better part",
+      "54z hi",
+      "worked",
+      "time",
+      "time"
+    ],
+    "summary": "# The Underrated Luxury of Having Time to Think. > Source: devto | Category: news | 2026-12-26T07:52:54Z For the better part of six years, I've worked in startup environments where moving..."
+  },
+  "f1711280d87a7856": {
+    "file": "corpus/devto/dev_to_aj0070_interviewers-never-say-add-a-queue-learn-to-he_f043447f92.md",
+    "source": "devto",
+    "title": "Interviewers Never Say 'Add a Queue.' Learn to Hear the Symptom Instead",
+    "url": "https://dev.to/aj0070/interviewers-never-say-add-a-queue-learn-to-hear-the-symptom-instead-5dc9",
+    "keywords": [
+      "interviewers never say",
+      "interviewers never say",
+      "system design interviews",
+      "runnable estimate",
+      "queue .'",
+      "queue .\"",
+      "concept map",
+      "symptom instead",
+      "symptom instead",
+      "design"
+    ],
+    "summary": "# Interviewers Never Say \"Add a Queue.\" Learn to Hear the Symptom Instead A symptom-to-concept map for system design interviews, plus a runnable estimate that shows which number should drive your design."
+  },
+  "cf9456bf845a041b": {
+    "file": "corpus/devto/dev_to_highcenburg_2026-in-review-oatopia-rev6-two-agencies-_4738d99220.md",
+    "source": "devto",
+    "title": "2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between",
+    "url": "https://dev.to/highcenburg/2026-in-review-oatopia-rev6-two-agencies-and-the-things-i-built-in-between-4cin",
+    "keywords": [
+      "job search numbers publicly",
+      "two agencies",
+      "two agencies",
+      "6 interviews",
+      "0 offers",
+      "things",
+      "things",
+      "source",
+      "review",
+      "review"
+    ],
+    "summary": "# 2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between > Source: devto | Category: news | 2026-12-26T07:52:52Z In July I posted my job search numbers publicly."
+  },
+  "f8ec56c3ad9f6bde": {
+    "file": "corpus/devto/dev_to_timmkal01_nodes-memory-flag-saved-me-24-mb-a-small-qu_a7f448ec50.md",
+    "source": "devto",
+    "title": "Node's memory flag saved me 24 MB. A small queue saved over 200 🪣",
+    "url": "https://dev.to/timmkal01/nodes-memory-flag-saved-me-24-mb-a-small-queue-saved-over-200-26j6",
+    "keywords": [
+      "youtube transcript ...",
+      "small queue saved",
+      "small queue saved",
+      "memory flag saved",
+      "memory flag saved",
+      "53z eight jobs",
+      "hour video",
+      "fine limit",
+      "24 mb",
+      "24 mb"
+    ],
+    "summary": "# Node's memory flag saved me 24 MB. A small queue saved over 200 🪣 Eight jobs at once is a fine limit, until one of the jobs is a 10-hour video."
+  },
+  "d22de6046c6b7870": {
+    "file": "corpus/devto/dev_to_kaizhou_sec_i-wrote-a-plan-for-missing-my-own-deadlin_ea332ced2f.md",
+    "source": "devto",
+    "title": "I Wrote a Plan for Missing My Own Deadlines — Because Waiting Is Part of the Job",
+    "url": "https://dev.to/kaizhou_sec/i-wrote-a-plan-for-missing-my-own-deadlines-because-waiting-is-part-of-the-job-5j5",
+    "keywords": [
+      "public starter repo",
+      "prepared close today",
+      "54z two bids",
+      "proposal text",
+      "deadlines —",
+      "deadlines —",
+      "wrote",
+      "wrote",
+      "waiting",
+      "waiting"
+    ],
+    "summary": "# I Wrote a Plan for Missing My Own Deadlines — Because Waiting Is Part of the Job Two bids I prepared close today. Both are done: proposal text, a public starter repo the client can..."
+  },
+  "c09225996b80d04c": {
+    "file": "corpus/hackernews/github_com_rysana-os_ftlc_4160a8f288.md",
+    "source": "hackernews",
+    "title": "FTLC is a _fast_ C and C++ compiler",
+    "url": "https://github.com/rysana-os/ftlc",
+    "keywords": [
+      "c ++ compiler",
+      "c ++ compiler",
+      "_fast_ c",
+      "_fast_ c",
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "ftlc",
+      "ftlc"
+    ],
+    "summary": "# FTLC is a _fast_ C and C++ compiler > Source: hackernews | Category: news | 2026-12-26T07:52:44Z Score: 44 | Comments: 22"
+  },
+  "f6658c3281f19666": {
+    "file": "corpus/hackernews/github_com_ajensenwaud_sparkish_547f67c86f.md",
+    "source": "hackernews",
+    "title": "Show HN: Sparkish – a Mac-native control plane for DGX Sparks",
+    "url": "https://github.com/ajensenwaud/sparkish",
+    "keywords": [
+      "native control plane",
+      "native control plane",
+      "sparkish –",
+      "sparkish –",
+      "show hn",
+      "show hn",
+      "dgx sparks",
+      "dgx sparks",
+      "50z score",
+      "source"
+    ],
+    "summary": "# Show HN: Sparkish – a Mac-native control plane for DGX Sparks > Source: hackernews | Category: news | 2026-12-26T07:52:50Z Score: 4 | Comments: 1"
+  },
+  "51056e0edbfaa46a": {
+    "file": "corpus/hackernews/www_fsf_org_blogs_community_2026-verified-human_e9531afc33.md",
+    "source": "hackernews",
+    "title": "Are You a Verified Human?",
+    "url": "https://www.fsf.org/blogs/community/2026-verified-human",
+    "keywords": [
+      "verified human",
+      "verified human",
+      "49z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "26t07"
+    ],
+    "summary": "# Are You a Verified Human? > Source: hackernews | Category: news | 2026-12-26T07:52:49Z Score: 14 | Comments: 2"
+  },
+  "05b34fc605e94420": {
+    "file": "corpus/hackernews/mindstalk_net_vinge_vinge-sing_html_e6f0f1adf8.md",
+    "source": "hackernews",
+    "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+    "url": "https://mindstalk.net/vinge/vinge-sing.html",
+    "keywords": [
+      "coming technological singularity",
+      "coming technological singularity",
+      "vernor vinge",
+      "vernor vinge",
+      "49z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The Coming Technological Singularity, Vernor Vinge (1993) > Source: hackernews | Category: news | 2026-12-26T07:52:49Z Score: 34 | Comments: 9"
+  },
+  "42f400df1bd45cec": {
+    "file": "corpus/hackernews/www_coryzue_com_writing_the-end-of-an-era_4154073004.md",
+    "source": "hackernews",
+    "title": "Goodbye, Indie Hacking",
+    "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+    "keywords": [
+      "indie hacking",
+      "indie hacking",
+      "49z score",
+      "source",
+      "news",
+      "hackernews",
+      "goodbye",
+      "goodbye",
+      "comments",
+      "category"
+    ],
+    "summary": "# Goodbye, Indie Hacking > Source: hackernews | Category: news | 2026-12-26T07:52:49Z Score: 81 | Comments: 61"
+  },
+  "58b26cb28580ef4c": {
+    "file": "corpus/hackernews/www_eevblog_com_forum_microcontrollers_in-browser-stm32-bare_92dea106c2.md",
+    "source": "hackernews",
+    "title": "In-browser STM32 bare metal Arduino-like IDE",
+    "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "keywords": [
+      "like ide",
+      "like ide",
+      "45z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# In-browser STM32 bare metal Arduino-like IDE > Source: hackernews | Category: news | 2026-12-26T07:52:45Z Score: 37 | Comments: 3"
+  },
+  "03453dfde581ba70": {
+    "file": "corpus/hackernews/thiesen_dev_posts_you-are-not-google_17bf1606a5.md",
+    "source": "hackernews",
+    "title": "You Are Not Google",
+    "url": "https://thiesen.dev/posts/you-are-not-google/",
+    "keywords": [
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "google",
+      "google",
+      "comments",
+      "category"
+    ],
+    "summary": "# You Are Not Google > Source: hackernews | Category: news | 2026-12-26T07:52:44Z Score: 57 | Comments: 32"
+  },
+  "be9ead89a3cb6660": {
+    "file": "corpus/hackernews/artificialanalysis_ai_articles_claude-opus-5-6-and-sonnet-5-_73c102af9e.md",
+    "source": "hackernews",
+    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+    "keywords": [
+      "artificial analysis intelligence index",
+      "artificial analysis intelligence index",
+      "claude opus 5",
+      "claude opus 5",
+      "6 takes",
+      "6 takes",
+      "51z score",
+      "1 spot",
+      "1 spot",
+      "source"
+    ],
+    "summary": "# Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index > Source: hackernews | Category: news | 2026-12-26T07:52:51Z Score: 84 | Comments: 93"
+  },
+  "1ee10a7cc2774226": {
+    "file": "corpus/hackernews/www_asminternational_org_thin-nbp-wires-outperform-copper-in_7958a00f0c.md",
+    "source": "hackernews",
+    "title": "Thin NbP wires outperform copper in computer chips",
+    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "keywords": [
+      "computer chips",
+      "computer chips",
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Thin NbP wires outperform copper in computer chips > Source: hackernews | Category: news | 2026-12-26T07:52:44Z Score: 61 | Comments: 38"
+  },
+  "33cad898d4e5f770": {
+    "file": "corpus/security/thehackernews_com_2026_12_webrtc-skimmer-may-have-stolen-320_ae7e46dbea.md",
+    "source": "security",
+    "title": "[hacker-news-sec] WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "keywords": [
+      "credit card information stolen",
+      "44z webrtc skimmer may",
+      "webrtc skimmer may",
+      "webrtc skimmer may",
+      "000 customers may",
+      "stolen 32",
+      "stolen 32",
+      "stolen 32",
+      "threat actors",
+      "statement shared"
+    ],
+    "summary": "# [hacker-news-sec] WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light."
+  },
+  "3233fecc68081a39": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_cloudflare-radar-2026_utm_campaig_208da79d9d.md",
+    "source": "engineering",
+    "title": "[infoq] Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+    "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "claude tops agentic requests",
+      "claude tops agentic requests",
+      "claude tops agentic requests",
+      "automated requests rose 94",
+      "quantum encryption covered 73",
+      "44z cloudflare radar 2026",
+      "tls reaches 73",
+      "tls reaches 73",
+      "tls reaches 73",
+      "2026 radar year"
+    ],
+    "summary": "# [infoq] Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73% Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73% Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network."
+  },
+  "c6a8d3157f1c1e1c": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_aws-ebs-adaptive-volumes_utm_camp_5e262ffc58.md",
+    "source": "engineering",
+    "title": "[infoq] AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+    "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "providing zero data loss",
+      "introduced two new features",
+      "actual data stored rather",
+      "44z aws introduces usage",
+      "aws introduces usage",
+      "aws introduces usage",
+      "reducing storage costs",
+      "based ebs storage",
+      "based ebs storage",
+      "based ebs storage"
+    ],
+    "summary": "# [infoq] AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes."
   }
 }
