@@ -1065353,5 +1065353,478 @@
       "introspecting oauth2 tokens"
     ],
     "summary": "### Bug Fixes - Fix restored memory to retain its model - Resolve issues with resuming credentials by default in checkpoints - Hide credentials in traces for crews, agents, and tasks - Block private URLs in SeleniumScrapingTool - Ensure only repository-loaded agents build tools - Keep the database for NL2SQLTool read-only - Fetch FileUrl and spreadsheet URLs through the SSRF guard - Maintain keys of tools and MCP servers out of checkpoints - Check audience and issuer when introspecting OAuth2 to"
+  },
+  "d0577b0b3566c78f": {
+    "file": "corpus/github-releases/github_com_langchain-ai_langchain_releases_tag_langchain-cor_e36f690d84.md",
+    "source": "github-releases",
+    "title": "langchain-ai/langchain langchain-core==1.9.7 released",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+    "keywords": [
+      "override annotations (# 42582",
+      "core ): bump mypy",
+      "7 changes since langchain",
+      "core ): default",
+      "core ): add",
+      "core ): 1",
+      "core == 1",
+      "core == 1",
+      "core == 1",
+      "core == 1"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2026-12-27T01:57:49Z Changes since langchain-core==1.9.6 release(core): 1.9.7 (#42663) fix(core): default to empty properties in `BaseTool.args` (#39916) chore(core): add @override annotations (#42582) chore(core): bump mypy to 2.5 (#42538)"
+  },
+  "29fb4021b4baf20d": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_37_1337e1b521.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.37 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.37",
+    "keywords": [
+      "37 ### misc changes",
+      "add missing imports",
+      "js — v16",
+      "44z ## vercel",
+      "js v16",
+      "js v16",
+      "37 released",
+      "37 released",
+      "webhook examples",
+      "vercel"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2026-12-27T01:57:44Z - docs: explain how the route announcer affects Playwright tests: #103915 - docs: add missing imports to auth and webhook examples: #103909 Huge thanks to @aurorascharff for helping!"
+  },
+  "694a6295d2f04700": {
+    "file": "corpus/hackernews/erwinflaming_ca_mars_2168991654.md",
+    "source": "hackernews",
+    "title": "Mars Cannot Be Observed",
+    "url": "https://erwinflaming.ca/mars",
+    "keywords": [
+      "mars cannot",
+      "mars cannot",
+      "05z score",
+      "source",
+      "observed",
+      "observed",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Mars Cannot Be Observed > Source: hackernews | Category: news | 2026-12-27T01:57:05Z Score: 14 | Comments: 1"
+  },
+  "20638bbc79d5e9cc": {
+    "file": "corpus/hackernews/www_cs_cmu_edu_fp_papers_clf04_pdf_da642c6059.md",
+    "source": "hackernews",
+    "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004) [pdf]",
+    "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+    "keywords": [
+      "dependent logical framework",
+      "dependent logical framework",
+      "concurrent computations",
+      "concurrent computations",
+      "07z score",
+      "source",
+      "pdf",
+      "pdf",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# CLF: A Dependent Logical Framework for Concurrent Computations (2004) [pdf] > Source: hackernews | Category: news | 2026-12-27T01:57:07Z Score: 5 | Comments: 0"
+  },
+  "c1154a390b771713": {
+    "file": "corpus/hackernews/scheme-index_aartaka_me_r7rs_all_html_28d174d6a5.md",
+    "source": "hackernews",
+    "title": "Scheme Index (R7RS Large and SRFIs)",
+    "url": "https://scheme-index.aartaka.me/r7rs_all.html",
+    "keywords": [
+      "scheme index",
+      "scheme index",
+      "r7rs large",
+      "r7rs large",
+      "05z score",
+      "srfis",
+      "srfis",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Scheme Index (R7RS Large and SRFIs) > Source: hackernews | Category: news | 2026-12-27T01:57:05Z Score: 9 | Comments: 1"
+  },
+  "2b81ff6e421a5071": {
+    "file": "corpus/hackernews/ratspace_io_6bf51687fc.md",
+    "source": "hackernews",
+    "title": "Rethinking the Linux desktop as a terminal multiplexer",
+    "url": "https://ratspace.io/",
+    "keywords": [
+      "terminal multiplexer",
+      "terminal multiplexer",
+      "linux desktop",
+      "linux desktop",
+      "02z score",
+      "source",
+      "rethinking",
+      "rethinking",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Rethinking the Linux desktop as a terminal multiplexer > Source: hackernews | Category: news | 2026-12-27T01:57:02Z Score: 18 | Comments: 2"
+  },
+  "467a3063d9f4bda3": {
+    "file": "corpus/hackernews/twitter_com_johnrush_status_2136498056757473583_ddeec78f22.md",
+    "source": "hackernews",
+    "title": "Moved from Vercel to Cloudflare, went from $1000 to $49",
+    "url": "https://twitter.com/johnrush/status/2136498056757473583",
+    "keywords": [
+      "06z score",
+      "went",
+      "went",
+      "vercel",
+      "vercel",
+      "source",
+      "news",
+      "moved",
+      "moved",
+      "hackernews"
+    ],
+    "summary": "# Moved from Vercel to Cloudflare, went from $1000 to $49 > Source: hackernews | Category: news | 2026-12-27T01:57:06Z Score: 19 | Comments: 4"
+  },
+  "aea6a41522f1ef08": {
+    "file": "corpus/hackernews/www_biometricupdate_com_202612_us-bill-would-require-identit_efdd5b4558.md",
+    "source": "hackernews",
+    "title": "US bill would require identity checks to download certain AI models",
+    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+    "keywords": [
+      "download certain ai models",
+      "download certain ai models",
+      "03z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# US bill would require identity checks to download certain AI models > Source: hackernews | Category: news | 2026-12-27T01:57:03Z Score: 74 | Comments: 25"
+  },
+  "fd7aec4822ee7a8d": {
+    "file": "corpus/hackernews/obsidian_md_2026_ed28dbaade.md",
+    "source": "hackernews",
+    "title": "State of Obsidian 2026",
+    "url": "https://obsidian.md/2026/",
+    "keywords": [
+      "03z score",
+      "obsidian 2026",
+      "obsidian 2026",
+      "2026",
+      "state",
+      "state",
+      "source",
+      "news",
+      "hackernews",
+      "comments"
+    ],
+    "summary": "# State of Obsidian 2026 > Source: hackernews | Category: news | 2026-12-27T01:57:03Z Score: 80 | Comments: 54"
+  },
+  "7d4320555a1f223c": {
+    "file": "corpus/hackernews/electrek_co_2026_12_22_toyota-says-all-solid-state-ev-batter_03655819ab.md",
+    "source": "hackernews",
+    "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+    "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+    "keywords": [
+      "state ev batteries",
+      "state ev batteries",
+      "toyota says",
+      "toyota says",
+      "04z score",
+      "source",
+      "solid",
+      "solid",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Toyota says its all-solid-state EV batteries are coming in 2027 or 2028 > Source: hackernews | Category: news | 2026-12-27T01:57:04Z Score: 20 | Comments: 3"
+  },
+  "bc1a97c697497dac": {
+    "file": "corpus/hackernews/slate_com_life_2026_01_holzhausen-woodpile-stack-house-germa_056f5ef626.md",
+    "source": "hackernews",
+    "title": "The Art of the Holzhausen",
+    "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+    "keywords": [
+      "59z score",
+      "source",
+      "news",
+      "holzhausen",
+      "holzhausen",
+      "hackernews",
+      "comments",
+      "category",
+      "art",
+      "art"
+    ],
+    "summary": "# The Art of the Holzhausen > Source: hackernews | Category: news | 2026-12-27T01:56:59Z Score: 28 | Comments: 5"
+  },
+  "2df74c473f0c79f1": {
+    "file": "corpus/hackernews/www_osnews_com_story_147193_windows-to-finally-get-real-nvme_dca0338c29.md",
+    "source": "hackernews",
+    "title": "Windows to get real NVMe support",
+    "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/",
+    "keywords": [
+      "get real nvme support",
+      "get real nvme support",
+      "08z score",
+      "windows",
+      "windows",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Windows to get real NVMe support > Source: hackernews | Category: news | 2026-12-27T01:57:08Z Score: 26 | Comments: 3"
+  },
+  "237b1adb8502e765": {
+    "file": "corpus/hackernews/theamericanscholar_org_along-the-river-run_7671ed60f2.md",
+    "source": "hackernews",
+    "title": "Along the River Run",
+    "url": "https://theamericanscholar.org/along-the-river-run/",
+    "keywords": [
+      "river run",
+      "river run",
+      "05z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "along",
+      "along"
+    ],
+    "summary": "# Along the River Run > Source: hackernews | Category: news | 2026-12-27T01:57:05Z Score: 8 | Comments: 1"
+  },
+  "abbc32db6b74da9e": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_auto-routing-now-available-on-ai-gatewa_e9db4e23dd.md",
+    "source": "vercel-blog",
+    "title": "Auto Routing is now available on AI Gateway",
+    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "keywords": [
+      "13z auto routing",
+      "auto routing",
+      "auto routing",
+      "ai gateway",
+      "ai gateway",
+      "ai gateway",
+      "vercel",
+      "source",
+      "news",
+      "category"
+    ],
+    "summary": "# Auto Routing is now available on AI Gateway > Source: vercel-blog | Category: news | 2026-12-27T01:57:13Z Auto Routing is now available on AI Gateway"
+  },
+  "f0230efa4bdfe1ec": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_types-make-agents-no-better_utm_c_8a9b0f1998.md",
+    "source": "engineering",
+    "title": "[infoq] Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+    "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "alter agents ’ ability",
+      "assumptions regarding coding agents",
+      "help agents solve",
+      "help agents solve",
+      "help agents solve",
+      "pass rate ).",
+      "empirical study concluding",
+      "solve coding problems",
+      "static types may",
+      "coding problems"
+    ],
+    "summary": "# [infoq] Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate)."
+  },
+  "5204cb496a67bd13": {
+    "file": "corpus/devto/dev_to_sunzzx_why-68-autonomous-cron-jobs-silently-stalled-a_94fe034fab.md",
+    "source": "devto",
+    "title": "Why 68 Autonomous Cron Jobs Silently Stalled (And the 3 Patterns That Fixed Them)",
+    "url": "https://dev.to/sunzzx/why-68-autonomous-cron-jobs-silently-stalled-and-the-3-patterns-that-fixed-them-4701",
+    "keywords": [
+      "duplicate hyperparameter hash deadlocks",
+      "restored real output",
+      "passive auditors —",
+      "429 routing loops",
+      "minimal fixes",
+      "3 patterns",
+      "3 patterns",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Why 68 Autonomous Cron Jobs Silently Stalled (And the 3 Patterns That Fixed Them) > Source: devto | Category: news | 2026-12-27T01:57:11Z Three silent failure modes that stalled 68 autonomous cron jobs — 402/429 routing loops, duplicate hyperparameter hash deadlocks, and passive auditors — and the minimal fixes that restored real output."
+  },
+  "6aacf77d6233dd08": {
+    "file": "corpus/devto/dev_to_balakumaran2112_how-to-dockerize-a-react-app-and-why-_9af2ce4d1c.md",
+    "source": "devto",
+    "title": "How to Dockerize a React App (and Why Each Line Is There)",
+    "url": "https://dev.to/balakumaran2112/how-to-dockerize-a-react-app-and-why-each-line-is-there-1ka4",
+    "keywords": [
+      "usually means",
+      "react app",
+      "react app",
+      "different ...",
+      "works",
+      "source",
+      "something",
+      "reactions",
+      "one",
+      "news"
+    ],
+    "summary": "# How to Dockerize a React App (and Why Each Line Is There) > Source: devto | Category: news | 2026-12-27T01:57:12Z \"It works on my machine\" usually means your machine has something the other one doesn't: a different..."
+  },
+  "0300fe34a5a1d64d": {
+    "file": "corpus/devto/dev_to_deeheber_work-with-purpose-54nk_bd759251dd.md",
+    "source": "devto",
+    "title": "Work with Purpose",
+    "url": "https://dev.to/deeheber/work-with-purpose-54nk",
+    "keywords": [
+      "see folks vibe code",
+      "okr tracking app",
+      "one ...",
+      "work",
+      "work",
+      "work",
+      "used",
+      "thought",
+      "things",
+      "source"
+    ],
+    "summary": "# Work with Purpose > Source: devto | Category: news | 2026-12-27T01:57:09Z Of all the things I thought I'd see folks vibe code, an OKR tracking app I used to work on wasn't one..."
+  },
+  "dfc91d49f77c92c7": {
+    "file": "corpus/devto/dev_to_anassarfraz_i-couldnt-understand-my-fiber-modem-setti_6ed4bec4e3.md",
+    "source": "devto",
+    "title": "I Couldn't Understand My Fiber Modem Settings — So I Built a Zero-Dependency Local Dashboard in Node.js",
+    "url": "https://dev.to/anassarfraz/i-couldnt-understand-my-fiber-modem-settings-so-i-built-a-zero-dependency-local-dashboard-in-13kh",
+    "keywords": [
+      "fiber modem settings —",
+      "fiber modem settings —",
+      "fi got slow",
+      "dependency local dashboard",
+      "dependency local dashboard",
+      "12z every time",
+      "settings page",
+      "instantly ...",
+      "home wi",
+      "1 )..."
+    ],
+    "summary": "# I Couldn't Understand My Fiber Modem Settings — So I Built a Zero-Dependency Local Dashboard in Node.js > Source: devto | Category: news | 2026-12-27T01:57:12Z Every time my home Wi-Fi got slow, I opened my modem's settings page (192.168.100.1)... and instantly..."
+  },
+  "f81076478803269a": {
+    "file": "corpus/devto/dev_to_hexisteme_launchd-ran-my-python-job-glob-found-nothin_0956a3b59d.md",
+    "source": "devto",
+    "title": "launchd Ran My Python Job, glob Found Nothing, and the Exit Code Was 0",
+    "url": "https://dev.to/hexisteme/launchd-ran-my-python-job-glob-found-nothing-and-the-exit-code-was-0-1ijb",
+    "keywords": [
+      "full disk access status",
+      "six test runs",
+      "empty list instead",
+      "glob found nothing",
+      "glob found nothing",
+      "program launchd started",
+      "macos blocked python",
+      "access matched",
+      "glob returned",
+      "python job"
+    ],
+    "summary": "# launchd Ran My Python Job, glob Found Nothing, and the Exit Code Was 0 A launchd job reported zero usage because macOS blocked Python from an external drive and glob returned an empty list instead of an error. In six test runs, access matched the Full Disk Access status of the program launchd started."
+  },
+  "f18ddea386da7740": {
+    "file": "corpus/devto/dev_to_kyrylo_maksymenko_fixing-3-swift-6-strict-concurrency_daf054c9ee.md",
+    "source": "devto",
+    "title": "Fixing 3 Swift 6 Strict-Concurrency Crashes in AVAudioEngine + SFSpeechRecognizer (Zero Dependencies)",
+    "url": "https://dev.to/kyrylo_maksymenko/fixing-3-swift-6-strict-concurrency-crashes-in-avaudioengine-sfspeechrecognizer-zero-1fbp",
+    "keywords": [
+      "zero dependencies",
+      "zero dependencies",
+      "ios app",
+      "enabled swift_version",
+      "concurrency crashes",
+      "concurrency crashes",
+      "swift_strict_concurrency",
+      "source",
+      "sfspeechrecognizer",
+      "sfspeechrecognizer"
+    ],
+    "summary": "# Fixing 3 Swift 6 Strict-Concurrency Crashes in AVAudioEngine + SFSpeechRecognizer (Zero Dependencies) > Source: devto | Category: news | 2026-12-27T01:57:09Z If you've enabled SWIFT_VERSION = 6.0 with SWIFT_STRICT_CONCURRENCY = complete in an iOS app that..."
+  },
+  "d68479388a89359b": {
+    "file": "corpus/devto/dev_to_ahmed_za55_shipping-agentguard-v143-closing-our-last-_bd0c1a2d11.md",
+    "source": "devto",
+    "title": "Shipping AgentGuard v1.4.3: Closing Our Last TODO, Catching 3 Real Live-Scan False Positives, and Turning Linux CI Green",
+    "url": "https://dev.to/ahmed_za55/shipping-agentguard-v143-closing-our-last-todo-catching-3-real-live-scan-false-positives-and-3oee",
+    "keywords": [
+      "turning linux ci green",
+      "turning linux ci green",
+      "catching 3 real live",
+      "catching 3 real live",
+      "shipping agentguard v1",
+      "shipping agentguard v1",
+      "scan false positives",
+      "scan false positives",
+      "open agentic web",
+      "mvp profile 0"
+    ],
+    "summary": "# Shipping AgentGuard v1.4.3: Closing Our Last TODO, Catching 3 Real Live-Scan False Positives, and Turning Linux CI Green > Source: devto | Category: news | 2026-12-27T01:57:12Z In my previous write-up, I scanned the Open Agentic Web (MVP Profile 0.3) and saw how quickly..."
+  },
+  "51d9de4d7debf53b": {
+    "file": "corpus/devto/dev_to_sharma07_how-i-stopped-my-coding-agent-from-leaving-b_4d2ff848c2.md",
+    "source": "devto",
+    "title": "How I Stopped My Coding Agent From Leaving Broken Files on Main When Quota Runs Out",
+    "url": "https://dev.to/sharma07/how-i-stopped-my-coding-agent-from-leaving-broken-files-on-main-when-quota-runs-out-29fn",
+    "keywords": [
+      "ai coding quota ends",
+      "leaving broken files",
+      "leaving broken files",
+      "12z every week",
+      "quota runs",
+      "quota runs",
+      "coding agent",
+      "coding agent",
+      "two ways",
+      "loop starts"
+    ],
+    "summary": "# How I Stopped My Coding Agent From Leaving Broken Files on Main When Quota Runs Out > Source: devto | Category: news | 2026-12-27T01:57:12Z Every week my AI coding quota ends up one of two ways: 30 to 50% expires unused, or a loop starts a..."
+  },
+  "d6eecd3c55155f67": {
+    "file": "corpus/devto/dev_to_reidmarlow_retrying-a-cron-job-after-an-api-timeout-w_1b4ac170fe.md",
+    "source": "devto",
+    "title": "Retrying a cron job after an API timeout without duplicating the write",
+    "url": "https://dev.to/reidmarlow/retrying-a-cron-job-after-an-api-timeout-without-duplicating-the-write-321h",
+    "keywords": [
+      "api timeout without duplicating",
+      "api timeout without duplicating",
+      "cron worker times",
+      "cron job",
+      "cron job",
+      "api",
+      "write",
+      "write",
+      "source",
+      "retrying"
+    ],
+    "summary": "# Retrying a cron job after an API timeout without duplicating the write A cron worker times out while creating a report through an API. Before retrying, you need to answer a..."
+  },
+  "4c2cdc832f75d2dd": {
+    "file": "corpus/devto/dev_to_parsajiravand_github-actions-ubuntu-latest-what-the-u_3c37bf6ee6.md",
+    "source": "devto",
+    "title": "GitHub Actions ubuntu-latest: What the Ubuntu 26 Migration Breaks",
+    "url": "https://dev.to/parsajiravand/github-actions-ubuntu-latest-what-the-ubuntu-26-migration-breaks-lfl",
+    "keywords": [
+      "ubuntu 26 migration breaks",
+      "ubuntu 26 migration breaks",
+      "rollout really works",
+      "pinning cheat sheet",
+      "github actions ubuntu",
+      "github actions ubuntu",
+      "ubuntu 24",
+      "11z ubuntu",
+      "broke ci",
+      "latest moved"
+    ],
+    "summary": "# GitHub Actions ubuntu-latest: What the Ubuntu 26 Migration Breaks ubuntu-latest moved from Ubuntu 24.04 to 26.04 with no change to your YAML. Learn why that broke CI, how the rollout really works, plus a pinning cheat sheet."
   }
 }
