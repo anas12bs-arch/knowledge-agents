@@ -1,0 +1,22 @@
+---
+title: "[hacker-news-sec] mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server"
+url: "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+source: "security"
+category: "security"
+tags: ["security", "cybersecurity", "infosec", "hacker-news-sec"]
+date: "2026-12-29T03:17:46Z"
+metadata:
+  {}
+---
+
+# [hacker-news-sec] mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server
+
+> Source: security | Category: security | 2026-12-29T03:17:46Z
+
+mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server
+
+Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.
+
+The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.
+
+The only release with

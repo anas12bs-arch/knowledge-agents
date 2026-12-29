@@ -1073776,5 +1073776,1074 @@
       "biggest ipo"
     ],
     "summary": "# [crunchbase] From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026 From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026 For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies."
+  },
+  "37dffc30ce212832": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_blackboard-confirms-s_fe0500f066.md",
+    "source": "security",
+    "title": "[bleeping-comp] Blackboard confirms security breach behind global LMS outage",
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "keywords": [
+      "learning management system",
+      "service offline",
+      "customer environments",
+      "security breach",
+      "security",
+      "security",
+      "took",
+      "source",
+      "lms",
+      "impacted"
+    ],
+    "summary": "# [bleeping-comp] Blackboard confirms security breach behind global LMS outage Blackboard confirms security breach behind global LMS outage Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments."
+  },
+  "c8e7dba59f4cdabe": {
+    "file": "corpus/security/www_darkreading_com_cyber-risk_tour-of-hacktivism-united-sta_e7b7152fc3.md",
+    "source": "security",
+    "title": "[dark-reading] A Tour of Hacktivism in the United States",
+    "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+    "keywords": [
+      "threat landscape experts offer",
+      "united states",
+      "united states",
+      "tour",
+      "tour",
+      "tour",
+      "source",
+      "security",
+      "security"
+    ],
+    "summary": "# [dark-reading] A Tour of Hacktivism in the United States A Tour of Hacktivism in the United States Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it."
+  },
+  "d6ad251d9371d272": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_japan-suspends-some-o_60cc62fe11.md",
+    "source": "security",
+    "title": "[bleeping-comp] Japan suspends some online services after My Number Portal breach",
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "keywords": [
+      "number portal breach japan",
+      "number portal breach",
+      "number portal breach",
+      "government application systems",
+      "47z japan suspends",
+      "japan suspends",
+      "japan suspends",
+      "potentially exposed",
+      "online services",
+      "online services"
+    ],
+    "summary": "# [bleeping-comp] Japan suspends some online services after My Number Portal breach Japan suspends some online services after My Number Portal breach Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people."
+  },
+  "d60e3b197786441a": {
+    "file": "corpus/security/thehackernews_com_2026_12_mailcow-warns-of-attacks-targeting_cd012c811f.md",
+    "source": "security",
+    "title": "[hacker-news-sec] mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "keywords": [
+      "sogo container without signing",
+      "attacks targeting sogo flaw",
+      "attacks targeting sogo flaw",
+      "attacks targeting sogo flaw",
+      "project warned yesterday",
+      "expose every mailbox",
+      "expose every mailbox",
+      "expose every mailbox",
+      "46z mailcow warns",
+      "every mailbox"
+    ],
+    "summary": "# [hacker-news-sec] mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks."
+  },
+  "62236a10faf05464": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_39_6a103d5177.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.39 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
+    "keywords": [
+      "tsconfig explicitly sets strict",
+      "clarify vitest runtime boundary",
+      "103883 ### misc changes",
+      "pages router validator typegen",
+      "39 ### core changes",
+      "pause playwright clock",
+      "link e2e guidance",
+      "additional config options",
+      "allow esm default",
+      "proxy export validation"
+    ],
+    "summary": "- Allow ESM default re-exports in middleware/proxy export validation: #103882 - fix(next-codemod): skip JS files in types-react-codemod and warn on client imports in proxy: #103893 - Skip colocated test and mock files in Pages Router validator typegen: #103884 - Do not inject strictNullChecks when tsconfig explicitly sets strict: false: #103885 - test: fix remaining PR CI flaky tests: #103897 - Allow supportsResponseStreaming and additional config options in ApiRouteConfig: #103883 - CI: tempora"
+  },
+  "89b1d4ae7b94570a": {
+    "file": "corpus/github-releases/github_com_langchain-ai_langchain_releases_tag_langchain-cor_28015d09f1.md",
+    "source": "github-releases",
+    "title": "langchain-ai/langchain langchain-core==1.9.8 released",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+    "keywords": [
+      "8 changes since langchain",
+      "core == 1",
+      "core == 1",
+      "core == 1",
+      "core == 1",
+      "core ): 1",
+      "8 (# 42700",
+      "36z ## langchain",
+      "langchain — langchain",
+      "8 released"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2026-12-29T03:18:36Z Changes since langchain-core==1.9.7 release(core): 1.9.8 (#42700) fix(core): keep declared message fields when converting message dicts (#42696)"
+  },
+  "478debeca428af64": {
+    "file": "corpus/hackernews/mitchellgiesting_substack_com_p_why-the-city-that-works-stop_7ef851dbc1.md",
+    "source": "hackernews",
+    "title": "Portland, OR: Why 'The City That Works' Stopped Working",
+    "url": "https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working",
+    "keywords": [
+      "stopped working",
+      "stopped working",
+      "53z score",
+      "works",
+      "works",
+      "source",
+      "portland",
+      "portland",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Portland, OR: Why \"The City That Works\" Stopped Working > Source: hackernews | Category: news | 2026-12-29T03:17:53Z Score: 6 | Comments: 1"
+  },
+  "6a3422490de26979": {
+    "file": "corpus/hackernews/www_doomworld_com_forum_topic_145837-back-to-the-past-part-3_888a1f99dd.md",
+    "source": "hackernews",
+    "title": "Interview with Ken Silverman, creator of Build (2024)",
+    "url": "https://www.doomworld.com/forum/topic/145837-back-to-the-past-part-3-interview-with-ken-silverman-creator-of-build-from-technical-details-and-duke-nukem-3d-to-ion-fury/",
+    "keywords": [
+      "ken silverman",
+      "ken silverman",
+      "48z score",
+      "source",
+      "news",
+      "interview",
+      "interview",
+      "hackernews",
+      "creator",
+      "creator"
+    ],
+    "summary": "# Interview with Ken Silverman, creator of Build (2024) > Source: hackernews | Category: news | 2026-12-29T03:17:48Z Score: 5 | Comments: 0"
+  },
+  "07f56408d26a6334": {
+    "file": "corpus/hackernews/lamaterial_com_p_x2-six-flags-investigation_d2f240a476.md",
+    "source": "hackernews",
+    "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "keywords": [
+      "six flags",
+      "six flags",
+      "roller coaster",
+      "roller coaster",
+      "53z score",
+      "source",
+      "riders",
+      "riders",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Regulators blamed brain injuries related to Six Flags' roller coaster on riders > Source: hackernews | Category: news | 2026-12-29T03:17:53Z Score: 118 | Comments: 31"
+  },
+  "6fe90b350b5c9c9c": {
+    "file": "corpus/hackernews/support_claude_com_en_articles_19289096-removing-a-fraud-pre_e348331de8.md",
+    "source": "hackernews",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "keywords": [
+      "fraud prevention test",
+      "fraud prevention test",
+      "50z score",
+      "source",
+      "removing",
+      "removing",
+      "news",
+      "hackernews",
+      "comments",
+      "claude"
+    ],
+    "summary": "# Removing a fraud prevention test from Claude > Source: hackernews | Category: news | 2026-12-29T03:17:50Z Score: 107 | Comments: 88"
+  },
+  "ec734ee79b3dd6d1": {
+    "file": "corpus/hackernews/github_com_Aligned-Institute_owasp-llm-procurement-checklist_ba727775af.md",
+    "source": "hackernews",
+    "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+    "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+    "keywords": [
+      "1 vendor procurement kit",
+      "1 vendor procurement kit",
+      "owasp llm v2",
+      "owasp llm v2",
+      "nist ai 600",
+      "nist ai 600",
+      "52z score",
+      "source",
+      "news"
+    ],
+    "summary": "# OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI > Source: hackernews | Category: news | 2026-12-29T03:17:52Z Score: 33 | Comments: 1"
+  },
+  "9b2f7a7f26ea426b": {
+    "file": "corpus/hackernews/inference_coop_d7a82e5c52.md",
+    "source": "hackernews",
+    "title": "Inference Cooperative",
+    "url": "https://inference.coop/",
+    "keywords": [
+      "inference cooperative",
+      "inference cooperative",
+      "47z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Inference Cooperative > Source: hackernews | Category: news | 2026-12-29T03:17:47Z Score: 41 | Comments: 6"
+  },
+  "c2c966a5458d6d23": {
+    "file": "corpus/hackernews/openuncensored_com_92df4471a4.md",
+    "source": "hackernews",
+    "title": "OpenRouter for Uncensored Models",
+    "url": "https://openuncensored.com",
+    "keywords": [
+      "uncensored models",
+      "uncensored models",
+      "48z score",
+      "source",
+      "openrouter",
+      "openrouter",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# OpenRouter for Uncensored Models > Source: hackernews | Category: news | 2026-12-29T03:17:48Z Score: 16 | Comments: 2"
+  },
+  "3517509bcfdd4ed0": {
+    "file": "corpus/hackernews/facebookresearch_github_io_DeFormer_11ef0033fb.md",
+    "source": "hackernews",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "url": "https://facebookresearch.github.io/DeFormer/",
+    "keywords": [
+      "50z score",
+      "source",
+      "news",
+      "latent",
+      "latent",
+      "hackernews",
+      "deformer",
+      "deformer",
+      "comments",
+      "category"
+    ],
+    "summary": "# DeFormer: Latent-Based Music Source Separation Beyond Four Stems > Source: hackernews | Category: news | 2026-12-29T03:17:50Z Score: 3 | Comments: 0"
+  },
+  "05962c93b49bb6aa": {
+    "file": "corpus/hackernews/media_ccc_de_v_40c3-2800-breaking-aes-for-the-price-of-a-keb_5248c06395.md",
+    "source": "hackernews",
+    "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+    "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+    "keywords": [
+      "channel power analysis",
+      "channel power analysis",
+      "diy side",
+      "diy side",
+      "breaking aes",
+      "breaking aes",
+      "51z score",
+      "video",
+      "video",
+      "source"
+    ],
+    "summary": "# Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video] > Source: hackernews | Category: news | 2026-12-29T03:17:51Z Score: 23 | Comments: 0"
+  },
+  "6e979246cc77afba": {
+    "file": "corpus/hackernews/hendrvx_bearblog_dev_fingerprinting-the-encoder-part-ii_15979d10b8.md",
+    "source": "hackernews",
+    "title": "Fingerprinting the Encoder – Part II",
+    "url": "https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/",
+    "keywords": [
+      "encoder – part ii",
+      "encoder – part ii",
+      "50z score",
+      "source",
+      "news",
+      "hackernews",
+      "fingerprinting",
+      "fingerprinting",
+      "comments",
+      "category"
+    ],
+    "summary": "# Fingerprinting the Encoder – Part II > Source: hackernews | Category: news | 2026-12-29T03:17:50Z Score: 14 | Comments: 0"
+  },
+  "921d38a7716ef426": {
+    "file": "corpus/hackernews/github_com_facebookresearch_stem-fission_6e755fa45f.md",
+    "source": "hackernews",
+    "title": "Show HN: Stem Fission, a new music source separation model",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "keywords": [
+      "answer questions !< p",
+      "prior models ).< p",
+      "previous separation model published",
+      "might remember demucs",
+      "blind listening test",
+      "vocals &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "facebookresearch &# x2f",
+      "facebookresearch &# x2f"
+    ],
+    "summary": "# Show HN: Stem Fission, a new music source separation model But the result I&#x27;m personally most excited about is from our blind listening test. I&#x27;d love to hear what you think, what you end up using it for, and if it falls short of other models for anything."
+  },
+  "b854e90f39df48e0": {
+    "file": "corpus/hackernews/de-claude_net_663f61c0cb.md",
+    "source": "hackernews",
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "keywords": [
+      "46z score",
+      "time",
+      "time",
+      "source",
+      "news",
+      "hackernews",
+      "declaude",
+      "declaude",
+      "comments",
+      "category"
+    ],
+    "summary": "# Time to DeClaude > Source: hackernews | Category: news | 2026-12-29T03:17:46Z Score: 1336 | Comments: 294"
+  },
+  "42e9afac4cf9eca0": {
+    "file": "corpus/hackernews/github_com_TheWhiteAmbit_dos64smp_6bcb3c634c.md",
+    "source": "hackernews",
+    "title": "DOS64SMP – x86-64 DOS Extender",
+    "url": "https://github.com/TheWhiteAmbit/dos64smp",
+    "keywords": [
+      "dos64smp – x86",
+      "dos64smp – x86",
+      "64 dos extender",
+      "64 dos extender",
+      "47z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# DOS64SMP – x86-64 DOS Extender > Source: hackernews | Category: news | 2026-12-29T03:17:47Z Score: 25 | Comments: 0"
+  },
+  "153c702f5ec60f5e": {
+    "file": "corpus/hackernews/www_source_dev_journal_beyond-the-git-bottleneck_faf2b86775.md",
+    "source": "hackernews",
+    "title": "Beyond the Git bottleneck: scaling Git on any server",
+    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+    "keywords": [
+      "scaling git",
+      "scaling git",
+      "git bottleneck",
+      "git bottleneck",
+      "50z score",
+      "source",
+      "server",
+      "server",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Beyond the Git bottleneck: scaling Git on any server > Source: hackernews | Category: news | 2026-12-29T03:17:50Z Score: 59 | Comments: 11"
+  },
+  "85fecc4a03afa2b7": {
+    "file": "corpus/hackernews/blog_gitea_com_release-of-29_0_0_577064a2c7.md",
+    "source": "hackernews",
+    "title": "Gitea 29.0.0",
+    "url": "https://blog.gitea.com/release-of-29.0.0/",
+    "keywords": [
+      "gitea 29",
+      "gitea 29",
+      "52z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "29t03"
+    ],
+    "summary": "# Gitea 29.0.0 > Source: hackernews | Category: news | 2026-12-29T03:17:52Z Score: 6 | Comments: 0"
+  },
+  "3a9167137459111e": {
+    "file": "corpus/hackernews/www_science_org_content_article_springer-nature-websites-off_7167e0572f.md",
+    "source": "hackernews",
+    "title": "Springer Nature websites offline for days after cyberattack",
+    "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+    "keywords": [
+      "springer nature websites offline",
+      "springer nature websites offline",
+      "48z score",
+      "source",
+      "news",
+      "hackernews",
+      "days",
+      "days",
+      "cyberattack",
+      "cyberattack"
+    ],
+    "summary": "# Springer Nature websites offline for days after cyberattack > Source: hackernews | Category: news | 2026-12-29T03:17:48Z Score: 44 | Comments: 23"
+  },
+  "a08aa58fa0558c14": {
+    "file": "corpus/hackernews/lwn_net_Articles_1111617_fda26de1e5.md",
+    "source": "hackernews",
+    "title": "Progress in the slow removal of high memory",
+    "url": "https://lwn.net/Articles/1111617/",
+    "keywords": [
+      "slow removal",
+      "slow removal",
+      "high memory",
+      "high memory",
+      "49z score",
+      "source",
+      "progress",
+      "progress",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Progress in the slow removal of high memory > Source: hackernews | Category: news | 2026-12-29T03:17:49Z Score: 32 | Comments: 1"
+  },
+  "02ca4d70bbc41890": {
+    "file": "corpus/hackernews/lwn_net_ml_all_ay2sbs7hA4yy04_x_40devuan_acb661b978.md",
+    "source": "hackernews",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+    "keywords": [
+      "longer maintained due",
+      "longer maintained due",
+      "linux man",
+      "linux man",
+      "49z score",
+      "source",
+      "pages",
+      "pages",
+      "news",
+      "lack"
+    ],
+    "summary": "# Linux man-pages are no longer maintained due to lack of funding > Source: hackernews | Category: news | 2026-12-29T03:17:49Z Score: 5 | Comments: 0"
+  },
+  "782ef3981c04331c": {
+    "file": "corpus/hackernews/media_ccc_de_v_40c3-3515-the-future-of-electronics-is-europe_de7d8dc573.md",
+    "source": "hackernews",
+    "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+    "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+    "keywords": [
+      "sovereign factory",
+      "sovereign factory",
+      "48z score",
+      "video",
+      "video",
+      "source",
+      "news",
+      "hamburg",
+      "hamburg",
+      "hackernews"
+    ],
+    "summary": "# The future of electronics is European: A sovereign factory in Hamburg [video] > Source: hackernews | Category: news | 2026-12-29T03:17:48Z Score: 38 | Comments: 22"
+  },
+  "36f2cdec55a2fb76": {
+    "file": "corpus/hackernews/xorvoid_com_lockfree_programming_a_mental_model_html_501251be32.md",
+    "source": "hackernews",
+    "title": "Lockfree Programming: A Mental Model",
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "keywords": [
+      "mental model",
+      "mental model",
+      "lockfree programming",
+      "lockfree programming",
+      "47z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Lockfree Programming: A Mental Model > Source: hackernews | Category: news | 2026-12-29T03:17:47Z Score: 71 | Comments: 12"
+  },
+  "cf928cc988b58a68": {
+    "file": "corpus/hackernews/fortune_com_2026_12_26_open-weight-ai-regulatory-capture-tra_8a8c4eb2dc.md",
+    "source": "hackernews",
+    "title": "American companies must protect 'open-weight' AI from regulatory capture",
+    "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+    "keywords": [
+      "american companies must protect",
+      "american companies must protect",
+      "regulatory capture",
+      "regulatory capture",
+      "52z score",
+      "weight",
+      "weight",
+      "source",
+      "open",
+      "open"
+    ],
+    "summary": "# American companies must protect 'open-weight' AI from regulatory capture > Source: hackernews | Category: news | 2026-12-29T03:17:52Z Score: 34 | Comments: 2"
+  },
+  "022da1bc988b8df4": {
+    "file": "corpus/hackernews/edison-land_github_io_fraude_lang_en_7454ec2c90.md",
+    "source": "hackernews",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "keywords": [
+      "fraude – anthropic wall",
+      "fraude – anthropic wall",
+      "50z score",
+      "source",
+      "shame",
+      "shame",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Fraude – Anthropic Wall of Shame > Source: hackernews | Category: news | 2026-12-29T03:17:50Z Score: 432 | Comments: 88"
+  },
+  "706e67105dcdee9a": {
+    "file": "corpus/hackernews/github_com_LayoutXML_Umber-Finch-check_0032b46613.md",
+    "source": "hackernews",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "keywords": [
+      "hidden device check ran",
+      "hidden device check ran",
+      "claude desktop",
+      "claude desktop",
+      "47z score",
+      "check",
+      "check",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Check if Claude Desktop's hidden device check ran on your computer > Source: hackernews | Category: news | 2026-12-29T03:17:47Z Score: 746 | Comments: 265"
+  },
+  "8f0ae18a3c54e6d1": {
+    "file": "corpus/hackernews/yacht-simulator_up_railway_app_e1c75c5bbf.md",
+    "source": "hackernews",
+    "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+    "url": "https://yacht-simulator.up.railway.app",
+    "keywords": [
+      "3d simulated exercises",
+      "3d simulated exercises",
+      "show hn",
+      "show hn",
+      "51z score",
+      "yacht",
+      "yacht",
+      "theory",
+      "theory",
+      "source"
+    ],
+    "summary": "# Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises > Source: hackernews | Category: news | 2026-12-29T03:17:51Z Score: 60 | Comments: 11"
+  },
+  "532a9f3a97b3c843": {
+    "file": "corpus/hackernews/www_yanirnulman_com_humane_b851d3f2a4.md",
+    "source": "hackernews",
+    "title": "Humane",
+    "url": "https://www.yanirnulman.com/humane",
+    "keywords": [
+      "47z score",
+      "source",
+      "news",
+      "humane",
+      "humane",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Humane > Source: hackernews | Category: news | 2026-12-29T03:17:47Z Score: 39 | Comments: 9"
+  },
+  "aecc10ef4fda081d": {
+    "file": "corpus/hackernews/www_stratosphereips_org_blog_2026_12_26_hunting-for-the-worm_a534b5eba8.md",
+    "source": "hackernews",
+    "title": "The recovery of the Morris Worm's original source code, after 38 years",
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "keywords": [
+      "original source code",
+      "original source code",
+      "morris worm",
+      "morris worm",
+      "46z score",
+      "38 years",
+      "38 years",
+      "source",
+      "recovery",
+      "recovery"
+    ],
+    "summary": "# The recovery of the Morris Worm's original source code, after 38 years > Source: hackernews | Category: news | 2026-12-29T03:17:46Z Score: 126 | Comments: 24"
+  },
+  "d8315186588fecf3": {
+    "file": "corpus/github-trending/github_com_OksanaSolutions35_xinference_5693ec14c9.md",
+    "source": "github-trending",
+    "title": "OksanaSolutions35/xinference ⭐485",
+    "url": "https://github.com/OksanaSolutions35/xinference",
+    "keywords": [
+      "working session look like",
+      "small applied ai studio",
+      "img src =\"./ assets",
+      "source media =\"( prefers",
+      "xinference actually look like",
+      "alt =\" version 2026",
+      "alt =\" windows 10",
+      "unified model inference server",
+      "alt =\" xinference",
+      "watch token throughput"
+    ],
+    "summary": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API. Most mornings start with `xinference-local` running in a terminal, then I launch the web UI to check what is loaded. I keep two or three LLMs resident and swap a vision model in for afternoon work."
+  },
+  "8816c1b18c76cbab": {
+    "file": "corpus/devto/dev_to_copyleftdev_i-hid-seven-bits-in-a-lowercase-g-then-i-_4a0d234716.md",
+    "source": "devto",
+    "title": "I hid seven bits in a lowercase g. Then I deleted it.",
+    "url": "https://dev.to/copyleftdev/i-hid-seven-bits-in-a-lowercase-g-then-i-deleted-it-3ggi",
+    "keywords": [
+      "hid seven bits",
+      "hid seven bits",
+      "digital signature hidden",
+      "lowercase g",
+      "lowercase g",
+      "coding font",
+      "source",
+      "reactions",
+      "nothing",
+      "news"
+    ],
+    "summary": "# I hid seven bits in a lowercase g. Then I deleted it. > Source: devto | Category: news | 2026-12-29T03:17:56Z A coding font, a digital signature hidden in its curves, and an experiment that left me with nothing but Braille."
+  },
+  "8dd6558401b75cf1": {
+    "file": "corpus/devto/dev_to_larissakcarvalho_marquei-frango-e-o-app-sugeriu-sardi_430cf5b8b7.md",
+    "source": "devto",
+    "title": "Marquei frango e o app sugeriu sardinha: o matching estrito que virou regra no meu app de receitas",
+    "url": "https://dev.to/larissakcarvalho/marquei-frango-e-o-app-sugeriu-sardinha-o-matching-estrito-que-virou-regra-no-meu-app-de-receitas-47h6",
+    "keywords": [
+      "meu app de receitas",
+      "meu app de receitas",
+      "app sugeriu sardinha",
+      "app sugeriu sardinha",
+      "marquei frango e",
+      "marquei frango e",
+      "source",
+      "regras",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Marquei frango e o app sugeriu sardinha: o matching estrito que virou regra no meu app de receitas > Source: devto | Category: news | 2026-12-29T03:17:58Z Dois bugs reais num app de receitas em TypeScript — e as regras, o código e os testes que..."
+  },
+  "13746fb7b1a8b769": {
+    "file": "corpus/devto/dev_to_parsajiravand_youre-still-installing-nodemon-node-wat_3693e2ab3e.md",
+    "source": "devto",
+    "title": "You're Still Installing nodemon. node --watch Replaced It.",
+    "url": "https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b",
+    "keywords": [
+      "node -- watch replaced",
+      "node -- watch replaced",
+      "tutorials never mention",
+      "still installing nodemon",
+      "still installing nodemon",
+      "one node_modules quirk",
+      "npm install nodemon",
+      "tenth project",
+      "source",
+      "runtime"
+    ],
+    "summary": "# You're Still Installing nodemon. > Source: devto | Category: news | 2026-12-29T03:17:55Z Before you npm install nodemon for the tenth project this year — node --watch has restarted your process on every save since Node 22, built into the runtime, with one node_modules quirk most tutorials never mention."
+  },
+  "e6ae5f3ce21586e7": {
+    "file": "corpus/devto/dev_to_wjewell3_254-remote-job-posts-that-name-a-place-most-_1656c2ab12.md",
+    "source": "devto",
+    "title": "254 remote job posts that name a place. Most never say if you have to live there",
+    "url": "https://dev.to/wjewell3/254-remote-job-posts-that-name-a-place-most-never-say-if-you-have-to-live-there-edd",
+    "keywords": [
+      "remote job really means",
+      "254 remote job posts",
+      "254 remote job posts",
+      "short python check",
+      "254 postings",
+      "parsing bugs",
+      "never say",
+      "never say",
+      "location box",
+      "data wrong"
+    ],
+    "summary": "# 254 remote job posts that name a place. Most never say if you have to live there What the location box on a remote job really means, measured on 254 postings, plus the parsing bugs that made my own data wrong and a short Python check you can reuse."
+  },
+  "1391e045c65e09c5": {
+    "file": "corpus/devto/dev_to_madhushankarox_i-checked-my-excel-formula-converter-a_2d0339f135.md",
+    "source": "devto",
+    "title": "I checked my Excel formula converter against real Excel. 79 answers were wrong.",
+    "url": "https://dev.to/madhushankarox/i-checked-my-excel-formula-converter-against-real-excel-79-answers-were-wrong-35ek",
+    "keywords": [
+      "excel formula converter",
+      "excel formula converter",
+      "real excel",
+      "real excel",
+      "one day",
+      "become code",
+      "79 answers",
+      "79 answers",
+      "55z somebody",
+      "wrong"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-29T03:17:55Z Somebody in the office has a spreadsheet that runs the pricing. One day it has to become code, and..."
+  },
+  "8e83852be0ffefb6": {
+    "file": "corpus/devto/dev_to_manuelarte_coding-with-ai-the-ideas-we-can-finally-af_2e21bf6631.md",
+    "source": "devto",
+    "title": "Coding With AI: The Ideas We Can Finally Afford to Try",
+    "url": "https://dev.to/manuelarte/coding-with-ai-the-ideas-we-can-finally-afford-to-try-4e0f",
+    "keywords": [
+      "produce code faster",
+      "important change ai",
+      "finally afford",
+      "finally afford",
+      "try",
+      "try",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Coding With AI: The Ideas We Can Finally Afford to Try > Source: devto | Category: news | 2026-12-29T03:17:54Z The most important change AI has brought to my coding is not that I can produce code faster."
+  },
+  "e35f8c5d55b39ce8": {
+    "file": "corpus/devto/dev_to_gde_coloquei-prompts-para-evoluir-no-google-cloud-e-u_5a553d51b2.md",
+    "source": "devto",
+    "title": "Coloquei prompts para evoluir no Google Cloud, e uma única reflexão deu o mesmo resultado",
+    "url": "https://dev.to/gde/coloquei-prompts-para-evoluir-no-google-cloud-e-uma-unica-reflexao-deu-o-mesmo-resultado-41b1",
+    "keywords": [
+      "coloquei prompts para evoluir",
+      "coloquei prompts para evoluir",
+      "mesmo resultado",
+      "mesmo resultado",
+      "google cloud",
+      "google cloud",
+      "source",
+      "reactions",
+      "news",
+      "gemini"
+    ],
+    "summary": "# Coloquei prompts para evoluir no Google Cloud, e uma única reflexão deu o mesmo resultado > Source: devto | Category: news | 2026-12-29T03:17:55Z Gastei cerca de US$ 60 testando algoritmos evolutivos em prompts do Gemini (em inglês e em..."
+  },
+  "ee83683484c6b10d": {
+    "file": "corpus/devto/dev_to_lyutarevich_how-to-delegate-without-becoming-a-microm_6ff0cbc55c.md",
+    "source": "devto",
+    "title": "How to Delegate Without Becoming a Micromanager",
+    "url": "https://dev.to/lyutarevich/how-to-delegate-without-becoming-a-micromanager-1fij",
+    "keywords": [
+      "delegate without becoming",
+      "delegate without becoming",
+      "team leads",
+      "interview candidates",
+      "handed hiring",
+      "57z suppose",
+      "want",
+      "source",
+      "reactions"
+    ],
+    "summary": "# How to Delegate Without Becoming a Micromanager > Source: devto | Category: news | 2026-12-29T03:17:57Z Suppose I’ve handed hiring over to my team leads."
+  },
+  "64a72f056178ef2a": {
+    "file": "corpus/devto/dev_to_nicolas_vbgh_you-cant-max-all-six-stats-54gm_207ee62ae1.md",
+    "source": "devto",
+    "title": "You Can't Max All Six Stats",
+    "url": "https://dev.to/nicolas_vbgh/you-cant-max-all-six-stats-54gm",
+    "keywords": [
+      "six stats",
+      "six stats",
+      "pick two",
+      "enough points",
+      "character sheet",
+      "ai turned",
+      "57z fast",
+      "triangle",
+      "still",
+      "source"
+    ],
+    "summary": "# You Can't Max All Six Stats Fast, cheap, good: pick two. AI turned the triangle into a character sheet, and there still aren't enough points."
+  },
+  "a57a9f34fb7a11c2": {
+    "file": "corpus/devto/dev_to_blackgirlbytes_the-voice-agent-best-practices-skill-2_8528b3f034.md",
+    "source": "devto",
+    "title": "The Voice Agent Best Practices Skill",
+    "url": "https://dev.to/blackgirlbytes/the-voice-agent-best-practices-skill-2hpm",
+    "keywords": [
+      "wrote voice ai ...",
+      "kwindla hultman kramer",
+      "voice agent",
+      "fewer bugs",
+      "source",
+      "reactions",
+      "news",
+      "devto",
+      "create",
+      "coworker"
+    ],
+    "summary": "# The Voice Agent Best Practices Skill > Source: devto | Category: news | 2026-12-29T03:17:55Z How to create a voice agent with fewer bugs  My coworker, Kwindla Hultman Kramer, wrote Voice AI..."
+  },
+  "15709d1d5e4cda25": {
+    "file": "corpus/devto/dev_to_hellofromfemale_i-cant-code-i-launched-anyway-and-i-g_f1a85fee7d.md",
+    "source": "devto",
+    "title": "I Can't Code, I Launched Anyway, and I Got Zero Points",
+    "url": "https://dev.to/hellofromfemale/i-cant-code-i-launched-anyway-and-i-got-zero-points-2np3",
+    "keywords": [
+      "got zero points",
+      "got zero points",
+      "launched anyway",
+      "launched anyway",
+      "claude helped",
+      "claude",
+      "written",
+      "story",
+      "source",
+      "reactions"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-29T03:17:58Z This story was written with the help of AI. I built the project with Claude, and Claude helped me..."
+  },
+  "ae9b80bccd56c1cc": {
+    "file": "corpus/devto/dev_to_lopster568_a-maintainer-asked-what-evidence-i-had-tha_a6c9ac70b8.md",
+    "source": "devto",
+    "title": "A maintainer asked what evidence I had that my change was better. I had none",
+    "url": "https://dev.to/lopster568/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better-i-had-none-2ohm",
+    "keywords": [
+      "added two sentences",
+      "tool descriptions",
+      "maintainer asked",
+      "maintainer asked",
+      "ai agents",
+      "wrong",
+      "source",
+      "repeat",
+      "reactions"
+    ],
+    "summary": "# A maintainer asked what evidence I had that my change was better. I added two sentences to Jaeger's tool descriptions for AI agents. Here is what I do before I open a PR now."
+  },
+  "a12af447fbf7c77b": {
+    "file": "corpus/devto/dev_to_jypy_why-reproducible-benchmarks-still-lie-catching-a_a117bbfe37.md",
+    "source": "devto",
+    "title": "Why Reproducible Benchmarks Still Lie: Catching a 4.2% Regression Inside a +47.5% Optimization Speedup",
+    "url": "https://dev.to/jypy/why-reproducible-benchmarks-still-lie-catching-a-42-regression-inside-a-475-optimization-32g",
+    "keywords": [
+      "reproducible benchmarks still lie",
+      "reproducible benchmarks still lie",
+      "3 cold reruns ,...",
+      "regression inside",
+      "regression inside",
+      "python optimization",
+      "optimization speedup",
+      "optimization speedup",
+      "source"
+    ],
+    "summary": "# Why Reproducible Benchmarks Still Lie: Catching a 4.2% Regression Inside a +47.5% Optimization Speedup > Source: devto | Category: news | 2026-12-29T03:17:57Z A pure-Python optimization on markdown-it-py passed every statistical gate we had: 3/3 cold reruns,..."
+  },
+  "40d960438b83ff96": {
+    "file": "corpus/devto/dev_to_nextdesigner_why-using-html5-canvas-to-strip-exif-rui_732adde0ce.md",
+    "source": "devto",
+    "title": "Why Using HTML5 Canvas to Strip EXIF Ruined My Photos (And How I Edited Binary Segments in Vanilla JS Instead)",
+    "url": "https://dev.to/nextdesigner/why-using-html5-canvas-to-strip-exif-ruined-my-photos-and-how-i-edited-binary-segments-in-vanilla-40mj",
+    "keywords": [
+      "vanilla js instead",
+      "vanilla js instead",
+      "using html5 canvas",
+      "using html5 canvas",
+      "strip exif ruined",
+      "strip exif ruined",
+      "remove exif data",
+      "edited binary segments",
+      "edited binary segments",
+      "source"
+    ],
+    "summary": "# Why Using HTML5 Canvas to Strip EXIF Ruined My Photos (And How I Edited Binary Segments in Vanilla JS Instead) > Source: devto | Category: news | 2026-12-29T03:17:55Z When you search for \"how to remove EXIF data in JavaScript,\" almost every tutorial suggests the same..."
+  },
+  "c87ecc3ed13c2698": {
+    "file": "corpus/devto/dev_to_hellofromfemale_i-cant-code-heres-what-building-a-bro_2b1d309805.md",
+    "source": "devto",
+    "title": "I Can't Code. Here's What Building a Browser Extension With AI Taught Me",
+    "url": "https://dev.to/hellofromfemale/i-cant-code-heres-what-building-a-browser-extension-with-ai-taught-me-4mco",
+    "keywords": [
+      "browser extension",
+      "browser extension",
+      "ai taught",
+      "ai taught",
+      "claude helped",
+      "claude",
+      "source",
+      "reactions",
+      "project"
+    ],
+    "summary": "Here's What Building a Browser Extension With AI Taught Me This article was created with the help of AI. I built the project with Claude, and Claude helped me..."
+  },
+  "b152ac8728e66171": {
+    "file": "corpus/devto/dev_to_techdevfun_your-agent-rollback-restored-the-checkpoin_c363e3e1d4.md",
+    "source": "devto",
+    "title": "Your agent rollback restored the checkpoint. The poison was in the reminder note. I built a drill to prove recovery worked.",
+    "url": "https://dev.to/techdevfun/your-agent-rollback-restored-the-checkpoint-the-poison-was-in-the-reminder-note-i-built-a-drill-1834",
+    "keywords": [
+      "prove recovery worked",
+      "prove recovery worked",
+      "agent rollback restored",
+      "agent rollback restored",
+      "agent got prompt",
+      "rolled back",
+      "reminder note",
+      "reminder note",
+      "moved ...",
+      "source"
+    ],
+    "summary": "# Your agent rollback restored the checkpoint. I built a drill to prove recovery worked. You rolled back the checkpoint, declared the incident over, and moved..."
+  },
+  "2d72420e7d5b129b": {
+    "file": "corpus/devto/dev_to_gde_i-evolved-prompts-on-google-cloud-and-a-single-re_35f287acb3.md",
+    "source": "devto",
+    "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+    "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+    "keywords": [
+      "60 testing evolutionary algorithms",
+      "single reflection",
+      "single reflection",
+      "portuguese )....",
+      "google cloud",
+      "google cloud",
+      "gemini prompts",
+      "evolved prompts",
+      "evolved prompts",
+      "well"
+    ],
+    "summary": "# I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well > Source: devto | Category: news | 2026-12-29T03:17:55Z I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)...."
+  },
+  "d9a474bd72b67225": {
+    "file": "corpus/devto/dev_to_elliot_brenya_my-server-couldnt-draw-the-cedi-sign-2b_e48629b099.md",
+    "source": "devto",
+    "title": "My Server Couldn't Draw the Cedi Sign",
+    "url": "https://dev.to/elliot_brenya/my-server-couldnt-draw-the-cedi-sign-2b7l",
+    "keywords": [
+      "one missing character",
+      "55z two fonts",
+      "fallback font",
+      "cedi sign",
+      "cedi sign",
+      "blank space",
+      "source",
+      "server",
+      "server"
+    ],
+    "summary": "# My Server Couldn't Draw the Cedi Sign > Source: devto | Category: news | 2026-12-29T03:17:55Z Two fonts, one missing character, and a fallback font that fixed the blank space where ₵ should be."
+  },
+  "5a41894a5f4e367e": {
+    "file": "corpus/devto/dev_to_amananandrai_pip-and-the-two-truths-what-an-ai-agent-_7ca87b94c4.md",
+    "source": "devto",
+    "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+    "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+    "keywords": [
+      "two truths",
+      "two truths",
+      "storybook guide",
+      "memories disagree",
+      "memories disagree",
+      "forgot everything",
+      "ai agent",
+      "ai agent",
+      "agent memory",
+      "source"
+    ],
+    "summary": "# Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree > Source: devto | Category: news | 2026-12-29T03:17:58Z This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory."
+  },
+  "4c7cc15f172accb9": {
+    "file": "corpus/devto/dev_to_copyleftdev_before-you-let-your-agent-cook-blow-its-m_dd68baae0c.md",
+    "source": "devto",
+    "title": "Before You Let Your Agent Cook, Blow Its Mind",
+    "url": "https://dev.to/copyleftdev/before-you-let-your-agent-cook-blow-its-mind-40e6",
+    "keywords": [
+      "coding agent writes",
+      "agent cook",
+      "agent cook",
+      "refund worker",
+      "passing test",
+      "18 refund",
+      "tla",
+      "source",
+      "see",
+      "second"
+    ],
+    "summary": "# Before You Let Your Agent Cook, Blow Its Mind > Source: devto | Category: news | 2026-12-29T03:17:55Z TLA+ finds a second $18 refund."
+  },
+  "9729510d9805f157": {
+    "file": "corpus/devto/dev_to_amado2k5_i-stopped-burning-tokens-a-120b-nemotron-at-_c555e448b7.md",
+    "source": "devto",
+    "title": "I Stopped Burning Tokens: A 120B Nemotron at Home Does My Heavy Lifting Now",
+    "url": "https://dev.to/amado2k5/i-stopped-burning-tokens-a-120b-nemotron-at-home-does-my-heavy-lifting-now-316e",
+    "keywords": [
+      "stopped burning tokens",
+      "stopped burning tokens",
+      "stopped burning tokens",
+      "heavy lifting",
+      "heavy lifting",
+      "heavy lifting",
+      "120b nemotron",
+      "120b nemotron",
+      "120b nemotron",
+      "source"
+    ],
+    "summary": "# I Stopped Burning Tokens: A 120B Nemotron at Home Does My Heavy Lifting Now > Source: devto | Category: news | 2026-12-29T03:17:57Z I Stopped Burning Tokens: A 120B Nemotron at Home Does My Heavy Lifting Now   Here is the..."
+  },
+  "92a2b12e86e1214e": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_28_who-let-the-dogs-out-why-every-a_542f863ad5.md",
+    "source": "legal",
+    "title": "[techdirt] Who Let The Dogs Out? Why Every AI Agent Needs Someone To Answer For It",
+    "url": "https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/",
+    "keywords": [
+      "everybody asked one question",
+      "two years ago",
+      "pit bull attacked",
+      "carried liability insurance",
+      "[&# 8230 ;]",
+      "nobody asked whether",
+      "nobody blamed",
+      "six colleagues",
+      "seán boddy",
+      "new paper"
+    ],
+    "summary": "Why Every AI Agent Needs Someone To Answer For It We should ask the same question about artificial intelligence (AI) agents. A new paper by Seán Boddy, Jonathan Zittrain, and six colleagues at [&#8230;]"
+  },
+  "67881bbb49e95748": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_28_ices-website-says-it-has-only-ar_f25ad37161.md",
+    "source": "legal",
+    "title": "[techdirt] ICE’s Website Says It Has Only Arrested Six US Citizens. It Just Told Congress It’s Actually 6,800.",
+    "url": "https://www.techdirt.com/2026/12/28/ices-website-says-it-has-only-arrested-six-us-citizens-it-just-told-congress-its-actually-6800/",
+    "keywords": [
+      "arrested six us citizens",
+      "arrested six us citizens",
+      "arrested six us citizens",
+      "along [&# 8230 ;]",
+      "stephen miller happy",
+      "little things like",
+      "ice officials try",
+      "first thing sacrificed",
+      "46z ice ’",
+      "ice ’"
+    ],
+    "summary": "# [techdirt] ICE’s Website Says It Has Only Arrested Six US Citizens. ICE’s Website Says It Has Only Arrested Six US Citizens. This much has been obvious since its inception but the lies have increased exponentially as ICE officials try to keep Trump and Stephen Miller happy by arresting and removing as many people as possible."
+  },
+  "b311d4d33a60d3f0": {
+    "file": "corpus/youtube/www_youtube_com_watch_v_iG5mGnMM0zc_8c2fa576fd.md",
+    "source": "youtube",
+    "title": "[theo] The Case Against SSH",
+    "url": "https://www.youtube.com/watch?v=iG5mGnMM0zc",
+    "keywords": [
+      "https :// t3",
+      "https :// soydev",
+      "https :// soydev",
+      "awesome edit 🙏",
+      "place anymore",
+      "blacksmith want",
+      "ssh ssh",
+      "ssh",
+      "ssh",
+      "blacksmith"
+    ],
+    "summary": "# [theo] The Case Against SSH SSH has been the standard for years but now that Agents do the majority of coding, does it even have a place anymore? Check out my Twitch, Twitter, Discord more at https://t3.gg"
   }
 }
