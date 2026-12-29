@@ -1,0 +1,18 @@
+---
+title: "[bleeping-comp] CISA confirms SonicWall auth bypass now exploited in attacks"
+url: "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+source: "security"
+category: "security"
+tags: ["security", "cybersecurity", "infosec", "bleeping-comp"]
+date: "2026-12-29T11:01:59Z"
+metadata:
+  {}
+---
+
+# [bleeping-comp] CISA confirms SonicWall auth bypass now exploited in attacks
+
+> Source: security | Category: security | 2026-12-29T11:01:59Z
+
+CISA confirms SonicWall auth bypass now exploited in attacks
+
+The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]
