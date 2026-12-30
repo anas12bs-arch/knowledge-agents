@@ -1079189,5 +1079189,362 @@
       "index string key"
     ],
     "summary": "- fix: emit a proper compile error instead of throwing for `bind:group` on an undeclared target ([#20056](https://github.com/sveltejs/svelte/pull/20056)) - fix: fall back to `defaultValue`/`defaultChecked` during server rendering when `value`/`checked` is null or undefined ([#19897](https://github.com/sveltejs/svelte/pull/19897)) - fix: preserve component updates when a derived cleans up an effect that was already unlinked ([#18815](https://github.com/sveltejs/svelte/pull/18815))"
+  },
+  "f67eb7061e33a39d": {
+    "file": "corpus/devto/dev_to_dhvl_agrvt_should-you-cancel-that-saas-subscription-a_f6e63a1ecf.md",
+    "source": "devto",
+    "title": "Should You Cancel That SaaS Subscription and Build It With AI?",
+    "url": "https://dev.to/dhvl_agrvt/should-you-cancel-that-saas-subscription-and-build-it-with-ai-1bc",
+    "keywords": [
+      "version one",
+      "support team",
+      "saas subscription",
+      "saas subscription",
+      "12z ai",
+      "weekend",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Should You Cancel That SaaS Subscription and Build It With AI? AI can get you to version one in a weekend. Then you're the support team."
+  },
+  "afde644b50711ee5": {
+    "file": "corpus/devto/dev_to_0x_yasshhh_green-in-ci-red-on-my-mac-rebuilding-a-fla_e0a95c284d.md",
+    "source": "devto",
+    "title": "Green in CI, red on my Mac: rebuilding a flaky network test in Rust",
+    "url": "https://dev.to/0x_yasshhh_/green-in-ci-red-on-my-mac-rebuilding-a-flaky-network-test-in-rust-5h3k",
+    "keywords": [
+      "flaky network test",
+      "flaky network test",
+      "test failed",
+      "one millisecond",
+      "one line",
+      "130 lines",
+      "10 runs",
+      "source",
+      "rust",
+      "rust"
+    ],
+    "summary": "# Green in CI, red on my Mac: rebuilding a flaky network test in Rust A test failed in 8 of 10 runs on macOS and never in CI. We rebuild the bug in about 130 lines of Rust, find the one millisecond that decides it, and fix it with one line."
+  },
+  "5aacfbb1dcac4a70": {
+    "file": "corpus/devto/dev_to_can_gl_one-astro-config-line-pointed-23-of-my-canonic_b5bae4fddd.md",
+    "source": "devto",
+    "title": "One Astro config line pointed 23 of my canonicals at redirects published: false",
+    "url": "https://dev.to/can_gl/one-astro-config-line-pointed-23-of-my-canonicals-at-redirectspublished-false-1i7g",
+    "keywords": [
+      "flagged 23 ...",
+      "screaming frog",
+      "redirects published",
+      "redirects published",
+      "last month",
+      "source",
+      "site",
+      "seo",
+      "reactions",
+      "news"
+    ],
+    "summary": "# One Astro config line pointed 23 of my canonicals at redirects published: false I do SEO for a living. Last month I crawled my own site with Screaming Frog, and it flagged 23..."
+  },
+  "9141868d4859db52": {
+    "file": "corpus/devto/dev_to_p0rt_i-asked-ai-tutors-to-cut-the-flattery-they-cut-p_f38d343a06.md",
+    "source": "devto",
+    "title": "I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too",
+    "url": "https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl",
+    "keywords": [
+      "‘ great job !’",
+      "tell six ai tutors",
+      "asked ai tutors",
+      "asked ai tutors",
+      "used language",
+      "still got",
+      "new york",
+      "hold back",
+      "good work",
+      "good work"
+    ],
+    "summary": "# I Asked AI Tutors to Cut the Flattery. I used language from New York and California laws to tell six AI tutors when to hold back on praise. Then I checked 1,560 replies to see who still got a ‘Great job!’"
+  },
+  "ad09322492485b42": {
+    "file": "corpus/devto/dev_to_amananandrai_pip-gets-a-toolbelt-a-storybook-guide-to_565bd73b86.md",
+    "source": "devto",
+    "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+    "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+    "keywords": [
+      "ai agent tools",
+      "ai agent tools",
+      "storybook guide",
+      "storybook guide",
+      "forgot everything",
+      "robot series",
+      "pip gets",
+      "pip gets",
+      "robot",
+      "pip"
+    ],
+    "summary": "# Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions > Source: devto | Category: news | 2026-12-30T03:52:10Z It began with Pip the Robot Who Forgot Everything, a..."
+  },
+  "0c1fb2af1561edd3": {
+    "file": "corpus/devto/dev_to_lofifounder_measuring-prosody-in-python-adding-pitch-_7f42844900.md",
+    "source": "devto",
+    "title": "Measuring Prosody in Python: Adding Pitch, Stress, and Pauses to Speech-to-Text",
+    "url": "https://dev.to/lofifounder/measuring-prosody-in-python-adding-pitch-stress-and-pauses-to-speech-to-text-1d8l",
+    "keywords": [
+      "transcribes english speech",
+      "source python library",
+      "word ...",
+      "adding pitch",
+      "adding pitch",
+      "11z tl",
+      "measuring prosody",
+      "measuring prosody",
+      "source",
+      "speech"
+    ],
+    "summary": "# Measuring Prosody in Python: Adding Pitch, Stress, and Pauses to Speech-to-Text > Source: devto | Category: news | 2026-12-30T03:52:11Z TL;DR: HelGAT is an open-source Python library that transcribes English speech with its prosody: word..."
+  },
+  "e36b4bf1ba386981": {
+    "file": "corpus/devto/dev_to_robertpaschal_how-to-tell-a-story-with-scroll-one-num_3f351baf16.md",
+    "source": "devto",
+    "title": "How to tell a story with scroll: one number, one SVG, no library",
+    "url": "https://dev.to/robertpaschal/how-to-tell-a-story-with-scroll-one-number-one-svg-no-library-4le9",
+    "keywords": [
+      "five boxes :...",
+      "translation company",
+      "one svg",
+      "one svg",
+      "one number",
+      "one number",
+      "year",
+      "year",
+      "tell",
+      "tell"
+    ],
+    "summary": "# How to tell a story with scroll: one number, one SVG, no library For a year I was the only engineer at a translation company. On my site, that year was five boxes:..."
+  },
+  "857285fa965fb7ea": {
+    "file": "corpus/devto/dev_to_pulkitgovrani_jwt-time-claims-explained-exp-iat-nbf-c_9ab3232f73.md",
+    "source": "devto",
+    "title": "JWT Time Claims Explained: exp, iat, nbf, Clock Skew and Early Expiry",
+    "url": "https://dev.to/pulkitgovrani/jwt-time-claims-explained-exp-iat-nbf-clock-skew-and-early-expiry-9cn",
+    "keywords": [
+      "jwt time claims explained",
+      "jwt time claims explained",
+      "users get logged",
+      "last 15 minutes",
+      "freshly ...",
+      "early expiry",
+      "early expiry",
+      "clock skew",
+      "clock skew",
+      "tokens"
+    ],
+    "summary": "# JWT Time Claims Explained: exp, iat, nbf, Clock Skew and Early Expiry > Source: devto | Category: news | 2026-12-30T03:52:10Z Your tokens are configured to last 15 minutes, but some users get logged out after 2."
+  },
+  "8d0074144fd4088a": {
+    "file": "corpus/devto/dev_to_tokenlat_your-agents-retry-loop-is-a-billing-multipli_43494b14d4.md",
+    "source": "devto",
+    "title": "Your agent's retry loop is a billing multiplier — not a safety net",
+    "url": "https://dev.to/tokenlat/your-agents-retry-loop-is-a-billing-multiplier-not-a-safety-net-423f",
+    "keywords": [
+      "billing multiplier —",
+      "billing multiplier —",
+      "safety net",
+      "safety net",
+      "repeats ...",
+      "retry loop",
+      "retry loop",
+      "retry",
+      "twice",
+      "timeout"
+    ],
+    "summary": "# Your agent's retry loop is a billing multiplier — not a safety net > Source: devto | Category: news | 2026-12-30T03:52:11Z A timeout can charge you twice: once for the call that failed, and again for the retry that repeats..."
+  },
+  "bb3622517e35b0f5": {
+    "file": "corpus/devto/dev_to_shubham399_my-agent-team-costs-33x-one-chat-here-is-w_14f919dbca.md",
+    "source": "devto",
+    "title": "My agent team costs 3.3x one chat. Here is what it bought.",
+    "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
+    "keywords": [
+      "passed every hidden test",
+      "agent team costs 3",
+      "agent team costs 3",
+      "one sonnet chat averaged",
+      "agent team averaged",
+      "3x one chat",
+      "3x one chat",
+      "3 runs",
+      "… reactions",
+      "5 minutes"
+    ],
+    "summary": "# My agent team costs 3.3x one chat. One Sonnet chat averaged $0.25 and 30 seconds. My agent team averaged $0.81 and 2.5 minutes."
+  },
+  "9f15f53ede69f801": {
+    "file": "corpus/hackernews/soullessmusic_com_articles_biggest-ai-artists-december-2026_ff4476206b.md",
+    "source": "hackernews",
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "keywords": [
+      "ai artist crash",
+      "ai artist crash",
+      "6 months",
+      "6 months",
+      "05z score",
+      "source",
+      "news",
+      "listeners",
+      "listeners",
+      "hackernews"
+    ],
+    "summary": "# AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months > Source: hackernews | Category: news | 2026-12-30T03:52:05Z Score: 27 | Comments: 26"
+  },
+  "03f2c851f1588de2": {
+    "file": "corpus/hackernews/github_com_camel-cdr_cauldron_blob_main_tools_random_permute_076c2b5848.md",
+    "source": "hackernews",
+    "title": "Improving Andrew Kensler's Permute()",
+    "url": "https://github.com/camel-cdr/cauldron/blob/main/tools/random/permute/README.md",
+    "keywords": [
+      "improving andrew kensler",
+      "improving andrew kensler",
+      "permute ()",
+      "permute ()",
+      "06z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Improving Andrew Kensler's Permute() > Source: hackernews | Category: news | 2026-12-30T03:52:06Z Score: 6 | Comments: 0"
+  },
+  "55bd0a80e42a6ead": {
+    "file": "corpus/hackernews/streaming_media_ccc_de_40c3_relive_d9a83535-ae20-5d7c-bef6-6_fed681480c.md",
+    "source": "hackernews",
+    "title": "Oooops they did it again",
+    "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+    "keywords": [
+      "07z score",
+      "source",
+      "oooops",
+      "oooops",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Oooops they did it again > Source: hackernews | Category: news | 2026-12-30T03:52:07Z Score: 27 | Comments: 8"
+  },
+  "32528e78835d4b27": {
+    "file": "corpus/hackernews/github_com_Kaiyao-Ge_vg-api_1fba08ef8e.md",
+    "source": "hackernews",
+    "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+    "url": "https://github.com/Kaiyao-Ge/vg-api",
+    "keywords": [
+      "clearly define parallel semantics",
+      "way gl pass data",
+      "writing cpu &# x2f",
+      "gpu codes .< p",
+      "organize data storage",
+      "manage resource binding",
+      "high performance computing",
+      "complier .< p",
+      "heterogeneous parallel language",
+      "heterogeneous parallel language"
+    ],
+    "summary": "I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. Writing CPU&#x2F;GPU codes in one language is more like a &quot;Free gift&quot; now.<p>Of course VG is still a long way from fully achieving this goal, sometimes it just perform closly to CUDA or Taichi, sometimes it&#x27;s even slower. But I am still tring to balance the good habbit of coding an high performance computing, HPC shouldn&#x27;t be such hard in codes."
+  },
+  "131366216adcb54f": {
+    "file": "corpus/hackernews/schwitzsplinters_blogspot_com_2026_05_chatgpt-is-not-your-fr_c990b185b8.md",
+    "source": "hackernews",
+    "title": "ChatGPT is not your friend",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "keywords": [
+      "05z score",
+      "source",
+      "news",
+      "hackernews",
+      "friend",
+      "friend",
+      "comments",
+      "chatgpt",
+      "chatgpt",
+      "category"
+    ],
+    "summary": "# ChatGPT is not your friend > Source: hackernews | Category: news | 2026-12-30T03:52:05Z Score: 110 | Comments: 122"
+  },
+  "8c56726469d16748": {
+    "file": "corpus/hackernews/www_os2museum_com_wp_lotus-1-2-3-r3-copy-protection_1b18077f24.md",
+    "source": "hackernews",
+    "title": "Lotus 1-2-3 R3 copy protection",
+    "url": "https://www.os2museum.com/wp/lotus-1-2-3-r3-copy-protection/",
+    "keywords": [
+      "3 r3 copy protection",
+      "3 r3 copy protection",
+      "lotus 1",
+      "lotus 1",
+      "09z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Lotus 1-2-3 R3 copy protection > Source: hackernews | Category: news | 2026-12-30T03:52:09Z Score: 17 | Comments: 0"
+  },
+  "f1c071cb6c3a0d59": {
+    "file": "corpus/security/www_darkreading_com_cybersecurity-operations_one-size-ai-gov_f082ecd6a7.md",
+    "source": "security",
+    "title": "[dark-reading] Why One-Size-Fits-All AI Governance Fails in APAC",
+    "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+    "keywords": [
+      "sudhir tiku explains",
+      "data sovereignty matter",
+      "ai governance fails",
+      "ai governance fails",
+      "ai governance fails",
+      "localized governance",
+      "edge ai",
+      "video q",
+      "pacific region",
+      "better approach"
+    ],
+    "summary": "# [dark-reading] Why One-Size-Fits-All AI Governance Fails in APAC Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach."
+  },
+  "90b9a6d19dcf9082": {
+    "file": "corpus/security/thehackernews_com_2026_12_apache-software-foundation-breache_fcefd9a3dd.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "keywords": [
+      "intruder gained access",
+      "identity management software",
+      "apache software foundation",
+      "apache syncope",
+      "public demo",
+      "internal systems",
+      "foundation said",
+      "december 8",
+      "exposing backups",
+      "exposing backups"
+    ],
+    "summary": "# [hacker-news-sec] Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week."
+  },
+  "48e4ae8e49cf220f": {
+    "file": "corpus/devops/kubernetes_io_blog_2026_12_29_kubernetes-v1-38-api-server-wr_8f95ec3f83.md",
+    "source": "devops",
+    "title": "[kubernetes] Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "keywords": [
+      "enough disk performance headroom",
+      "designed around reconciling desired",
+      "contributors reduced overall per",
+      "path gains also unlocked",
+      "kubernetes stopped requesting multi",
+      "propagating small incremental changes",
+      "cutting api server cpu",
+      "large kubernetes cluster slows",
+      "propagating tiny changes",
+      "every request path"
+    ],
+    "summary": "This however has not been the case for many years as Kubernetes  stopped requesting multi-gigabyte unpaginated reads  from  etcd . With enough disk performance headroom,  etcd  is able to sustain very large clusters, while  kube-apiserver  hits a hard Go garbage collection wall. In large clusters, this easily pushes Go's garbage collector against a contention ceiling and overloads the control plane during traffic bursts."
   }
 }
