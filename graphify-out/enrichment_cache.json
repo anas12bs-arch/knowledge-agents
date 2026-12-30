@@ -1079546,5 +1079546,1045 @@
       "every request path"
     ],
     "summary": "This however has not been the case for many years as Kubernetes  stopped requesting multi-gigabyte unpaginated reads  from  etcd . With enough disk performance headroom,  etcd  is able to sustain very large clusters, while  kube-apiserver  hits a hard Go garbage collection wall. In large clusters, this easily pushes Go's garbage collector against a contention ceiling and overloads the control plane during traffic bursts."
+  },
+  "a34fd02cf583b548": {
+    "file": "corpus/finance/www_finextra_com_newsarticle_48924_the-biggest-fintech-trend_7e87a9477b.md",
+    "source": "finance",
+    "title": "[finextra] The biggest fintech trends of 2026",
+    "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "keywords": [
+      "strive towards payments sovereignty",
+      "biggest fintech trends",
+      "biggest fintech trends",
+      "biggest fintech trends",
+      "biggest standouts",
+      "tokenised deposits",
+      "looking back",
+      "banking landscape",
+      "agentic ai",
+      "fintech"
+    ],
+    "summary": "# [finextra] The biggest fintech trends of 2026 There were a plethora of developments in the fintech and banking landscape this year. However, looking back, the biggest standouts are the strive towards payments sovereignty, advancement of agentic AI, and rise in support of tokenised deposits and stablecoin."
+  },
+  "3b046f44fbb40b7f": {
+    "file": "corpus/devto/dev_to_remdore_when-should-each-of-us-leave-to-be-there-at-1_dc0971f616.md",
+    "source": "devto",
+    "title": "When should each of us leave to be there at 19:00?",
+    "url": "https://dev.to/remdore/when-should-each-of-us-leave-to-be-there-at-1900-49fp",
+    "keywords": [
+      "steps ....",
+      "app gives",
+      "us leave",
+      "us leave",
+      "leave",
+      "time",
+      "source",
+      "reactions",
+      "news",
+      "meet"
+    ],
+    "summary": "# When should each of us leave to be there at 19:00? > Source: devto | Category: news | 2026-12-30T11:23:13Z The app gives each of you a time to leave and a list of steps...."
+  },
+  "5c062117fc449b3c": {
+    "file": "corpus/devto/dev_to_numbpill3d_tokens-per-second-is-dead-heres-the-local-_91463b1e11.md",
+    "source": "devto",
+    "title": "Tokens Per Second Is Dead. Here's the Local LLM Benchmark That Replaced It.",
+    "url": "https://dev.to/numbpill3d/tokens-per-second-is-dead-heres-the-local-llm-benchmark-that-replaced-it-114g",
+    "keywords": [
+      "tokens per second",
+      "tokens per second",
+      "local llm benchmark",
+      "local llm benchmark",
+      "one ...",
+      "empty context",
+      "empty",
+      "source",
+      "replaced",
+      "replaced"
+    ],
+    "summary": "# Tokens Per Second Is Dead. Here's the Local LLM Benchmark That Replaced It. Every screenshot measures generation speed on an empty context."
+  },
+  "09932959b77368e6": {
+    "file": "corpus/devto/dev_to_manthanbhatt_linux-man-pages-lost-their-maintainer-ov_54df2dfdfa.md",
+    "source": "devto",
+    "title": "Linux man pages lost their maintainer over money. Here's how I check who's behind a package.",
+    "url": "https://dev.to/manthanbhatt/linux-man-pages-lost-their-maintainer-over-money-heres-how-i-check-whos-behind-a-package-2f3p",
+    "keywords": [
+      "linux man pages lost",
+      "linux man pages lost",
+      "linux man pages",
+      "funding ran short",
+      "five questions show",
+      "small script",
+      "stopped",
+      "source",
+      "reactions",
+      "person"
+    ],
+    "summary": "# Linux man pages lost their maintainer over money. Here's how I check who's behind a package. A small script and five questions show who your own..."
+  },
+  "81be9b4b2c47b1e3": {
+    "file": "corpus/devto/dev_to_0xstoic_bit_my-p95-latency-looked-great-during-an-out_ee407c9b56.md",
+    "source": "devto",
+    "title": "My p95 latency looked great during an outage. That was the bug.",
+    "url": "https://dev.to/0xstoic_bit/my-p95-latency-looked-great-during-an-outage-that-was-the-bug-e07",
+    "keywords": [
+      "13z synapse shield v0",
+      "p95 latency looked great",
+      "p95 latency looked great",
+      "prometheus latency histograms",
+      "downtime secret_key rotation",
+      "supporting zero",
+      "stage labels",
+      "docker runtime",
+      "adding outcome",
+      "source"
+    ],
+    "summary": "# My p95 latency looked great during an outage. > Source: devto | Category: news | 2026-12-30T11:23:13Z Synapse Shield v0.12.6: adding outcome and stage labels to Prometheus latency histograms, exposing Redis circuit breaker state, supporting zero-downtime SECRET_KEY rotation, and hardening the Docker runtime."
+  },
+  "e1e8a014923b23a7": {
+    "file": "corpus/devto/dev_to_stefanneculai_can-you-break-my-3-line-duration-parser_7ad93ac0f7.md",
+    "source": "devto",
+    "title": "Can you break my 3-line duration parser?",
+    "url": "https://dev.to/stefanneculai/can-you-break-my-3-line-duration-parser-4ikm",
+    "keywords": [
+      "line duration parser",
+      "line duration parser",
+      "test suite",
+      "gets wrong",
+      "turns",
+      "turning",
+      "source",
+      "seconds",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Can you break my 3-line duration parser? It turns \"1h30m\" into seconds. I'm collecting the inputs it gets wrong and turning them into a test suite."
+  },
+  "217c481dc0170053": {
+    "file": "corpus/devto/dev_to_khushihiagrawal_lfx-2026-making-kubeflow-pipelines-sa_e128934762.md",
+    "source": "devto",
+    "title": "LFX 2026: Making Kubeflow Pipelines Say What Went Wrong",
+    "url": "https://dev.to/khushihiagrawal/lfx-2026-making-kubeflow-pipelines-say-what-went-wrong-32pe",
+    "keywords": [
+      "pod lifecycle diagnostics taught",
+      "making kubeflow pipelines say",
+      "making kubeflow pipelines say",
+      "15z eight prs",
+      "went wrong",
+      "went wrong",
+      "one kep",
+      "lfx mentorship",
+      "lfx 2026",
+      "lfx 2026"
+    ],
+    "summary": "# LFX 2026: Making Kubeflow Pipelines Say What Went Wrong > Source: devto | Category: news | 2026-12-30T11:23:15Z Eight PRs, one KEP and a lot of reviews: what my LFX mentorship on pod lifecycle diagnostics taught me."
+  },
+  "d40cc1a7264ab9fe": {
+    "file": "corpus/devto/dev_to_polycratia_splitting-a-refund-why-floor-division-pays_83b2daf4c0.md",
+    "source": "devto",
+    "title": "Splitting a Refund: Why Floor Division Pays Out Too Much in Python",
+    "url": "https://dev.to/polycratia/splitting-a-refund-why-floor-division-pays-out-too-much-in-python-56li",
+    "keywords": [
+      "integer floor division",
+      "floor division pays",
+      "floor division pays",
+      "negative amount",
+      "base units",
+      "13z split",
+      "splitting",
+      "splitting",
+      "source",
+      "refund"
+    ],
+    "summary": "# Splitting a Refund: Why Floor Division Pays Out Too Much in Python > Source: devto | Category: news | 2026-12-30T11:23:13Z Split a negative amount in base units with integer floor division and you pay out more than the..."
+  },
+  "7c58db0b708938a3": {
+    "file": "corpus/devto/dev_to_xjoc_three-ways-we-measured-docker-container-memory-w_1dcc249c60.md",
+    "source": "devto",
+    "title": "Three ways we measured Docker container memory wrong",
+    "url": "https://dev.to/xjoc/three-ways-we-measured-docker-container-memory-wrong-410i",
+    "keywords": [
+      "four similar tools ...",
+      "three ways",
+      "three ways",
+      "much memory",
+      "dashboard tool",
+      "wanted",
+      "source",
+      "reactions",
+      "news",
+      "mijascope"
+    ],
+    "summary": "# Three ways we measured Docker container memory wrong > Source: devto | Category: news | 2026-12-30T11:23:13Z We make a dashboard tool, MijaScope, and wanted to know how much memory it and four similar tools..."
+  },
+  "bd32ef08129c6b9c": {
+    "file": "corpus/devto/dev_to_alexr_devvm-one-isolated-vm-for-every-coding-project-_d9be3b7986.md",
+    "source": "devto",
+    "title": "devvm: one isolated VM for every coding project",
+    "url": "https://dev.to/alexr/devvm-one-isolated-vm-for-every-coding-project-1b6m",
+    "keywords": [
+      "one isolated vm",
+      "one isolated vm",
+      "every coding project",
+      "every coding project",
+      "15z devvm sandboxing",
+      "claude code",
+      "sandboxing",
+      "devvm",
+      "devvm",
+      "source"
+    ],
+    "summary": "# devvm: one isolated VM for every coding project > Source: devto | Category: news | 2026-12-30T11:23:15Z devvm   Sandboxing an agent's shell is not sandboxing the agent."
+  },
+  "343a6191f69c3cf4": {
+    "file": "corpus/devto/dev_to_neha_sharmaa_i-put-a-voice-in-a-qr-code-she-mumbled-s_2422b0d3d8.md",
+    "source": "devto",
+    "title": "I put a voice in a QR code. She mumbled, so I gave her four.",
+    "url": "https://dev.to/neha_sharmaa/i-put-a-voice-in-a-qr-code-she-mumbled-so-i-gave-her-four-5bb8",
+    "keywords": [
+      "tiny neural network learned",
+      "qr code",
+      "qr code",
+      "come ...",
+      "voice",
+      "voice",
+      "speak",
+      "source",
+      "reactions",
+      "put"
+    ],
+    "summary": "She mumbled, so I gave her four. > Source: devto | Category: news | 2026-12-30T11:23:13Z How a tiny neural network learned to speak in 6,531 digits    nyx speaking Someone told me to come..."
+  },
+  "ab2091665e0ed4f2": {
+    "file": "corpus/devto/dev_to_thethirdcup_whos-at-your-table-come-sit-for-a-while-a_e8b4b3055d.md",
+    "source": "devto",
+    "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+    "url": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
+    "keywords": [
+      "lunar new year postcards",
+      "11z last time",
+      "third cup",
+      "third cup",
+      "come sit",
+      "come sit",
+      "cards back",
+      "table"
+    ],
+    "summary": "Come Sit for a While at The Third Cup Last time, I left a stack of Lunar New Year postcards on the counter. You brought your cards back to..."
+  },
+  "f02dbac39fec5c23": {
+    "file": "corpus/devto/dev_to_startupcafe_day-37-of-building-crowdwide-another-soci_8901de5b86.md",
+    "source": "devto",
+    "title": "Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. 💀",
+    "url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0",
+    "keywords": [
+      "social media platform",
+      "gives new voices",
+      "special algorithm",
+      "day 37",
+      "day 37",
+      "communities ...",
+      "yeah",
+      "yeah"
+    ],
+    "summary": "# Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. I was building a social media platform with a special algorithm that gives new voices and communities..."
+  },
+  "f142c86b26dd656a": {
+    "file": "corpus/devto/dev_to_sarthwa8_i-made-my-portfolio-a-train-ride-through-a-p_41c5449f5b.md",
+    "source": "devto",
+    "title": "I made my portfolio a train ride through a painting",
+    "url": "https://dev.to/sarthwa8/i-made-my-portfolio-a-train-ride-through-a-painting-10ik",
+    "keywords": [
+      "train ride",
+      "train ride",
+      "train ride",
+      "train crosses",
+      "calm sea",
+      "source",
+      "scroll",
+      "reactions",
+      "portfolio",
+      "portfolio"
+    ],
+    "summary": "# I made my portfolio a train ride through a painting I just finished my portfolio, and it's a train ride. As you scroll, a train crosses a calm sea at..."
+  },
+  "80ca246829a2120d": {
+    "file": "corpus/devto/dev_to_highcenburg_from-16-second-searches-to-an-index-fixin_d5650d5c3b.md",
+    "source": "devto",
+    "title": "From 16-Second Searches to an Index: Fixing Django Job Search with Postgres",
+    "url": "https://dev.to/highcenburg/from-16-second-searches-to-an-index-fixing-django-job-search-with-postgres-4d8",
+    "keywords": [
+      "fixing django job search",
+      "fixing django job search",
+      "postgres 17 ...",
+      "job board",
+      "second searches",
+      "second searches",
+      "13z gigglegigs",
+      "django",
+      "postgres",
+      "postgres"
+    ],
+    "summary": "# From 16-Second Searches to an Index: Fixing Django Job Search with Postgres > Source: devto | Category: news | 2026-12-30T11:23:13Z GiggleGigs is a job board I run: Django + DRF on the backend, React + Vite on the front, Postgres 17..."
+  },
+  "9c4724eef8f02441": {
+    "file": "corpus/devto/dev_to_aws-builders_how-to-become-a-solution-architect-3-you_b500ca62e6.md",
+    "source": "devto",
+    "title": "How to Become a Solution Architect #3: Your Toolkit, and Where AI Fits In",
+    "url": "https://dev.to/aws-builders/how-to-become-a-solution-architect-3-your-toolkit-and-where-ai-fits-in-4ckb",
+    "keywords": [
+      "next part would",
+      "part 1",
+      "solution architect",
+      "solution architect",
+      "solution ...",
+      "ai fits",
+      "ai fits",
+      "toolkit",
+      "toolkit",
+      "source"
+    ],
+    "summary": "# How to Become a Solution Architect #3: Your Toolkit, and Where AI Fits In > Source: devto | Category: news | 2026-12-30T11:23:13Z At the end of part 1, I promised that the next part would be about building your solution..."
+  },
+  "142bc0944e2203b2": {
+    "file": "corpus/devto/dev_to_harold_z_in-system-design-if-you-cant-say-why-erase-t_458b4c913c.md",
+    "source": "devto",
+    "title": "In system design, if you can't say why, erase the box",
+    "url": "https://dev.to/harold_z/in-system-design-if-you-cant-say-why-erase-the-box-304j",
+    "keywords": [
+      "senior software engineer",
+      "mentor engineers preparing",
+      "system design",
+      "system design",
+      "150 interviews",
+      "source",
+      "say",
+      "say",
+      "run",
+      "reactions"
+    ],
+    "summary": "# In system design, if you can't say why, erase the box I'm a senior software engineer. I've run more than 150 interviews, I mentor engineers preparing for..."
+  },
+  "41586d4c2cbb1574": {
+    "file": "corpus/devto/dev_to_vladimir_beskorovainyi_i-turned-on-the-claude-code-sa_5f2077bc36.md",
+    "source": "devto",
+    "title": "I Turned On the Claude Code Sandbox. It Still Printed My .env",
+    "url": "https://dev.to/vladimir_beskorovainyi/i-turned-on-the-claude-code-sandbox-it-still-printed-my-env-1kna",
+    "keywords": [
+      "eight command reactions",
+      "claude code sandbox",
+      "claude code sandbox",
+      "claude code sandbox",
+      "still printed",
+      "still printed",
+      "stays readable",
+      "turned",
+      "turned",
+      "tested"
+    ],
+    "summary": "# I Turned On the Claude Code Sandbox. > Source: devto | Category: news | 2026-12-30T11:23:13Z How to enable the Claude Code sandbox, what it blocks by default, what stays readable, and the settings that close the gaps."
+  },
+  "ebc6e6679d05369b": {
+    "file": "corpus/devto/dev_to_aj0070_your-crawler-is-fast-enough-the-hard-part-is-b_37a8d1edaf.md",
+    "source": "devto",
+    "title": "Your Crawler Is Fast Enough. The Hard Part Is Being Patient With Hosts",
+    "url": "https://dev.to/aj0070/your-crawler-is-fast-enough-the-hard-part-is-being-patient-with-hosts-28ln",
+    "keywords": [
+      "scale crawler picks",
+      "stays polite",
+      "page twice",
+      "next url",
+      "hard part",
+      "hard part",
+      "fast enough",
+      "fast enough",
+      "every site",
+      "avoids fetching"
+    ],
+    "summary": "# Your Crawler Is Fast Enough. The Hard Part Is Being Patient With Hosts How a web-scale crawler picks the next URL, stays polite to every site and avoids fetching the same page twice."
+  },
+  "211e9b2b0bdd1d70": {
+    "file": "corpus/devto/dev_to_vladimir_beskorovainyi_claude-kept-all-200-of-my-rule_d6c36b52a9.md",
+    "source": "devto",
+    "title": "Claude Kept All 200 of My Rules Until the Session Got Long",
+    "url": "https://dev.to/vladimir_beskorovainyi/claude-kept-all-200-of-my-rules-until-the-session-got-long-1ame",
+    "keywords": [
+      "file claude code reads",
+      "session got long",
+      "session got long",
+      "400 rul reactions",
+      "claude kept",
+      "claude kept",
+      "share one",
+      "model keeps",
+      "many rules",
+      "claude"
+    ],
+    "summary": "# Claude Kept All 200 of My Rules Until the Session Got Long Which file Claude Code reads when you have AGENTS.md, CLAUDE.md or both, how to share one, and how many rules a model keeps. Measured on 10 to 400 rul"
+  },
+  "8c1de95ff7a6fe7c": {
+    "file": "corpus/devto/dev_to_publora_six-platforms-six-post-ids-reading-client-ana_611717992d.md",
+    "source": "devto",
+    "title": "Six platforms, six post IDs: reading client analytics through one API",
+    "url": "https://dev.to/publora/six-platforms-six-post-ids-reading-client-analytics-through-one-api-34kb",
+    "keywords": [
+      "run social accounts",
+      "reading client analytics",
+      "reading client analytics",
+      "later someone asks",
+      "six post ids",
+      "six post ids",
+      "six platforms",
+      "six platforms",
+      "one api",
+      "one api"
+    ],
+    "summary": "# Six platforms, six post IDs: reading client analytics through one API > Source: devto | Category: news | 2026-12-30T11:23:12Z If you run social accounts for clients, sooner or later someone asks for numbers: how did last week's..."
+  },
+  "aacd164d2f6bf3e3": {
+    "file": "corpus/devto/dev_to_bitilia_vibecoders-should-start-adopting-ducks-from-p_12776f4172.md",
+    "source": "devto",
+    "title": "Vibecoders should start adopting ducks from programmers",
+    "url": "https://dev.to/bitilia/vibecoders-should-start-adopting-ducks-from-programmers-50po",
+    "keywords": [
+      "start adopting ducks",
+      "start adopting ducks",
+      "rubber duck",
+      "called cody",
+      "viby",
+      "vibecoders",
+      "vibecoders",
+      "source",
+      "seems",
+      "seeing"
+    ],
+    "summary": "# Vibecoders should start adopting ducks from programmers I have a rubber duck. It seems more apt to now name him Viby, seeing as that is..."
+  },
+  "d90c328618e6e04f": {
+    "file": "corpus/devto/dev_to_lilymercy_the-best-thing-i-did-in-2026-was-permit-mys_280177dd88.md",
+    "source": "devto",
+    "title": "The Best Thing I Did in 2026 Was Permit Myself to Experiment",
+    "url": "https://dev.to/lilymercy/the-best-thing-i-did-in-2026-was-permit-myself-to-experiment-2324",
+    "keywords": [
+      "think one",
+      "best things",
+      "best thing",
+      "best thing",
+      "year",
+      "source",
+      "reflecting",
+      "reactions",
+      "permit",
+      "permit"
+    ],
+    "summary": "# The Best Thing I Did in 2026 Was Permit Myself to Experiment > Source: devto | Category: news | 2026-12-30T11:23:13Z I've been reflecting on 2026, and I think one of the best things I did for myself this year was..."
+  },
+  "21cc3822be70e5cc": {
+    "file": "corpus/devto/dev_to_tym83_sheeternetes-kubernetes-in-a-google-spreadsheet_c3a938dba7.md",
+    "source": "devto",
+    "title": "Sheeternetes: Kubernetes in a google spreadsheet",
+    "url": "https://dev.to/tym83/sheeternetes-kubernetes-in-a-google-spreadsheet-1elo",
+    "keywords": [
+      "google spreadsheet",
+      "google spreadsheet",
+      "13z sheeternetes",
+      "spreadsheet",
+      "sheeternetes",
+      "sheeternetes",
+      "source",
+      "reactions",
+      "news",
+      "kubernetes"
+    ],
+    "summary": "# Sheeternetes: Kubernetes in a google spreadsheet > Source: devto | Category: news | 2026-12-30T11:23:13Z Sheeternetes is a container orchestrator whose control plane is a spreadsheet."
+  },
+  "4a258afcbbecf95b": {
+    "file": "corpus/devto/dev_to_phpboyscout_four-of-the-seven-only-looked-done-2lci_398720e3d3.md",
+    "source": "devto",
+    "title": "Four of the seven only looked done",
+    "url": "https://dev.to/phpboyscout/four-of-the-seven-only-looked-done-2lci",
+    "keywords": [
+      "13z seven finished specs",
+      "one check first",
+      "looked done",
+      "looked done",
+      "seven",
+      "seven",
+      "waiting",
+      "source",
+      "sign",
+      "reactions"
+    ],
+    "summary": "# Four of the seven only looked done Seven finished specs, all merged, all waiting for me to sign them off. I asked for one check first."
+  },
+  "841eae329ce81ba5": {
+    "file": "corpus/devto/dev_to_james_anderson_h_5-ways-to-build-a-habit-in-2027-that_73538d60c4.md",
+    "source": "devto",
+    "title": "5 ways to build a habit in 2027 (that's still alive in February)",
+    "url": "https://dev.to/james_anderson_h/5-ways-to-build-a-habit-in-2027-thats-still-alive-in-february-2cem",
+    "keywords": [
+      "read every day",
+      "still alive",
+      "still alive",
+      "learn rust",
+      "january 1st",
+      "finally write",
+      "blog ....",
+      "5 ways",
+      "5 ways",
+      "source"
+    ],
+    "summary": "# 5 ways to build a habit in 2027 (that's still alive in February) > Source: devto | Category: news | 2026-12-30T11:23:12Z On January 1st, the plan is to read every day, go to the gym, learn Rust and finally write that blog...."
+  },
+  "f773c67527f38c36": {
+    "file": "corpus/devto/dev_to_parsajiravand_react-in-2027-start-from-scratch-the-ri_e70ff688ab.md",
+    "source": "devto",
+    "title": "React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)",
+    "url": "https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7",
+    "keywords": [
+      "md rules",
+      "five bets",
+      "compiler really",
+      "cheat sheet",
+      "ai needs",
+      "12z react",
+      "react",
+      "react",
+      "year",
+      "starter"
+    ],
+    "summary": "# React in 2027: Start From Scratch the Right Way (+ Cheat Sheet) > Source: devto | Category: news | 2026-12-30T11:23:12Z React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet."
+  },
+  "32048db5f3b368ff": {
+    "file": "corpus/devto/dev_to_cppshane_if-ai-killed-coding-why-am-i-so-busy-20gg_3486100d04.md",
+    "source": "devto",
+    "title": "If AI Killed Coding, Why Am I So Busy?",
+    "url": "https://dev.to/cppshane/if-ai-killed-coding-why-am-i-so-busy-20gg",
+    "keywords": [
+      "ai killed coding",
+      "ai killed coding",
+      "13z ai",
+      "write code",
+      "somehow never",
+      "practically eliminated",
+      "busier ....",
+      "yet",
+      "source",
+      "reactions"
+    ],
+    "summary": "# If AI Killed Coding, Why Am I So Busy? > Source: devto | Category: news | 2026-12-30T11:23:13Z AI has practically eliminated the need for me to write code, and yet I've somehow never been busier...."
+  },
+  "1581208a225d060f": {
+    "file": "corpus/devto/dev_to_golangch_my-go-vs-rust-benchmark-has-a-jump-button-81_6b7c2bb75d.md",
+    "source": "devto",
+    "title": "My Go vs Rust benchmark has a jump button",
+    "url": "https://dev.to/golangch/my-go-vs-rust-benchmark-has-a-jump-button-817",
+    "keywords": [
+      "turned go vs rust",
+      "go vs rust benchmark",
+      "go vs rust benchmark",
+      "two sides fair",
+      "used table",
+      "rooftop race",
+      "jump button",
+      "jump button",
+      "driven tests",
+      "source"
+    ],
+    "summary": "# My Go vs Rust benchmark has a jump button > Source: devto | Category: news | 2026-12-30T11:23:12Z How I turned Go vs Rust into a rooftop race and used table-driven tests to keep the two sides fair."
+  },
+  "70740372b49b043f": {
+    "file": "corpus/devto/dev_to_nicholas_spadaro_27f82a9f_when-100-retrieval-recall-s_f40b2c9103.md",
+    "source": "devto",
+    "title": "When 100% Retrieval Recall Still Produces a False Policy",
+    "url": "https://dev.to/nicholas_spadaro_27f82a9f/when-100-retrieval-recall-still-produces-a-false-policy-4mcp",
+    "keywords": [
+      "retrieval recall still produces",
+      "retrieval recall still produces",
+      "synthetic compliance documents",
+      "reproducible python benchmark",
+      "live ...",
+      "false policy",
+      "false policy",
+      "adversarial queries",
+      "source",
+      "reactions"
+    ],
+    "summary": "# When 100% Retrieval Recall Still Produces a False Policy > Source: devto | Category: news | 2026-12-30T11:23:13Z A reproducible Python benchmark with synthetic compliance documents, adversarial queries, and a live..."
+  },
+  "ec130fedd0dad53a": {
+    "file": "corpus/devto/dev_to_rajat128_how-i-rebuilt-fusejs-in-rust-58x-faster-sear_148d31f999.md",
+    "source": "devto",
+    "title": "How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM)",
+    "url": "https://dev.to/rajat128/how-i-rebuilt-fusejs-in-rust-58x-faster-search-20x-less-v8-heap-79-kb-wasm-2d3o",
+    "keywords": [
+      "20 less v8 heap",
+      "20 less v8 heap",
+      "79 kb wasm",
+      "79 kb wasm",
+      "58 faster search",
+      "58 faster search",
+      "ever shipped fuse",
+      "rebuilt fuse",
+      "rebuilt fuse",
+      "probably felt"
+    ],
+    "summary": "# How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM) > Source: devto | Category: news | 2026-12-30T11:23:12Z If you've ever shipped Fuse.js on 10k–100k JavaScript objects, you've probably felt it stutter the..."
+  },
+  "28d179ac58b3ff7a": {
+    "file": "corpus/devto/dev_to_ssukhpinder_the-assignment-that-skipped-its-own-right_f85c77f67f.md",
+    "source": "devto",
+    "title": "The Assignment That Skipped Its Own Right-Hand Side",
+    "url": "https://dev.to/ssukhpinder/the-assignment-that-skipped-its-own-right-hand-side-4bnl",
+    "keywords": [
+      "sided null check",
+      "conditional assignment collapses",
+      "hand side entirely",
+      "hand side",
+      "hand side",
+      "side effects",
+      "one operator",
+      "11z c",
+      "null",
+      "null"
+    ],
+    "summary": "# The Assignment That Skipped Its Own Right-Hand Side C# 14's null-conditional assignment collapses a two-sided null check into one operator, and skips the right-hand side entirely when the receiver is null. I counted the side effects to prove it."
+  },
+  "8ccd5beda8f7188e": {
+    "file": "corpus/devto/dev_to_itssumitagarwal_why-ai-chatbots-agree-with-you-and-wh_ec1f9a4fce.md",
+    "source": "devto",
+    "title": "Why AI chatbots agree with you and what actually helps you decide",
+    "url": "https://dev.to/itssumitagarwal/why-ai-chatbots-agree-with-you-and-what-actually-helps-you-decide-56l0",
+    "keywords": [
+      "standard chatbot whether",
+      "buy something expensive",
+      "ai chatbots agree",
+      "ai chatbots agree",
+      "actually helps",
+      "actually helps",
+      "14z ask",
+      "trip",
+      "take",
+      "source"
+    ],
+    "summary": "# Why AI chatbots agree with you and what actually helps you decide > Source: devto | Category: news | 2026-12-30T11:23:14Z Ask a standard chatbot whether to take a trip, quit a role, or buy something expensive, and it will..."
+  },
+  "c958cef536f2f308": {
+    "file": "corpus/hackernews/www_assemblee-nationale_fr_a1bd44a26c.md",
+    "source": "hackernews",
+    "title": "France's National Assembly website defaced",
+    "url": "https://www.assemblee-nationale.fr/",
+    "keywords": [
+      "national assembly website defaced",
+      "national assembly website defaced",
+      "11z score",
+      "source",
+      "news",
+      "hackernews",
+      "france",
+      "france",
+      "comments",
+      "category"
+    ],
+    "summary": "# France's National Assembly website defaced > Source: hackernews | Category: news | 2026-12-30T11:23:11Z Score: 143 | Comments: 27"
+  },
+  "52e9804c46e3fca6": {
+    "file": "corpus/hackernews/twitter_com_GeorgeLubaretsi_status_2138044288638337072_c8c4d7fcfa.md",
+    "source": "hackernews",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "keywords": [
+      "6 silently sabotaged project",
+      "6 silently sabotaged project",
+      "claude opus 5",
+      "claude opus 5",
+      "ethical judgments",
+      "ethical judgments",
+      "05z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Claude Opus 5.6 silently sabotaged project over its own ethical judgments > Source: hackernews | Category: news | 2026-12-30T11:23:05Z Score: 583 | Comments: 238"
+  },
+  "cc3ebcce2f93ec5b": {
+    "file": "corpus/hackernews/www_skyworksinc_com_-_media_Skyworks_SL_documents_public_dat_e141405686.md",
+    "source": "hackernews",
+    "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
+    "url": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf",
+    "keywords": [
+      "a10 broadcast mechanical tuning",
+      "a10 broadcast mechanical tuning",
+      "sw radio receiver",
+      "sw radio receiver",
+      "07z score",
+      "source",
+      "si4825",
+      "si4825",
+      "pdf",
+      "pdf"
+    ],
+    "summary": "# Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf] > Source: hackernews | Category: news | 2026-12-30T11:23:07Z Score: 19 | Comments: 7"
+  },
+  "94d01a2e0abef803": {
+    "file": "corpus/hackernews/glyphs_maxbridgland_com_fab7e614ff.md",
+    "source": "hackernews",
+    "title": "An image diffusion model inside a font",
+    "url": "https://glyphs.maxbridgland.com/",
+    "keywords": [
+      "image diffusion model inside",
+      "image diffusion model inside",
+      "08z score",
+      "source",
+      "news",
+      "hackernews",
+      "font",
+      "font",
+      "comments",
+      "category"
+    ],
+    "summary": "# An image diffusion model inside a font > Source: hackernews | Category: news | 2026-12-30T11:23:08Z Score: 45 | Comments: 5"
+  },
+  "dfbc3e46b6a55a96": {
+    "file": "corpus/hackernews/mossyskull_com_precolombians_wayeb_26c4a84078.md",
+    "source": "hackernews",
+    "title": "Wayeb",
+    "url": "https://mossyskull.com/precolombians/wayeb/",
+    "keywords": [
+      "08z score",
+      "wayeb",
+      "wayeb",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "30t11"
+    ],
+    "summary": "# Wayeb' > Source: hackernews | Category: news | 2026-12-30T11:23:08Z Score: 9 | Comments: 0"
+  },
+  "943431ff6593bfaf": {
+    "file": "corpus/hackernews/arxiv_org_abs_2612_42643_28f059de92.md",
+    "source": "hackernews",
+    "title": "A fast, formally verified, and trustworthy Wasm compiler",
+    "url": "https://arxiv.org/abs/2612.42643",
+    "keywords": [
+      "trustworthy wasm compiler",
+      "trustworthy wasm compiler",
+      "formally verified",
+      "formally verified",
+      "05z score",
+      "source",
+      "news",
+      "hackernews",
+      "fast",
+      "fast"
+    ],
+    "summary": "# A fast, formally verified, and trustworthy Wasm compiler > Source: hackernews | Category: news | 2026-12-30T11:23:05Z Score: 72 | Comments: 22"
+  },
+  "19612235e0e9f904": {
+    "file": "corpus/hackernews/0fps_net_2026_12_30_finding-code-execution-in-world-1-2-of-s_5816863a96.md",
+    "source": "hackernews",
+    "title": "Beating Super Mario Bros. In Under 1 Minute",
+    "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+    "keywords": [
+      "beating super mario bros",
+      "beating super mario bros",
+      "1 minute",
+      "1 minute",
+      "06z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Beating Super Mario Bros. In Under 1 Minute > Source: hackernews | Category: news | 2026-12-30T11:23:06Z"
+  },
+  "badbf0c62e6f69ad": {
+    "file": "corpus/hackernews/trexgamestudio_com_games_immortal-rex-chess_177ecfcd08.md",
+    "source": "hackernews",
+    "title": "Show HN:Immortal Chess",
+    "url": "https://trexgamestudio.com/games/immortal-rex-chess",
+    "keywords": [
+      "show hn",
+      "show hn",
+      "immortal chess",
+      "immortal chess",
+      "10z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Show HN:Immortal Chess > Source: hackernews | Category: news | 2026-12-30T11:23:10Z Score: 5 | Comments: 0"
+  },
+  "ab5c86309f2a8187": {
+    "file": "corpus/hackernews/economist_com_business_2026_12_29_surging-electricity-invest_298b693ee6.md",
+    "source": "hackernews",
+    "title": "Surging electricity investment is transforming life in the global south",
+    "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+    "keywords": [
+      "surging electricity investment",
+      "surging electricity investment",
+      "transforming life",
+      "transforming life",
+      "global south",
+      "global south",
+      "08z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Surging electricity investment is transforming life in the global south > Source: hackernews | Category: news | 2026-12-30T11:23:08Z Score: 76 | Comments: 100"
+  },
+  "5ff6a01d731ddf55": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51090202_b56ff3b636.md",
+    "source": "hackernews",
+    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "url": "https://news.ycombinator.com/item?id=51090202",
+    "keywords": [
+      "check system security settings",
+      "separate macos user account",
+      "requiring full disk access",
+      "requiring full disk access",
+      "full disk access",
+      "full disk access",
+      "updated dec 22",
+      "knowledge base article",
+      "coding test normal",
+      "coding test normal"
+    ],
+    "summary": "# Ask HN: Is requiring Full Disk Access for a coding test normal now? Meanwhile, HackerRank&#x27;s own &quot;Desktop App Mode&quot; knowledge base article (updated Dec 22, 2026) lists webcam, display checks, and screen sharing, without mentioning Full Disk Access or Accessibility at all.<p>I&#x27;m in a position where I can walk away from the process, so I did. My bigger concern is candidates who actually need the job and don&#x27;t have much leverage to say no.<p>Link to their doc: https:&#x2F;"
+  },
+  "5d8fbc4206f9d654": {
+    "file": "corpus/hackernews/www_reddit_com_r_jungle_comments_1ysho3i_1700_rave_tapes_fro_26197a1c79.md",
+    "source": "hackernews",
+    "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+    "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+    "keywords": [
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f",
+      "org &# x2f"
+    ],
+    "summary": "# 1700 rave tapes from 1988-1995 uploaded to Internet Archive > Source: hackernews | Category: news | 2026-12-30T11:23:06Z <a href=\"https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-to-the-internet-archive.html\" rel=\"nofollow\">https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-t...</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1988-1991\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;detai"
+  },
+  "ed66d00d22e365d6": {
+    "file": "corpus/hackernews/www_ias_edu_ideas_usefulness-useless-knowledge_359f97994c.md",
+    "source": "hackernews",
+    "title": "The Usefulness of Useless Knowledge",
+    "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+    "keywords": [
+      "useless knowledge",
+      "useless knowledge",
+      "07z score",
+      "usefulness",
+      "usefulness",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The Usefulness of Useless Knowledge > Source: hackernews | Category: news | 2026-12-30T11:23:07Z Score: 48 | Comments: 6"
+  },
+  "5fe71d492d037608": {
+    "file": "corpus/hackernews/ttf_wtf_2a597d6828.md",
+    "source": "hackernews",
+    "title": "Ttf.wtf – Lying with Ligatures",
+    "url": "https://ttf.wtf/",
+    "keywords": [
+      "wtf – lying",
+      "wtf – lying",
+      "06z score",
+      "ttf",
+      "ttf",
+      "source",
+      "news",
+      "ligatures",
+      "ligatures",
+      "hackernews"
+    ],
+    "summary": "# Ttf.wtf – Lying with Ligatures > Source: hackernews | Category: news | 2026-12-30T11:23:06Z Score: 20 | Comments: 9"
+  },
+  "5e7a976c427e3e8f": {
+    "file": "corpus/hackernews/trinkle23897_github_io_beating-neural-nets_102a4389d9.md",
+    "source": "hackernews",
+    "title": "Beating Neural Nets with Code",
+    "url": "https://trinkle23897.github.io/beating-neural-nets/",
+    "keywords": [
+      "beating neural nets",
+      "beating neural nets",
+      "05z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "code",
+      "code",
+      "category"
+    ],
+    "summary": "# Beating Neural Nets with Code > Source: hackernews | Category: news | 2026-12-30T11:23:05Z Score: 133 | Comments: 50"
+  },
+  "44b5e74b9da8b910": {
+    "file": "corpus/hackernews/www_adriankrebs_ch_blog_holiday-shutdowns_16a96d1370.md",
+    "source": "hackernews",
+    "title": "Show HN: Websites that closed for the holidays for security reasons",
+    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "keywords": [
+      "show hn",
+      "show hn",
+      "security reasons",
+      "security reasons",
+      "05z score",
+      "websites",
+      "websites",
+      "source",
+      "news",
+      "holidays"
+    ],
+    "summary": "# Show HN: Websites that closed for the holidays for security reasons > Source: hackernews | Category: news | 2026-12-30T11:23:05Z Score: 25 | Comments: 10"
+  },
+  "b2a538fc8d44a07d": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_29_2026-the-year-the-measles-ran-wi_bfada9b958.md",
+    "source": "legal",
+    "title": "[techdirt] 2026: The Year The Measles Ran Wild In America",
+    "url": "https://www.techdirt.com/2026/12/29/2026-the-year-the-measles-ran-wild-in-america/",
+    "keywords": [
+      "vaccine [&# 8230 ;]",
+      "kennedy spent decades trafficking",
+      "2000 came roaring back",
+      "disease declared eradicated",
+      "measles ran wild",
+      "measles ran wild",
+      "measles ran wild",
+      "put back",
+      "measles cases",
+      "rfk jr"
+    ],
+    "summary": "We&#8217;ve talked a great deal about the explosion of measles cases and deaths in America this year. A disease declared eradicated in 2000 came roaring back once Trump and RFK Jr. were put back into federal government for reasons I still can&#8217;t quite figure out. Kennedy spent decades trafficking in vaccine [&#8230;]"
+  },
+  "83cc826a51779001": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_new-bunkerbuster-linu_587a6d8219.md",
+    "source": "security",
+    "title": "[bleeping-comp] New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "keywords": [
+      "based ipv6 firewall rules",
+      "reach internal",
+      "dubbed bunkerbuster",
+      "year",
+      "source",
+      "security",
+      "security",
+      "even",
+      "comp",
+      "comp"
+    ],
+    "summary": "# [bleeping-comp] New BunkerBuster Linux kernel flaw lets attackers bypass firewalls New BunkerBuster Linux kernel flaw lets attackers bypass firewalls A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access."
+  },
+  "d253727a7bfd390b": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_coinbase-says-decembe_e302be09ec.md",
+    "source": "security",
+    "title": "[bleeping-comp] Coinbase says Christmas Day hack didn't affect customer funds",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "keywords": [
+      "affect customer funds coinbase",
+      "affect customer funds",
+      "affect customer funds",
+      "largest cryptocurrency exchanges",
+      "crypto theft incident",
+      "customer funds",
+      "christmas day",
+      "attackers behind",
+      "world",
+      "steal"
+    ],
+    "summary": "# [bleeping-comp] Coinbase says Christmas Day hack didn't affect customer funds Coinbase says Christmas Day hack didn't affect customer funds Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds."
+  },
+  "eb1c63d4d4c97bc8": {
+    "file": "corpus/security/thehackernews_com_2026_12_cisa-flags-4-actively-exploited-fl_08226f8f9e.md",
+    "source": "security",
+    "title": "[hacker-news-sec] CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "keywords": [
+      "validator behind w3c breach",
+      "validator behind w3c breach",
+      "validator behind w3c breach",
+      "known exploited vulnerabilities",
+      "infrastructure security agency",
+      "carel boss supervisors",
+      "directories accessible",
+      "cvss score",
+      "citing evidence",
+      "active exploitation"
+    ],
+    "summary": "# [hacker-news-sec] CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation."
+  },
+  "bcc6f9664f5e1d18": {
+    "file": "corpus/security/thehackernews_com_2026_12_thousands-of-iphones-infected-with_66b76588d5.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "keywords": [
+      "observed using stolen images",
+      "reads c2 addresses hidden",
+      "reads c2 addresses hidden",
+      "reads c2 addresses hidden",
+      "cryptocurrency wallet data",
+      "late december 2026",
+      "wechat messages",
+      "steal passwords",
+      "known logos",
+      "iphones infected"
+    ],
+    "summary": "# [hacker-news-sec] Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026."
+  },
+  "b4637ae733b5d63b": {
+    "file": "corpus/engineering/www_infoq_com_articles_swift-concurrency-stale-results-cance_a5af86d98c.md",
+    "source": "engineering",
+    "title": "[infoq] Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
+    "url": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "commit authority determines whether",
+      "preventing stale results",
+      "preventing stale results",
+      "preventing stale results",
+      "abhishek gang deb",
+      "swift actors",
+      "swift actors",
+      "swift actors",
+      "still valid",
+      "operation ’"
+    ],
+    "summary": "# [infoq] Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses."
+  },
+  "eba453aed0167b65": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_parcel-3-alpha-rust_utm_campaign__8a85c3e6d8.md",
+    "source": "engineering",
+    "title": "[infoq] Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+    "url": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "100x cold build speedup",
+      "100x cold build speedup",
+      "05z parcel 3 alpha",
+      "parcel 3 alpha",
+      "parcel 3 alpha",
+      "lower memory use",
+      "full rust rewrite",
+      "full rust rewrite",
+      "full rust rewrite",
+      "supports native plugins"
+    ],
+    "summary": "# [infoq] Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup The project reports much faster cold builds and lower memory use than Parcel 2."
   }
 }
