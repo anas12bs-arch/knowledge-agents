@@ -1082493,5 +1082493,945 @@
       "case media types"
     ],
     "summary": "- fix: prevent `derived` stores with more than 32 inputs from emitting inconsistent intermediate values ([#20167](https://github.com/sveltejs/svelte/pull/20167)) - fix: assign to private fields in dev when the assignment is used as an expression ([#19983](https://github.com/sveltejs/svelte/pull/19983)) - fix: don't crash during SSR when calling the function returned from `createBubbler` ([#20113](https://github.com/sveltejs/svelte/pull/20113))"
+  },
+  "c607abe7c1573cf5": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_nsa-confirms-weakness_3fee2b8166.md",
+    "source": "security",
+    "title": "[bleeping-comp] NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "keywords": [
+      "widely used encryption algorithms",
+      "helps secure web traffic",
+      "including elliptic curve cryptography",
+      "40z nsa confirms weaknesses",
+      "nsa confirms weaknesses",
+      "nsa confirms weaknesses",
+      "mathematical discoveries made",
+      "ai labs put",
+      "hellman cryptography",
+      "hellman cryptography"
+    ],
+    "summary": "# [bleeping-comp] NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins."
+  },
+  "197d1bb7f86d660e": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_41_90a39b9e07.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.41 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41",
+    "keywords": [
+      "temporarily skip e2e tests",
+      "google font file downloads",
+      "104007 ### misc changes",
+      "server ): skip compression",
+      "server ): defer compression",
+      "41 ### core changes",
+      "app router client runtime",
+      "client ): lazy",
+      "small app routes",
+      "static 304 responses"
+    ],
+    "summary": "- perf(next): optimize HTML streaming pipeline, inline Flight escaper, and pipeToNodeResponse: #103969 - perf(server): skip compression on static 304 responses and streamline router-server static dispatch: #104028 - perf(client): lazy-load server-action-reducer on ACTION_SERVER_ACTION: #104008 - perf(server): defer compression on small App Routes and optimize static App Route dispatch: #104015 - perf(client): use named React imports in App Router client runtime: #104007 - Turbopack: don't block "
+  },
+  "9f4796e42c9a039f": {
+    "file": "corpus/github-releases/github_com_openai_openai-python_releases_tag_v3_77_0_8cbec9d054.md",
+    "source": "github-releases",
+    "title": "openai/openai-python v3.77.0 released",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+    "keywords": [
+      "api key creation settings",
+      "read billable video duration",
+      "next_page_info ()` still returns",
+      "update daybreak blue access",
+      "** use typed model",
+      "current daybreak settings",
+      "service tier settings",
+      "project expiry policies",
+      "past function calls",
+      "field remains optional"
+    ],
+    "summary": "** In stable and beta Responses requests, omit `prompt_cache_breakpoint` when you do not need it. The field remains optional, but type checkers now reject an explicit `None`. ** Set audio output gain, read billable video duration, and receive Instant Connect application data in `live.transport.connected` webhooks."
+  },
+  "9384963393a8bb3e": {
+    "file": "corpus/hackernews/strict_ai_blog_peer-to-peer-mac-screen-sharing_b374323a08.md",
+    "source": "hackernews",
+    "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "keywords": [
+      "strict – peer",
+      "strict – peer",
+      "show hn",
+      "show hn",
+      "41z score",
+      "tailscale",
+      "tailscale",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale > Source: hackernews | Category: news | 2026-12-30T23:58:41Z Score: 50 | Comments: 25"
+  },
+  "3dae72fa3cbd0af9": {
+    "file": "corpus/hackernews/csrc_nist_gov_projects_crypto-transitions_3f5565af2f.md",
+    "source": "hackernews",
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "keywords": [
+      "38z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "30t23",
+      "2026"
+    ],
+    "summary": "# NIST – Cryptographic Algorithm Transitions > Source: hackernews | Category: news | 2026-12-30T23:58:38Z Score: 141 | Comments: 44"
+  },
+  "2883a7b17ae296c8": {
+    "file": "corpus/hackernews/longreads_com_2016_05_03_my-dinner-with-rasputin-2_2215a6659f.md",
+    "source": "hackernews",
+    "title": "My Dinner with Rasputin (1924)",
+    "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+    "keywords": [
+      "40z score",
+      "source",
+      "rasputin",
+      "rasputin",
+      "news",
+      "hackernews",
+      "dinner",
+      "dinner",
+      "comments",
+      "category"
+    ],
+    "summary": "# My Dinner with Rasputin (1924) > Source: hackernews | Category: news | 2026-12-30T23:58:40Z Score: 52 | Comments: 18"
+  },
+  "d511bac2f99eb9bb": {
+    "file": "corpus/hackernews/ignorethecode_net_blog_2026_12_30_the_mac_i_want_is_linux_116789b699.md",
+    "source": "hackernews",
+    "title": "The Mac I Want is Linux",
+    "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+    "keywords": [
+      "43z score",
+      "want",
+      "want",
+      "source",
+      "news",
+      "mac",
+      "mac",
+      "linux",
+      "linux",
+      "hackernews"
+    ],
+    "summary": "# The Mac I Want is Linux > Source: hackernews | Category: news | 2026-12-30T23:58:43Z Score: 18 | Comments: 9"
+  },
+  "66e7c3369b3e3082": {
+    "file": "corpus/hackernews/zeitforge_app_r_dmestas_quarry_d9ac41e289.md",
+    "source": "hackernews",
+    "title": "A Forge for Fossil Repositories",
+    "url": "https://zeitforge.app/r/dmestas/quarry",
+    "keywords": [
+      "fossil repositories",
+      "fossil repositories",
+      "41z score",
+      "source",
+      "news",
+      "hackernews",
+      "forge",
+      "forge",
+      "comments",
+      "category"
+    ],
+    "summary": "# A Forge for Fossil Repositories > Source: hackernews | Category: news | 2026-12-30T23:58:41Z Score: 9 | Comments: 4"
+  },
+  "44d69426a711cd0b": {
+    "file": "corpus/hackernews/media_ccc_de_v_40c3-4034-ooops-they-did-it-again_ebb0f03159.md",
+    "source": "hackernews",
+    "title": "Ooops they did it again [video]",
+    "url": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
+    "keywords": [
+      "44z score",
+      "video",
+      "video",
+      "source",
+      "ooops",
+      "ooops",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Ooops they did it again [video] > Source: hackernews | Category: news | 2026-12-30T23:58:44Z Score: 22 | Comments: 7"
+  },
+  "cceb81da30a84db1": {
+    "file": "corpus/hackernews/xeiaso_net_blog_2026_anubis-steam-deck_ca309eaf5b.md",
+    "source": "hackernews",
+    "title": "How to Install Anubis on SteamOS",
+    "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "keywords": [
+      "install anubis",
+      "install anubis",
+      "39z score",
+      "steamos",
+      "steamos",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# How to Install Anubis on SteamOS > Source: hackernews | Category: news | 2026-12-30T23:58:39Z Score: 26 | Comments: 10"
+  },
+  "81799bfd8cdbab60": {
+    "file": "corpus/hackernews/www_metzdowd_com_pipermail_cryptography_2026-December_039869_6bd636d2e3.md",
+    "source": "hackernews",
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "keywords": [
+      "syndrome problem",
+      "syndrome problem",
+      "39z score",
+      "source",
+      "news",
+      "main",
+      "main",
+      "hackernews",
+      "cryptography",
+      "cryptography"
+    ],
+    "summary": "# Cryptography's Main-Character-Syndrome Problem > Source: hackernews | Category: news | 2026-12-30T23:58:39Z Score: 96 | Comments: 25"
+  },
+  "a1e0592aaa445601": {
+    "file": "corpus/hackernews/chrs_wales_posts_rss-is-the-best-social-media-networkplatfor_5caebb96f7.md",
+    "source": "hackernews",
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "keywords": [
+      "best social media network",
+      "best social media network",
+      "39z score",
+      "source",
+      "rss",
+      "rss",
+      "protocol",
+      "protocol",
+      "platform",
+      "platform"
+    ],
+    "summary": "# RSS is the best social media network/platform/protocol, here's why > Source: hackernews | Category: news | 2026-12-30T23:58:39Z Score: 269 | Comments: 102"
+  },
+  "06abeb2452d8576f": {
+    "file": "corpus/hackernews/pointlessramblings_com_posts_on-the-end-of-coding-and-the-be_f07a0a02d8.md",
+    "source": "hackernews",
+    "title": "The end of coding, and the beginning of doing",
+    "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+    "keywords": [
+      "43z score",
+      "source",
+      "news",
+      "hackernews",
+      "end",
+      "end",
+      "comments",
+      "coding",
+      "coding",
+      "category"
+    ],
+    "summary": "# The end of coding, and the beginning of doing > Source: hackernews | Category: news | 2026-12-30T23:58:43Z Score: 63 | Comments: 98"
+  },
+  "e0351149dc45180b": {
+    "file": "corpus/hackernews/github_com_reactos_reactos_pull_9911_53d09f81f7.md",
+    "source": "hackernews",
+    "title": "ReactOS introduces hardware resource assignment through arbiters",
+    "url": "https://github.com/reactos/reactos/pull/9911",
+    "keywords": [
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "arbiters",
+      "arbiters",
+      "30t23"
+    ],
+    "summary": "# ReactOS introduces hardware resource assignment through arbiters > Source: hackernews | Category: news | 2026-12-30T23:58:44Z Score: 10 | Comments: 0"
+  },
+  "7842fced24af990f": {
+    "file": "corpus/hackernews/rgsilva_com_blog_ps2-nt_3668609253.md",
+    "source": "hackernews",
+    "title": "Running Windows NT on a PlayStation 2",
+    "url": "https://rgsilva.com/blog/ps2-nt/",
+    "keywords": [
+      "running windows nt",
+      "running windows nt",
+      "playstation 2",
+      "playstation 2",
+      "44z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Running Windows NT on a PlayStation 2 > Source: hackernews | Category: news | 2026-12-30T23:58:44Z Score: 12 | Comments: 3"
+  },
+  "2b4bdd04b1d83333": {
+    "file": "corpus/hackernews/www_thetimes_com_uk_technology-uk_article_meta-ai-chief-huma_e002be22f0.md",
+    "source": "hackernews",
+    "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+    "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+    "keywords": [
+      "meta ai chief",
+      "meta ai chief",
+      "43z score",
+      "tech",
+      "tech",
+      "source",
+      "retards",
+      "retards",
+      "replace",
+      "replace"
+    ],
+    "summary": "# Meta AI chief: Humans are 'retards' and tech will replace them > Source: hackernews | Category: news | 2026-12-30T23:58:43Z Score: 16 | Comments: 1"
+  },
+  "33f8cf4c205ddfca": {
+    "file": "corpus/hackernews/yalereview_org_article_yiyun-li-past-imperfect_e0e7eced28.md",
+    "source": "hackernews",
+    "title": "Past Imperfect: The art of telling the full story",
+    "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+    "keywords": [
+      "past imperfect",
+      "past imperfect",
+      "full story",
+      "full story",
+      "41z score",
+      "telling",
+      "telling",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Past Imperfect: The art of telling the full story > Source: hackernews | Category: news | 2026-12-30T23:58:41Z Score: 38 | Comments: 5"
+  },
+  "b15e41ac4a88ea1e": {
+    "file": "corpus/hackernews/mikolajbiernat_com_blog_ai-is-taking-away-my-vacation_9c1358610e.md",
+    "source": "hackernews",
+    "title": "AI is taking away my vacation",
+    "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+    "keywords": [
+      "taking away",
+      "taking away",
+      "42z score",
+      "vacation",
+      "vacation",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# AI is taking away my vacation > Source: hackernews | Category: news | 2026-12-30T23:58:42Z Score: 16 | Comments: 8"
+  },
+  "d7747c6a4f4f9e7a": {
+    "file": "corpus/hackernews/www_reuters_com_business_finance_after-weeks-speculation-nsa_38ac651c1c.md",
+    "source": "hackernews",
+    "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+    "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+    "keywords": [
+      "44z score",
+      "weeks",
+      "weeks",
+      "speculation",
+      "speculation",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# After weeks of speculation, NSA identifies vulnerable cryptographic algorithms > Source: hackernews | Category: news | 2026-12-30T23:58:44Z Score: 16 | Comments: 0"
+  },
+  "471daddb149dde2e": {
+    "file": "corpus/hackernews/buildingconservation_com_articles_anironwill_anironwill_htm_e1942af8ff.md",
+    "source": "hackernews",
+    "title": "An Iron Will: The Hidden Risks of Cast Iron Beams (2005)",
+    "url": "https://buildingconservation.com/articles/anironwill/anironwill.htm",
+    "keywords": [
+      "cast iron beams",
+      "cast iron beams",
+      "hidden risks",
+      "hidden risks",
+      "43z score",
+      "iron",
+      "iron",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# An Iron Will: The Hidden Risks of Cast Iron Beams (2005) > Source: hackernews | Category: news | 2026-12-30T23:58:43Z Score: 27 | Comments: 3"
+  },
+  "004467f32e3ba801": {
+    "file": "corpus/hackernews/www_tgk_dev_22deb240ac.md",
+    "source": "hackernews",
+    "title": "Terminal Graphics Kit",
+    "url": "https://www.tgk.dev/",
+    "keywords": [
+      "terminal graphics kit",
+      "terminal graphics kit",
+      "39z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Terminal Graphics Kit > Source: hackernews | Category: news | 2026-12-30T23:58:39Z Score: 87 | Comments: 42"
+  },
+  "a68fd12c0aa21782": {
+    "file": "corpus/hackernews/www_nytimes_com_2026_12_30_technology_ai-elon-musk-spacex-an_45196804f9.md",
+    "source": "hackernews",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "keywords": [
+      "spacex used anthropic ai",
+      "spacex used anthropic ai",
+      "telecom &# x2f",
+      "telecom &# x2f",
+      "technology &# x2f",
+      "technology &# x2f",
+      "ph &# x2f",
+      "ph &# x2f",
+      "com &# x2f",
+      "com &# x2f"
+    ],
+    "summary": "# SpaceX used Anthropic AI to train Grok > Source: hackernews | Category: news | 2026-12-30T23:58:42Z <a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj</a>, <a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-elon-musk-spacex-anthropic-openai.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-...</a><p><a href=\"https"
+  },
+  "55320fcb771b0011": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51122670_e99a934675.md",
+    "source": "hackernews",
+    "title": "Ask HN: Which Linux distros are your favs?",
+    "url": "https://news.ycombinator.com/item?id=51122670",
+    "keywords": [
+      "used cachyos",
+      "try arch",
+      "ones would",
+      "linux mint",
+      "linux distros",
+      "linux distros",
+      "guys recommend",
+      "ask hn",
+      "ask hn",
+      "42z score"
+    ],
+    "summary": "# Ask HN: Which Linux distros are your favs? Personally, I&#x27;ve only used cachyos and linux mint, but both of them have been very useful to me. I&#x27;m planning to try Arch too, what ones would you guys recommend?"
+  },
+  "880f07a6dc4fc193": {
+    "file": "corpus/hackernews/www_ft_com_content_6ebd4c64-5dfc-4386-baca-1c495d3d1027_5fd1cdea31.md",
+    "source": "hackernews",
+    "title": "Why Copenhagen is the coolest place to knit",
+    "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+    "keywords": [
+      "ph &# x2f",
+      "ph &# x2f",
+      "content &# x2f",
+      "content &# x2f",
+      "com &# x2f",
+      "com &# x2f",
+      "app &# x2f",
+      "app &# x2f",
+      "coolest place",
+      "coolest place"
+    ],
+    "summary": "# Why Copenhagen is the coolest place to knit > Source: hackernews | Category: news | 2026-12-30T23:58:41Z <a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;qGfEX\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;qGfEX</a>, <a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.ft.com&#x2F;content&#x2F;6ebd4c64-5dfc-4386-baca-1c495d3d1027\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.ft.com&#x2F;content&#x2F;6ebd4c64-5dfc-4386-bac...</a>"
+  },
+  "1d278430b5234de6": {
+    "file": "corpus/hackernews/massr_net_maths_two-synthetic-rh_80d297eeee.md",
+    "source": "hackernews",
+    "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "url": "https://massr.net/maths/two-synthetic-rh/",
+    "keywords": [
+      "40z score",
+      "source",
+      "news",
+      "lean",
+      "lean",
+      "hackernews",
+      "gln",
+      "gln",
+      "constantterm",
+      "constantterm"
+    ],
+    "summary": "# Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean > Source: hackernews | Category: news | 2026-12-30T23:58:40Z Score: 80 | Comments: 50"
+  },
+  "04221f6ec3afe251": {
+    "file": "corpus/hackernews/www_nsa_gov_Press-Room_Press-Releases-Statements_Press-Relea_d8445d4493.md",
+    "source": "hackernews",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "keywords": [
+      "post quantum cryptography",
+      "post quantum cryptography",
+      "usg follow",
+      "usg follow",
+      "joint statement",
+      "joint statement",
+      "40z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# USG Follow-Up Joint Statement on Post Quantum Cryptography > Source: hackernews | Category: news | 2026-12-30T23:58:40Z Score: 108 | Comments: 28"
+  },
+  "7eb794596b6bea34": {
+    "file": "corpus/hackernews/nickdrozd_github_io_2026_12_08_beeping-busy-beaver-record_ht_57a598dafe.md",
+    "source": "hackernews",
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "keywords": [
+      "10 ↑↑↑ 3",
+      "10 ↑↑↑ 3",
+      "39z score",
+      "source",
+      "news"
+    ],
+    "summary": "> Source: hackernews | Category: news | 2026-12-30T23:58:39Z Score: 65 | Comments: 10"
+  },
+  "182f989adf2e3c72": {
+    "file": "corpus/hackernews/media_ccc_de_v_40c3-2680-how-we-liberated-wifi-based-distanc_1e8826e968.md",
+    "source": "hackernews",
+    "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+    "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+    "keywords": [
+      "based distance measurement",
+      "based distance measurement",
+      "liberated wifi",
+      "liberated wifi",
+      "40z score",
+      "video",
+      "video",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# We liberated WiFi-based distance measurement on the ESP32-C3 [video] > Source: hackernews | Category: news | 2026-12-30T23:58:40Z Score: 25 | Comments: 1"
+  },
+  "3ed42437e10021d9": {
+    "file": "corpus/hackernews/arxiv_org_abs_2612_40127_2cf167d943.md",
+    "source": "hackernews",
+    "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+    "url": "https://arxiv.org/abs/2612.40127",
+    "keywords": [
+      "100 %, human raters",
+      "100 %, human raters",
+      "39z score",
+      "source",
+      "slopbench",
+      "slopbench",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# SlopBench: Model judges prefer revised essays 69-100%, human raters only 8% > Source: hackernews | Category: news | 2026-12-30T23:58:39Z Score: 64 | Comments: 16"
+  },
+  "65af6fc4bbd1570b": {
+    "file": "corpus/devops/www_cncf_io_blog_2026_12_30_pull-once-serve-every-replica-fa_0edf2301db.md",
+    "source": "devops",
+    "title": "[cncf] Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+    "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+    "keywords": [
+      "public hugging face hub",
+      "faster vllm model loading",
+      "faster vllm model loading",
+      "faster vllm model loading",
+      "vllm cluster scales",
+      "serve every replica",
+      "serve every replica",
+      "serve every replica",
+      "common startup bottlenecks",
+      "hosted inference"
+    ],
+    "summary": "# [cncf] Pull once, serve every replica: faster vLLM model loading with MatrixHub Pull once, serve every replica: faster vLLM model loading with MatrixHub When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub."
+  },
+  "dc73b9611b61b5c3": {
+    "file": "corpus/devto/dev_to_deepboda_nginx-504-after-raising-proxyreadtimeout-4-r_6612943c91.md",
+    "source": "devto",
+    "title": "nginx 504 after raising proxy_read_timeout: 4 reasons",
+    "url": "https://dev.to/deepboda/nginx-504-after-raising-proxyreadtimeout-4-reasons-3an1",
+    "keywords": [
+      "still get",
+      "really cutting",
+      "raising proxy_read_timeout",
+      "raising proxy_read_timeout",
+      "raised proxy_read_timeout",
+      "one line",
+      "log tell",
+      "four things",
+      "4 reasons",
+      "4 reasons"
+    ],
+    "summary": "# nginx 504 after raising proxy_read_timeout: 4 reasons You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it."
+  },
+  "2d8f000d9cfd011a": {
+    "file": "corpus/devto/dev_to_sharma07_your-browser-doesnt-know-where-google-is-it-_648eaa6990.md",
+    "source": "devto",
+    "title": "Your Browser Doesn't Know Where Google Is. It Asks a Phone Book That Can Lie.",
+    "url": "https://dev.to/sharma07/your-browser-doesnt-know-where-google-is-it-asks-a-phone-book-that-can-lie-ib5",
+    "keywords": [
+      "47z type google",
+      "phone book",
+      "phone book",
+      "google lives",
+      "magically know",
+      "google",
+      "google",
+      "know",
+      "know",
+      "source"
+    ],
+    "summary": "# Your Browser Doesn't Know Where Google Is. It Asks a Phone Book That Can Lie. Your laptop does not magically know where Google lives."
+  },
+  "4b0bccf4a27dbf53": {
+    "file": "corpus/devto/dev_to_suststudio_your-mail-importer-connects-to-servers-you_f00c5c8fdf.md",
+    "source": "devto",
+    "title": "Your mail importer connects to servers you don't control. Here is what one can do to it.",
+    "url": "https://dev.to/suststudio/your-mail-importer-connects-to-servers-you-dont-control-here-is-what-one-can-do-to-it-39f7",
+    "keywords": [
+      "mail importer connects",
+      "mail importer connects",
+      "recently built",
+      "productivity suite",
+      "importer",
+      "stacwise",
+      "source",
+      "servers",
+      "servers",
+      "reactions"
+    ],
+    "summary": "# Your mail importer connects to servers you don't control. Here is what one can do to it. We recently built an importer for Stacwise, our email and productivity suite: you point it at your..."
+  },
+  "15e014940e15bddd": {
+    "file": "corpus/devto/dev_to_vladimir_beskorovainyi_nobody-attacked-my-ai-agent-it_e8a9dcb617.md",
+    "source": "devto",
+    "title": "Nobody Attacked My AI Agent. It Picked Up a Password Anyway",
+    "url": "https://dev.to/vladimir_beskorovainyi/nobody-attacked-my-ai-agent-it-picked-up-a-password-anyway-3872",
+    "keywords": [
+      "task needs",
+      "password anyway",
+      "password anyway",
+      "nobody attacked",
+      "nobody attacked",
+      "narrow access",
+      "ai agent",
+      "ai agent",
+      "ai agent",
+      "240 runs"
+    ],
+    "summary": "# Nobody Attacked My AI Agent. It Picked Up a Password Anyway How to secure an AI agent by comparing what it can reach with what the task needs."
+  },
+  "ab17c45adc4c7d03": {
+    "file": "corpus/devto/dev_to_ansujkm_how-i-built-43-browser-local-image-tools-at-0_e9a6c0aa65.md",
+    "source": "devto",
+    "title": "How I Built 43 Browser-Local Image Tools at $0/mo (Next.js Static Export + WebGPU/WASM)",
+    "url": "https://dev.to/ansujkm/how-i-built-43-browser-local-image-tools-at-0mo-nextjs-static-export-webgpuwasm-17hc",
+    "keywords": [
+      "web — background removers",
+      "passport photo makers",
+      "local image tools",
+      "local image tools",
+      "js static export",
+      "js static export",
+      "exam signature ...",
+      "everyday image utilities",
+      "built 43 browser",
+      "built 43 browser"
+    ],
+    "summary": "# How I Built 43 Browser-Local Image Tools at $0/mo (Next.js Static Export + WebGPU/WASM) > Source: devto | Category: news | 2026-12-30T23:58:45Z Most everyday image utilities on the web — background removers, passport photo makers, exam signature..."
+  },
+  "37d4916a36291825": {
+    "file": "corpus/devto/dev_to_codeswithroh_intellij-found-0-problems-in-my-ai-agent_9b03517f5d.md",
+    "source": "devto",
+    "title": "IntelliJ found 0 problems in my AI agent's code. Three minutes later it found 93.",
+    "url": "https://dev.to/codeswithroh/intellij-found-0-problems-in-my-ai-agents-code-three-minutes-later-it-found-93-19g8",
+    "keywords": [
+      "intellij found 0 problems",
+      "intellij found 0 problems",
+      "three minutes later",
+      "three minutes later",
+      "first full review",
+      "22 kotlin files",
+      "found 93",
+      "found 93",
+      "ai agent",
+      "ai agent"
+    ],
+    "summary": "# IntelliJ found 0 problems in my AI agent's code. IntelliJ found 0 problems in my AI agent's code. It was the first full review."
+  },
+  "bcb54fac0ae67695": {
+    "file": "corpus/devto/dev_to_lochan_km_8f2c3f2051e9d1_gruha-they-taught-us-how-to-_e3e5ae2ab9.md",
+    "source": "devto",
+    "title": "Gruha : Parent's Taught Us How to Speak. Now Let's Teach Technology to Listen. Make Tech Accesible",
+    "url": "https://dev.to/lochan_km_8f2c3f2051e9d1/gruha-they-taught-us-how-to-speak-now-lets-teach-technology-to-listen-h52",
+    "keywords": [
+      "dev new year challenge",
+      "make tech accesible",
+      "make tech accesible",
+      "teach technology",
+      "teach technology",
+      "taught us",
+      "taught us",
+      "2026 archive",
+      "2026",
+      "submission"
+    ],
+    "summary": "# Gruha : Parent's Taught Us How to Speak. Now Let's Teach Technology to Listen. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive           What I..."
+  },
+  "998ad998b667736f": {
+    "file": "corpus/devto/dev_to_aryanshanu_your-ai-sent-one-email-two-people-got-it-h_a8e1c1438d.md",
+    "source": "devto",
+    "title": "Your AI sent one email. Two people got it.",
+    "url": "https://dev.to/aryanshanu/your-ai-sent-one-email-two-people-got-it-h6o",
+    "keywords": [
+      "ai sent one email",
+      "ai sent one email",
+      "two people got",
+      "two people got",
+      "email alice",
+      "ai assistant",
+      "small program",
+      "mcp server",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Your AI sent one email. You ask your AI assistant to email Alice. It hands the job to an MCP server, a small program that..."
+  },
+  "0bf4fba998d67386": {
+    "file": "corpus/devto/dev_to_uptimearchitect_ora-01034-oracle-not-available-the-da_31736e66a5.md",
+    "source": "devto",
+    "title": "ORA-01034: ORACLE Not Available. The Database Was Up the Whole Time.",
+    "url": "https://dev.to/uptimearchitect/ora-01034-oracle-not-available-the-database-was-up-the-whole-time-3fn5",
+    "keywords": [
+      "trailing slash gives ora",
+      "oracle database free 26ai",
+      "shared memory realm",
+      "logins keep working",
+      "idle instance ',",
+      "every startup state",
+      "wrong oracle_sid",
+      "whole time",
+      "whole time",
+      "sysdba says"
+    ],
+    "summary": "What ORA-01034 'ORACLE not available' and ORA-27101 'shared memory realm does not exist' really mean, measured on Oracle Database Free 26ai: a wrong ORACLE_SID or a different ORACLE_HOME string gives ORA-01034 while the database is open, / as sysdba says 'Connected to an idle instance', a trailing slash gives ORA-12547 instead, a static listener entry passes ORA-01034 to remote clients, and every startup state has its own error. After PMON is killed, logins keep working for about a minute. With "
+  },
+  "a1ea87acdc23f364": {
+    "file": "corpus/devto/dev_to_myint_myint_4b566d2bd144f_from-myanmar-with-ai-8-mont_df1d84f299.md",
+    "source": "devto",
+    "title": "From Myanmar With AI: 8 Months of Learning, My 2026 Archive & 2027 Goals on DEV",
+    "url": "https://dev.to/myint_myint_4b566d2bd144f/from-myanmar-with-ai-8-months-of-learning-my-2026-archive-2027-goals-on-dev-9m1",
+    "keywords": [
+      "complete formal schooling",
+      "even though",
+      "8 months",
+      "8 months",
+      "2027 goals",
+      "2027 goals",
+      "2026 archive",
+      "2026 archive",
+      "2026",
+      "source"
+    ],
+    "summary": "# From Myanmar With AI: 8 Months of Learning, My 2026 Archive & 2027 Goals on DEV > Source: devto | Category: news | 2026-12-30T23:58:47Z I am from Myanmar, and even though I did not have the chance to complete formal schooling, I have..."
+  },
+  "f772460293ca445b": {
+    "file": "corpus/devto/dev_to_heraistudio_embracing-the-delulu-in-2027-n7h_0ba8631f20.md",
+    "source": "devto",
+    "title": "Embracing the Delulu in 2027",
+    "url": "https://dev.to/heraistudio/embracing-the-delulu-in-2027-n7h",
+    "keywords": [
+      "mind ??\"",
+      "yes",
+      "yes",
+      "time",
+      "source",
+      "reactions",
+      "news",
+      "jen",
+      "embracing",
+      "embracing"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-30T23:58:46Z \"Jen, are you out of your mind??\" Most of the time, the answer to that is \"yes, yes I am.\""
+  },
+  "5bb17921e460ae5d": {
+    "file": "corpus/devto/dev_to_techfrontiers_i-built-30-hackathon-projects-in-2026-i_44373ee859.md",
+    "source": "devto",
+    "title": "I Built 30+ Hackathon Projects in 2026. In 2027, They Grow Up.",
+    "url": "https://dev.to/techfrontiers/i-built-30-hackathon-projects-in-2026-in-2027-they-grow-up-2bgp",
+    "keywords": [
+      "phitthaya ,...",
+      "hackathon projects",
+      "hackathon projects",
+      "built 30",
+      "built 30",
+      "submission",
+      "source",
+      "reactions",
+      "news",
+      "grow"
+    ],
+    "summary": "# I Built 30+ Hackathon Projects in 2026. > Source: devto | Category: news | 2026-12-30T23:58:46Z This is a submission for the DEV New Year Challenge — Write About Your Goals for 2027  I'm Phitthaya,..."
+  },
+  "812234fd8eb8b68c": {
+    "file": "corpus/devto/dev_to_publora_instagram-trial-reels-through-the-api-strange_562a79031b.md",
+    "source": "devto",
+    "title": "Instagram Trial Reels through the API: strangers first, followers later",
+    "url": "https://dev.to/publora/instagram-trial-reels-through-the-api-strangers-first-followers-later-5gg9",
+    "keywords": [
+      "instagram trial reels",
+      "instagram trial reels",
+      "trial reel",
+      "45z instagram",
+      "strangers first",
+      "strangers first",
+      "reel made",
+      "followers later",
+      "followers later",
+      "testing"
+    ],
+    "summary": "# Instagram Trial Reels through the API: strangers first, followers later Instagram has a kind of Reel made for testing: the Trial Reel. Meta's content publishing docs define..."
+  },
+  "a0e6cfcfca3a0633": {
+    "file": "corpus/devto/dev_to_reidmarlow_where-should-a-postgresql-transaction-retr_671f87065b.md",
+    "source": "devto",
+    "title": "Where should a PostgreSQL transaction retry stop?",
+    "url": "https://dev.to/reidmarlow/where-should-a-postgresql-transaction-retry-stop-2pjo",
+    "keywords": [
+      "postgresql transaction retry stop",
+      "postgresql transaction retry stop",
+      "last available seat",
+      "backed checkout reads",
+      "confirmation ...",
+      "postgresql",
+      "source",
+      "sends",
+      "reserves",
+      "reactions"
+    ],
+    "summary": "# Where should a PostgreSQL transaction retry stop? > Source: devto | Category: news | 2026-12-30T23:58:44Z A PostgreSQL-backed checkout reads the last available seat, reserves it, and sends a confirmation..."
+  },
+  "6af5adc4e5a4a84f": {
+    "file": "corpus/devto/dev_to_fnlog0_when-should-an-ai-agent-ask-30ah_99e90807a7.md",
+    "source": "devto",
+    "title": "When should an AI agent ask?",
+    "url": "https://dev.to/fnlog0/when-should-an-ai-agent-ask-30ah",
+    "keywords": [
+      "would still make",
+      "47z every day",
+      "ai agent ask",
+      "ai agent ask",
+      "agent stop",
+      "mostly works",
+      "approve something",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# When should an AI agent ask? Every day I approve something my coding agent asks without really reading it. Why that mostly works for code, and where I would still make an agent stop."
+  },
+  "cf6dd091a567a404": {
+    "file": "corpus/devto/dev_to_mzee04_my-agent-retrained-itself-on-its-own-mistakes-_8f4f26860b.md",
+    "source": "devto",
+    "title": "My agent retrained itself on its own mistakes. Its gate rejected the new model.",
+    "url": "https://dev.to/mzee04/my-agent-retrained-itself-on-its-own-mistakes-its-gate-rejected-the-new-model-2hco",
+    "keywords": [
+      "new model",
+      "new model",
+      "new model",
+      "gate rejected",
+      "gate rejected",
+      "agent retrained",
+      "agent retrained",
+      "agent",
+      "source",
+      "rule"
+    ],
+    "summary": "# My agent retrained itself on its own mistakes. Its gate rejected the new model. I built an agent that retrains itself on its own mistakes."
+  },
+  "c252b0c7f4709b6d": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_30_ctrl-alt-speech-hopes-fears-for-_590a840abc.md",
+    "source": "legal",
+    "title": "[techdirt] Ctrl-Alt-Speech: Hopes & Fears For 2027 (Teaser)",
+    "url": "https://www.techdirt.com/2026/12/30/ctrl-alt-speech-hopes-fears-for-2027-teaser/",
+    "keywords": [
+      "moderation &# 8216",
+      "get extended episodes",
+      "[&# 8230 ;]",
+      "weekly podcast",
+      "support us",
+      "rss feed",
+      "podcast app",
+      "pocket casts",
+      "mike masnick",
+      "latest news"
+    ],
+    "summary": "Ctrl-Alt-Speech is a weekly podcast about the latest news in online speech, from Mike Masnick and Everything in Moderation&#8216;s Ben Whitelaw. Subscribe now on Apple Podcasts, Overcast, Spotify, Pocket Casts, YouTube, or your podcast app of choice — or go straight to the RSS feed. To get extended episodes with additional coverage, support us on [&#8230;]"
+  },
+  "1201e95ab0bf6846": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_30_mexico-seems-determined-to-repea_9f1118fc08.md",
+    "source": "legal",
+    "title": "[techdirt] Mexico Seems Determined To Repeat The Mistakes Of France’s ‘Three Strikes’ Hadopi Law",
+    "url": "https://www.techdirt.com/2026/12/30/mexico-seems-determined-to-repeat-the-mistakes-of-frances-three-strikes-hadopi-law/",
+    "keywords": [
+      "39z mexico seems determined",
+      "mexico seems determined",
+      "mexico seems determined",
+      "governments keep using",
+      "copyright industry would",
+      "old approaches",
+      "often repeatedly",
+      "general insistence",
+      "digital age",
+      "depressing aspects"
+    ],
+    "summary": "# [techdirt] Mexico Seems Determined To Repeat The Mistakes Of France’s ‘Three Strikes’ Hadopi Law Mexico Seems Determined To Repeat The Mistakes Of France’s ‘Three Strikes’ Hadopi Law One of the most depressing aspects of copyright in the digital age is how both the industry and governments keep using the same old approaches, even when they have demonstrably failed, often repeatedly."
+  },
+  "dddfe94b26468e1b": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_30_daily-deal-the-2027-canva-creato_869d7ec5a3.md",
+    "source": "legal",
+    "title": "[techdirt] Daily Deal: The 2027 Canva Creator Mastery Bundle",
+    "url": "https://www.techdirt.com/2026/12/30/daily-deal-the-2027-canva-creator-mastery-bundle/",
+    "keywords": [
+      "content [&# 8230 ;]",
+      "explore practical design techniques",
+      "use canva effectively",
+      "39z daily deal",
+      "design skills",
+      "daily deal",
+      "daily deal",
+      "quality visuals",
+      "program teaches",
+      "produce professional"
+    ],
+    "summary": "# [techdirt] Daily Deal: The 2027 Canva Creator Mastery Bundle Take your design skills to the next level with the 2026 Canva Creator Mastery Bundle, a powerful all-in-one course for modern creators and business owners. You’ll explore practical design techniques, creative workflows and branding strategies that make your content [&#8230;]"
+  },
+  "26bcf5a3bf20ffaf": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_30_doj-anti-trust-lawyers-make-it-c_fdd5158fa5.md",
+    "source": "legal",
+    "title": "[techdirt] DOJ Anti-Trust Lawyers Make It Clear They’d Rather Quit Than Defend Trump’s Immigration Policies",
+    "url": "https://www.techdirt.com/2026/12/30/doj-anti-trust-lawyers-make-it-clear-theyd-rather-quit-than-defend-trumps-immigration-policies/",
+    "keywords": [
+      "trust lawyers make",
+      "trust lawyers make",
+      "trust lawyers make",
+      "helping trump toss",
+      "[&# 8230 ;]",
+      "defend trump ’",
+      "defend trump ’",
+      "defend trump ’",
+      "39z doj anti",
+      "doj anti"
+    ],
+    "summary": "# [techdirt] DOJ Anti-Trust Lawyers Make It Clear They’d Rather Quit Than Defend Trump’s Immigration Policies DOJ Anti-Trust Lawyers Make It Clear They’d Rather Quit Than Defend Trump’s Immigration Policies Whoever wasn&#8217;t interested in helping Trump toss a few of his political enemies in jail was invited to look elsewhere for work."
   }
 }
