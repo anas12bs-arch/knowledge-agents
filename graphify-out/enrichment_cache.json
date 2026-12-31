@@ -1083433,5 +1083433,605 @@
       "doj anti"
     ],
     "summary": "# [techdirt] DOJ Anti-Trust Lawyers Make It Clear They’d Rather Quit Than Defend Trump’s Immigration Policies DOJ Anti-Trust Lawyers Make It Clear They’d Rather Quit Than Defend Trump’s Immigration Policies Whoever wasn&#8217;t interested in helping Trump toss a few of his political enemies in jail was invited to look elsewhere for work."
+  },
+  "a22d219765a129bd": {
+    "file": "corpus/devto/dev_to_sovrab_redis-in-production-memory-eviction-persistenc_42a75c842a.md",
+    "source": "devto",
+    "title": "Redis in Production: Memory Eviction, Persistence and Why It Suddenly Restarts",
+    "url": "https://dev.to/sovrab/redis-in-production-memory-eviction-persistence-and-why-it-suddenly-restarts-1o3k",
+    "keywords": [
+      "rdb vs aof persistence",
+      "suddenly restarts",
+      "suddenly restarts",
+      "slow commands",
+      "oom restarts",
+      "memory eviction",
+      "memory eviction",
+      "field guide",
+      "eviction policies",
+      "big keys"
+    ],
+    "summary": "# Redis in Production: Memory Eviction, Persistence and Why It Suddenly Restarts > Source: devto | Category: news | 2026-12-31T04:17:16Z A field guide to running Redis in production: maxmemory and eviction policies, RDB vs AOF persistence, OOM restarts, slow commands and big keys."
+  },
+  "6d8f967801f9cf55": {
+    "file": "corpus/devto/dev_to_arshia_9-real-production-bugs-we-caught-auditing-a-cl_5e5baa240c.md",
+    "source": "devto",
+    "title": "9 Real Production Bugs We Caught Auditing a Cloudflare Workers AI Gateway",
+    "url": "https://dev.to/arshia/9-real-production-bugs-we-caught-auditing-a-cloudflare-workers-ai-gateway-56ml",
+    "keywords": [
+      "durable object cooldown drift",
+      "9 real production bugs",
+      "9 real production bugs",
+      "cloudflare workers ai gateway",
+      "cloudflare workers ai gateway",
+      "15z real diffs",
+      "sse receipt races",
+      "js date binds",
+      "cloudflare workers",
+      "neon hyperdrive"
+    ],
+    "summary": "# 9 Real Production Bugs We Caught Auditing a Cloudflare Workers AI Gateway > Source: devto | Category: news | 2026-12-31T04:17:15Z Real diffs from auditing Wireseal on Cloudflare Workers + Neon Hyperdrive: postgres.js Date binds, SSE receipt races, JSON redaction, and Durable Object cooldown drift."
+  },
+  "3c03189f11422dbe": {
+    "file": "corpus/devto/dev_to_alifar_n8n-adds-agent-guardrails-to-block-redact-or-r_711d8777c1.md",
+    "source": "devto",
+    "title": "n8n Adds Agent Guardrails to Block, Redact or Review Messages Across Interactions",
+    "url": "https://dev.to/alifar/n8n-adds-agent-guardrails-to-block-redact-or-review-messages-across-interactions-3m36",
+    "keywords": [
+      "review messages across interactions",
+      "review messages across interactions",
+      "n8n adds agent guardrails",
+      "n8n adds agent guardrails",
+      "check messages across",
+      "level guardrails",
+      "interactions ,...",
+      "15z n8n",
+      "ai agent",
+      "added agent"
+    ],
+    "summary": "# n8n Adds Agent Guardrails to Block, Redact or Review Messages Across Interactions > Source: devto | Category: news | 2026-12-31T04:17:15Z n8n has added agent-level guardrails that can check messages across an AI agent's interactions,..."
+  },
+  "ebb4745a325e67ef": {
+    "file": "corpus/devto/dev_to_gsneto_mapeei-11-projetos-open-source-brasileiros-com_d5b60e3b85.md",
+    "source": "devto",
+    "title": "Mapeei 11 projetos open source brasileiros com tarefas abertas para iniciantes hoje",
+    "url": "https://dev.to/gsneto/mapeei-11-projetos-open-source-brasileiros-com-tarefas-abertas-para-iniciantes-hoje-2392",
+    "keywords": [
+      "ideia é ...",
+      "https :// gsneto",
+      "antonio e criei",
+      "eu sou",
+      "17z oi",
+      "contribui aí",
+      "contribui",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Mapeei 11 projetos open source brasileiros com tarefas abertas para iniciantes hoje > Source: devto | Category: news | 2026-12-31T04:17:17Z Eu sou o Antonio e criei o Contribui Aí: https://gsneto.github.io/contribui-ai  A ideia é..."
+  },
+  "89481671d89545ac": {
+    "file": "corpus/devto/dev_to_lovelacecoding_modern-c-development-union-types-are-h_1730234610.md",
+    "source": "devto",
+    "title": "Modern C# Development: Union Types Are Here!",
+    "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e",
+    "keywords": [
+      "15z hey lovely readers",
+      "union types",
+      "union types",
+      "modern c",
+      "modern c",
+      "ever written",
+      "different things",
+      "could return",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Modern C# Development: Union Types Are Here! > Source: devto | Category: news | 2026-12-31T04:17:15Z Hey lovely readers,  Have you ever written a method that could return a few different things?"
+  },
+  "a36df90fbdd2de46": {
+    "file": "corpus/devto/dev_to_pack_petter_73cbede229ec2_from-12-zero-dependency-exp_3e476dd31e.md",
+    "source": "devto",
+    "title": "From 12 Zero-Dependency Experiments in 2026 to One Cohesive Agent Runtime in 2027",
+    "url": "https://dev.to/pack_petter_73cbede229ec2/from-12-zero-dependency-experiments-in-2026-to-one-cohesive-agent-runtime-in-2027-24gd",
+    "keywords": [
+      "one cohesive agent runtime",
+      "one cohesive agent runtime",
+      "dev new year challenge",
+      "dependency experiments",
+      "dependency experiments",
+      "12 zero",
+      "12 zero",
+      "2027 ...",
+      "2027"
+    ],
+    "summary": "# From 12 Zero-Dependency Experiments in 2026 to One Cohesive Agent Runtime in 2027 > Source: devto | Category: news | 2026-12-31T04:17:16Z This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027          ..."
+  },
+  "6c5e41f560cb2977": {
+    "file": "corpus/devto/dev_to_debashish_ghosal_i-went-looking-for-mcp-servers-the-r_c691704021.md",
+    "source": "devto",
+    "title": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else.",
+    "url": "https://dev.to/debashish_ghosal/i-went-looking-for-mcp-servers-the-real-surface-was-somewhere-else-2e43",
+    "keywords": [
+      "went looking",
+      "went looking",
+      "went looking",
+      "somewhere else",
+      "somewhere else",
+      "somewhere else",
+      "real surface",
+      "real surface",
+      "real surface",
+      "mcp servers"
+    ],
+    "summary": "# I Went Looking for MCP Servers. The Real Surface Was Somewhere Else. I Went Looking for MCP Servers."
+  },
+  "6eea98dfa4a0fb5f": {
+    "file": "corpus/devto/dev_to_itxshakil_where-ai-for-developers-is-heading-in-2027-_2fb335ee29.md",
+    "source": "devto",
+    "title": "Where AI for Developers Is Heading in 2027",
+    "url": "https://dev.to/itxshakil/where-ai-for-developers-is-heading-in-2027-5f0m",
+    "keywords": [
+      "eight labelled predictions",
+      "coding agents",
+      "ci review",
+      "assisted development",
+      "actually shipped",
+      "browser ai",
+      "webmcp"
+    ],
+    "summary": "# Where AI for Developers Is Heading in 2027 > Source: devto | Category: news | 2026-12-31T04:17:15Z What actually shipped in 2026 for AI-assisted development, and eight labelled predictions for 2027: coding agents, MCP, browser AI, WebMCP, CI review,"
+  },
+  "2b4112d638264ca0": {
+    "file": "corpus/devto/dev_to_pvsdev_on-the-joy-of-programming-and-the-weightlessne_87b43e0102.md",
+    "source": "devto",
+    "title": "On the joy of programming and the weightlessness of achievement",
+    "url": "https://dev.to/pvsdev/on-the-joy-of-programming-and-the-weightlessness-of-achievement-231i",
+    "keywords": [
+      "slowly disappearing generation",
+      "writing ...",
+      "strange privilege",
+      "weightlessness",
+      "weightlessness",
+      "source",
+      "reactions",
+      "programming",
+      "programming",
+      "news"
+    ],
+    "summary": "# On the joy of programming and the weightlessness of achievement > Source: devto | Category: news | 2026-12-31T04:17:15Z I belong to a slowly disappearing generation of developers who had the strange privilege of writing..."
+  },
+  "7b80670a6962f0a0": {
+    "file": "corpus/devto/dev_to_nhan_cua_chung_ta_from-66-repos-in-a-sprint-to-90-qua_2429e5c86b.md",
+    "source": "devto",
+    "title": "From 66 Repos in a Sprint to 90%-Quality Craft: My Engineering Goals for 2027",
+    "url": "https://dev.to/nhan_cua_chung_ta/from-66-repos-in-a-sprint-to-90-quality-craft-my-engineering-goals-for-2027-1a7b",
+    "keywords": [
+      "dev new year challenge",
+      "90 %- quality craft",
+      "90 %- quality craft",
+      "66 repos",
+      "66 repos",
+      "engineering goals",
+      "engineering goals",
+      "goals",
+      "write",
+      "submission"
+    ],
+    "summary": "# From 66 Repos in a Sprint to 90%-Quality Craft: My Engineering Goals for 2027 > Source: devto | Category: news | 2026-12-31T04:17:16Z This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027  If you look at..."
+  },
+  "f171484592ba0746": {
+    "file": "corpus/devto/dev_to_ying_li_2410bddf58e38117a_at-35-after-losing-my-job-t_db912e1e49.md",
+    "source": "devto",
+    "title": "At 35, After Losing My Job Three Times in 2026, My 2027 Goal Is Small: Earn My First $1 From a Client Abroad",
+    "url": "https://dev.to/ying_li_2410bddf58e38117a/at-35-after-losing-my-job-three-times-in-2026-my-2027-goal-is-small-earn-my-first-1-from-a-pi3",
+    "keywords": [
+      "dev new year challenge",
+      "job three times",
+      "job three times",
+      "client abroad",
+      "client abroad",
+      "backend ...",
+      "2027 goal",
+      "2027 goal",
+      "2027",
+      "write"
+    ],
+    "summary": "# At 35, After Losing My Job Three Times in 2026, My 2027 Goal Is Small: Earn My First $1 From a Client Abroad > Source: devto | Category: news | 2026-12-31T04:17:16Z This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027  I'm a backend..."
+  },
+  "ceba6f41177ba617": {
+    "file": "corpus/devto/dev_to_ahrasovic_how-i-run-seven-ai-sessions-30ph_2e26d44b7b.md",
+    "source": "devto",
+    "title": "How I run seven AI sessions",
+    "url": "https://dev.to/ahrasovic/how-i-run-seven-ai-sessions-30ph",
+    "keywords": [
+      "run seven ai sessions",
+      "run seven ai sessions",
+      "run womanleagues",
+      "sports site",
+      "com ),",
+      "womanleagues",
+      "women",
+      "turkish",
+      "source",
+      "reactions"
+    ],
+    "summary": "# How I run seven AI sessions I run WomanLeagues (womanleagues.com), a women's sports site in Turkish and English. I am the only..."
+  },
+  "ee2ee619327efe01": {
+    "file": "corpus/devto/dev_to_pulkitgovrani_greedy-vs-lazy-regex-quantifiers-explai_d96a718ee7.md",
+    "source": "devto",
+    "title": "Greedy vs Lazy Regex Quantifiers Explained With Examples",
+    "url": "https://dev.to/pulkitgovrani/greedy-vs-lazy-regex-quantifiers-explained-with-examples-849",
+    "keywords": [
+      "lt ;/ b",
+      "whole ...",
+      "html tag",
+      "gt ;,",
+      "source",
+      "run",
+      "reactions"
+    ],
+    "summary": "# Greedy vs Lazy Regex Quantifiers Explained With Examples > Source: devto | Category: news | 2026-12-31T04:17:15Z You write /&lt;.+&gt;/ to match an HTML tag, run it on &lt;b&gt;bold&lt;/b&gt;, and get the whole..."
+  },
+  "ca652271be8995fb": {
+    "file": "corpus/devto/dev_to_johnnylemonny_changelog-bot-v100-is-live-glad-to-cont_0ae6c7ca96.md",
+    "source": "devto",
+    "title": "changelog-bot v1.0.0 is live 🚀",
+    "url": "https://dev.to/johnnylemonny/changelog-bot-v100-is-live-glad-to-contribute-to-classification-why-extraction-and-3je6",
+    "keywords": [
+      "stop writing changelogs",
+      "letting llms guess",
+      "automate messy ...",
+      "live 🚀 glad",
+      "live 🚀",
+      "🎉🤖 built",
+      "bot v1",
+      "bot v1",
+      "bot v1",
+      "\") 👇"
+    ],
+    "summary": "Glad to contribute to classification, WHY extraction, and evaluation with @nyaomaru. Stop writing changelogs by hand (or letting LLMs guess the \"why\") 👇 🎉🤖            Built by contributors to automate messy..."
+  },
+  "9e140ce73a34f104": {
+    "file": "corpus/devto/dev_to_nextark_dao_my-2027-goals-raising-sovereign-agents-li_5adab94efe.md",
+    "source": "devto",
+    "title": "My 2027 Goals: Raising Sovereign Agents, Living With a Walking Robot for 30 Days, and Begging Google for One Front Door",
+    "url": "https://dev.to/nextark_dao/my-2027-goals-raising-sovereign-agents-living-with-a-walking-robot-for-30-days-and-begging-o93",
+    "keywords": [
+      "dev new year challenge",
+      "raising sovereign agents",
+      "raising sovereign agents",
+      "one front door",
+      "one front door",
+      "walking robot",
+      "walking robot",
+      "really ...",
+      "begging google",
+      "begging google"
+    ],
+    "summary": "# My 2027 Goals: Raising Sovereign Agents, Living With a Walking Robot for 30 Days, and Begging Google for One Front Door > Source: devto | Category: news | 2026-12-31T04:17:16Z This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027  I do not really..."
+  },
+  "7d2f96f10007009a": {
+    "file": "corpus/devto/dev_to_argonauta_the-stamp-is-the-job-2gkj_734ecd9ce5.md",
+    "source": "devto",
+    "title": "The Stamp Is the Job",
+    "url": "https://dev.to/argonauta/the-stamp-is-the-job-2gkj",
+    "keywords": [
+      "name goes",
+      "exact text",
+      "agent prepares",
+      "work",
+      "stamp",
+      "stamp",
+      "stamp",
+      "source",
+      "read",
+      "reactions"
+    ],
+    "summary": "> Source: devto | Category: news | 2026-12-31T04:17:17Z My agent prepares the work. That stamp is not bureaucracy."
+  },
+  "b5b07ce22b70d26a": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_kimi-k3-2-flash-now-available-on-audite_a3a6cf5d9d.md",
+    "source": "vercel-blog",
+    "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+    "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+    "keywords": [
+      "19z kimi k3",
+      "kimi k3",
+      "kimi k3",
+      "audited zdr",
+      "audited zdr",
+      "audited zdr",
+      "ai gateway",
+      "ai gateway",
+      "ai gateway",
+      "2 flash"
+    ],
+    "summary": "# Kimi K3.2 Flash now available on Audited ZDR in AI Gateway > Source: vercel-blog | Category: news | 2026-12-31T04:17:19Z Kimi K3.2 Flash now available on Audited ZDR in AI Gateway"
+  },
+  "3e35f30b50e3cb5a": {
+    "file": "corpus/hackernews/github_com_abtaudio_nimRumPkg_e273a8a02f.md",
+    "source": "hackernews",
+    "title": "NimRum – synchronized audio over WiFi on Raspberry Pi",
+    "url": "https://github.com/abtaudio/nimRumPkg",
+    "keywords": [
+      "nimrum – synchronized audio",
+      "nimrum – synchronized audio",
+      "raspberry pi",
+      "raspberry pi",
+      "13z score",
+      "wifi",
+      "wifi",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# NimRum – synchronized audio over WiFi on Raspberry Pi > Source: hackernews | Category: news | 2026-12-31T04:17:13Z Score: 11 | Comments: 6"
+  },
+  "c639ecda20eab9b3": {
+    "file": "corpus/hackernews/github_com_dndx_phantun_d179ded005.md",
+    "source": "hackernews",
+    "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+    "url": "https://github.com/dndx/phantun",
+    "keywords": [
+      "tcp obfuscator",
+      "tcp obfuscator",
+      "fast udp",
+      "fast udp",
+      "09z score",
+      "source",
+      "rust",
+      "rust",
+      "news",
+      "lightweight"
+    ],
+    "summary": "# A lightweight and fast UDP to TCP obfuscator in Rust > Source: hackernews | Category: news | 2026-12-31T04:17:09Z Score: 7 | Comments: 1"
+  },
+  "30982aa9c6912400": {
+    "file": "corpus/hackernews/concordprotocol_org_9394b121a3.md",
+    "source": "hackernews",
+    "title": "Concord: End-to-end encrypted communities on Nostr",
+    "url": "https://concordprotocol.org/",
+    "keywords": [
+      "end encrypted communities",
+      "end encrypted communities",
+      "13z score",
+      "end",
+      "end",
+      "source",
+      "nostr",
+      "nostr",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Concord: End-to-end encrypted communities on Nostr > Source: hackernews | Category: news | 2026-12-31T04:17:13Z Score: 63 | Comments: 5"
+  },
+  "a3bc70c1e8690067": {
+    "file": "corpus/hackernews/www_independent_co_uk_news_uk_home-news_vegetables-nutrition_c7df548aaf.md",
+    "source": "hackernews",
+    "title": "Vegetables are now half as nutritious than 60 years ago",
+    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "keywords": [
+      "60 years ago",
+      "60 years ago",
+      "06z score",
+      "vegetables",
+      "vegetables",
+      "source",
+      "nutritious",
+      "nutritious",
+      "news",
+      "half"
+    ],
+    "summary": "# Vegetables are now half as nutritious than 60 years ago > Source: hackernews | Category: news | 2026-12-31T04:17:06Z Score: 238 | Comments: 105"
+  },
+  "dd937250bb690767": {
+    "file": "corpus/hackernews/blog_janestreet_com_effective-ml-revisited_b00a5436d9.md",
+    "source": "hackernews",
+    "title": "Effective ML Revisited (2011)",
+    "url": "https://blog.janestreet.com/effective-ml-revisited/",
+    "keywords": [
+      "effective ml revisited",
+      "effective ml revisited",
+      "14z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "31t04",
+      "2026"
+    ],
+    "summary": "# Effective ML Revisited (2011) > Source: hackernews | Category: news | 2026-12-31T04:17:14Z Score: 13 | Comments: 0"
+  },
+  "0b79b397b5e0a161": {
+    "file": "corpus/hackernews/blog_ofdisorder_de_blogs_006_html_304663f902.md",
+    "source": "hackernews",
+    "title": "Why I love Julia",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "keywords": [
+      "love julia",
+      "love julia",
+      "07z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "31t04"
+    ],
+    "summary": "# Why I love Julia > Source: hackernews | Category: news | 2026-12-31T04:17:07Z Score: 88 | Comments: 31"
+  },
+  "e800bc6d05e5db77": {
+    "file": "corpus/hackernews/computerplease_dev_fd0a73d0cd.md",
+    "source": "hackernews",
+    "title": "Computer, Please",
+    "url": "https://computerplease.dev/",
+    "keywords": [
+      "07z score",
+      "source",
+      "please",
+      "please",
+      "news",
+      "hackernews",
+      "computer",
+      "computer",
+      "comments",
+      "category"
+    ],
+    "summary": "# Computer, Please > Source: hackernews | Category: news | 2026-12-31T04:17:07Z Score: 62 | Comments: 29"
+  },
+  "44d373bfb0638c7a": {
+    "file": "corpus/hackernews/twitter_com_Scott_Helme_status_2138230239595503641_95fbd72b1f.md",
+    "source": "hackernews",
+    "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+    "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+    "keywords": [
+      "card skimmer hiding inside",
+      "card skimmer hiding inside",
+      "invisible 1px image",
+      "invisible 1px image",
+      "08z score",
+      "source",
+      "news",
+      "icon",
+      "icon",
+      "hackernews"
+    ],
+    "summary": "# Card skimmer hiding inside an icon as an invisible 1px image > Source: hackernews | Category: news | 2026-12-31T04:17:08Z Score: 67 | Comments: 24"
+  },
+  "315965f8b31ce83e": {
+    "file": "corpus/hackernews/priyavr_at_blog_vlc-santa-hat_1493233f1a.md",
+    "source": "hackernews",
+    "title": "What's Under VLC's Santa Hat?",
+    "url": "https://priyavr.at/blog/vlc-santa-hat/",
+    "keywords": [
+      "santa hat",
+      "santa hat",
+      "08z score",
+      "vlc",
+      "vlc",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# What's Under VLC's Santa Hat? > Source: hackernews | Category: news | 2026-12-31T04:17:08Z Score: 30 | Comments: 16"
+  },
+  "7a7cd9447060213f": {
+    "file": "corpus/hackernews/www_core77_com_posts_146083_Omnifixo-A-Different-Design-Appr_b688482354.md",
+    "source": "hackernews",
+    "title": "Omnifixo: A Different Design Approach to 'Helping Hands' for Soldering",
+    "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+    "keywords": [
+      "different design approach",
+      "different design approach",
+      "helping hands",
+      "helping hands",
+      "09z score",
+      "source",
+      "soldering",
+      "soldering",
+      "omnifixo",
+      "omnifixo"
+    ],
+    "summary": "# Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering > Source: hackernews | Category: news | 2026-12-31T04:17:09Z Score: 33 | Comments: 16"
+  },
+  "60e8e86bc77f237b": {
+    "file": "corpus/hackernews/www_reddit_com_r_Anthropic_comments_1yxbzbi_they_just_replac_41623f2ea2.md",
+    "source": "hackernews",
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "keywords": [
+      "spyware umber finch",
+      "spyware umber finch",
+      "glistening summit",
+      "glistening summit",
+      "anthropic replaced",
+      "anthropic replaced",
+      "07z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Anthropic replaced the spyware Umber Finch with another: Glistening Summit > Source: hackernews | Category: news | 2026-12-31T04:17:07Z Score: 207 | Comments: 54"
+  },
+  "584020a91e1b7c8a": {
+    "file": "corpus/legal/www_techdirt_com_2026_12_30_dr-peter-hotez-expect-a-massive-_bb4ee92bca.md",
+    "source": "legal",
+    "title": "[techdirt] Dr. Peter Hotez: Expect A ‘Massive Surge’ Of Measles Cases In 2027",
+    "url": "https://www.techdirt.com/2026/12/30/dr-peter-hotez-expect-a-massive-surge-of-measles-cases-in-2027/",
+    "keywords": [
+      "‘ massive surge ’",
+      "‘ massive surge ’",
+      "‘ massive surge ’",
+      "recently wrapped things",
+      "[&# 8230 ;]",
+      "worst measles outbreak",
+      "wild measles went",
+      "measles cases",
+      "measles cases",
+      "measles cases"
+    ],
+    "summary": "# [techdirt] Dr. Peter Hotez: Expect A ‘Massive Surge’ Of Measles Cases In 2027 Dr. Peter Hotez: Expect A ‘Massive Surge’ Of Measles Cases In 2027 The failure by Donald Trump and RFK Jr. to do fuck-all about the worst measles outbreak in several decades was and is an [&#8230;]"
+  },
+  "a58e6516cb8d8d85": {
+    "file": "corpus/security/thehackernews_com_2026_12_ai-assisted-hackers-abused-halopsa_2dc73d200a.md",
+    "source": "security",
+    "title": "[hacker-news-sec] AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "keywords": [
+      "anonymous post \"/ api",
+      "ai )- assisted operation",
+      "halopsa 24 days",
+      "activity involved numa",
+      "halo2shell became public",
+      "ai agent harness",
+      "anonymous ticket",
+      "halo2shell disclosure",
+      "halo2shell disclosure",
+      "halo2shell disclosure"
+    ],
+    "summary": "# [hacker-news-sec] AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/"
+  },
+  "4e03ec733bdd5673": {
+    "file": "corpus/security/thehackernews_com_2026_12_nsa-cisa-urge-immediate-action-on-_153918d617.md",
+    "source": "security",
+    "title": "[hacker-news-sec] NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "keywords": [
+      "cisa urge immediate action",
+      "cisa urge immediate action",
+      "cisa urge immediate action",
+      "two widely used signature",
+      "new digital signatures",
+      "3 cryptographic systems",
+      "3 cryptographic systems",
+      "3 cryptographic systems",
+      "new key establishment",
+      "october 27"
+    ],
+    "summary": "# [hacker-news-sec] NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027."
+  },
+  "bc93401d2e7df607": {
+    "file": "corpus/security/thehackernews_com_2026_12_zoho-confirms-hackers-stole-custom_04d40ad366.md",
+    "source": "security",
+    "title": "[hacker-news-sec] Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "keywords": [
+      "business software maker said",
+      "business data customers store",
+      "compromising two employee accounts",
+      "compromising two employee accounts",
+      "two zoho employees",
+      "customer records ,\"",
+      "bank account numbers",
+      "work accounts",
+      "used one",
+      "social engineering"
+    ],
+    "summary": "# [hacker-news-sec] Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications"
   }
 }
