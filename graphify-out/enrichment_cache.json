@@ -1087105,5 +1087105,780 @@
       "world"
     ],
     "summary": "# [hf-blog] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data > Source: ai-research | Category: research | 2026-12-31T19:57:50Z Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
+  },
+  "39c599b246bd5598": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_42_6f0ebe017a.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.42 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.42",
+    "keywords": [
+      "103814 ### misc changes",
+      "fix webpack federation fixture",
+      "42 ### core changes",
+      "fix misaligned thread",
+      "local lz4 table",
+      "js — v16",
+      "43z ## vercel",
+      "js v16",
+      "js v16",
+      "42 released"
+    ],
+    "summary": "- Fix webpack federation fixture with React 18: #103797 - Fix classic Turbopack Module Federation compatibility: #103814 - turbo-persistence: fix misaligned thread-local LZ4 table on macOS: #104039 - turbo-persistence: write the SST files of a commit in parallel: #104031 Huge thanks to @sokra and @lukesandberg for helping!"
+  },
+  "1a67afa3850cb7fb": {
+    "file": "corpus/devops/kubernetes_io_blog_2026_12_31_kubernetes-v1-38-kubectl-drain_8a55a550e4.md",
+    "source": "devops",
+    "title": "[kubernetes] Kubernetes v1.38: Reporting Node Drain Progress",
+    "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+    "keywords": [
+      "ecosystem components better tools",
+      "lets kubectl drain publish",
+      "reporting node drain progress",
+      "reporting node drain progress",
+      "reporting node drain progress",
+      "known node lifecycle conditions",
+      "graceful node shutdown handling",
+      "ready condition reports whether",
+      "components would benefit",
+      "taints influence scheduling"
+    ],
+    "summary": "There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. This is the next step in Specialized Lifecycle Management , a broader effort to give cluster administrators and ecosystem components better tools to manage the Node's lifecycle. A shared lifecycle signal gives dashboards, maintenance controllers, and other automation a way to observe that context without reconstruct"
+  },
+  "b02ac9064c11271d": {
+    "file": "corpus/security/www_bleepingcomputer_com_news_security_virginia-declares-sta_5fa0e04f46.md",
+    "source": "security",
+    "title": "[bleeping-comp] Virginia declares state of emergency over escalating AI cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "keywords": [
+      "58z virginia declares state",
+      "virginia declares state",
+      "virginia declares state",
+      "escalating cyber threats",
+      "escalating ai cyberattacks",
+      "escalating ai cyberattacks",
+      "artificial intelligence",
+      "state",
+      "thursday",
+      "source"
+    ],
+    "summary": "# [bleeping-comp] Virginia declares state of emergency over escalating AI cyberattacks Virginia declares state of emergency over escalating AI cyberattacks Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence."
+  },
+  "dfdd50f007f033c1": {
+    "file": "corpus/devto/dev_to_wpstartnl_what-our-free-wordpress-malware-scanner-can_2b7e349e27.md",
+    "source": "devto",
+    "title": "What Our Free WordPress Malware Scanner Can and Cannot Detect",
+    "url": "https://dev.to/wpstartnl/what-our-free-wordpress-malware-scanner-can-and-cannot-detect-2hl1",
+    "keywords": [
+      "free wordpress malware scanner",
+      "free wordpress malware scanner",
+      "verify inside wordpress",
+      "public url scan",
+      "worked example",
+      "two checks",
+      "still need",
+      "cannot detect",
+      "cannot detect"
+    ],
+    "summary": "# What Our Free WordPress Malware Scanner Can and Cannot Detect > Source: devto | Category: news | 2027-01-01T01:04:05Z A worked example of a public URL scan, including the two checks that didn’t run and what you still need to verify inside WordPress."
+  },
+  "0e0419980d5af1e3": {
+    "file": "corpus/devto/dev_to_ndcodes_6-months-in-thank-you-dev-and-the-over-10000-_bc35a20e14.md",
+    "source": "devto",
+    "title": "6 months in: thank you, DEV, and the over 10,000 of you",
+    "url": "https://dev.to/ndcodes/6-months-in-thank-you-dev-and-the-over-10000-of-you-34dn",
+    "keywords": [
+      "devops series still",
+      "05z day 2",
+      "days 3",
+      "100 days",
+      "6 months",
+      "6 months",
+      "zero reactions",
+      "reactions",
+      "thank"
+    ],
+    "summary": "# 6 months in: thank you, DEV, and the over 10,000 of you Day 2 of my 100 Days of DevOps series still has zero reactions. So do Days 3, 4, 5, 6 and 8."
+  },
+  "b07c0d56d561b099": {
+    "file": "corpus/devto/dev_to_yuva_kunaal_my-2026-is-a-pixel-computer-that-shuts-do_74f3b65a77.md",
+    "source": "devto",
+    "title": "My 2026 Is a Pixel Computer That Shuts Down at Midnight",
+    "url": "https://dev.to/yuva_kunaal/my-2026-is-a-pixel-computer-that-shuts-down-at-midnight-438b",
+    "keywords": [
+      "dev new year challenge",
+      "pixel computer",
+      "pixel computer",
+      "2026 archive",
+      "2026",
+      "2026",
+      "submission",
+      "source",
+      "shuts",
+      "shuts"
+    ],
+    "summary": "# My 2026 Is a Pixel Computer That Shuts Down at Midnight > Source: devto | Category: news | 2027-01-01T01:04:03Z This is a submission for the DEV New Year Challenge: Build Your 2026 Archive           What I..."
+  },
+  "ee2eda4f4da175cd": {
+    "file": "corpus/devto/dev_to_sneha_kumari_2027-less-chasing-numbers-more-building-_dc06e909a6.md",
+    "source": "devto",
+    "title": "2027: Less Chasing Numbers, More Building Things That Matter",
+    "url": "https://dev.to/sneha_kumari/2027-less-chasing-numbers-more-building-things-that-matter-4mfm",
+    "keywords": [
+      "less chasing numbers",
+      "less chasing numbers",
+      "05z 2026 taught",
+      "two different things",
+      "building things",
+      "building things",
+      "started ...",
+      "building software",
+      "source",
+      "reactions"
+    ],
+    "summary": "# 2027: Less Chasing Numbers, More Building Things That Matter > Source: devto | Category: news | 2027-01-01T01:04:05Z 2026 taught me that building software and becoming an engineer are two different things."
+  },
+  "19372d08972843ee": {
+    "file": "corpus/devto/dev_to_smartkamel_my-2027-engineering-goals-inspect-first-sh_e3a4ff2308.md",
+    "source": "devto",
+    "title": "My 2027 Engineering Goals: Inspect First, Ship Zero Upload Demos, and Go Deeper Upstream",
+    "url": "https://dev.to/smartkamel/my-2027-engineering-goals-inspect-first-ship-zero-upload-demos-and-go-deeper-upstream-406h",
+    "keywords": [
+      "ship zero upload demos",
+      "ship zero upload demos",
+      "dev new year challenge",
+      "go deeper upstream",
+      "go deeper upstream",
+      "2027 engineering goals",
+      "2027 engineering goals",
+      "2027 closing",
+      "inspect first",
+      "inspect first"
+    ],
+    "summary": "# My 2027 Engineering Goals: Inspect First, Ship Zero Upload Demos, and Go Deeper Upstream > Source: devto | Category: news | 2027-01-01T01:04:05Z This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027  Closing out..."
+  },
+  "8fd92914caf45db4": {
+    "file": "corpus/devto/dev_to_naajih09_i-built-for-real-people-in-2026-my-personal-_0587b7c59f.md",
+    "source": "devto",
+    "title": "I Built for Real People in 2026: My Personal Archive",
+    "url": "https://dev.to/naajih09/i-built-for-real-people-in-2026-my-personal-archive-52go",
+    "keywords": [
+      "dev new year challenge",
+      "real people",
+      "real people",
+      "personal archive",
+      "personal archive",
+      "2026 archive",
+      "2026",
+      "2026",
+      "submission",
+      "source"
+    ],
+    "summary": "# I Built for Real People in 2026: My Personal Archive > Source: devto | Category: news | 2027-01-01T01:04:05Z This is a submission for the DEV New Year Challenge: Build Your 2026 Archive."
+  },
+  "938ef40f2a747f85": {
+    "file": "corpus/devto/dev_to_manojsatna31_part-1-the-ingestion-pipeline-build-the-_d981707b94.md",
+    "source": "devto",
+    "title": "Hybrid RAG System: The Ingestion Pipeline (Part 1)",
+    "url": "https://dev.to/manojsatna31/part-1-the-ingestion-pipeline-build-the-knowledge-base-before-you-build-the-chatbot-f7c",
+    "keywords": [
+      "rag tutorials start",
+      "production rag starts",
+      "hybrid rag system",
+      "hybrid rag system",
+      "stylistic ...",
+      "part 1",
+      "part 1",
+      "ingestion pipeline",
+      "ingestion pipeline",
+      "ingestion"
+    ],
+    "summary": "# Hybrid RAG System: The Ingestion Pipeline (Part 1) Most RAG tutorials start at the prompt. Production RAG starts at ingestion."
+  },
+  "993cd8e23defaaf3": {
+    "file": "corpus/devto/dev_to_atul_llms-made-writing-code-faster-and-reviewing-it-h_c7b1c7e0bf.md",
+    "source": "devto",
+    "title": "llms made writing code faster, and reviewing it harder",
+    "url": "https://dev.to/atul_/llms-made-writing-code-faster-and-reviewing-it-harder-4kkl",
+    "keywords": [
+      "writing code",
+      "want ,...",
+      "source",
+      "reviewing",
+      "reviewing",
+      "reactions",
+      "news",
+      "harder",
+      "harder",
+      "devto"
+    ],
+    "summary": "# llms made writing code faster, and reviewing it harder > Source: devto | Category: news | 2027-01-01T01:04:05Z Everyone says LLMs make developers faster, and for writing code they do."
+  },
+  "77efd2bfdddbc773": {
+    "file": "corpus/devto/dev_to_missteaaa_i-turned-my-2026-into-a-crime-scene-7l5_93f0f62a8d.md",
+    "source": "devto",
+    "title": "I turned my 2026 into a crime scene",
+    "url": "https://dev.to/missteaaa/i-turned-my-2026-into-a-crime-scene-7l5",
+    "keywords": [
+      "dev new year challenge",
+      "2026 archive hmmmmmm",
+      "crime scene",
+      "crime scene",
+      "2026",
+      "2026",
+      "turned",
+      "turned",
+      "submission",
+      "source"
+    ],
+    "summary": "# I turned my 2026 into a crime scene > Source: devto | Category: news | 2027-01-01T01:04:03Z This is a submission for the DEV New Year Challenge: Build Your 2026 Archive  HMMMMMM."
+  },
+  "27ec5d83b0e0c2c7": {
+    "file": "corpus/devto/dev_to_codeswithroh_i-lit-72-fireworks-in-2026-most-were-out_7aa74993f7.md",
+    "source": "devto",
+    "title": "I lit 72 fireworks in 2026. Most were out in 2 days.",
+    "url": "https://dev.to/codeswithroh/i-lit-72-fireworks-in-2026-most-were-out-in-2-days-dje",
+    "keywords": [
+      "dev new year challenge",
+      "lit 72 fireworks",
+      "lit 72 fireworks",
+      "2 days",
+      "2 days",
+      "2026 archive",
+      "2026",
+      "2026",
+      "submission",
+      "source"
+    ],
+    "summary": "# I lit 72 fireworks in 2026. Most were out in 2 days. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive           What I..."
+  },
+  "e613df5b4eb1371b": {
+    "file": "corpus/devto/dev_to_kashifayoub_barge-in-endpointing-and-honest-transcrip_6c71b6f507.md",
+    "source": "devto",
+    "title": "Barge-In, Endpointing, and Honest Transcripts: Engineering Turn-Taking for an Inbound Voice Agent on a SIP Trunk",
+    "url": "https://dev.to/kashifayoub/barge-in-endpointing-and-honest-transcripts-engineering-turn-taking-for-an-inbound-voice-agent-4ncg",
+    "keywords": [
+      "real phone lines",
+      "inbound voice agent",
+      "inbound voice agent",
+      "dedicated turn ...",
+      "engineering turn",
+      "engineering turn",
+      "sip trunk",
+      "sip trunk",
+      "honest transcripts",
+      "honest transcripts"
+    ],
+    "summary": "# Barge-In, Endpointing, and Honest Transcripts: Engineering Turn-Taking for an Inbound Voice Agent on a SIP Trunk > Source: devto | Category: news | 2027-01-01T01:04:04Z Why \"wait for silence, then talk\" breaks on real phone lines, and how to design a dedicated turn..."
+  },
+  "728ecd87e12456ab": {
+    "file": "corpus/hackernews/historyproblems_com_about_4dea933556.md",
+    "source": "hackernews",
+    "title": "Open Problems in History",
+    "url": "https://historyproblems.com/about",
+    "keywords": [
+      "com &# x2f ;</",
+      "open problems",
+      "open problems",
+      "56z score",
+      "source",
+      "news",
+      "list",
+      "historyproblems",
+      "historyproblems",
+      "history"
+    ],
+    "summary": "# Open Problems in History > Source: hackernews | Category: news | 2027-01-01T01:03:56Z The list is at <a href=\"https:&#x2F;&#x2F;historyproblems.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;historyproblems.com&#x2F;</a>"
+  },
+  "770b7dba4c7ff4d0": {
+    "file": "corpus/hackernews/spacexsi_com_news_grok-5_a9bb8718d1.md",
+    "source": "hackernews",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "keywords": [
+      "grok 5",
+      "grok 5",
+      "57z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "649",
+      "458"
+    ],
+    "summary": "# Grok 5 > Source: hackernews | Category: news | 2027-01-01T01:03:57Z Score: 649 | Comments: 458"
+  },
+  "c963aa29cc36c6d6": {
+    "file": "corpus/hackernews/modpagespeed_com_blog_cyclone-cache-vs-file-cache-benchmark_f13b8960a0.md",
+    "source": "hackernews",
+    "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
+    "url": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
+    "keywords": [
+      "mapped page cache",
+      "mapped page cache",
+      "file cache",
+      "file cache",
+      "cyclone vs",
+      "cyclone vs",
+      "00z score",
+      "source",
+      "news",
+      "memory"
+    ],
+    "summary": "# Cyclone vs. the file cache: Benchmarking a memory-mapped page cache > Source: hackernews | Category: news | 2027-01-01T01:04:00Z Score: 19 | Comments: 1"
+  },
+  "2643eae293164035": {
+    "file": "corpus/hackernews/artificialanalysis_ai_models_grok-5_98816a107c.md",
+    "source": "hackernews",
+    "title": "Grok 5 Scores 60 on Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/grok-5",
+    "keywords": [
+      "grok 5 scores 60",
+      "grok 5 scores 60",
+      "artificial analysis",
+      "artificial analysis",
+      "01z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Grok 5 Scores 60 on Artificial Analysis > Source: hackernews | Category: news | 2027-01-01T01:04:01Z Score: 6 | Comments: 0"
+  },
+  "1a5becb14f15f074": {
+    "file": "corpus/hackernews/www_csb_gov_assets_1_20_dow_investigation_report-final_002_p_6372b3fcb4.md",
+    "source": "hackernews",
+    "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+    "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+    "keywords": [
+      "toxic ethylene oxide release",
+      "toxic ethylene oxide release",
+      "dow louisiana",
+      "dow louisiana",
+      "58z score",
+      "source",
+      "pdf",
+      "pdf",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023) > Source: hackernews | Category: news | 2027-01-01T01:03:58Z Score: 51 | Comments: 11"
+  },
+  "8d013dac7d2645dc": {
+    "file": "corpus/hackernews/twitter_com_thdxr_status_2138493207973376212_61c0c50aa9.md",
+    "source": "hackernews",
+    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "keywords": [
+      "opus 5",
+      "opus 5",
+      "6 refuses",
+      "6 refuses",
+      "59z score",
+      "source",
+      "news",
+      "jokes",
+      "jokes",
+      "hackernews"
+    ],
+    "summary": "# Opus 5.6 refuses to engage in jokes about Anthropic or Dario > Source: hackernews | Category: news | 2027-01-01T01:03:59Z Score: 322 | Comments: 125"
+  },
+  "b61e4cbc0b7c1de4": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51140704_9be0e9ccea.md",
+    "source": "hackernews",
+    "title": "40k ChatGPT credits vanished eight hours before the end of 2026",
+    "url": "https://news.ycombinator.com/item?id=51140704",
+    "keywords": [
+      "weekly usage still remaining",
+      "unintended utc cutoff",
+      "openai granted 62",
+      "december 31st ...",
+      "bug &# x2f",
+      "4 pm pst",
+      "2 big sadge",
+      "12 &# x2f",
+      "0 %< p",
+      "000 credits vanished"
+    ],
+    "summary": "# 40k ChatGPT credits vanished eight hours before the end of 2026 In September or so OpenAI granted 62,500 credits to Pro subscribers with an expiration date of 12&#x2F;31. That is also now at 0%<p>Was this a bug&#x2F;unintended UTC cutoff?"
+  },
+  "2c35c6a53f26f5ea": {
+    "file": "corpus/hackernews/bitslog_com_2026_12_30_satoshis-miner-the-ps3-and-a-17-year-_1a31eff1a4.md",
+    "source": "hackernews",
+    "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+    "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+    "keywords": [
+      "old memory leak",
+      "old memory leak",
+      "57z score",
+      "year",
+      "year",
+      "source",
+      "satoshi",
+      "satoshi",
+      "ps3",
+      "ps3"
+    ],
+    "summary": "# Satoshi's miner, the PS3, and a 17-year-old memory leak > Source: hackernews | Category: news | 2027-01-01T01:03:57Z Score: 59 | Comments: 3"
+  },
+  "25c2db8717d1af5e": {
+    "file": "corpus/hackernews/fil-c_org_forks_fb09bdee4b.md",
+    "source": "hackernews",
+    "title": "Fil-C Forks",
+    "url": "https://fil-c.org/forks",
+    "keywords": [
+      "c forks",
+      "c forks",
+      "57z score",
+      "source",
+      "news",
+      "hackernews",
+      "fil",
+      "fil",
+      "comments",
+      "category"
+    ],
+    "summary": "# Fil-C Forks > Source: hackernews | Category: news | 2027-01-01T01:03:57Z Score: 72 | Comments: 3"
+  },
+  "09af6d6aa466e0a9": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51140488_1fd4b643ae.md",
+    "source": "hackernews",
+    "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+    "url": "https://news.ycombinator.com/item?id=51140488",
+    "keywords": [
+      "almost appears like spyware",
+      "company :< p >-",
+      "deliberate tradeoffs .< p",
+      "200 sensitive research questions",
+      "blocks legitimate work (<",
+      "anthropic rl researcher wrote",
+      "llm pretraining research (<",
+      "limit .< p",
+      ">) found opus 5",
+      "went ahead anyway"
+    ],
+    "summary": "# Ask HN: What explains Anthropic's recent string of unpopular decisions? Over the past month, many Anthropic decisions have completely changed how I see the company:<p>- An Anthropic RL researcher wrote in a since-deleted personal post that &quot;Claude should be allowed to kill in some circumstances,&quot; and later that &quot;The elite who are in control do not need to be human&quot; (<a href=\"https:&#x2F;&#x2F;x.com&#x2F;mgrczyk&#x2F;status&#x2F;2136614860826067238\" rel=\"nofollow\">https:&#x2"
+  },
+  "527bb2da8fc3da1b": {
+    "file": "corpus/hackernews/github_com_exoharness_firecracker-macos_47272886b5.md",
+    "source": "hackernews",
+    "title": "Firecracker for macOS",
+    "url": "https://github.com/exoharness/firecracker-macos",
+    "keywords": [
+      "00z score",
+      "source",
+      "news",
+      "macos",
+      "macos",
+      "hackernews",
+      "firecracker",
+      "firecracker",
+      "comments",
+      "category"
+    ],
+    "summary": "# Firecracker for macOS > Source: hackernews | Category: news | 2027-01-01T01:04:00Z Score: 4 | Comments: 0"
+  },
+  "d91777b03218778c": {
+    "file": "corpus/hackernews/www_jonglage_net_theorie_notation_siteswap-avancee_refs_Clau_67cfbbb11d.md",
+    "source": "hackernews",
+    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "keywords": [
+      "scientific aspects",
+      "scientific aspects",
+      "claude shannon",
+      "claude shannon",
+      "57z score",
+      "source",
+      "pdf",
+      "pdf",
+      "news",
+      "juggling"
+    ],
+    "summary": "# Claude Shannon: Scientific Aspects of Juggling (1993) [pdf] > Source: hackernews | Category: news | 2027-01-01T01:03:57Z Score: 25 | Comments: 5"
+  },
+  "5645e2d0b42b5bbe": {
+    "file": "corpus/hackernews/www_atlasobscura_com_articles_could-fish-sex-be-keeping-flor_270d0a3d8a.md",
+    "source": "hackernews",
+    "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+    "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+    "keywords": [
+      "black drum fish might",
+      "black drum fish might",
+      "thumping bass",
+      "thumping bass",
+      "tampa ’",
+      "tampa ’",
+      "mating calls",
+      "mating calls",
+      "58z score",
+      "source"
+    ],
+    "summary": "# Mating calls of black drum fish might be the source of Tampa’s thumping bass > Source: hackernews | Category: news | 2027-01-01T01:03:58Z Score: 40 | Comments: 10"
+  },
+  "bfb5bad89c188df1": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51139671_352237b725.md",
+    "source": "hackernews",
+    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "keywords": [
+      "touch minimax h3 since",
+      "131 suddenly opus 5",
+      "pretty much untrustable",
+      "aggressivly checking licenses",
+      "aggressivly checking licenses",
+      "aggressively checking licenses",
+      "usa .< p",
+      "md &# x2f",
+      "aggressively makes",
+      ".< p"
+    ],
+    "summary": "# Tattle HN: Opus 5.5 is aggressivly checking licenses For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.<p>I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<p>Pretty muc"
+  },
+  "cd28197a2758da6e": {
+    "file": "corpus/hackernews/simonwillison_net_2026_Dec_31_grok-5-river-1_c63b89b5cd.md",
+    "source": "hackernews",
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "keywords": [
+      "grok 5",
+      "grok 5",
+      "58z score",
+      "source",
+      "river",
+      "river",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Grok 5 and River-1-Base > Source: hackernews | Category: news | 2027-01-01T01:03:58Z Score: 20 | Comments: 0"
+  },
+  "e44bf1fe2d9a6f32": {
+    "file": "corpus/hackernews/www_science_org_content_article_honest-errors-or-fraud-ai-au_6503424f51.md",
+    "source": "hackernews",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "keywords": [
+      "scientific papers raise host",
+      "scientific papers raise host",
+      "honest errors",
+      "honest errors",
+      "ai audits",
+      "ai audits",
+      "57z score",
+      "source",
+      "questions",
+      "questions"
+    ],
+    "summary": "# Honest errors or fraud? AI audits of scientific papers raise host of questions > Source: hackernews | Category: news | 2027-01-01T01:03:57Z"
+  },
+  "6c0691e79af8f684": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51139409_47bc13f02e.md",
+    "source": "hackernews",
+    "title": "Ask HN: Good Alternatives to Claude?",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "keywords": [
+      "many weird changes",
+      "liked opus 5",
+      "opus 5",
+      "without getting",
+      "recent events",
+      "really </",
+      "ok </",
+      "neon seems",
+      "first month",
+      "currently ..."
+    ],
+    "summary": "Unfortunate, as I <i>really</i> liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too many weird changes on its own, for &quot;safety&quot; or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that&#x27;s without getting into the recent privacy breaches.<p>Astra is currently ... <i>OK</i>, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, ri"
+  },
+  "061723ff091782ff": {
+    "file": "corpus/hackernews/www_rose-hulman_edu_bryan_googleFinalVersionFixed_pdf_3233199b4d.md",
+    "source": "hackernews",
+    "title": "The $25B Eigenvector [pdf]",
+    "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "keywords": [
+      "56z score",
+      "25b eigenvector",
+      "25b eigenvector",
+      "source",
+      "pdf",
+      "pdf",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# The $25B Eigenvector [pdf] > Source: hackernews | Category: news | 2027-01-01T01:03:56Z Score: 15 | Comments: 3"
+  },
+  "74e6faaf5432069b": {
+    "file": "corpus/hackernews/security_plaud_ai_notice_70079174d1.md",
+    "source": "hackernews",
+    "title": "Plaud – Cybersecurity Incident",
+    "url": "https://security.plaud.ai/notice",
+    "keywords": [
+      "plaud – cybersecurity incident",
+      "plaud – cybersecurity incident",
+      "58z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Plaud – Cybersecurity Incident > Source: hackernews | Category: news | 2027-01-01T01:03:58Z Score: 23 | Comments: 6"
+  },
+  "5774e87f0dba0f0a": {
+    "file": "corpus/hackernews/journal_stuffwithstuff_com_2026_12_31_no-one-knows-whats-com_e7c2c82609.md",
+    "source": "hackernews",
+    "title": "No One Knows What's Coming",
+    "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+    "keywords": [
+      "one knows",
+      "one knows",
+      "57z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "coming",
+      "coming",
+      "category"
+    ],
+    "summary": "# No One Knows What's Coming > Source: hackernews | Category: news | 2027-01-01T01:03:57Z Score: 109 | Comments: 61"
+  },
+  "929259f8d9a87d3e": {
+    "file": "corpus/hackernews/bcantrill_dtrace_org_2026_12_31_what-do-people-do-all-day_74cefcf0f3.md",
+    "source": "hackernews",
+    "title": "What Do People Do All Day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "keywords": [
+      "56z score",
+      "source",
+      "people",
+      "people",
+      "news",
+      "hackernews",
+      "day",
+      "day",
+      "comments",
+      "category"
+    ],
+    "summary": "# What Do People Do All Day? > Source: hackernews | Category: news | 2027-01-01T01:03:56Z Score: 63 | Comments: 11"
+  },
+  "f16590c54bf464cf": {
+    "file": "corpus/hackernews/alexalejandre_com_interviews_doug-moen_8f903fb848.md",
+    "source": "hackernews",
+    "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+    "url": "https://alexalejandre.com/interviews/doug-moen/",
+    "keywords": [
+      "doug moen",
+      "doug moen",
+      "58z score",
+      "open source",
+      "open source",
+      "source",
+      "steps",
+      "steps",
+      "nough",
+      "nough"
+    ],
+    "summary": "# Open Source is Not Nough: Doug Moen on Curv and STEPS > Source: hackernews | Category: news | 2027-01-01T01:03:58Z Score: 28 | Comments: 2"
+  },
+  "8fac70e1a14b7ddf": {
+    "file": "corpus/hackernews/www_sei_cmu_edu_blog_eliminating-dead-code-strategies-and-ri_d6d90431bb.md",
+    "source": "hackernews",
+    "title": "Eliminating Dead Code: Strategies and Risks",
+    "url": "https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/",
+    "keywords": [
+      "eliminating dead code",
+      "eliminating dead code",
+      "58z score",
+      "strategies",
+      "strategies",
+      "source",
+      "risks",
+      "risks",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Eliminating Dead Code: Strategies and Risks > Source: hackernews | Category: news | 2027-01-01T01:03:58Z Score: 17 | Comments: 8"
+  },
+  "716e7231d692c353": {
+    "file": "corpus/hackernews/english_elpais_com_science-tech_2026-12-29_a-womans-cavity-f_b41a0f49bf.md",
+    "source": "hackernews",
+    "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+    "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+    "keywords": [
+      "fighting kisses inspire",
+      "fighting kisses inspire",
+      "toothpaste made",
+      "toothpaste made",
+      "dead bacteria",
+      "dead bacteria",
+      "58z score",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Cavity-fighting kisses inspire a toothpaste made with dead bacteria > Source: hackernews | Category: news | 2027-01-01T01:03:58Z Score: 35 | Comments: 1"
+  },
+  "c329b292a29c9ebc": {
+    "file": "corpus/sales/www_saastr_com_a-big-year-for-saastr-ai-what-we-got-done-in-_fd3e996e3c.md",
+    "source": "sales",
+    "title": "[saastr] A Big Year for SaaStr AI: What We Got Done in 2026. Revenue Up 60%, 30 Agents Cut to 21, and 81% New Sponsors",
+    "url": "https://www.saastr.com/a-big-year-for-saastr-ai-what-we-got-done-in-2026-revenue-up-60-30-agents-cut-to-21-and-81-new-sponsors/",
+    "keywords": [
+      "agent count hit 30",
+      "new sponsors last december",
+      "leverage .&# 8221",
+      "first one wrong",
+      "... continue reading",
+      "new sponsors",
+      "new sponsors",
+      "big year",
+      "big year",
+      "big year"
+    ],
+    "summary": "A Big Year for SaaStr AI: What We Got Done in 2026. Last December I ended this post with &#8220;More AI agents. We got a lot more done with fewer."
+  },
+  "b885229724d6f884": {
+    "file": "corpus/podcast/lexfridman_com_bruce-schneier_utm_source_rss_utm_medium_rss__d09228d936.md",
+    "source": "podcast",
+    "title": "[lex-fridman] #508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+    "url": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
+    "keywords": [
+      "sugar electrolyte drink mix",
+      "recent widespread system outages",
+      "survey ama &# 8211",
+      "ama hiring &# 8211",
+      "powered answer engine",
+      "large enterprise codebases",
+      "https :// www",
+      "https :// lexfridman",
+      "https :// lexfridman",
+      "https :// lexfridman"
+    ],
+    "summary": "Thank you for listening ❤ Check out our sponsors:  https://lexfridman.com/sponsors/ep508-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Go to  https://givedirectly.org/lex Crosby:  AI law firm for commercial contracts. Go to  https://drinklmnt.com/lex Blitzy:  AI agent for large enterprise codebases."
+  },
+  "a7fe228651e3383b": {
+    "file": "corpus/engineering/www_infoq_com_news_2026_12_dbtrail-postgresql-analytics_utm__682cc3b372.md",
+    "source": "engineering",
+    "title": "[infoq] DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+    "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "keywords": [
+      "56z dbtrail uses duckdb",
+      "dbtrail uses duckdb",
+      "dbtrail uses duckdb",
+      "using logical replication",
+      "added postgresql support",
+      "postgresql analytics dbtrail",
+      "dbtrail maintains",
+      "postgresql analytics",
+      "postgresql analytics",
+      "time copy"
+    ],
+    "summary": "# [infoq] DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools."
   }
 }
