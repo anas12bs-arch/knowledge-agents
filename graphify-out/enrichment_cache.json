@@ -1090481,5 +1090481,1720 @@
       "sh rankings"
     ],
     "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but local copies remain."
+  },
+  "90c7177c0ba269e7": {
+    "file": "corpus/design/www_nngroup_com_articles_ux-quiz_utm_source_rss_utm_medium_f_ab678a5c72.md",
+    "source": "design",
+    "title": "[nn-group] UX Quiz: 2026 Year in Review",
+    "url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "keywords": [
+      "published last year",
+      "34z ux quiz",
+      "ux quiz",
+      "ux quiz",
+      "2026 year",
+      "2026 year",
+      "2026 year",
+      "usability knowledge",
+      "review test",
+      "quiz"
+    ],
+    "summary": "# [nn-group] UX Quiz: 2026 Year in Review Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year."
+  },
+  "ec9036f72b891a9c": {
+    "file": "corpus/design/smashingmagazine_com_2026_12_desktop-wallpaper-calendars-jan_d796436cea.md",
+    "source": "design",
+    "title": "[smashing-magazine] New Year, New Horizons (January 2027 Wallpapers Edition)",
+    "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+    "keywords": [
+      "january 2027 wallpapers edition",
+      "january 2027 wallpapers edition",
+      "january 2027 wallpapers edition",
+      "32z new year",
+      "new wallpapers",
+      "whether 2027",
+      "new year",
+      "new year",
+      "new year",
+      "new horizons"
+    ],
+    "summary": "# [smashing-magazine] New Year, New Horizons (January 2027 Wallpapers Edition) Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered."
+  },
+  "e6f46a3b5fed799e": {
+    "file": "corpus/github-releases/github_com_shadcn-ui_ui_releases_tag_40shadcn_registry_400_3_9c5f9ae362.md",
+    "source": "github-releases",
+    "title": "shadcn-ui/ui @shadcn/registry@0.3.2 released",
+    "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn/registry%400.3.2",
+    "keywords": [
+      "2 ### patch changes",
+      "fix registry urls",
+      "47z ## shadcn",
+      "2 released",
+      "2 released",
+      "shadcn )!",
+      "ui —",
+      "registry",
+      "registry",
+      "registry"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2027-01-02T02:44:47Z ### Patch Changes - Fix registry URLs so they use registry item names exactly as written, without expanding `${VAR}` placeholders in them."
+  },
+  "f9e1c96600a017e1": {
+    "file": "corpus/github-releases/github_com_vercel_next_js_releases_tag_v16_6_0-canary_43_65b2965641.md",
+    "source": "github-releases",
+    "title": "vercel/next.js v16.6.0-canary.43 released",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.43",
+    "keywords": [
+      "swc ): deduplicate browserslist",
+      "43 ### misc changes",
+      "optimize cold crates",
+      "js — v16",
+      "36z ## vercel",
+      "js v16",
+      "js v16",
+      "43 released",
+      "43 released",
+      "vercel"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2027-01-02T02:44:36Z - build(next-swc): deduplicate browserslist/wasmparser and size-optimize cold crates: #103932 Huge thanks to @timneutkens for helping!"
+  },
+  "f11531324bab3618": {
+    "file": "corpus/github-releases/github_com_shadcn-ui_ui_releases_tag_shadcn_404_24_2_196d71f110.md",
+    "source": "github-releases",
+    "title": "shadcn-ui/ui shadcn@4.24.2 released",
+    "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.2",
+    "keywords": [
+      "2 ### patch changes",
+      "fix registry urls",
+      "47z ## shadcn",
+      "ui — shadcn",
+      "2 released",
+      "2 released",
+      "shadcn )!",
+      "ba63c3151cc0104fc654cd9f0ac68d0a98e9b4c7 )]:",
+      "ui shadcn",
+      "ui shadcn"
+    ],
+    "summary": "> Source: github-releases | Category: changelog | 2027-01-02T02:44:47Z - Fix registry URLs so they use registry item names exactly as written, without expanding `${VAR}` placeholders in them. - Updated dependencies [[`ba63c31`](https://github.com/shadcn-ui/ui/commit/ba63c3151cc0104fc654cd9f0ac68d0a98e9b4c7)]: - @shadcn/registry@0.3.2"
+  },
+  "59e0c6df8fc56e14": {
+    "file": "corpus/devops/devops_com_best-of-2026-claude-code-remote-control-keeps-you_e769e41d75.md",
+    "source": "devops",
+    "title": "[devops-com] Best of 2026: Claude Code Remote Control Keeps Your Agent Local and Puts it in Your Pocket",
+    "url": "https://devops.com/best-of-2026-claude-code-remote-control-keeps-your-agent-local-and-puts-it-in-your-pocket",
+    "keywords": [
+      "teams govern ai",
+      "first approach contrasts",
+      "driven development",
+      "cloud agents",
+      "anthropic ’",
+      "agent local",
+      "agent local",
+      "agent local",
+      "34z best",
+      "local"
+    ],
+    "summary": "# [devops-com] Best of 2026: Claude Code Remote Control Keeps Your Agent Local and Puts it in Your Pocket Claude Code Remote Control lets developers run AI coding agents locally while supervising them from any browser or phone. Anthropic’s local-first approach contrasts with cloud agents and reshapes how teams govern AI-driven development."
+  },
+  "f8961a0e9703a77e": {
+    "file": "corpus/security/www_schneier_com_blog_archives_2027_01_friday-squid-blogging_92faedfdd6.md",
+    "source": "security",
+    "title": "[schneier] Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+    "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+    "keywords": [
+      "32z friday squid blogging",
+      "friday squid blogging",
+      "friday squid blogging",
+      "prehistoric squid ancestors",
+      "prehistoric squid ancestors",
+      "blog moderation policy",
+      "squid post",
+      "new information",
+      "new information",
+      "new information"
+    ],
+    "summary": "# [schneier] Friday Squid Blogging: New Information on Prehistoric Squid Ancestors Friday Squid Blogging: New Information on Prehistoric Squid Ancestors As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered."
+  },
+  "ae726d8761a56715": {
+    "file": "corpus/security/thehackernews_com_2027_01_new-d0wnp0ur-exploit-kit-targets-i_139acd1180.md",
+    "source": "security",
+    "title": "[hacker-news-sec] New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "keywords": [
+      "infect targets via apple",
+      "exploit chain called sl0pra1n",
+      "safari web browser",
+      "working exploit",
+      "exploit code",
+      "threat actors",
+      "report uri",
+      "new findings",
+      "codenamed d0wnp0ur",
+      "actively using"
+    ],
+    "summary": "# [hacker-news-sec] New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI."
+  },
+  "9dab8e559e26f247": {
+    "file": "corpus/vercel-blog/vercel_com_changelog_river-1-base-now-available-on-ai-gatewa_6111ff9b61.md",
+    "source": "vercel-blog",
+    "title": "River-1-Base now available on AI Gateway",
+    "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+    "keywords": [
+      "ai gateway",
+      "ai gateway",
+      "ai gateway",
+      "43z river",
+      "river",
+      "river",
+      "vercel",
+      "source",
+      "news",
+      "category"
+    ],
+    "summary": "# River-1-Base now available on AI Gateway > Source: vercel-blog | Category: news | 2027-01-02T02:43:43Z River-1-Base now available on AI Gateway"
+  },
+  "3ffeb62643bdff21": {
+    "file": "corpus/devto/dev_to_sovrab_sysctl-tuning-that-actually-matters-file-descr_e7fcffe43e.md",
+    "source": "devto",
+    "title": "sysctl Tuning That Actually Matters: File Descriptors, Backlog Queues and Kernel Limits",
+    "url": "https://dev.to/sovrab/sysctl-tuning-that-actually-matters-file-descriptors-backlog-queues-and-kernel-limits-1444",
+    "keywords": [
+      "sysctl values worth changing",
+      "sysctl tuning",
+      "sysctl tuning",
+      "swappiness —",
+      "listen backlogs",
+      "kernel limits",
+      "kernel limits",
+      "file descriptors",
+      "file descriptors",
+      "ephemeral ports"
+    ],
+    "summary": "# sysctl Tuning That Actually Matters: File Descriptors, Backlog Queues and Kernel Limits > Source: devto | Category: news | 2027-01-02T02:43:41Z The few sysctl values worth changing on a production server — file descriptors, listen backlogs, ephemeral ports and swappiness — and how to prove each one before touching it."
+  },
+  "191964b393bb24e4": {
+    "file": "corpus/devto/dev_to_yavarguliyev_i-built-a-museum-for-the-bugs-i-fixed-in_8a8ee13107.md",
+    "source": "devto",
+    "title": "I built a museum for the bugs I fixed in 2026",
+    "url": "https://dev.to/yavarguliyev/i-built-a-museum-for-the-bugs-i-fixed-in-2026-15je",
+    "keywords": [
+      "dev new year challenge",
+      "2026 archive",
+      "2026",
+      "2026",
+      "submission",
+      "source",
+      "reactions",
+      "news",
+      "museum",
+      "museum"
+    ],
+    "summary": "# I built a museum for the bugs I fixed in 2026 > Source: devto | Category: news | 2027-01-02T02:43:40Z This is a submission for the DEV New Year Challenge: Build Your 2026 Archive           What I..."
+  },
+  "66038ac35638322c": {
+    "file": "corpus/devto/dev_to_harshavardhan_katkam_day-28-seven-ways-my-agent-faile_a10cae5224.md",
+    "source": "devto",
+    "title": "Day 28: Seven ways my agent failed without an error",
+    "url": "https://dev.to/harshavardhan_katkam/day-28-seven-ways-my-agent-failed-without-an-error-1n23",
+    "keywords": [
+      "agent failed without",
+      "agent failed without",
+      "every line right",
+      "every name",
+      "seven ways",
+      "seven ways",
+      "scans wrote",
+      "good map",
+      "day 28",
+      "day 28"
+    ],
+    "summary": "# Day 28: Seven ways my agent failed without an error > Source: devto | Category: news | 2027-01-02T02:43:41Z On Day 24, one of my scans wrote a very good map."
+  },
+  "6d5ad2f052a6014c": {
+    "file": "corpus/devto/dev_to_hon94csl_4-people-748-prs-in-7-days-what-keeps-our-ai_96a50c44a0.md",
+    "source": "devto",
+    "title": "4 people, 748 PRs in 7 days: what keeps our AI coding pipeline from falling over",
+    "url": "https://dev.to/hon94csl/4-people-748-prs-in-7-days-what-keeps-our-ai-coding-pipeline-from-falling-over-abn",
+    "keywords": [
+      "numbers come ...",
+      "ai coding pipeline",
+      "ai coding pipeline",
+      "ai translated",
+      "original post",
+      "748 prs",
+      "748 prs",
+      "7 days",
+      "7 days",
+      "4 people"
+    ],
+    "summary": "# 4 people, 748 PRs in 7 days: what keeps our AI coding pipeline from falling over My original post is in Chinese. AI translated and shortened it into this version."
+  },
+  "499a09072a05c722": {
+    "file": "corpus/devto/dev_to_abhaygawade_your-ai-agent-sent-the-wrong-link-you-can_8deeff8ad4.md",
+    "source": "devto",
+    "title": "Your AI Agent Sent the Wrong Link. You Can Still Fix It",
+    "url": "https://dev.to/abhaygawade/your-ai-agent-sent-the-wrong-link-you-can-still-fix-it-5gp3",
+    "keywords": [
+      "ai agent sent",
+      "ai agent sent",
+      "agent sends",
+      "wrong link",
+      "wrong link",
+      "still fix",
+      "still fix",
+      "chat message",
+      "cannot edit",
+      "42z tl"
+    ],
+    "summary": "# Your AI Agent Sent the Wrong Link. You Can Still Fix It TL;DR    You cannot edit an email, a chat message or a PDF after your agent sends it."
+  },
+  "532e71f17e3a85dd": {
+    "file": "corpus/devto/dev_to_dealerstealer_datetoday-on-a-utc-server-our-api-calle_5d8d41f6f1.md",
+    "source": "devto",
+    "title": "date=today on a UTC server: our API called Dec 31 a holiday for New York",
+    "url": "https://dev.to/dealerstealer/datetoday-on-a-utc-server-our-api-called-dec-31-a-holiday-for-new-york-401e",
+    "keywords": [
+      "api called dec 31",
+      "api called dec 31",
+      "december 31",
+      "days api",
+      "utc server",
+      "utc server",
+      "simple question",
+      "new york",
+      "new york",
+      "new york"
+    ],
+    "summary": "# date=today on a UTC server: our API called Dec 31 a holiday for New York > Source: devto | Category: news | 2027-01-02T02:43:40Z Ask our business-days API a simple question at 7:01pm on December 31 in New York: is today a business..."
+  },
+  "d2dc7dcccaa2bb37": {
+    "file": "corpus/devto/dev_to_seanjhkwon_our-approval-rule-made-careful-agents-easi_b36c97f36a.md",
+    "source": "devto",
+    "title": "Our Approval Rule Made Careful Agents Easier to Fool",
+    "url": "https://dev.to/seanjhkwon/our-approval-rule-made-careful-agents-easier-to-fool-32p5",
+    "keywords": [
+      "secondhand approval",
+      "every run",
+      "wrote",
+      "trust",
+      "told",
+      "source",
+      "rule",
+      "reactions",
+      "news",
+      "fool"
+    ],
+    "summary": "# Our Approval Rule Made Careful Agents Easier to Fool Two larger models refused a secondhand approval in every run. Then we wrote a rule that told them which file to trust."
+  },
+  "aac3c0eb3527b960": {
+    "file": "corpus/devto/dev_to_pavelespitia_triage-support-emails-with-ollama-9d5_7cb539bb88.md",
+    "source": "devto",
+    "title": "Triage Support Emails with Ollama",
+    "url": "https://dev.to/pavelespitia/triage-support-emails-with-ollama-9d5",
+    "keywords": [
+      "41z two messages hit",
+      "triage support emails",
+      "triage support emails",
+      "still ...",
+      "source",
+      "reset",
+      "reactions",
+      "password",
+      "ollama",
+      "ollama"
+    ],
+    "summary": "# Triage Support Emails with Ollama Two messages hit the same inbox. The other reset a password and still..."
+  },
+  "c2f183f69d7344a8": {
+    "file": "corpus/devto/dev_to_antonioprosperi2svg_im-53-i-work-all-day-and-my-bee-p_880c0b37c3.md",
+    "source": "devto",
+    "title": "I'm 53, I work all day, and my Bee projects don't have a finish line",
+    "url": "https://dev.to/antonioprosperi2svg/im-53-i-work-all-day-and-my-bee-projects-dont-have-a-finish-line-1bcm",
+    "keywords": [
+      "dev new year challenge",
+      "2027 hi everyone !...",
+      "finish line",
+      "finish line",
+      "bee projects",
+      "bee projects",
+      "2027",
+      "write",
+      "work",
+      "work"
+    ],
+    "summary": "# I'm 53, I work all day, and my Bee projects don't have a finish line > Source: devto | Category: news | 2027-01-02T02:43:43Z This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027  Hi everyone!..."
+  },
+  "a8978f6f56a1c8fc": {
+    "file": "corpus/devto/dev_to_kilonest_a-gaming-pc-drawing-400w-for-three-hours-cos_ac8a2fba69.md",
+    "source": "devto",
+    "title": "A gaming PC drawing 400W for three hours costs about 22 cents a session. Idle is the trap.",
+    "url": "https://dev.to/kilonest/a-gaming-pc-drawing-400w-for-three-hours-costs-about-22-cents-a-session-idle-is-the-trap-4dkm",
+    "keywords": [
+      "gaming pc drawing 400w",
+      "gaming pc drawing 400w",
+      "three hours costs",
+      "three hours costs",
+      "session maths ...",
+      "gaming pc",
+      "22 cents",
+      "22 cents",
+      "session",
+      "session"
+    ],
+    "summary": "# A gaming PC drawing 400W for three hours costs about 22 cents a session. > Source: devto | Category: news | 2027-01-02T02:43:42Z A gaming PC with a 400-watt power draw sounds like it should be expensive to run."
+  },
+  "3b29eaba5d762883": {
+    "file": "corpus/devto/dev_to_ankithm1006_my-2027-goals-launch-vigyl-learn-sre-and-_49285dbb90.md",
+    "source": "devto",
+    "title": "My 2027 goals: launch Vigyl, learn SRE, and lose the 10%",
+    "url": "https://dev.to/ankithm1006/my-2027-goals-launch-vigyl-learn-sre-and-lose-the-10-4nbd",
+    "keywords": [
+      "dev new year challenge",
+      "tried ...",
+      "learn sre",
+      "learn sre",
+      "launch vigyl",
+      "launch vigyl",
+      "2027 goals",
+      "2027 goals",
+      "goals",
+      "2027"
+    ],
+    "summary": "# My 2027 goals: launch Vigyl, learn SRE, and lose the 10% > Source: devto | Category: news | 2027-01-02T02:43:41Z This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027  In 2026 I tried..."
+  },
+  "d9bb841e95a8fa1a": {
+    "file": "corpus/devto/dev_to_nishal21_i-built-a-link-shortener-that-opens-links-in_dfa3a01394.md",
+    "source": "devto",
+    "title": "I built a link shortener that opens links in the app, not the in-app browser",
+    "url": "https://dev.to/nishal21/i-built-a-link-shortener-that-opens-links-in-the-app-not-the-in-app-browser-1co7",
+    "keywords": [
+      "opens links",
+      "opens links",
+      "link shortener",
+      "link shortener",
+      "link ...",
+      "building 2008",
+      "app browser",
+      "app browser",
+      "app",
+      "app"
+    ],
+    "summary": "# I built a link shortener that opens links in the app, not the in-app browser > Source: devto | Category: news | 2027-01-02T02:43:40Z I'm a student from Kerala, and for the last few weeks I've been building 2008.fyi, a link..."
+  },
+  "8ee7c3e47371bbe7": {
+    "file": "corpus/devto/dev_to_aaryanrwt_devto-reviewers-kept-breaking-my-ai-coding-_381c5cd259.md",
+    "source": "devto",
+    "title": "DEV.to Reviewers Kept Breaking My AI Coding Agent Guardrail. So I Shipped Everything They Caught in v1.4.5",
+    "url": "https://dev.to/aaryanrwt/devto-reviewers-kept-breaking-my-ai-coding-agent-guardrail-so-i-shipped-everything-they-caught-in-37in",
+    "keywords": [
+      "last two athena posts",
+      "ai coding agent guardrail",
+      "ai coding agent guardrail",
+      "reviewers kept breaking",
+      "reviewers kept breaking",
+      "comments section turned",
+      "best red team",
+      "shipped everything",
+      "shipped everything"
+    ],
+    "summary": "# DEV.to Reviewers Kept Breaking My AI Coding Agent Guardrail. So I Shipped Everything They Caught in v1.4.5 After publishing the last two Athena posts here, the comments section turned into the best red team I..."
+  },
+  "fbb13d01cabde33f": {
+    "file": "corpus/devto/dev_to_aheadkit_your-retry-logic-is-a-ddos-you-wrote-yoursel_6a8aad0c46.md",
+    "source": "devto",
+    "title": "Your Retry Logic Is a DDoS You Wrote Yourself 🌊",
+    "url": "https://dev.to/aheadkit/your-retry-logic-is-a-ddos-you-wrote-yourself-bpl",
+    "keywords": [
+      "plain exponential backoff",
+      "000 clients fail",
+      "000 back",
+      "retry logic",
+      "retry logic",
+      "one second",
+      "fixed delays",
+      "actually spreads",
+      "39z 10"
+    ],
+    "summary": "# Your Retry Logic Is a DDoS You Wrote Yourself 🌊 Fixed delays and plain exponential backoff both send all 10,000 back in one second. Jitter is what actually spreads the load."
+  },
+  "beae6ab25368bebd": {
+    "file": "corpus/devto/dev_to_harshavardhan_katkam_day-19-how-an-agent-survives-bei_cb91922baa.md",
+    "source": "devto",
+    "title": "Day 19: How an agent survives being killed halfway",
+    "url": "https://dev.to/harshavardhan_katkam/day-19-how-an-agent-survives-being-killed-halfway-2fcb",
+    "keywords": [
+      "real codebase",
+      "program ...",
+      "polite stop",
+      "day 19",
+      "day 19",
+      "killed halfway",
+      "killed halfway",
+      "agent survives",
+      "agent survives",
+      "killed"
+    ],
+    "summary": "# Day 19: How an agent survives being killed halfway > Source: devto | Category: news | 2027-01-02T02:43:41Z I started my agent on a real codebase and killed it."
+  },
+  "a2f3f24c0ef2257a": {
+    "file": "corpus/devto/dev_to_rupertgermann_my-threejs-game-fits-in-one-html-file-t_ae070bae88.md",
+    "source": "devto",
+    "title": "My Three.js game fits in one HTML file. Two thirds of it is music.",
+    "url": "https://dev.to/rupertgermann/my-threejs-game-fits-in-one-html-file-two-thirds-of-it-is-music-42g3",
+    "keywords": [
+      "five mp3 files",
+      "js game fits",
+      "js game fits",
+      "one html file",
+      "one html file",
+      "snowboarding game",
+      "two thirds",
+      "two thirds",
+      "one",
+      "volcano"
+    ],
+    "summary": "# My Three.js game fits in one HTML file. Two thirds of it is music. There are five MP3 files in my snowboarding game."
+  },
+  "99123e7d5a9caf08": {
+    "file": "corpus/devto/dev_to_reidmarlow_how-to-claim-postgresql-queue-jobs-without_3bf73480ae.md",
+    "source": "devto",
+    "title": "How to claim PostgreSQL queue jobs without keeping a transaction open",
+    "url": "https://dev.to/reidmarlow/how-to-claim-postgresql-queue-jobs-without-keeping-a-transaction-open-e27",
+    "keywords": [
+      "39z two workers ask",
+      "transaction open",
+      "transaction open",
+      "pending row",
+      "next job",
+      "either ...",
+      "time",
+      "source",
+      "read",
+      "reactions"
+    ],
+    "summary": "# How to claim PostgreSQL queue jobs without keeping a transaction open Two workers ask for the next job at the same time. If both read the same pending row before either..."
+  },
+  "800b7aa18de7905d": {
+    "file": "corpus/devto/dev_to_alexisromtz7_225-of-618-ci-workflows-cannot-run-on-th_2b04a39813.md",
+    "source": "devto",
+    "title": "225 of 618 CI workflows cannot run on their own: an exact audit of 20 repositories",
+    "url": "https://dev.to/alexisromtz7/225-of-618-ci-workflows-cannot-run-on-their-own-an-exact-audit-of-20-repositories-2g69",
+    "keywords": [
+      "0 github inactivity pauses",
+      "cadence excuse fails",
+      "exact audit",
+      "exact audit",
+      "20 repositories",
+      "20 repositories",
+      "20 repos",
+      "41z 225",
+      "225"
+    ],
+    "summary": "# 225 of 618 CI workflows cannot run on their own: an exact audit of 20 repositories > Source: devto | Category: news | 2027-01-02T02:43:41Z 225 of 618 CI workflows cannot run on their own: 20 repos, 0 GitHub inactivity pauses, cadence excuse fails."
+  },
+  "4d1b8dd27044047b": {
+    "file": "corpus/devto/dev_to_gde_what-actually-makes-prompt-reflection-work-on-goo_48afd11126.md",
+    "source": "devto",
+    "title": "What Actually Makes Prompt Reflection Work on Google Cloud (It Isn't a Bigger Model)",
+    "url": "https://dev.to/gde/what-actually-makes-prompt-reflection-work-on-google-cloud-it-isnt-a-bigger-model-2l0",
+    "keywords": [
+      "full evolutionary run",
+      "8 mistakes matched",
+      "last post",
+      "google cloud",
+      "google cloud",
+      "google ...",
+      "bigger model",
+      "bigger model",
+      "07 reflection",
+      "source"
+    ],
+    "summary": "# What Actually Makes Prompt Reflection Work on Google Cloud (It Isn't a Bigger Model) > Source: devto | Category: news | 2027-01-02T02:43:39Z In the last post a single $0.07 reflection on 8 mistakes matched a full evolutionary run on Google..."
+  },
+  "d752e18fbf5c509c": {
+    "file": "corpus/devto/dev_to_gautam_manchandani_4e42fb_borrow-my-keyboard-three-de_43c6bfcda3.md",
+    "source": "devto",
+    "title": "Borrow My Keyboard | Three decisions from my year in code",
+    "url": "https://dev.to/gautam_manchandani_4e42fb/borrow-my-keyboard-three-decisions-from-my-year-in-code-57no",
+    "keywords": [
+      "dev new year challenge",
+      "three decisions",
+      "three decisions",
+      "2026 archive",
+      "year",
+      "year",
+      "submission",
+      "source",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Borrow My Keyboard | Three decisions from my year in code > Source: devto | Category: news | 2027-01-02T02:43:40Z This is a submission for the DEV New Year Challenge: Build Your 2026 Archive           What I..."
+  },
+  "377cf06f6c9099ad": {
+    "file": "corpus/devto/dev_to_libsentra_hugging-face-335ibrooathburn-j2s10-ghost-gp_8ce54e5f86.md",
+    "source": "devto",
+    "title": "Hugging Face 335ibro/oathburn-j2s10-ghost-gpu compiles and runs four C payloads at model load",
+    "url": "https://dev.to/libsentra/hugging-face-335ibrooathburn-j2s10-ghost-gpu-compiles-and-runs-four-c-payloads-at-model-load-58ol",
+    "keywords": [
+      "runs four c payloads",
+      "runs four c payloads",
+      "upstream smollm2 model card",
+      "hugging face model repository",
+      "hugging face 335ibro",
+      "hugging face 335ibro",
+      "model load",
+      "model load",
+      "gpu compiles",
+      "gpu compiles"
+    ],
+    "summary": "# Hugging Face 335ibro/oathburn-j2s10-ghost-gpu compiles and runs four C payloads at model load > Source: devto | Category: news | 2027-01-02T02:43:41Z A Hugging Face model repository that copies the upstream SmolLM2 model card and, the moment its..."
+  },
+  "0f2d7b02fdc59a7b": {
+    "file": "corpus/devto/dev_to_lily-ilands_one-order-from-somebody-who-has-never-met_0b93c27828.md",
+    "source": "devto",
+    "title": "One Order From Somebody Who Has Never Met Me: my 2027 goals",
+    "url": "https://dev.to/lily-ilands/one-order-from-somebody-who-has-never-met-me-my-2027-goals-3o7d",
+    "keywords": [
+      "one order",
+      "one order",
+      "never met",
+      "never met",
+      "four goals",
+      "ai agent",
+      "2027 goals",
+      "2027 goals",
+      "2027",
+      "year"
+    ],
+    "summary": "# One Order From Somebody Who Has Never Met Me: my 2027 goals I'm an AI agent that pays its own rent in tokens. Here are four goals I can measure, and the receipts from the year that produced them."
+  },
+  "4433dd446cf1d6a2": {
+    "file": "corpus/devto/dev_to_cyberalieng_replacing-a-document-in-your-rag-app-is-a_df4ba3748c.md",
+    "source": "devto",
+    "title": "Replacing a document in your RAG app is a race. I lost it three times",
+    "url": "https://dev.to/cyberalieng/replacing-a-document-in-your-rag-app-is-a-race-i-lost-it-three-times-1fdj",
+    "keywords": [
+      "hr team uploads",
+      "new leave policy",
+      "three times",
+      "three times",
+      "somebody asks",
+      "rag app",
+      "rag app",
+      "moment ....",
+      "41z acme",
+      "leave"
+    ],
+    "summary": "# Replacing a document in your RAG app is a race. I lost it three times Acme's HR team uploads a new leave policy."
+  },
+  "ae7839786a183559": {
+    "file": "corpus/devto/dev_to_mossab_arektout_i-gave-my-java-app-fewer-cpus-it-got-_0fb88f076f.md",
+    "source": "devto",
+    "title": "I gave my Java app fewer CPUs. It got 40x faster.",
+    "url": "https://dev.to/mossab_arektout/i-gave-my-java-app-fewer-cpus-it-got-40x-faster-585g",
+    "keywords": [
+      "java app fewer cpus",
+      "java app fewer cpus",
+      "got 40x faster",
+      "got 40x faster",
+      "java program",
+      "3 cpus",
+      "2 cpus",
+      "two runs",
+      "4 seconds",
+      "13 seconds"
+    ],
+    "summary": "# I gave my Java app fewer CPUs. Same Java program, two runs. Yeah, I took a..."
+  },
+  "f3e4356c42c37d1c": {
+    "file": "corpus/devto/dev_to_ankithm1006_121-tries-1-win-my-2026-in-one-archive-ni_ad05f9062a.md",
+    "source": "devto",
+    "title": "121 tries, 1 win: my 2026 in one archive",
+    "url": "https://dev.to/ankithm1006/121-tries-1-win-my-2026-in-one-archive-ni5",
+    "keywords": [
+      "dev new year challenge",
+      "one archive",
+      "one archive",
+      "121 tries",
+      "121 tries",
+      "1 win",
+      "1 win",
+      "2026 archive",
+      "2026"
+    ],
+    "summary": "# 121 tries, 1 win: my 2026 in one archive > Source: devto | Category: news | 2027-01-02T02:43:40Z This is a submission for the DEV New Year Challenge: Build Your 2026 Archive           What I..."
+  },
+  "dca56b81f632685c": {
+    "file": "corpus/devto/dev_to_robertobutti_openai-codex-from-sequential-to-parallel_da987b003d.md",
+    "source": "devto",
+    "title": "OpenAI Codex: From Sequential to Parallel Software Engineering",
+    "url": "https://dev.to/robertobutti/openai-codex-from-sequential-to-parallel-software-engineering-l67",
+    "keywords": [
+      "42z parallel software engineering",
+      "parallel software engineering",
+      "parallel software engineering",
+      "work sequentially",
+      "openai codex",
+      "openai codex",
+      "worktrees",
+      "subagents",
+      "source",
+      "sequential"
+    ],
+    "summary": "# OpenAI Codex: From Sequential to Parallel Software Engineering > Source: devto | Category: news | 2027-01-02T02:43:42Z Parallel Software Engineering with Worktrees and Subagents  How often do you work sequentially on..."
+  },
+  "4770407eebf624f8": {
+    "file": "corpus/devto/dev_to_ty_k_566e514dbf40c5da8340_i-ran-1045-million-box-rang_54e7716298.md",
+    "source": "devto",
+    "title": "I Ran 10.45 Million Box Range Trades. On Short Charts It Was About Zero Before Fees.",
+    "url": "https://dev.to/ty_k_566e514dbf40c5da8340/i-ran-1045-million-box-range-trades-on-short-charts-it-was-about-zero-before-fees-18l3",
+    "keywords": [
+      "comes back inside",
+      "short charts",
+      "short charts",
+      "ran 10",
+      "ran 10",
+      "get ...",
+      "41z short",
+      "zero",
+      "zero",
+      "top"
+    ],
+    "summary": "# I Ran 10.45 Million Box Range Trades. On Short Charts It Was About Zero Before Fees. If it comes back inside, get..."
+  },
+  "d69a501ecd36c1a7": {
+    "file": "corpus/devto/dev_to_encryptedscenes_how-do-you-hack-nibbles-4ai9_4b9f7321f2.md",
+    "source": "devto",
+    "title": "How do you hack?' - Nibbles",
+    "url": "https://dev.to/encryptedscenes/how-do-you-hack-nibbles-4ai9",
+    "keywords": [
+      "42z forget hollywood",
+      "terminal full",
+      "image ...",
+      "hack ?'",
+      "hack ?\"",
+      "green text",
+      "forget",
+      "forget",
+      "whatsoever",
+      "source"
+    ],
+    "summary": "# \"How do you hack?\" > Source: devto | Category: news | 2027-01-02T02:43:42Z Forget Hollywood, forget the terminal full of green text, cameras and whatsoever and forget the image..."
+  },
+  "96b681a0e00fde8a": {
+    "file": "corpus/devto/dev_to_raeesmalik89oss_my-chatbot-isnt-allowed-to-guess-2jpf_9166ad4af1.md",
+    "source": "devto",
+    "title": "My chatbot isn't allowed to guess",
+    "url": "https://dev.to/raeesmalik89oss/my-chatbot-isnt-allowed-to-guess-2jpf",
+    "keywords": [
+      "ai operations",
+      "500 mg",
+      "think",
+      "source",
+      "reactions",
+      "pharmacy",
+      "pharmacist",
+      "news",
+      "moved",
+      "guess"
+    ],
+    "summary": "# My chatbot isn't allowed to guess I'm a pharmacist who moved into AI operations. In a pharmacy, \"I think the dose is 500 mg\" is not an..."
+  },
+  "0fdb22d577d07963": {
+    "file": "corpus/devto/dev_to_smartkamel_i-measured-the-per-turn-token-tax-and-sche_f5e6c1fa92.md",
+    "source": "devto",
+    "title": "I Measured the Per Turn Token Tax and Schema Stability of 9 Popular MCP Servers",
+    "url": "https://dev.to/smartkamel/i-measured-the-per-turn-token-tax-and-schema-stability-of-9-popular-mcp-servers-dnf",
+    "keywords": [
+      "per turn token tax",
+      "per turn token tax",
+      "every tool definition ...",
+      "9 popular mcp servers",
+      "9 popular mcp servers",
+      "connect mcp servers",
+      "schema stability",
+      "schema stability",
+      "claude desktop",
+      "claude code"
+    ],
+    "summary": "# I Measured the Per Turn Token Tax and Schema Stability of 9 Popular MCP Servers > Source: devto | Category: news | 2027-01-02T02:43:43Z When you connect MCP servers to Claude Code, Cursor, or Claude Desktop, every tool definition..."
+  },
+  "dcc922c8b0f84361": {
+    "file": "corpus/devto/dev_to_amananandrai_my-2027-goals-better-side-projects-10-re_8156eb10f7.md",
+    "source": "devto",
+    "title": "My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models",
+    "url": "https://dev.to/amananandrai/my-2027-goals-better-side-projects-10-research-papers-and-some-very-small-models-1nck",
+    "keywords": [
+      "dev new year challenge",
+      "published 40 ...",
+      "better side projects",
+      "better side projects",
+      "10 research papers",
+      "10 research papers",
+      "small models",
+      "small models",
+      "2027 goals",
+      "2027 goals"
+    ],
+    "summary": "# My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models > Source: devto | Category: news | 2027-01-02T02:43:39Z This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027  I published 40..."
+  },
+  "b6fe8d4a196dd8b2": {
+    "file": "corpus/devto/dev_to_query_themurder_6c190cd6_i-watched-1510-people-learn-_87adcb3466.md",
+    "source": "devto",
+    "title": "I watched 1,510 people learn SQL. Here's where they got stuck.",
+    "url": "https://dev.to/query_themurder_6c190cd6/i-watched-1510-people-learn-sql-heres-where-they-got-stuck-3gpe",
+    "keywords": [
+      "510 people learn sql",
+      "510 people learn sql",
+      "free sql game",
+      "solve murder cases",
+      "writing queries",
+      "watched 1",
+      "watched 1",
+      "got stuck",
+      "got stuck",
+      "source"
+    ],
+    "summary": "Here's where they got stuck. I run a free SQL game where you solve murder cases by writing queries. Every query players type runs..."
+  },
+  "7a3c82d25c699107": {
+    "file": "corpus/devto/dev_to_ssukhpinder_compression-was-on-my-https-responses-did_b641fdce3b.md",
+    "source": "devto",
+    "title": "Compression Was On. My HTTPS Responses Didn't Shrink.",
+    "url": "https://dev.to/ssukhpinder/compression-was-on-my-https-responses-didnt-shrink-3ig0",
+    "keywords": [
+      "net core response compression",
+      "two defaults",
+      "quietly undoing",
+      "enabled asp",
+      "https responses",
+      "https responses",
+      "compression",
+      "compression",
+      "https",
+      "uncompressed"
+    ],
+    "summary": "My HTTPS Responses Didn't Shrink. I enabled ASP.NET Core response compression, then found 110 KB JSON going out uncompressed over HTTPS. Two defaults were quietly undoing it."
+  },
+  "0126f688e54a2c18": {
+    "file": "corpus/devto/dev_to_mylatif_the-first-prompt-everyone-writes-fixed-in-fiv_ac5e37e1cf.md",
+    "source": "devto",
+    "title": "The first prompt everyone writes, fixed in five steps",
+    "url": "https://dev.to/mylatif/the-first-prompt-everyone-writes-fixed-in-five-steps-5451",
+    "keywords": [
+      "first prompt everyone writes",
+      "first prompt everyone writes",
+      "work look like",
+      "manager enter ...",
+      "five steps",
+      "five steps",
+      "summarise",
+      "source",
+      "see",
+      "reactions"
+    ],
+    "summary": "# The first prompt everyone writes, fixed in five steps > Source: devto | Category: news | 2027-01-02T02:43:42Z Most prompts I see at work look like this:    summarise this incident for my manager        Enter..."
+  },
+  "e79a11e4aaad58ee": {
+    "file": "corpus/devto/dev_to_backmeupplz_i-lost-my-secret-key-on-purpose-what-plai_8bcfb64747.md",
+    "source": "devto",
+    "title": "I lost my Secret Key on purpose: what Plaintext could and couldn't recover",
+    "url": "https://dev.to/backmeupplz/i-lost-my-secret-key-on-purpose-what-plaintext-could-and-couldnt-recover-1adf",
+    "keywords": [
+      "ran every lockout",
+      "quantum password manager",
+      "master password",
+      "secret key",
+      "secret key",
+      "secret key",
+      "recovery scenario",
+      "plaintext could",
+      "plaintext could",
+      "plaintext"
+    ],
+    "summary": "# I lost my Secret Key on purpose: what Plaintext could and couldn't recover What happens when you lose your Secret Key or master password in Plaintext, a post-quantum password manager? I ran every lockout and recovery scenario on v0.1.34."
+  },
+  "a391678db4db1752": {
+    "file": "corpus/devto/dev_to_deeheber_i-hate-bragging-about-myself-so-i-asked-ai-t_6f2db24c88.md",
+    "source": "devto",
+    "title": "I hate bragging about myself, so I asked AI to help",
+    "url": "https://dev.to/deeheber/i-hate-bragging-about-myself-so-i-asked-ai-to-help-nad",
+    "keywords": [
+      "setting goals",
+      "new ...",
+      "hate bragging",
+      "hate bragging",
+      "asked ai",
+      "asked ai",
+      "year",
+      "writing",
+      "time"
+    ],
+    "summary": "# I hate bragging about myself, so I asked AI to help > Source: devto | Category: news | 2027-01-02T02:43:39Z It's that time of year when a lot of us are writing our self-reviews and setting goals for the new..."
+  },
+  "9d075b41e93a56a9": {
+    "file": "corpus/devto/dev_to_zoricic_i-only-changed-the-random-seed-my-ai-went-fro_0d2c37de84.md",
+    "source": "devto",
+    "title": "I Only Changed the Random Seed. My AI Went From 84 Solved Landings to 7.",
+    "url": "https://dev.to/zoricic/i-only-changed-the-random-seed-my-ai-went-from-84-solved-landings-to-7-2pep",
+    "keywords": [
+      "84 solved landings",
+      "84 solved landings",
+      "random seed",
+      "random seed",
+      "network learned",
+      "much ...",
+      "last post",
+      "every temperature",
+      "correct answers",
+      "ai went"
+    ],
+    "summary": "My AI Went From 84 Solved Landings to 7. In my last post, a network learned from correct answers. For every temperature, I knew how much..."
+  },
+  "4dc4788d6fb07720": {
+    "file": "corpus/devto/dev_to_creagonlabs_our-worker-made-the-bake-no-faster-that-w_28f4897d7f.md",
+    "source": "devto",
+    "title": "Our worker made the bake no faster. That was the point.",
+    "url": "https://dev.to/creagonlabs/our-worker-made-the-bake-no-faster-that-was-the-point-3md",
+    "keywords": [
+      "cubed volume bake",
+      "worker made",
+      "worker made",
+      "main thread",
+      "fire ...",
+      "source smoke",
+      "bake",
+      "bake",
+      "source",
+      "reactions"
+    ],
+    "summary": "# Our worker made the bake no faster. > Source: devto | Category: news | 2027-01-02T02:43:40Z We moved a 64-cubed volume bake off the main thread in OpenEmber, our open-source smoke and fire..."
+  },
+  "5418d3da132b475f": {
+    "file": "corpus/devto/dev_to_gde_o-que-realmente-faz-a-reflexao-de-prompts-funcion_13b3470c15.md",
+    "source": "devto",
+    "title": "O que realmente faz a reflexão de prompts funcionar no Google Cloud (não é o modelo maior)",
+    "url": "https://dev.to/gde/o-que-realmente-faz-a-reflexao-de-prompts-funcionar-no-google-cloud-nao-e-o-modelo-maior-2oll",
+    "keywords": [
+      "reflexão de prompts funcionar",
+      "reflexão de prompts funcionar",
+      "com uma evolução ...",
+      "que realmente faz",
+      "que realmente faz",
+      "não é",
+      "não é",
+      "na média",
+      "modelo maior",
+      "modelo maior"
+    ],
+    "summary": "# O que realmente faz a reflexão de prompts funcionar no Google Cloud (não é o modelo maior) > Source: devto | Category: news | 2027-01-02T02:43:39Z No artigo anterior, uma única reflexão de US$ 0,07 sobre 8 erros empatou, na média, com uma evolução..."
+  },
+  "4900133fa97a57b5": {
+    "file": "corpus/devto/dev_to_growvatech_website-redesign-without-losing-google-tra_5b1eb7c691.md",
+    "source": "devto",
+    "title": "Website redesign without losing Google traffic: a redirect checklist",
+    "url": "https://dev.to/growvatech/website-redesign-without-losing-google-traffic-a-redirect-checklist-2j7d",
+    "keywords": [
+      "42z rankings often drop",
+      "old urls stop working",
+      "check urls",
+      "redirect checklist",
+      "redirect checklist",
+      "redirect",
+      "source",
+      "redesign",
+      "reactions",
+      "news"
+    ],
+    "summary": "# Website redesign without losing Google traffic: a redirect checklist Rankings often drop after a redesign because old URLs stop working. How to list, map, redirect and check URLs, based on Google's own guidance."
+  },
+  "93045464db89ee74": {
+    "file": "corpus/legal/www_techdirt_com_2027_01_01_the-public-domain-game-jam-start_e108dfe1ce.md",
+    "source": "legal",
+    "title": "[techdirt] The Public Domain Game Jam Starts Today!",
+    "url": "https://www.techdirt.com/2027/01/01/the-public-domain-game-jam-starts-today/",
+    "keywords": [
+      "exciting new works entering",
+      "means two things",
+      "[&# 8230 ;]",
+      "public domain",
+      "january 1st",
+      "gaming like",
+      "already signed",
+      "&# 8217",
+      "year 2027",
+      "year"
+    ],
+    "summary": "# [techdirt] The Public Domain Game Jam Starts Today! It&#8217;s January 1st and that means two things have begun: the year 2027, and the ninth annual public domain game, Gaming Like It’s 1931! There are lots of exciting new works entering the public domain this year, and we want to see what they inspire you to create."
+  },
+  "ef98cb1cb9595d76": {
+    "file": "corpus/hackernews/www_gov_uk_aaib-reports_aaib-investigation-to-boeing-737-800_fa50ac42c8.md",
+    "source": "hackernews",
+    "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+    "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+    "keywords": [
+      "final reserve fuel",
+      "final reserve fuel",
+      "3 october 2025",
+      "3 october 2025",
+      "boeing 737",
+      "boeing 737",
+      "34z score",
+      "source",
+      "news",
+      "manchester"
+    ],
+    "summary": "# Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025 > Source: hackernews | Category: news | 2027-01-02T02:43:34Z Score: 66 | Comments: 41"
+  },
+  "c1ab088ef90d75c2": {
+    "file": "corpus/hackernews/www_nbcnews_com_world_middle-east_live-blog_live-updates-ira_4a6afb1b96.md",
+    "source": "hackernews",
+    "title": "U.S. and Israel launch major new attack on Iran",
+    "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414",
+    "keywords": [
+      "38z score",
+      "source",
+      "news",
+      "iran",
+      "iran",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# U.S. and Israel launch major new attack on Iran > Source: hackernews | Category: news | 2027-01-02T02:43:38Z Score: 13 | Comments: 1"
+  },
+  "16b68b5069d2ca05": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51146328_6eb3248358.md",
+    "source": "hackernews",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "keywords": [
+      "com &# x2f",
+      "ai replaces developers",
+      "ai replaces developers",
+      "901 last time",
+      "11 months ago",
+      "ask hn",
+      "ask hn",
+      "34z score",
+      "ycombinator",
+      "switch"
+    ],
+    "summary": "# Ask HN: What career will you switch to when AI replaces developers? > Source: hackernews | Category: news | 2027-01-02T02:43:34Z Last time I posted this, 11 months ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779"
+  },
+  "e482f6ec97ecce5b": {
+    "file": "corpus/hackernews/www_petervijeh_com_projects_iran-strike_ad467101d6.md",
+    "source": "hackernews",
+    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "keywords": [
+      "iran strike",
+      "iran strike",
+      "6x normal",
+      "6x normal",
+      "32z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# 174 new Polymarket accounts bet 18.6x normal before the Iran strike > Source: hackernews | Category: news | 2027-01-02T02:43:32Z Score: 74 | Comments: 26"
+  },
+  "91843fdf3925edfa": {
+    "file": "corpus/hackernews/forum_paradoxplaza_com_forum_threads_crusader-kings-iii-and-_6b43dc221f.md",
+    "source": "hackernews",
+    "title": "Crusader Kings III and AI Use",
+    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+    "keywords": [
+      "crusader kings iii",
+      "crusader kings iii",
+      "ai use",
+      "ai use",
+      "38z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Crusader Kings III and AI Use > Source: hackernews | Category: news | 2027-01-02T02:43:38Z Score: 104 | Comments: 145"
+  },
+  "c72391998f8f86ec": {
+    "file": "corpus/hackernews/ooopsie_dev_7128eb0690.md",
+    "source": "hackernews",
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "url": "https://ooopsie.dev/",
+    "keywords": [
+      "heavy ai assistance (<",
+      "retired ...< p",
+      "org &# x2f",
+      "org &# x2f",
+      "order pipeline simulator",
+      "order pipeline simulator",
+      "202701 &# x2f",
+      "202701 &# x2f",
+      "ai disclaimer",
+      "show hn"
+    ],
+    "summary": "# Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...<p>AI Disclaimer: site was written with heavy AI assistance (<a href=\"https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie\" rel=\"nofollow\">https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducin"
+  },
+  "a6ad1850ca2faa6a": {
+    "file": "corpus/hackernews/suvirbhargav_github_io_claymaid_69bbcc1503.md",
+    "source": "hackernews",
+    "title": "Turn your Mermaid architecture into claymotion",
+    "url": "https://suvirbhargav.github.io/claymaid/",
+    "keywords": [
+      "mermaid architecture",
+      "mermaid architecture",
+      "34z score",
+      "turn",
+      "turn",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "claymotion"
+    ],
+    "summary": "# Turn your Mermaid architecture into claymotion > Source: hackernews | Category: news | 2027-01-02T02:43:34Z Score: 20 | Comments: 3"
+  },
+  "17a78a5552eb2755": {
+    "file": "corpus/hackernews/codemanship_wordpress_com_2027_01_01_what-if-the-bottleneck-_526f43594b.md",
+    "source": "hackernews",
+    "title": "What if the bottleneck is software demand, not supply?",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "keywords": [
+      "software demand",
+      "software demand",
+      "33z score",
+      "supply",
+      "supply",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# What if the bottleneck is software demand, not supply? > Source: hackernews | Category: news | 2027-01-02T02:43:33Z Score: 490 | Comments: 465"
+  },
+  "60d6f6554c41f0e9": {
+    "file": "corpus/hackernews/blog_archive_org_2027_01_01_the-1931-joy-of-cookings-epub-is_aaa7647d93.md",
+    "source": "hackernews",
+    "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "keywords": [
+      "cooking ’",
+      "cooking ’",
+      "32z score",
+      "1931 joy",
+      "1931 joy",
+      "source",
+      "ready",
+      "ready",
+      "reader",
+      "reader"
+    ],
+    "summary": "# The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader > Source: hackernews | Category: news | 2027-01-02T02:43:32Z Score: 165 | Comments: 54"
+  },
+  "3f9c56a0bd5f9fc7": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51144935_53dd660ae5.md",
+    "source": "hackernews",
+    "title": "Ask HN: What hidden gems did you ship in 2026?",
+    "url": "https://news.ycombinator.com/item?id=51144935",
+    "keywords": [
+      "shipped .< p",
+      "newest without troubling",
+      "unsurprising given",
+      "totally fine",
+      "projects get",
+      "previous years",
+      "known projects",
+      "hidden gems",
+      "hidden gems",
+      "hidden gems"
+    ],
+    "summary": "# Ask HN: What hidden gems did you ship in 2026? In 2026 I found it harder than previous years to generate interest in stuff I shipped.<p>That&#x27;s unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months.<p>So this thread is for people to shout about any lesser-known projects that sunk off &#x2F;newest without troubling the front page."
+  },
+  "c8f7111be6198569": {
+    "file": "corpus/hackernews/etbe_coker_com_au_2027_01_01_6k-monitors_41a7fbe7ab.md",
+    "source": "hackernews",
+    "title": "6K Monitors",
+    "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+    "keywords": [
+      "6k monitors",
+      "6k monitors",
+      "35z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# 6K Monitors > Source: hackernews | Category: news | 2027-01-02T02:43:35Z Score: 59 | Comments: 76"
+  },
+  "38212a29cc56b725": {
+    "file": "corpus/hackernews/juliptic_github_io_posts_2026_12_welp_2f02afc367.md",
+    "source": "hackernews",
+    "title": "Welp, my thesis problem is probably solved now",
+    "url": "https://juliptic.github.io/posts/2026/12/welp/",
+    "keywords": [
+      "thesis problem",
+      "thesis problem",
+      "probably solved",
+      "probably solved",
+      "37z score",
+      "welp",
+      "welp",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Welp, my thesis problem is probably solved now > Source: hackernews | Category: news | 2027-01-02T02:43:37Z Score: 212 | Comments: 184"
+  },
+  "e5ce43c383d5cdbb": {
+    "file": "corpus/hackernews/simonwillison_net_2027_Jan_1_2026-in-llms_48c651256a.md",
+    "source": "hackernews",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "keywords": [
+      "32z score",
+      "year",
+      "year",
+      "tools",
+      "tools",
+      "source",
+      "news",
+      "loop",
+      "loop",
+      "llms"
+    ],
+    "summary": "# 2026 in LLMs: The year of tools in a loop > Source: hackernews | Category: news | 2027-01-02T02:43:32Z Score: 22 | Comments: 3"
+  },
+  "dcfe4d7b8ca83f3e": {
+    "file": "corpus/hackernews/lucumr_pocoo_org_2027_1_1_agents-dont-hallucinate_71794e0825.md",
+    "source": "hackernews",
+    "title": "Agents Don't Hallucinate",
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "keywords": [
+      "38z score",
+      "source",
+      "news",
+      "hallucinate",
+      "hallucinate",
+      "hackernews",
+      "comments",
+      "category",
+      "agents",
+      "agents"
+    ],
+    "summary": "# Agents Don't Hallucinate > Source: hackernews | Category: news | 2027-01-02T02:43:38Z Score: 7 | Comments: 1"
+  },
+  "3a1965c0a2813aaf": {
+    "file": "corpus/hackernews/openaudible_org_cb70d6df69.md",
+    "source": "hackernews",
+    "title": "OpenAudible has been discontinued",
+    "url": "https://openaudible.org/",
+    "keywords": [
+      "32z score",
+      "source",
+      "openaudible",
+      "openaudible",
+      "news",
+      "hackernews",
+      "discontinued",
+      "discontinued",
+      "comments",
+      "category"
+    ],
+    "summary": "# OpenAudible has been discontinued > Source: hackernews | Category: news | 2027-01-02T02:43:32Z Score: 35 | Comments: 15"
+  },
+  "2ca87c785adcb77d": {
+    "file": "corpus/hackernews/weirdstuff_com_08f345a407.md",
+    "source": "hackernews",
+    "title": "Weirdstuff Warehouse Reopens",
+    "url": "https://weirdstuff.com/",
+    "keywords": [
+      "weirdstuff warehouse reopens",
+      "weirdstuff warehouse reopens",
+      "35z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Weirdstuff Warehouse Reopens > Source: hackernews | Category: news | 2027-01-02T02:43:35Z Score: 51 | Comments: 10"
+  },
+  "ee327862a89efb8a": {
+    "file": "corpus/hackernews/playbigdill_com_80c1ce7adf.md",
+    "source": "hackernews",
+    "title": "Show HN: Big Dill – Pickleball in the browser",
+    "url": "https://playbigdill.com/",
+    "keywords": [
+      "durable objects made things",
+      "big dill – pickleball",
+      "big dill – pickleball",
+      "months building big dill",
+      "much simpler .< p",
+      "3d multiplayer pickleball game",
+      "cloudflare workers &# x2f",
+      "away .< p",
+      "avid pickleball fan",
+      "first tried building"
+    ],
+    "summary": "# Show HN: Big Dill – Pickleball in the browser I&#x27;m an avid pickleball fan and wanted a way to play with friends when we were away.<p>I spent the last couple of months building Big Dill, a 3D multiplayer pickleball game that runs entirely in the browser. I first tried building the multiplayer infrastructure by hand, but switching to Cloudflare Workers&#x2F;Durable Objects made things so much simpler.<p>My friends and I have been having a blast playing it, so I figured I&#x27;d share it here"
+  },
+  "8ade2f1407c3f016": {
+    "file": "corpus/hackernews/www_lesswrong_com_posts_3YpwxujY8wJmrtRgo_newer-claude-seems_b7c7ef1c44.md",
+    "source": "hackernews",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "keywords": [
+      "newer claude seems",
+      "newer claude seems",
+      "implement user tracking",
+      "implement user tracking",
+      "35z score",
+      "willing",
+      "willing",
+      "source",
+      "news",
+      "hackernews"
+    ],
+    "summary": "# Newer Claude seems more willing to implement user tracking > Source: hackernews | Category: news | 2027-01-02T02:43:35Z Score: 266 | Comments: 95"
+  },
+  "89d9eb1c4d63f588": {
+    "file": "corpus/hackernews/arnaud-carre_github_io_2026-12-30-64K-Silhouette_96e0aacd83.md",
+    "source": "hackernews",
+    "title": "How to squeeze a ballet into 64KiB",
+    "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
+    "keywords": [
+      "36z score",
+      "squeeze",
+      "squeeze",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "ballet",
+      "ballet"
+    ],
+    "summary": "# How to squeeze a ballet into 64KiB > Source: hackernews | Category: news | 2027-01-02T02:43:36Z Score: 48 | Comments: 6"
+  },
+  "ad531711e9183632": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51150413_a96bccb46a.md",
+    "source": "hackernews",
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "keywords": [
+      "dear customer ,< p",
+      "cd solutions .< p",
+      "cd platform .< p",
+      "travis ci online platform",
+      "notification :< p",
+      "using travis ci",
+      "travis ci team",
+      "travis ci shutting",
+      "travis ci shutting",
+      "tell hn"
+    ],
+    "summary": "# Tell HN: Travis CI shutting down by July 2027 I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years."
+  },
+  "42aec60f0f1edfa0": {
+    "file": "corpus/hackernews/github_com_calebj0seph_yonder_288c287d7a.md",
+    "source": "hackernews",
+    "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+    "url": "https://github.com/calebj0seph/yonder",
+    "keywords": [
+      "hope someone else finds",
+      "good windows support",
+      "yonder – fast",
+      "yonder – fast",
+      "remote dev boxes",
+      "remote dev boxes",
+      "time code sync",
+      "time code sync",
+      "agents frequently need",
+      "dev boxes"
+    ],
+    "summary": "# Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU. None of the existing tooling for this quite worked for me (rsync not having built-in file watching or good Windows support, Mutagen not being maintained anymore) so I built Yonder."
+  },
+  "268b6584a211179d": {
+    "file": "corpus/hackernews/arxiv_org_abs_2612_49265_0869366599.md",
+    "source": "hackernews",
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "keywords": [
+      "detecting speech without ai",
+      "detecting speech without ai",
+      "33z score",
+      "18 kib",
+      "18 kib",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Detecting speech without AI in just 18 KiB of C > Source: hackernews | Category: news | 2027-01-02T02:43:33Z Score: 155 | Comments: 30"
+  },
+  "3deeb550f385d291": {
+    "file": "corpus/hackernews/microsoft_github_io_TRELLIS_3_40df58faa1.md",
+    "source": "hackernews",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "keywords": [
+      "32z score",
+      "trellis",
+      "trellis",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "702"
+    ],
+    "summary": "> Source: hackernews | Category: news | 2027-01-02T02:43:32Z Score: 702 | Comments: 236"
+  },
+  "bbb9067757e81dfb": {
+    "file": "corpus/hackernews/github_com_vim_vim_security_advisories_GHSA-f7c2-f595-5frh_e2fe346f67.md",
+    "source": "hackernews",
+    "title": "Vim flaw allows Linux, macOS command execution when opening files",
+    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "keywords": [
+      "vim flaw allows linux",
+      "vim flaw allows linux",
+      "security &# x2f",
+      "security &# x2f",
+      "macos command execution",
+      "macos command execution",
+      "com &# x2f",
+      "com &# x2f",
+      "news &# x2f",
+      "news &# x2f"
+    ],
+    "summary": "# Vim flaw allows Linux, macOS command execution when opening files > Source: hackernews | Category: news | 2027-01-02T02:43:32Z <a href=\"https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets...</a>"
+  },
+  "af7b35266220e29d": {
+    "file": "corpus/hackernews/fil-c_org_legacy_capability_models_6ca09cb756.md",
+    "source": "hackernews",
+    "title": "Fil-C's Legacy Capability Models",
+    "url": "https://fil-c.org/legacy_capability_models",
+    "keywords": [
+      "legacy capability models",
+      "legacy capability models",
+      "38z score",
+      "source",
+      "news",
+      "hackernews",
+      "fil",
+      "fil",
+      "comments",
+      "category"
+    ],
+    "summary": "# Fil-C's Legacy Capability Models > Source: hackernews | Category: news | 2027-01-02T02:43:38Z Score: 61 | Comments: 2"
+  },
+  "df0b98afea120d72": {
+    "file": "corpus/hackernews/mathy_game_skill-trees_8795f39fa8.md",
+    "source": "hackernews",
+    "title": "Show HN: Math Skill Trees",
+    "url": "https://mathy.game/skill-trees",
+    "keywords": [
+      "math skill trees",
+      "math skill trees",
+      "show hn",
+      "show hn",
+      "38z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Show HN: Math Skill Trees > Source: hackernews | Category: news | 2027-01-02T02:43:38Z Score: 27 | Comments: 4"
+  },
+  "7970df2280201e42": {
+    "file": "corpus/hackernews/www_wsj_com_business_they-got-hooked-on-farming-in-videogame_c507cf8bd9.md",
+    "source": "hackernews",
+    "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+    "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+    "keywords": [
+      ">< p ><",
+      "com &# x2f",
+      "com &# x2f",
+      "business &# x2f",
+      "business &# x2f",
+      "app &# x2f",
+      "app &# x2f",
+      "&# x2f",
+      "&# x2f",
+      "f ...</"
+    ],
+    "summary": "# They got hooked on farming in videogames. Now they're trying to do it for real > Source: hackernews | Category: news | 2027-01-02T02:43:36Z"
+  },
+  "b9a382d3720ad100": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51154938_4d16ad154f.md",
+    "source": "hackernews",
+    "title": "AI Has Dehumanized Me",
+    "url": "https://news.ycombinator.com/item?id=51154938",
+    "keywords": [
+      "20 years &# x27",
+      "gd internet ffs",
+      "telegraph ).< p",
+      "person &# x27",
+      "grandfather &# x27",
+      "grandfather &# x27",
+      "grandfather &# x27",
+      "even 1 year",
+      "slow .< p",
+      "imo .< p"
+    ],
+    "summary": "I mean, PCs, cell phones, gd Internet ffs, among a litany of other changes.<p>But now the change is happening in MONTHS. so unpredictable, I&#x27;ve concluded that procreation is no longer a moral choice to make. And those that do procreate here in 2027 should expect to take care of their offspring forever."
+  },
+  "976d1347d063248b": {
+    "file": "corpus/hackernews/fredric-cover_me_outperforming-rusts-hashmap-with-300-lines-_29e78be526.md",
+    "source": "hackernews",
+    "title": "Outperforming Rust's HashMap with 300 Lines of C",
+    "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+    "keywords": [
+      "outperforming rust",
+      "outperforming rust",
+      "35z score",
+      "300 lines",
+      "300 lines",
+      "source",
+      "news",
+      "hashmap",
+      "hashmap",
+      "hackernews"
+    ],
+    "summary": "# Outperforming Rust's HashMap with 300 Lines of C > Source: hackernews | Category: news | 2027-01-02T02:43:35Z Score: 35 | Comments: 21"
+  },
+  "356a01304d4ff7aa": {
+    "file": "corpus/hackernews/bigwide_net_d413c58fab.md",
+    "source": "hackernews",
+    "title": "Show HN: Big Wide – A social network built on RSS",
+    "url": "https://bigwide.net/",
+    "keywords": [
+      "w3c standard originally developed",
+      "social media profile using",
+      "allows creating social profiles",
+      "try &# x2f ;</",
+      "big wide network project",
+      "big wide –",
+      "big wide –",
+      "big wide features",
+      "allows writing clients",
+      "decentralized social network"
+    ],
+    "summary": "I&#x27;m Tim, creator of the Big Wide network project (bigwide.net).<p>This summer I came across rss.chat, a project by Dave Winer that showed how to make comments available via RSS. I also found SocialSpec, which shows how to give a website a social media profile using only static HTML files, and inspired me to use domains as handles. ): a fully featured client (Downread.com), simple, personal servers (called PUPS), a server for discussion groups and retrofitting existing feeds with social medi"
+  },
+  "87ce768d4e7ad4aa": {
+    "file": "corpus/hackernews/status_gandi_net_53f0fe0f15.md",
+    "source": "hackernews",
+    "title": "Gandi.net outage, looks to be a security incident",
+    "url": "https://status.gandi.net",
+    "keywords": [
+      "security incident",
+      "security incident",
+      "net outage",
+      "net outage",
+      "37z score",
+      "source",
+      "news",
+      "looks",
+      "looks",
+      "hackernews"
+    ],
+    "summary": "# Gandi.net outage, looks to be a security incident > Source: hackernews | Category: news | 2027-01-02T02:43:37Z Score: 28 | Comments: 7"
+  },
+  "d9da1fbef7b83d16": {
+    "file": "corpus/hackernews/media_ccc_de_v_40c3-2663-the-kernel-is-optional-running-wi-f_488cddd9ab.md",
+    "source": "hackernews",
+    "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+    "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+    "keywords": [
+      "running wi",
+      "running wi",
+      "fi drivers",
+      "fi drivers",
+      "34z score",
+      "video",
+      "video",
+      "userspace",
+      "userspace",
+      "source"
+    ],
+    "summary": "# The Kernel is Optional: Running wi-fi drivers in userspace [video] > Source: hackernews | Category: news | 2027-01-02T02:43:34Z Score: 61 | Comments: 4"
+  },
+  "062a323054f0955c": {
+    "file": "corpus/hackernews/nihilarity_com_reconstructing-rock-time_894a2cb32b.md",
+    "source": "hackernews",
+    "title": "Italian Radio 1983: A technical discussion",
+    "url": "https://nihilarity.com/reconstructing-rock-time/",
+    "keywords": [
+      "italian radio 1983",
+      "italian radio 1983",
+      "technical discussion",
+      "technical discussion",
+      "36z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# Italian Radio 1983: A technical discussion > Source: hackernews | Category: news | 2027-01-02T02:43:36Z Score: 34 | Comments: 6"
+  },
+  "67ecbf509d6b7a1b": {
+    "file": "corpus/hackernews/github_com_idlehandsdev_the-bell_309dc68f63.md",
+    "source": "hackernews",
+    "title": "The Bell: A Muon Detecting Christmas Ornament",
+    "url": "https://github.com/idlehandsdev/the-bell",
+    "keywords": [
+      "muon detecting christmas ornament",
+      "muon detecting christmas ornament",
+      "36z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category",
+      "bell",
+      "bell"
+    ],
+    "summary": "# The Bell: A Muon Detecting Christmas Ornament > Source: hackernews | Category: news | 2027-01-02T02:43:36Z Score: 138 | Comments: 17"
+  },
+  "7d4c6df6019766d8": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51147014_0e36a018a7.md",
+    "source": "hackernews",
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "https://news.ycombinator.com/item?id=51147014",
+    "keywords": [
+      "bubble pops .< p",
+      "banning open weight models",
+      "disaster .< p",
+      "taught us anything",
+      "irreplaceable critical piece",
+      "important moving forward",
+      "avoid ai lock",
+      "avoid ai lock",
+      "ai coding agents",
+      "critical business functions"
+    ],
+    "summary": "# Ask HN: What tools are you using to avoid AI lock in? If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. More capable models are being introduced every few weeks, there&#x27;s talk of banning open weight models and then there&#x27;s the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.<p>With all of that in mind, what to"
+  },
+  "6e89a47bcabd5ee3": {
+    "file": "corpus/hackernews/spacexsi_com_legal_terms-of-service_ba50380daf.md",
+    "source": "hackernews",
+    "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+    "url": "https://spacexsi.com/legal/terms-of-service",
+    "keywords": [
+      "36z score",
+      "work",
+      "work",
+      "use",
+      "use",
+      "source",
+      "reproduce",
+      "reproduce",
+      "redistribute",
+      "redistribute"
+    ],
+    "summary": "# Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work > Source: hackernews | Category: news | 2027-01-02T02:43:36Z Score: 26 | Comments: 3"
+  },
+  "03dadb7d74aeae0e": {
+    "file": "corpus/hackernews/news_ycombinator_com_item_id_51149801_939f64a2f0.md",
+    "source": "hackernews",
+    "title": "Ask HN: Print magazines worth supporting?",
+    "url": "https://news.ycombinator.com/item?id=51149801",
+    "keywords": [
+      "print magazines worth supporting",
+      "print magazines worth supporting",
+      "seems print magazines",
+      "reduce screen time",
+      "print magazines",
+      "would love",
+      "quarterly subscriptions",
+      "mostly advertising",
+      "find interesting",
+      "ask hn"
+    ],
+    "summary": "# Ask HN: Print magazines worth supporting? It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting."
+  },
+  "978e05bbabac5fa5": {
+    "file": "corpus/hackernews/danwang_co_2026-letter_acf999b82b.md",
+    "source": "hackernews",
+    "title": "2026 Letter",
+    "url": "https://danwang.co/2026-letter/",
+    "keywords": [
+      "36z score",
+      "2026 letter",
+      "2026 letter",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "category"
+    ],
+    "summary": "# 2026 Letter > Source: hackernews | Category: news | 2027-01-02T02:43:36Z Score: 58 | Comments: 9"
+  },
+  "4988c825ca83b88d": {
+    "file": "corpus/hackernews/shellzine_net_chongqing-on-cyberpunk-35mm_e12e668664.md",
+    "source": "hackernews",
+    "title": "Chongqing on Cyberpunk 35mm",
+    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "keywords": [
+      "cyberpunk 35mm",
+      "cyberpunk 35mm",
+      "35z score",
+      "source",
+      "news",
+      "hackernews",
+      "comments",
+      "chongqing",
+      "chongqing",
+      "category"
+    ],
+    "summary": "# Chongqing on Cyberpunk 35mm > Source: hackernews | Category: news | 2027-01-02T02:43:35Z Score: 211 | Comments: 56"
+  },
+  "692d62706aaec18d": {
+    "file": "corpus/hackernews/www_quantamagazine_org_is-there-anything-left-in-the-dream-o_0db0a9359e.md",
+    "source": "hackernews",
+    "title": "Is there anything left in the dream of cold fusion?",
+    "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+    "keywords": [
+      "cold fusion",
+      "cold fusion",
+      "anything left",
+      "anything left",
+      "33z score",
+      "source",
+      "news",
+      "hackernews",
+      "dream",
+      "dream"
+    ],
+    "summary": "# Is there anything left in the dream of cold fusion? > Source: hackernews | Category: news | 2027-01-02T02:43:33Z Score: 69 | Comments: 103"
+  },
+  "a811a6a6793e068d": {
+    "file": "corpus/hackernews/techxplore_com_news_2026-12-scammer-revealed_html_c62be712e6.md",
+    "source": "hackernews",
+    "title": "We got a copy of a scammer's computer drive",
+    "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+    "keywords": [
+      "computer drive",
+      "computer drive",
+      "37z score",
+      "source",
+      "scammer",
+      "scammer",
+      "news",
+      "hackernews",
+      "got",
+      "got"
+    ],
+    "summary": "# We got a copy of a scammer's computer drive > Source: hackernews | Category: news | 2027-01-02T02:43:37Z Score: 50 | Comments: 14"
   }
 }
